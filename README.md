@@ -1,40 +1,34 @@
-# Road to 2034
+# 7-Year Mastery Roadmap & Entrance Concept Tracker (2026–2033)
 
-A static, mobile-friendly entrance-exam roadmap and study tracker for an India-based student progressing from Grade 6 to Class 12.
-
-## Pages
-
-- `index.html` — seven-year roadmap, entrance-exam reference catalogue, and concept tracker.
-- `olympiads.html` — India-focused Olympiad calendar covering SOF, SilverZone, Unified Council, the HBCSE/MTA mathematics pathway, IAPT science Olympiads, and the IARCS computing Olympiad.
-
-## Olympiad calendar coverage
-
-The Olympiad page includes the published 2026–27 schedules for school-provider competitions and national selection pathways, plus eligibility notes, progression stages, and official organiser links. The 2027–28 cycle and later schedules are marked as not yet announced rather than extrapolated from old dates.
-
-School-provider Olympiads (SOF, SilverZone, Unified Council) are distinct from national selection pathways (IOQM/RMO/INMO, NSEJS and senior science Olympiads, ZIO/ZCO/INOI). Check each organiser's current notice for eligibility, school registration, dates, mode, fees and changes before registering.
+A responsive React + Vite learning dashboard for a Grade 6 learner building foundations toward Indian undergraduate entrance pathways.
 
 ## Run locally
+```bash
+npm install
+npm run dev
+``
 
-Open `index.html` in a browser. No build step or package installation is required. Keep `olympiads.html` in the same directory so the Olympiads link works.
+## Production build
+```bash
+npm run build
+npm run preview
+``
 
-## Deploy to Netlify
+## Netlify
+- Build command: `npm run build`
+- Publish directory: `dist`
 
-- Build command: leave empty
-- Publish directory: `.`
-- No framework preset is required (plain static HTML).
+## Features
+- Grade 6–12 playbooks, daily rhythms, golden habits, contests and book suggestions
+- 49 concept cards across seven grades, with exam tags and prerequisite bridges
+- Deep-mastery modal: curated video, lab, notes and practice links; four-step checklist; status; personal notes; custom links
+- Entrance readiness explorer with grade progression and completion-based percentage
+- Curated resources grouped into Grades 6–8, 9–10 and 11–12
+- XP, ten scholar ranks, overall and grade progress
+- localStorage persistence plus JSON export and restore
 
-## Data and privacy
+## Data and accuracy
+Progress is stored in the current browser's localStorage. It does not automatically sync across devices or browsers. Export a JSON backup before changing devices or clearing browser data. The readiness percentage measures completion of mapped topics, not an admissions prediction. Verify eligibility, syllabus, exam patterns, contest availability and official links each year; details may change before 2033. IISER / NEST candidates should add Biology coverage where relevant.
 
-The study tracker stores checked items in the browser's `localStorage`. Progress is local to that browser/device and is not synchronised across devices.
-
-## Schedule sources
-
-- [SOF exam schedule](https://sofworld.org/exam-schedule)
-- [SilverZone Olympiad dates](https://www.silverzone.org/olympiadsdates/)
-- [Unified Council exam schedule](https://unifiedcouncil.com/exams-schedule.html)
-- [HBCSE Mathematical Olympiad](https://olympiads.hbcse.tifr.res.in/mathematical-olympiad-2026-2027/)
-- [HBCSE Science Olympiad](https://olympiads.hbcse.tifr.res.in/science-olympiad-2026-2027/)
-- [IAPT National Standard Examinations](https://iapt.manageexam.com/)
-- [Indian Computing Olympiad — IARCS](https://www.iarcs.org.in/inoi/current.php)
-
-Schedules and eligibility can change. Official organiser notices and the current year's brochures take precedence over this reference calendar.
+## Stack
+React, Vite, Tailwind CSS v4 (Vite plugin), Lucide React.
