@@ -61,6 +61,7 @@ label.ck input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--ok);flex
 <nav role="tablist" aria-label="Sections">
 <button role="tab" data-t="road" aria-selected="true">Roadmap</button>
 <button role="tab" data-t="exams" aria-selected="false">Exams</button>
+<button type="button" onclick="location.href='olympiads.html'">Olympiads</button>
 <button role="tab" data-t="track" aria-selected="false">Tracker</button>
 </nav>
 <script>
@@ -113,7 +114,7 @@ try{st.done=JSON.parse(localStorage.getItem("r33")||"{}")}catch(e){}
 function save(){try{localStorage.setItem("r33",JSON.stringify(st.done))}catch(e){}}
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
 function road(){return R.map(function(r){return '<section class="step"><h3>'+r[0]+' <span class="yr">'+r[1]+'</span></h3><b>'+r[2]+'</b><ul>'+r[3].map(function(i){return"<li>"+i+"</li>"}).join("")+'</ul>'+(r[4]?'<p class="note"><span class="tag">Checkpoint</span>'+r[4]+'</p>':"")+'</section>'}).join("")}
-function exams(){var h='<div class="chips" role="group" aria-label="Filter by track">'+Object.keys(TR).map(function(k){return'<button class="chip" data-f="'+k+'" aria-pressed="'+(st.f===k)+'">'+TR[k]+'</button>'}).join("")+'</div><p class="note">Dates are the 2028 cycle, shown for reference. Check each official site every year.</p>';
+function exams(){var h='<div class="chips" role="group" aria-label="Filter by track">'+Object.keys(TR).map(function(k){return'<button class="chip" data-f="'+k+'" aria-pressed="'+(st.f===k)+'">'+TR[k]+'</button>'}).join("")+'</div><p class="note">Entrance exam windows are broad planning estimates, not confirmed dates. Verify each official site every year.</p>';
 X.forEach(function(x){if(st.f!=="all"&&x[1]!==st.f)return;h+='<details class="box"><summary><b>'+esc(x[0])+'</b><small>'+TR[x[1]]+'</small></summary><div class="in"><p>'+esc(x[7])+'</p><dl><dt>Where</dt><dd>'+esc(x[2])+'</dd><dt>Eligibility</dt><dd>'+esc(x[3])+'</dd><dt>Pattern</dt><dd>'+esc(x[4])+'</dd><dt>Exam window</dt><dd>'+esc(x[5])+'</dd></dl><p><a href="'+x[6]+'" target="_blank" rel="noopener">Official site</a></p></div></details>'});return h}
 function track(){var all=0,dn=0,h="";Object.keys(T).forEach(function(s){var n=0,d=0,b="";Object.keys(T[s]).forEach(function(g){b+='<div class="grp">'+g+'</div>';T[s][g].forEach(function(c,i){var k=s+"|"+g+"|"+i;n++;var on=!!st.done[k];if(on)d++;b+='<label class="ck"><input type="checkbox" data-k="'+esc(k)+'"'+(on?" checked":"")+'><span>'+c+'</span></label>'})});all+=n;dn+=d;h+='<details class="box"><summary><b>'+s+'</b><small>'+d+' / '+n+'</small></summary><div class="in"><div class="bar"><i style="width:'+Math.round(d/n*100)+'%"></i></div>'+b+'</div></details>'});
 var p=Math.round(dn/all*100);return'<div class="box"><div class="in"><b>Overall: '+p+'% mastered</b><div class="bar"><i style="width:'+p+'%"></i></div><span class="pct">'+dn+' of '+all+' concepts ticked</span></div></div>'+h+'<button class="reset" id="rs">Reset all progress</button>'}
