@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Road to 2034 · Entrance Exam Roadmap</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap">
+<style>
+:root{--bg:#f3f7fb;--grid:#d9e4f0;--ink:#14213d;--mute:#5b6b85;--card:#fff;--line:#c5d3e6;--hi:#ffe14d;--acc:#2447d6;--ok:#168a5b}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1730;--grid:#18264a;--ink:#e8eefc;--mute:#92a3c7;--card:#15213f;--line:#2a3b66;--hi:#ffd93b;--acc:#7f9bff;--ok:#4cd39b}}
+*{box-sizing:border-box}
+html{height:100%}
+body{margin:0;font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;line-height:1.5;padding:env(safe-area-inset-top,0px) 0 calc(72px + env(safe-area-inset-bottom,0px))}
+header{padding:22px 18px 8px;max-width:720px;margin:0 auto}
+h1{font-size:2rem;line-height:1.05;margin:0 0 6px;font-weight:800;letter-spacing:-.02em}
+h1 mark{background:var(--hi);color:#14213d;padding:0 .2em}
+.sub{margin:0;color:var(--mute);font-size:.95rem;max-width:44ch}
+main{max-width:720px;margin:0 auto;padding:10px 14px}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:2px solid var(--ink);padding-bottom:env(safe-area-inset-bottom,0px);z-index:5}
+nav button{flex:1;padding:14px 4px;border:0;background:none;font:600 .95rem inherit;font-family:inherit;color:var(--mute);cursor:pointer}
+nav button[aria-selected=true]{color:var(--ink);box-shadow:inset 0 -4px 0 var(--hi)}
+button:focus-visible,summary:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px}
+.chip{flex:none;border:2px solid var(--ink);background:var(--card);color:var(--ink);border-radius:99px;padding:6px 14px;font:600 .85rem inherit;font-family:inherit;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.box{background:var(--card);border:2px solid var(--ink);border-radius:6px;margin:0 0 12px}
+.box>summary{list-style:none;cursor:pointer;padding:12px 14px;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.box>summary::-webkit-details-marker{display:none}
+.box>summary b{font-size:1.1rem}
+.box>summary small{color:var(--mute);font-size:.8rem;text-align:right}
+.box[open]>summary{border-bottom:2px dashed var(--line)}
+.in{padding:10px 14px 14px;font-size:.92rem}
+.in p{margin:0 0 8px}
+.in dt{font-weight:800;font-size:.8rem;color:var(--acc);margin-top:8px}
+.in dd{margin:0}
+.in a{color:var(--acc);font-weight:600}
+.tag{display:inline-block;background:var(--hi);color:#14213d;border-radius:3px;padding:1px 8px;font-size:.75rem;font-weight:600;margin-right:6px}
+.step{border-left:4px solid var(--ink);margin:0 0 14px 8px;padding:0 0 0 16px;position:relative}
+.step::before{content:"";position:absolute;left:-10px;top:4px;width:16px;height:16px;border-radius:50%;background:var(--hi);border:3px solid var(--ink)}
+.step h3{margin:0;font-size:1.15rem}
+.step .yr{color:var(--mute);font-size:.8rem}
+.step ul{margin:6px 0 0;padding-left:18px;font-size:.92rem}
+.bar{height:10px;border:2px solid var(--ink);border-radius:99px;background:var(--card);overflow:hidden;margin:6px 0 4px}
+.bar i{display:block;height:100%;background:var(--ok);width:0;transition:width .25s}
+.pct{font-size:.8rem;color:var(--mute)}
+.grp{font-weight:800;font-size:.85rem;margin:10px 0 2px}
+label.ck{display:flex;gap:10px;align-items:flex-start;padding:7px 0;cursor:pointer;font-size:.92rem}
+label.ck input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--ok);flex:none}
+.note{font-size:.8rem;color:var(--mute);margin:4px 0 14px}
+.reset{margin-top:6px;border:2px solid var(--ink);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:6px;font:600 .85rem inherit;font-family:inherit;cursor:pointer}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header>
+<h1>Road to <mark>2034</mark></h1>
+<p class="sub">A 7-year plan from Grade 6 to Class 12 for India’s top entrance exams.</p>
+</header>
+<main id="app"></main>
+<nav role="tablist" aria-label="Sections">
+<button role="tab" data-t="road" aria-selected="true">Roadmap</button>
+<button role="tab" data-t="exams" aria-selected="false">Exams</button>
+<button role="tab" data-t="track" aria-selected="false">Tracker</button>
+</nav>
+<script>
+var X=[
+["JEE Main & Advanced","C","IITs, NITs, IIITs, IISc, IIST","75% in Class 12 (or top 20 percentile) with PCM. Top ~2.5 lakh in Main qualify for Advanced.","Main: 300 marks, PCM with 20 MCQ + 10 numerical each. Advanced: 2 papers, multi-concept.","Main Jan & Apr; Advanced late May","https://jeemain.nta.nic.in","Highest priority. The engine for conceptual physics, chemistry and higher maths."],
+["BITSAT","P","BITS Pilani, Goa, Hyderabad","75% aggregate in PCM and 60% in each subject.","130 questions, 390 marks: Physics 30, Chem 30, Maths 40, English 10, Logic 20.","Session 1 May; Session 2 June","https://bitsadmission.com","Speed and accuracy win. English and logic practice is a scoring edge."],
+["IAT (IISER)","C","7 IISERs, IISc Bengaluru, IIT Madras BS","60% aggregate in Science stream (55% SC/ST).","60 questions, 240 marks: Physics, Chem, Maths, Biology 15 each. +4 / −1.","Late May or early June","https://iiseradmission.in","Research gateway. Strong PCM plus NCERT Biology gives top ranks."],
+["UCEED","D","IIT Bombay, Delhi, Guwahati, Hyderabad, IIITDM Jabalpur","Class 12 in any stream. Maximum 2 attempts.","Part A: 200 marks CBT (visualisation, spatial, logic). Part B: sketching, 100 marks.","Mid January","https://uceed.iitb.ac.in","Premier B.Des track. Happens early, in Class 12 term 1."],
+["ISI & CMI","Q","Indian Statistical Institute, Chennai Mathematical Institute","Class 12 with Maths and English.","ISI: objective maths plus subjective proofs. CMI: objective plus proof-based maths.","May","https://www.isical.ac.in","Elite quant path: proof-based olympiad maths, leading to quant, ML and analytics."],
+["IIIT-H UGEE","C","IIIT Hyderabad 5-year dual degree","Class 12 with PCM, 60% aggregate.","SUPR (PCM, 60 min) plus REAP (research aptitude and logic, 120 min).","Early May","https://ugadmissions.iiit.ac.in","REAP tests deduction, linguistics and cryptography, not rote learning."],
+["IPMAT & JIPMAT","B","IIM Indore, Rohtak, Ranchi, Jammu, Bodh Gaya; IIFT","60% in Class 10 and 12 (55% SC/ST); max age 20.","Indore: quant 45, verbal 45. Rohtak/JIPMAT: quant 40, verbal 40, logic 40.","Late April to May","https://www.iimidr.ac.in","Direct IIM entry after Class 12. Maths gives a decisive quant edge."],
+["CLAT & AILET","B","24 NLUs and NLU Delhi","45% in Class 12 (40% SC/ST). No upper age limit.","CLAT 120 questions: English 24, GK 30, Legal 32, Logic 24, Quant 10.","December (early cycle, in Class 12)","https://consortiumofnlus.ac.in","Strong route into IP and tech law. The exam falls early, in December."],
+["NID DAT","D","NID Ahmedabad, Gandhinagar, Bengaluru and others","Class 12 in any stream; max age 20.","Prelims: design aptitude, GK, drawing (100 marks). Mains: studio test.","Prelims Dec; Mains Apr","https://admissions.nid.edu","India’s apex design school. Pairs well with UCEED prep."],
+["CUET (UG)","Q","Delhi University, BHU, JNU","Class 12 with subjects matching the degree.","English, domain subjects (NCERT Class 12) and a general test.","May to June","https://exams.nta.ac.in/CUET-UG","Top maths, stats and economics degrees at central universities."],
+["NEST","C","NISER Bhubaneswar, UM-DAE CEBS Mumbai","60% aggregate (55% SC/ST); born on or after 1 Aug 2008.","200 marks: Physics, Chem, Maths, Bio 50 each. Best 3 subjects count.","Late June","https://nestexam.in","Atomic energy research gateway with a ₹60k/yr DAE scholarship."],
+["NATA & JEE Paper 2","D","SPA Delhi, Bhopal, Vijayawada; NIT Trichy, Calicut; CEPT","50% in PCM and overall; Physics and Maths mandatory.","Part A: drawing (90 min offline). Part B: CBT on visual reasoning, maths, architecture.","April to July, multiple attempts","https://www.nata.in","Architecture and planning gateway."],
+["Ashoka, Krea & FLAME","B","Ashoka, Krea, FLAME universities","Class 12 in any stream; Maths recommended.","On-the-spot essay, aptitude test and interview.","Rounds December to May","https://www.ashoka.edu.in","Liberal arts for CS, data science and quantitative economics."],
+["TG EAPCET","S","JNTU Hyderabad, Osmania, CBIT, VNR VJIET, Vasavi","45% in PCM (TS Intermediate); Telangana local.","160 questions: Maths 80, Physics 40, Chem 40. No negative marking.","May","https://eapcet.tsche.ac.in","Primary state gateway. Aligned with the TS Intermediate syllabus."],
+["AP EAPCET","S","Andhra University, JNTU Kakinada, Anantapur, SVU","45% in PCM. Telangana students eligible for the 15% non-local quota.","160 questions: Maths 80, Physics 40, Chem 40. No negative marking.","May","https://cets.apsche.ap.gov.in","Telangana students can get top Andhra government seats via non-local quota."],
+["COMEDK UGET","S","RVCE, BMSCE, MSRIT, Dayananda Sagar, BIT","45% in PCM with English. Open to all-India candidates.","180 questions: Physics 60, Chem 60, Maths 60. No negative marking.","May","https://www.comedk.org","Non-Karnataka students must take COMEDK, not KCET, for Bengaluru colleges."],
+["KCET (domicile note)","S","Karnataka government and aided colleges","Not eligible for government quota without Karnataka schooling or parent domicile.","Pen and paper, 180 marks: Physics, Chem, Maths 60 each.","April","https://cetonline.karnataka.gov.in","Telangana students cannot get Karnataka government quota seats. Register for COMEDK instead."],
+["MHT-CET","S","COEP Pune, VJTI, ICT Mumbai, SPIT, PICT","45% in PCM. Outside-Maharashtra students use All-India / OMS quota.","150 questions, 200 marks: Maths 100, Physics 50, Chem 50. No negative marking.","April to May","https://cetcell.mahacet.org","ICT Mumbai is world-renowned for chemical engineering."],
+["WBJEE","S","Jadavpur University, IEM, Heritage, Techno India","45% in PCM and 30% in English. Open all-India.","200 marks: Maths 100, Physics and Chem 100 (OMR).","April","https://wbjeeb.nic.in","Jadavpur offers IIT-level education at government fees."],
+["VITEEE","P","VIT Vellore, Chennai, Bhopal, AP","60% in PCM (50% SC/ST).","125 questions: Maths 40, Physics 35, Chem 35, Aptitude 10, English 5.","April","https://viteee.vit.ac.in","Strong placements; VLSI, robotics and computing."],
+["MET Manipal","P","MIT Manipal, Bengaluru, Jaipur","50% in PCM or Computer.","60 questions, 240 marks: Maths, Physics, Chem, English 15 each. +4 / −1.","Phase 1 April; Phase 2 May","https://www.manipal.edu","Strong brand, exchange programmes, aero and automotive labs."],
+["SRMJEEE","P","SRMIST Kattankulathur, Ramapuram, Vadapalani, AP, NCR","60% in PCM.","125 questions: Maths 40, Physics 35, Chem 35, English 5, Aptitude 10.","Phase 1 April; Phase 2 June","https://www.srmist.edu.in","Reliable private backup with large placements."],
+["AEEE (Amrita)","P","Amrita Coimbatore, Bengaluru, Amritapuri, Chennai, Amaravati","60% in PCM, 55% in each subject.","100 questions, 300 marks: Maths 40, Physics 30, Chem 25, English 5. +3 / −1.","Jan–Feb and Apr–May","https://www.amrita.edu","NIRF top-10 deemed university with a strong research culture."],
+["KIITEE","P","KIIT Bhubaneswar","60% in PCM.","120 questions, 480 marks: Physics, Chem, Maths 40 each. +4 / −1.","March–April; May","https://kiitee.kiit.ac.in","No application fee; merit scholarships."],
+["SNUSAT & APT","P","Shiv Nadar University, Greater Noida","65–75% in PCM.","SNUSAT: verbal, quant, abstract, essay. APT: Physics 45 min, Maths 45 min.","Rolling, Jan to June","https://snu.edu.in","Research-led, high faculty-student ratio."],
+["NPAT & SET","B","NMIMS Mumbai, Symbiosis Pune","50–60% with Maths or Statistics.","120 min CBT: quant, logical reasoning, English.","Jan to May, multiple slots","https://nmims.edu","Finance and business alternative; maths gives a rank edge."],
+["UPSC NDA & NA","B","NDA Khadakwasla, Naval Academy Ezhimala","Class 12 with PCM (Navy/Air Force); unmarried; age 16.5–19.5.","900 marks: Maths 300, GAT 600; plus 900-mark SSB interview.","NDA I Apr; NDA II Sep","https://upsc.gov.in","Officer commissioning with a full defence scholarship."]
+];
+var TR={all:"All",C:"Core STEM",D:"Design",Q:"Maths & quant",B:"Business, law, defence",S:"State exams",P:"Private universities"};
+var R=[
+["Grade 6","2027–28","Build the base",["Fluency in arithmetic, fractions, ratios and basic geometry","Read widely; keep a weekly science notebook","Try Olympiad-style puzzles for fun, no ranks yet"],""],
+["Grade 7","2028–29","Think in patterns",["Algebra basics, mensuration and data handling","Logical reasoning and spatial puzzles, 20 minutes a day","Sketching practice if design interests him"],"Sit NSTSE, IMO or SOF level-1 as a checkpoint"],
+["Grade 8","2029–30","Tools of science",["Linear equations, exponents, geometry proofs","Force, motion, light, chemical reactions, cells","Start typing and coding basics"],"Explore KVPY-style and Olympiad stage-1 papers"],
+["Grade 9","2030–31","Go deeper",["Algebra to polynomials, coordinate geometry, trigonometry intro","Physics: kinematics, work and energy","Choose a track: Core STEM, Design, Quant or Business"],"Take a diagnostic mock; set rank-band targets"],
+["Grade 10","2031–32","Board plus foundation",["Score 95%+ in boards (NCERT first)","Begin JEE-level foundation: quadratic, trigonometry, mole concept","Learn English comprehension speed"],"Decide stream and coaching or self-study plan"],
+["Grade 11","2032–33","The main climb",["Full PCM syllabus plus weekly timed tests","Mock tests every 2 weeks; error log for every miss","Add BITSAT logic and English drills"],"Early exams: UCEED, CLAT, NID in Class 12 term 1 prep"],
+["Grade 12","2033–34","Execute",["Revise with full-length mocks","Apply across JEE, BITSAT, state exams and one backup","Protect sleep, fitness and board marks (75% needed)"],"Exam season: Jan to Jun. Dates in this app use the 2028 cycle for reference."]
+];
+var T={Maths:{"Grade 6–8":["Fractions, decimals and percentages","Ratio and proportion","Basic algebra and linear equations","Geometry: angles, triangles, area","Data handling and simple probability"],"Grade 9–10":["Polynomials and factorisation","Quadratic equations","Coordinate geometry","Trigonometry basics","Statistics and probability"],"Grade 11–12":["Sets, functions and limits","Calculus: differentiation and integration","Vectors and 3D geometry","Matrices and determinants","Permutations, combinations, binomial"]},
+Physics:{"Grade 6–8":["Motion and measurement","Force and pressure","Light and sound","Heat and temperature","Electric current basics"],"Grade 9–10":["Newton’s laws and gravitation","Work, energy and power","Reflection and refraction","Electricity and magnetism","Sources of energy"],"Grade 11–12":["Kinematics and rotation","Thermodynamics and waves","Electrostatics and current","Magnetism and induction","Optics, modern physics"]},
+Chemistry:{"Grade 6–8":["Matter and its states","Elements, compounds, mixtures","Acids, bases and salts","Physical and chemical changes","Air, water and combustion"],"Grade 9–10":["Atomic structure","Periodic table","Chemical bonding","Mole concept and reactions","Carbon compounds"],"Grade 11–12":["Equilibrium and kinetics","Thermodynamics, electrochemistry","Organic reaction mechanisms","Coordination compounds","P, d and f-block elements"]},
+Biology:{"Grade 6–8":["Cells and tissues","Plants and photosynthesis","Human body systems","Microorganisms","Reproduction in life"],"Grade 9–10":["Cell division","Heredity and evolution","Life processes","Control and coordination","Ecosystems"],"Grade 11–12":["Genetics and molecular biology","Plant and animal physiology","Biotechnology","Ecology","Human health and disease"]},
+"Logic & English":{"Grade 6–8":["Pattern and series puzzles","Reading comprehension","Vocabulary and grammar","Spatial reasoning","Basic mental maths speed"],"Grade 9–10":["Syllogisms and deduction","Data interpretation","Critical reading","Essay writing","Sketching and observation"],"Grade 11–12":["Timed logical reasoning","Verbal ability sets","Legal and quant reasoning","Current affairs routine","Full mock review habit"]}};
+var st={tab:"road",f:"all",done:{}};
+try{st.done=JSON.parse(localStorage.getItem("r33")||"{}")}catch(e){}
+function save(){try{localStorage.setItem("r33",JSON.stringify(st.done))}catch(e){}}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function road(){return R.map(function(r){return '<section class="step"><h3>'+r[0]+' <span class="yr">'+r[1]+'</span></h3><b>'+r[2]+'</b><ul>'+r[3].map(function(i){return"<li>"+i+"</li>"}).join("")+'</ul>'+(r[4]?'<p class="note"><span class="tag">Checkpoint</span>'+r[4]+'</p>':"")+'</section>'}).join("")}
+function exams(){var h='<div class="chips" role="group" aria-label="Filter by track">'+Object.keys(TR).map(function(k){return'<button class="chip" data-f="'+k+'" aria-pressed="'+(st.f===k)+'">'+TR[k]+'</button>'}).join("")+'</div><p class="note">Dates are the 2028 cycle, shown for reference. Check each official site every year.</p>';
+X.forEach(function(x){if(st.f!=="all"&&x[1]!==st.f)return;h+='<details class="box"><summary><b>'+esc(x[0])+'</b><small>'+TR[x[1]]+'</small></summary><div class="in"><p>'+esc(x[7])+'</p><dl><dt>Where</dt><dd>'+esc(x[2])+'</dd><dt>Eligibility</dt><dd>'+esc(x[3])+'</dd><dt>Pattern</dt><dd>'+esc(x[4])+'</dd><dt>Exam window</dt><dd>'+esc(x[5])+'</dd></dl><p><a href="'+x[6]+'" target="_blank" rel="noopener">Official site</a></p></div></details>'});return h}
+function track(){var all=0,dn=0,h="";Object.keys(T).forEach(function(s){var n=0,d=0,b="";Object.keys(T[s]).forEach(function(g){b+='<div class="grp">'+g+'</div>';T[s][g].forEach(function(c,i){var k=s+"|"+g+"|"+i;n++;var on=!!st.done[k];if(on)d++;b+='<label class="ck"><input type="checkbox" data-k="'+esc(k)+'"'+(on?" checked":"")+'><span>'+c+'</span></label>'})});all+=n;dn+=d;h+='<details class="box"><summary><b>'+s+'</b><small>'+d+' / '+n+'</small></summary><div class="in"><div class="bar"><i style="width:'+Math.round(d/n*100)+'%"></i></div>'+b+'</div></details>'});
+var p=Math.round(dn/all*100);return'<div class="box"><div class="in"><b>Overall: '+p+'% mastered</b><div class="bar"><i style="width:'+p+'%"></i></div><span class="pct">'+dn+' of '+all+' concepts ticked</span></div></div>'+h+'<button class="reset" id="rs">Reset all progress</button>'}
+function draw(){var a=document.getElementById("app");a.innerHTML=st.tab==="road"?road():st.tab==="exams"?exams():track();document.querySelectorAll("nav button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.t===st.tab)})}
+document.addEventListener("click",function(e){var t=e.target.closest("[data-t]"),f=e.target.closest("[data-f]");if(t){st.tab=t.dataset.t;draw();window.scrollTo(0,0)}else if(f){st.f=f.dataset.f;draw()}else if(e.target.id==="rs"&&window.confirm("Reset all saved tracker progress?")){st.done={};save();draw()}});
+document.addEventListener("change",function(e){var k=e.target.dataset&&e.target.dataset.k;if(k){var open=[].map.call(document.querySelectorAll("details"),function(d){return d.open});if(e.target.checked)st.done[k]=1;else delete st.done[k];save();draw();document.querySelectorAll("details").forEach(function(d,i){d.open=open[i]})}});
+draw();
+</script>
+</body>
+</html>
