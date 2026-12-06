@@ -1,6 +1,5 @@
 import React,{useEffect,useMemo,useState} from 'react';
 import {Activity,Award,BookOpen,Brain,Check,CheckCircle2,ChevronRight,Compass,ExternalLink,FlaskConical,GraduationCap,Lightbulb,Link2,Menu,Plus,Search,ShieldCheck,Sparkles,Target,Trophy,X,Youtube,Zap,Download} from 'lucide-react';
-import './index.css';
 const plans=[
 ['Foundation & Curiosity','60–75 min/day','25m maths · 20m science reading · 15m puzzles / reading',['Keep a curiosity journal','Build number sense without speed pressure','Explain one new idea weekly'],'Kangaroo Math · Bebras · SOF IMO / NSO','NCERT Ganita Prakash · Curiosity · AoPS Prealgebra'],
 ['Patterns & Mathematical Language','75–90 min/day','30m maths · 25m science · 15m reading / logic',['Draw diagrams before solving','Estimate and check answers','Read non-fiction most days'],'Kangaroo · Bebras · SOF IMO / NSO','NCERT Ganita Prakash · AoPS Prealgebra'],
