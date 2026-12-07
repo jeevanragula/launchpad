@@ -1,40 +1,24 @@
-# 7-Year Mastery Roadmap & Entrance Concept Tracker (2026–2033)
+# Mastery OS — 7-Year Learning Roadmap (2026–2033)
 
-A responsive React + Vite learning dashboard for a Grade 6 learner building foundations toward Indian undergraduate entrance pathways.
+A responsive, static learning dashboard for a Grade 6 learner building foundations through Grade 12 and exploring Indian undergraduate entrance pathways.
 
 ## Run locally
-```bash
-npm install
-npm run dev
-``
-
-## Production build
-```bash
-npm run build
-npm run preview
-``
+Open `index.html` in a browser, or serve the folder with `python3 -m http.server 8000`. No npm install, build step, framework, or backend is required.
 
 ## Netlify
-- Build command: `npm run build`
-- Publish directory: `dist`
+Connect the GitHub repository to Netlify. The included `netlify.toml` publishes the repository root. No build command is required.
 
 ## Features
-- Organized navigation: Study dashboard, 7-year curriculum, Entrance pathways, Resource library, and Data & backup
-- Focused grade selector: explore one of the seven Grade 6–12 playbooks at a time, with previous/next navigation
-- Complete seven-year curriculum view with all 47 detailed focus areas, themes, rhythms, habits, contests, books, concept rationales, and learning resources
-- Four-step mastery ladder and Grade 12 exam-season planning timeline
-- Curated free learning hub with direct links
-- Grade 6–12 playbooks, daily rhythms, golden habits, contests and book suggestions
-- Separate interactive tracker with 49 broader concept cards across seven grades, exam tags, and prerequisite bridges
-- Deep-mastery modal: curated video, lab, notes and practice links; four-step checklist; status; personal notes; custom links
-- Entrance readiness explorer with grade progression and completion-based percentage
-- Curated resources grouped into Grades 6–8, 9–10 and 11–12
-- XP, ten scholar ranks, overall and grade progress
-- localStorage persistence plus JSON export and restore
-- Responsive layout for desktop and mobile
+- Plain HTML, CSS and vanilla JavaScript; no React, Vite, JSX or package dependencies
+- Mobile-friendly dashboard, grade playbooks, concept tracker, search and subject filters
+- Full seven-year curriculum with all 47 detailed focus areas, rationale and suggested resources
+- Four-step mastery ladder, grade habits, study rhythm, contests and books
+- Entrance readiness explorer and curated resource library
+- Four-step concept checklist, mastery status, personal notes and custom links
+- XP, ranks, progress indicators, localStorage persistence and JSON backup/restore
 
-## Data and accuracy
-Progress is stored in the current browser's localStorage. It does not automatically sync across devices or browsers. Export a JSON backup before changing devices or clearing browser data. The readiness percentage measures completion of mapped topics, not an admissions prediction. Verify eligibility, syllabus, exam patterns, contest availability and official links each year; details may change before 2033. IISER / NEST candidates should add Biology coverage where relevant.
+## UI
+Custom shadcn-inspired cards, badges, tabs, dialogs, forms and navigation; Pico CSS base stylesheet and Lucide icons. shadcn/ui itself is React-based and is not included in this framework-free version.
 
-## Stack
-React, Vite, Tailwind CSS v4 (Vite plugin), Lucide React.
+## Data notes
+The detailed curriculum has 47 focus areas; the separate interactive tracker has 49 broader concepts. Progress is stored in this browser and does not automatically sync between devices. Export a JSON backup before changing devices. Readiness measures topic completion, not admission chances. Verify future exam dates, eligibility, syllabi and official resources each year. Add Biology coverage where relevant for IAT/NEST.
