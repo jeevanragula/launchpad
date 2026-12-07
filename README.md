@@ -19,6 +19,9 @@ npm run preview
 - Publish directory: `dist`
 
 ## Features
+- Complete seven-year curriculum view with the supplied Grade 6–12 themes, rhythms, habits, contests, books, concept rationales, and learning resources
+- Four-step mastery ladder and Grade 12 exam-season planning timeline
+- Curated free learning hub with direct links
 - Grade 6–12 playbooks, daily rhythms, golden habits, contests and book suggestions
 - 49 concept cards across seven grades, with exam tags and prerequisite bridges
 - Deep-mastery modal: curated video, lab, notes and practice links; four-step checklist; status; personal notes; custom links
