@@ -1,3 +1,12 @@
+const plans=[
+['Foundation & Curiosity','60–75 min/day','25m maths · 20m science reading · 15m puzzles / reading',['Keep a curiosity journal','Build number sense without speed pressure','Explain one new idea weekly'],'Kangaroo Math · Bebras · SOF IMO / NSO','NCERT Ganita Prakash · Curiosity · AoPS Prealgebra'],
+['Patterns & Mathematical Language','75–90 min/day','30m maths · 25m science · 15m reading / logic',['Draw diagrams before solving','Estimate and check answers','Read non-fiction most days'],'Kangaroo · Bebras · SOF IMO / NSO','NCERT Ganita Prakash · AoPS Prealgebra'],
+['Pre-Olympiad & Proof Mindset','90–120 min/day','35m maths · 30m science · 20m problem solving',['Write complete reasoning','Try two approaches to hard problems','Review mistakes weekly'],'NMTC · IOQM foundation · NSEJS foundation','AoPS Intro Algebra / Geometry · NCERT Science'],
+['Concept Depth & Exploration','2–2.5 hr/day','45m maths · 45m science · 30m language / aptitude',['Maintain a derivation notebook','Connect physics to daily life','Take monthly mixed-topic diagnostics'],'IOQM · NSEJS · NSEP / NSEC foundation','NCERT IX · AoPS Intro series · selected HC Verma'],
+['Board Strength & Entrance Foundation','2.5–3 hr/day','60m maths · 60m science · 30m revision',['Master NCERT first','Use timed practice after concept clarity','Choose an interest track, keep options open'],'IOQM · NSEJS / NSEP / NSEC (eligibility permitting)','NCERT Exemplar · HC Verma Vol 1 · AoPS'],
+['Entrance Core & Depth','3–4 hr/day + school','90m maths · 90m physics / chemistry · 30m revision',['Log conceptual and calculation errors','Use spaced revision and weekly tests','Protect sleep and exercise'],'JEE · BITSAT · IAT · ISI / CMI · NEST · UCEED','NCERT XI · HC Verma · Cengage selectively · N Avasthi'],
+['Revision, Applications & Execution','4–5 hr/day + school','Two problem blocks · revision · mock analysis',['Full mocks and error analysis','Revise with active recall','Plan applications and deadlines early'],'JEE · BITSAT · IAT · NEST · ISI / CMI · UCEED / NID · IPMAT · CLAT · UGEE · CUET · TG EAPCET','NCERT XII · past papers · personal error notebook']
+];
 const D=window.ROADMAP_DATA,grades=D.grades,examTimeline=D.examTimeline,hub=D.hub;
 const topics=[
 ['Whole numbers, factors & multiples','Fractions, decimals & percentages','Ratios, rates & unitary method','Measurement, units & estimation','Motion, distance & time','Light, shadows & reflection','Patterns, sequences & visual logic'],
