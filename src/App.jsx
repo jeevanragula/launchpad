@@ -38,7 +38,10 @@ const examList=[
 ['IPMAT / JIPMAT','Quantitative aptitude, reading comprehension and logic.',['Mathematics','Verbal & Reading','Logic, Design & Aptitude']],
 ['CLAT / AILET','Reading-intensive legal reasoning, current affairs and critical thinking.',['Verbal & Reading','Logic, Design & Aptitude','Mathematics']],
 ['IIIT-H UGEE','PCM foundations plus research aptitude and deduction.',['Mathematics','Physics & Science','Logic, Design & Aptitude']],
-['TG EAPCET / COMEDK','Class XI–XII PCM, speed and accuracy.',['Mathematics','Physics & Science','Chemistry']]
+['TG EAPCET / COMEDK','Class XI–XII PCM, speed and accuracy.',['Mathematics','Physics & Science','Chemistry']],
+['NEST','Broad science aptitude and conceptual problem solving.',['Mathematics','Physics & Science','Chemistry']],
+['CUET (UG)','Subject-domain preparation plus language and general test where applicable.',['Mathematics','Physics & Science','Chemistry','Verbal & Reading']],
+['VITEEE / MET','PCM with speed, English and logical reasoning.',['Mathematics','Physics & Science','Chemistry','Verbal & Reading']]
 ];
 const urls={'Khan Academy':'https://www.khanacademy.org/','3Blue1Brown':'https://www.youtube.com/@3blue1brown','Physics Galaxy':'https://www.youtube.com/@physicsgalaxyworld','Mohit Tyagi':'https://www.youtube.com/@MohitTyagi','Numberphile':'https://www.youtube.com/@numberphile','PhET':'https://phet.colorado.edu/','Mathigon':'https://mathigon.org/polypad','Desmos':'https://www.desmos.com/','GeoGebra':'https://www.geogebra.org/','NCERT':'https://ncert.nic.in/textbook.php','AoPS':'https://artofproblemsolving.com/','Bebras':'https://www.bebras.org/','Chemguide':'https://www.chemguide.co.uk/','Feynman Lectures':'https://www.feynmanlectures.caltech.edu/','NTA':'https://nta.ac.in/','UCEED':'https://uceed.iitb.ac.in/','CLAT':'https://consortiumofnlus.ac.in/','ChemCollective':'https://chemcollective.org/','MolView':'https://molview.org/','Paul’s Online Math Notes':'https://tutorial.math.lamar.edu/'};
 const exams=examList.map(([name,desc,tags])=>({name,desc,tags}));
