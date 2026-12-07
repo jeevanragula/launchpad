@@ -1,3 +1,4 @@
+(function(){
 const grades = [
 {grade:6,year:'2026–27',theme:'Foundation, Number Sense & Curiosity',rhythm:'45–60 mins/day after school: 30 mins maths puzzles/practice + 20 mins science reading/experiments + 10 mins reading.',habits:['Never memorize a math formula without drawing or testing it with small numbers first.','Read 10–15 pages of non-fiction, science stories, or biographies daily to build reading speed.','Keep a “Why & How” notebook for science observations around the house.'],contests:'Kangaroo Math · Bebras Computational Thinking Challenge · SOF IMO & NSO',books:'NCERT Ganita Prakash (Class 6) · NCERT Curiosity (Class 6 Science) · The Number Devil — Hans Magnus Enzensberger',concepts:[
 ['Factors, Multiples, Primes & Divisibility','Mathematics','Foundation for Number Theory in ISI/CMI, IOQM, and quantitative aptitude in IPMAT/BITSAT.','Khan Academy India — Class 6 Playing with Numbers · Mathigon Polypad — Prime Factor Circles · NCERT Ganita Prakash, Chapter 5'],
@@ -74,3 +75,5 @@ const hub = [
 ['Practice & past archives',[['AoPS Alcumus','https://artofproblemsolving.com/alcumus'],['Bebras India','https://www.bebras.in/'],['NTA','https://nta.ac.in/'],['UCEED Past Papers','https://uceed.iitb.ac.in/']]]
 ];
 window.ROADMAP_DATA={grades,examTimeline,hub};
+
+})();
