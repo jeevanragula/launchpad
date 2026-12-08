@@ -8,7 +8,7 @@ An open-source, child-first learning platform for families. Launchpad combines c
 - Grades 8–12 currently provide curriculum discovery and exam-pathway catalogues, not complete lesson libraries.
 - NCERT/CBSE is the first populated board. Telangana State Board, ICSE/ISC and Cambridge IGCSE are registered as expansion targets, not claims of complete coverage.
 - Logical reasoning is a separate learning strand with published NCERT Grade 6 and Grade 7 banks (approximately ages 10–13); both include guided, core and challenge questions.
-- Grade 6 and Grade 7 topic cards now offer Khan Academy topic-search links alongside YouTube discovery. These are discovery links, not individually verified lesson mappings.
+- Grade 7 topic cards offer Khan Academy topic-search links where a subject has a declared course record. Mathematics links to the matching 15-unit New NCF course; Science is explicitly labelled supplemental, not NCERT-mapped.
 - The former root-level Olympiad HTML prototype has been archived; Grade 7–12 exam pathways are now shown in the in-app Exams & Olympiads view.
 - Learning questions and explanations should be original. Public syllabi may inform skill selection, but proprietary worksheets and past papers must not be copied.
 
