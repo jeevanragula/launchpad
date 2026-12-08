@@ -7,15 +7,15 @@
   "academicYear": "2026–27",
   "language": "English",
   "textbookTitle": "Ganita Prakash (Parts I & II, NCERT)",
-  "textbookUrl": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
   "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
-  "verificationStatus": "verified",
+  "verificationStatus": "partially-verified",
   "source": {
     "authority": "NCERT / CBSE",
     "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
     "reviewedAt": "2026-12-09"
   },
-  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority.",
+  "sourceStatus": "Grade 7 topic outline with original learning guides. Part I and Part II chapter titles are cross-checked against NCERT textbook indexes and public school resource references; verify the school-prescribed edition and exact topic scope.",
   "chapterTitles": [
     "Large Numbers Around Us",
     "Arithmetic Expressions",
@@ -33,7 +33,7 @@
     "Constructions and Tilings",
     "Finding the Unknown"
   ],
-  "chapterInventoryStatus": "Part I and Part II titles compiled from the Grade 7 video/resource index; verify the current prescribed edition and sequence against NCERT.",
+  "chapterInventoryStatus": "15 chapter titles across Ganita Prakash Part I (8) and Part II (7). Part I is linked to the NCERT PDF; Part II chapter titles are corroborated by the NCERT chapter portal and public school resource references.",
   "topics": [
     {
       "id": "mathematics-01",
@@ -84,6 +84,15 @@
       ],
       "activities": [
         "Solve one example in two different ways, then explain which method is more efficient."
+      ],
+      "videos": [
+        {
+          "title": "Operations with Integers",
+          "provider": "School resource calendar",
+          "url": "https://www.youtube.com/watch?v=awxjN9q-jz8",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv024a04cc7c870cd1cea818dea66958/uploads/2026/04/2026043072.pdf#page=175"
+        }
       ]
     },
     {
@@ -113,6 +122,13 @@
           "url": "https://www.youtube.com/watch?v=8Y3SLPxb9I0",
           "status": "source-listed; preview before use",
           "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
+        },
+        {
+          "title": "Another Peek Beyond the Point",
+          "provider": "School resource calendar",
+          "url": "https://www.youtube.com/watch?v=gIOteyX9rbk",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv024a04cc7c870cd1cea818dea66958/uploads/2026/04/2026043072.pdf#page=175"
         }
       ]
     },
@@ -186,6 +202,15 @@
       ],
       "activities": [
         "Solve one example in two different ways, then explain which method is more efficient."
+      ],
+      "videos": [
+        {
+          "title": "Finding the Unknown",
+          "provider": "School resource calendar",
+          "url": "https://www.youtube.com/watch?v=pqR8O7KoRgQ",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv061558a66d5404eecccad19f8fd3b2/uploads/2026/06/2026060956.pdf#page=176"
+        }
       ]
     },
     {
@@ -245,6 +270,13 @@
           "url": "https://www.youtube.com/watch?v=qgm-tyNcCZs",
           "status": "source-listed; preview before use",
           "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
+        },
+        {
+          "title": "Geometric Twins",
+          "provider": "School resource calendar",
+          "url": "https://www.youtube.com/watch?v=yRpmcNwbJaE",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv024a04cc7c870cd1cea818dea66958/uploads/2026/04/2026043072.pdf#page=175"
         }
       ]
     },
@@ -288,6 +320,15 @@
       ],
       "activities": [
         "Solve one example in two different ways, then explain which method is more efficient."
+      ],
+      "videos": [
+        {
+          "title": "Geometric Twins",
+          "provider": "School resource calendar",
+          "url": "https://www.youtube.com/watch?v=yRpmcNwbJaE",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv024a04cc7c870cd1cea818dea66958/uploads/2026/04/2026043072.pdf#page=175"
+        }
       ]
     },
     {
@@ -309,6 +350,15 @@
       ],
       "activities": [
         "Solve one example in two different ways, then explain which method is more efficient."
+      ],
+      "videos": [
+        {
+          "title": "Connecting the Dots...",
+          "provider": "School resource calendar",
+          "url": "https://www.youtube.com/watch?v=wLZrb7OdKdY",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv061558a66d5404eecccad19f8fd3b2/uploads/2026/06/2026060956.pdf#page=176"
+        }
       ]
     },
     {
@@ -330,6 +380,15 @@
       ],
       "activities": [
         "Solve one example in two different ways, then explain which method is more efficient."
+      ],
+      "videos": [
+        {
+          "title": "Constructions and Tilings",
+          "provider": "School resource calendar",
+          "url": "https://www.youtube.com/watch?v=-wlKtguoguA",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv061558a66d5404eecccad19f8fd3b2/uploads/2026/06/2026060956.pdf#page=176"
+        }
       ]
     }
   ],
@@ -392,10 +451,52 @@
     },
     {
       "title": "Geometric Twins",
-      "provider": "KVS eContent video directory",
-      "url": "https://www.youtube.com/watch?v=Iw0geTg7PTs",
+      "provider": "School resource calendar",
+      "url": "https://www.youtube.com/watch?v=yRpmcNwbJaE",
       "status": "source-listed; preview before use",
-      "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-2/"
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv024a04cc7c870cd1cea818dea66958/uploads/2026/04/2026043072.pdf#page=175"
+    },
+    {
+      "title": "Operations with Integers",
+      "provider": "School resource calendar",
+      "url": "https://www.youtube.com/watch?v=awxjN9q-jz8",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv024a04cc7c870cd1cea818dea66958/uploads/2026/04/2026043072.pdf#page=175"
+    },
+    {
+      "title": "Finding Common Ground",
+      "provider": "School resource calendar",
+      "url": "https://www.youtube.com/watch?v=3uKZDr2qGfU",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv024a04cc7c870cd1cea818dea66958/uploads/2026/04/2026043072.pdf#page=175"
+    },
+    {
+      "title": "Another Peek Beyond the Point",
+      "provider": "School resource calendar",
+      "url": "https://www.youtube.com/watch?v=gIOteyX9rbk",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv024a04cc7c870cd1cea818dea66958/uploads/2026/04/2026043072.pdf#page=175"
+    },
+    {
+      "title": "Connecting the Dots...",
+      "provider": "School resource calendar",
+      "url": "https://www.youtube.com/watch?v=wLZrb7OdKdY",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv061558a66d5404eecccad19f8fd3b2/uploads/2026/06/2026060956.pdf#page=176"
+    },
+    {
+      "title": "Constructions and Tilings",
+      "provider": "School resource calendar",
+      "url": "https://www.youtube.com/watch?v=-wlKtguoguA",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv061558a66d5404eecccad19f8fd3b2/uploads/2026/06/2026060956.pdf#page=176"
+    },
+    {
+      "title": "Finding the Unknown",
+      "provider": "School resource calendar",
+      "url": "https://www.youtube.com/watch?v=pqR8O7KoRgQ",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv061558a66d5404eecccad19f8fd3b2/uploads/2026/06/2026060956.pdf#page=176"
     }
   ],
   "chapters": [
@@ -488,6 +589,18 @@
       "number": 15,
       "title": "Finding the Unknown",
       "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    }
+  ],
+  "textbookLinks": [
+    {
+      "title": "Ganita Prakash · Part I (NCERT PDF)",
+      "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+      "sourceStatus": "official-ncert"
+    },
+    {
+      "title": "Ganita Prakash · Part II (NCERT chapter portal)",
+      "url": "https://ncert.nic.in/textbook.php?gegp2=1-7",
+      "sourceStatus": "official-ncert"
     }
   ]
 }
