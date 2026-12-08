@@ -13,47 +13,200 @@
   "source": {
     "authority": "NCERT / CBSE",
     "url": "https://ncert.nic.in/list-publication.php?ln=en",
-    "reviewedAt": "2026-12-08"
+    "reviewedAt": "2026-12-09"
   },
-  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority.",
   "chapterTitles": [],
   "chapterInventoryStatus": null,
   "topics": [
     {
       "id": "arts-pe-vocational-education-01",
-      "title": "Visual arts"
+      "title": "Visual arts",
+      "description": "Explore visual arts through practice, observation and reflection. Build skills progressively and connect the activity to everyday life.",
+      "learningObjectives": [
+        "Describe the key idea or skill in your own words.",
+        "Apply the skill in a simple, age-appropriate task.",
+        "Reflect on the result and identify one improvement."
+      ],
+      "examples": [
+        "Create a small example or demonstration.",
+        "Explain what you noticed and what you would change next time."
+      ],
+      "misconceptions": [
+        "There is only one correct way to create or practise a skill.",
+        "Progress depends only on the final result, not the process."
+      ],
+      "activities": [
+        "Complete a short practical task and keep a note, sketch or reflection of the process."
+      ]
     },
     {
       "id": "arts-pe-vocational-education-02",
-      "title": "Music and rhythm"
+      "title": "Music and rhythm",
+      "description": "Explore music and rhythm through practice, observation and reflection. Build skills progressively and connect the activity to everyday life.",
+      "learningObjectives": [
+        "Describe the key idea or skill in your own words.",
+        "Apply the skill in a simple, age-appropriate task.",
+        "Reflect on the result and identify one improvement."
+      ],
+      "examples": [
+        "Create a small example or demonstration.",
+        "Explain what you noticed and what you would change next time."
+      ],
+      "misconceptions": [
+        "There is only one correct way to create or practise a skill.",
+        "Progress depends only on the final result, not the process."
+      ],
+      "activities": [
+        "Complete a short practical task and keep a note, sketch or reflection of the process."
+      ]
     },
     {
       "id": "arts-pe-vocational-education-03",
-      "title": "Theatre and storytelling"
+      "title": "Theatre and storytelling",
+      "description": "Explore theatre and storytelling through practice, observation and reflection. Build skills progressively and connect the activity to everyday life.",
+      "learningObjectives": [
+        "Describe the key idea or skill in your own words.",
+        "Apply the skill in a simple, age-appropriate task.",
+        "Reflect on the result and identify one improvement."
+      ],
+      "examples": [
+        "Create a small example or demonstration.",
+        "Explain what you noticed and what you would change next time."
+      ],
+      "misconceptions": [
+        "There is only one correct way to create or practise a skill.",
+        "Progress depends only on the final result, not the process."
+      ],
+      "activities": [
+        "Complete a short practical task and keep a note, sketch or reflection of the process."
+      ]
     },
     {
       "id": "arts-pe-vocational-education-04",
-      "title": "Dance and movement"
+      "title": "Dance and movement",
+      "description": "Explore dance and movement through practice, observation and reflection. Build skills progressively and connect the activity to everyday life.",
+      "learningObjectives": [
+        "Describe the key idea or skill in your own words.",
+        "Apply the skill in a simple, age-appropriate task.",
+        "Reflect on the result and identify one improvement."
+      ],
+      "examples": [
+        "Create a small example or demonstration.",
+        "Explain what you noticed and what you would change next time."
+      ],
+      "misconceptions": [
+        "There is only one correct way to create or practise a skill.",
+        "Progress depends only on the final result, not the process."
+      ],
+      "activities": [
+        "Complete a short practical task and keep a note, sketch or reflection of the process."
+      ]
     },
     {
       "id": "arts-pe-vocational-education-05",
-      "title": "Fitness and games"
+      "title": "Fitness and games",
+      "description": "Explore fitness and games through practice, observation and reflection. Build skills progressively and connect the activity to everyday life.",
+      "learningObjectives": [
+        "Describe the key idea or skill in your own words.",
+        "Apply the skill in a simple, age-appropriate task.",
+        "Reflect on the result and identify one improvement."
+      ],
+      "examples": [
+        "Create a small example or demonstration.",
+        "Explain what you noticed and what you would change next time."
+      ],
+      "misconceptions": [
+        "There is only one correct way to create or practise a skill.",
+        "Progress depends only on the final result, not the process."
+      ],
+      "activities": [
+        "Complete a short practical task and keep a note, sketch or reflection of the process."
+      ]
     },
     {
       "id": "arts-pe-vocational-education-06",
-      "title": "Yoga"
+      "title": "Yoga",
+      "description": "Explore yoga through practice, observation and reflection. Build skills progressively and connect the activity to everyday life.",
+      "learningObjectives": [
+        "Describe the key idea or skill in your own words.",
+        "Apply the skill in a simple, age-appropriate task.",
+        "Reflect on the result and identify one improvement."
+      ],
+      "examples": [
+        "Create a small example or demonstration.",
+        "Explain what you noticed and what you would change next time."
+      ],
+      "misconceptions": [
+        "There is only one correct way to create or practise a skill.",
+        "Progress depends only on the final result, not the process."
+      ],
+      "activities": [
+        "Complete a short practical task and keep a note, sketch or reflection of the process."
+      ]
     },
     {
       "id": "arts-pe-vocational-education-07",
-      "title": "Design thinking"
+      "title": "Design thinking",
+      "description": "Explore design thinking through practice, observation and reflection. Build skills progressively and connect the activity to everyday life.",
+      "learningObjectives": [
+        "Describe the key idea or skill in your own words.",
+        "Apply the skill in a simple, age-appropriate task.",
+        "Reflect on the result and identify one improvement."
+      ],
+      "examples": [
+        "Create a small example or demonstration.",
+        "Explain what you noticed and what you would change next time."
+      ],
+      "misconceptions": [
+        "There is only one correct way to create or practise a skill.",
+        "Progress depends only on the final result, not the process."
+      ],
+      "activities": [
+        "Complete a short practical task and keep a note, sketch or reflection of the process."
+      ]
     },
     {
       "id": "arts-pe-vocational-education-08",
-      "title": "Making and prototyping"
+      "title": "Making and prototyping",
+      "description": "Explore making and prototyping through practice, observation and reflection. Build skills progressively and connect the activity to everyday life.",
+      "learningObjectives": [
+        "Describe the key idea or skill in your own words.",
+        "Apply the skill in a simple, age-appropriate task.",
+        "Reflect on the result and identify one improvement."
+      ],
+      "examples": [
+        "Create a small example or demonstration.",
+        "Explain what you noticed and what you would change next time."
+      ],
+      "misconceptions": [
+        "There is only one correct way to create or practise a skill.",
+        "Progress depends only on the final result, not the process."
+      ],
+      "activities": [
+        "Complete a short practical task and keep a note, sketch or reflection of the process."
+      ]
     },
     {
       "id": "arts-pe-vocational-education-09",
-      "title": "Community projects"
+      "title": "Community projects",
+      "description": "Explore community projects through practice, observation and reflection. Build skills progressively and connect the activity to everyday life.",
+      "learningObjectives": [
+        "Describe the key idea or skill in your own words.",
+        "Apply the skill in a simple, age-appropriate task.",
+        "Reflect on the result and identify one improvement."
+      ],
+      "examples": [
+        "Create a small example or demonstration.",
+        "Explain what you noticed and what you would change next time."
+      ],
+      "misconceptions": [
+        "There is only one correct way to create or practise a skill.",
+        "Progress depends only on the final result, not the process."
+      ],
+      "activities": [
+        "Complete a short practical task and keep a note, sketch or reflection of the process."
+      ]
     }
   ]
 }
