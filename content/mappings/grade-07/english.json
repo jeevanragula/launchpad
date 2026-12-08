@@ -3,7 +3,7 @@
   "grade": 7,
   "subject": "english",
   "topics": {
-    "g7-g7-s4-1": {
+    "g7-g7-english-1": {
       "grade": 7,
       "subject": "English",
       "topic": "Reading comprehension",
@@ -35,7 +35,7 @@
         }
       ]
     },
-    "g7-g7-s4-2": {
+    "g7-g7-english-2": {
       "grade": 7,
       "subject": "English",
       "topic": "Poetry and prose",
@@ -67,7 +67,7 @@
         }
       ]
     },
-    "g7-g7-s4-3": {
+    "g7-g7-english-3": {
       "grade": 7,
       "subject": "English",
       "topic": "Vocabulary in context",
@@ -99,7 +99,7 @@
         }
       ]
     },
-    "g7-g7-s4-4": {
+    "g7-g7-english-4": {
       "grade": 7,
       "subject": "English",
       "topic": "Grammar and sentence structure",
@@ -131,7 +131,7 @@
         }
       ]
     },
-    "g7-g7-s4-5": {
+    "g7-g7-english-5": {
       "grade": 7,
       "subject": "English",
       "topic": "Writing paragraphs and letters",
@@ -163,7 +163,7 @@
         }
       ]
     },
-    "g7-g7-s4-6": {
+    "g7-g7-english-6": {
       "grade": 7,
       "subject": "English",
       "topic": "Speaking and listening",
