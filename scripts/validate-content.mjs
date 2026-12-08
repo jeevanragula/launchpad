@@ -34,9 +34,11 @@ for (const exam of exams) {
   if (!exam.registrationUrl?.startsWith("https://")) errors.push("Exam " + exam.id + " has no HTTPS registration information URL");
   if (!exam.sourceStatus || !exam.eligibility || !exam.status) errors.push("Exam " + exam.id + " is missing source/eligibility/status metadata");
 }
-const dataMatch = curriculumSource.match(/window\\.LAUNCHPAD_DATA=(\\{[\\s\\S]*\\});/);
+const dataMarker = "window.LAUNCHPAD_DATA=";
+const dataStart = curriculumSource.indexOf(dataMarker);
+const dataEnd = curriculumSource.lastIndexOf(";");
 let curriculumData = null;
-try { curriculumData = dataMatch ? JSON.parse(dataMatch[1]) : null; } catch { errors.push("Generated Grade 6 runtime data is not valid JSON"); }
+try { curriculumData = dataStart >= 0 ? JSON.parse(curriculumSource.slice(dataStart + dataMarker.length, dataEnd)) : null; } catch { errors.push("Generated Grade 6 runtime data is not valid JSON"); }
 const chapters = curriculumData?.chapters || [];
 const expectedIds = chapters.flatMap(chapter => (chapter.topics || []).map((_, index) => chapter.id + "-" + index));
 if (!chapters.length) errors.push("No curriculum chapters were parsed from generated public/data.js");
