@@ -12,7 +12,7 @@ An open-source, child-first learning platform for families. Launchpad combines c
 - The former root-level Olympiad HTML prototype has been archived; Grade 7–12 exam pathways are now shown in the in-app Exams & Olympiads view.
 - Learning questions and explanations should be original. Public syllabi may inform skill selection, but proprietary worksheets and past papers must not be copied.
 
-See [the documentation index](docs/README.md) for the source-of-truth map, content workflow, architecture notes and research.
+See [the documentation index](docs/README.md) for project docs. **All substantial work follows the [spec-driven development process](docs/spec-driven-development.md)**; specs, backlog and accepted decisions are stored in the repository so requirements are not lost in chat.
 
 ## Quick start
 
@@ -54,7 +54,7 @@ Generated files under `public/` are build output. Edit canonical source files un
 | `app/` | Next.js routes, layout and global styles |
 | `components/` | Product UI |
 | `content/` | Canonical curriculum, exam, mapping, resource, enrichment and reasoning data |
-| `docs/` | Project documentation, research and content-quality audit |
+| `docs/` | Project documentation, specs, backlog, decisions, research and audits |
 | `scripts/` | Content generation and validation |
 | `public/` | Generated runtime catalogues and static assets |
 | `firestore.rules` | Firestore security rules |
@@ -99,4 +99,4 @@ In Firebase Console, enable Google sign-in, authorize localhost and the deployed
 
 ## Open source
 
-Licensed under the [MIT License](LICENSE). Contributions are welcome. Start with [docs/README.md](docs/README.md) and [content/README.md](content/README.md).
+Licensed under the [MIT License](LICENSE). Contributions are welcome. Start with [docs/README.md](docs/README.md).

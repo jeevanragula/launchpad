@@ -5,6 +5,10 @@ Start here based on the type of change.
 | Document | Purpose |
 | --- | --- |
 | [Project README](../README.md) | Product scope, local setup, Firebase configuration and limitations |
+| [Spec-driven development](spec-driven-development.md) | Required workflow for capturing, specifying, implementing and accepting changes |
+| [Specification index](specs/README.md) | Active/completed specs and reusable templates |
+| [Project backlog](backlog/README.md) | Prioritised work register and candidate follow-ups |
+| [Product and engineering decisions](project/decisions.md) | Accepted cross-project decisions and rationale |
 | [Repository structure](repository-structure.md) | Top-level architecture, folder ownership, generated files and known layout debt |
 | [Content authoring guide](../content/README.md) | Canonical JSON layout, adding curriculum/reasoning content and validation |
 | [Grade 6 exam research](grade6-exam-research.md) | Competition syllabus references and Grade 6 topic synthesis |
@@ -19,6 +23,7 @@ Start here based on the type of change.
 - Canonical curriculum, resource, mapping, exam and reasoning data lives in `content/`.
 - `scripts/` contains the content generator and validators. The scripts define which canonical files are read and which runtime files are produced.
 - `public/` is generated at build time and is not currently committed. Do not edit generated catalogues by hand.
+- `docs/specs/` contains durable feature requirements and acceptance criteria. `docs/backlog/` tracks prioritised outcomes. `docs/project/decisions.md` records accepted cross-project choices.
 - `docs/archive/` contains the retired standalone Olympiad HTML prototype for historical reference. The active calendar is sourced from canonical JSON and rendered in the application.
 - Research documents explain source decisions and limitations; canonical JSON and current official organiser/board notices take precedence.
 
@@ -42,6 +47,8 @@ npm run build
 
 GitHub Actions are intentionally not part of the current workflow. Do not dispatch or enable workflows as part of documentation/content changes.
 
-## Editorial maintenance
+## Editorial and specification maintenance
+
+For every substantial change, create or update a spec before implementation. Keep acceptance criteria and validation evidence current. At completion, reconcile the spec, backlog, decision log and relevant docs. See [Spec-driven development](spec-driven-development.md).
 
 When a change affects coverage, verification status, source claims or product limitations, update the relevant audit/research document and this index if public scope changes. Keep annual exam dates, fees and eligibility time-sensitive; verify them against current organiser notices before presenting them as current.
