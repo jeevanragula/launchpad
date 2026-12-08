@@ -4,7 +4,7 @@
     "grade": "6",
     "chapters": 41,
     "topics": 124,
-    "scope": "NCERT Grade 6 Mathematics, Science, Social Science and English as represented in public/data.js"
+    "scope": "NCERT Grade 6 Mathematics, Science, Social Science and English; canonical curriculum source is content/curricula/ncert/grade-06/runtime.js and generated runtime output is public/data.js."
   },
   "checks": {
     "topicIdsUnique": true,
@@ -12,7 +12,7 @@
     "questionBankCoverage": "One existing five-question Equivalent Fractions quiz plus 13 enrichment modules containing 16 original MCQs. Answer keys are checked for option membership, duplicate options and explanation presence; independent educator review is still required.",
     "examCoverage": "All 124 current topic IDs map to at least one of 8 catalogue pathways. Relationships are labelled direct syllabus, reasoning enrichment, computational-thinking skill, broad theme, language skill or future foundation.",
     "subjectCoverage": "Added explicit exam enrichment gaps for decimals, percentages, profit/loss, ratio, calendar reasoning, magic squares, triangle area, 3D geometry, reasoning, English functional language, GK/current affairs, life skills and computational thinking.",
-    "automatedIntegrity": "scripts/validate-content.mjs checks unique exam/topic/module IDs, complete topic mapping, complete resource records, official textbook HTTPS links, valid exam references, enrichment references and answer-key integrity; wired into CI.",
+    "automatedIntegrity": "scripts/validate-content.mjs validates generated catalogues, topic mappings, resource records, official HTTPS links, exam references and enrichment answer-key integrity. It is run locally via npm run validate:content; GitHub Actions are intentionally paused/not used in the current workflow.",
     "resourceCoverage": "Structured chapter-level resource records exist for all 124 topics. Every record links to the corresponding official NCERT chapter entry point; mathematics records include the NCERT-aligned Khan Academy course. Only one direct lesson and topic-specific curated video/article set are verified so far. Printed page ranges remain intentionally null pending textbook inspection."
   },
   "knownContentRisks": [
@@ -21,7 +21,7 @@
     "Some existing science chapter/topic wording may not exactly match the official NCERT Curiosity contents; verify all chapter headings and scope against the book.",
     "NMTC reference available during this audit is a 2023 AMTI prospectus; current annual prospectus must supersede it.",
     "SOF dates and school registration windows are annual; never display stale dates as upcoming.",
-    "A prior CI run passed content validation but failed TypeScript on nullable auth-state class expressions. Those expressions have been fixed; a fresh current-head run is required to confirm typecheck and build.",
+    "A previous CI run passed content validation but failed TypeScript on nullable auth-state class expressions. Those expressions have been fixed; a fresh local typecheck and build are still required.",
     "Structured resource records are not the same as verified topic resources: exact printed pages, direct Khan Academy lessons, topic-specific videos/articles and DIKSHA title matches still need editorial verification."
   ],
   "improvements": [
@@ -31,7 +31,7 @@
     "Future-grade pathways are labelled future target, not current Grade 6 eligibility.",
     "Added an Exams & Olympiads interface with official syllabus and registration-information links.",
     "Added 13 original enrichment modules with 16 checked MCQs and explanations.",
-    "Added automated content integrity validation to CI.",
+    "Added a local content integrity validator; it is not currently wired to an active GitHub Actions workflow.",
     "Added structured NCERT chapter-level resource records for every Grade 6 topic, with explicit verification status and no invented printed-page numbers.",
     "Fixed catalogue loading so resource/exam data is loaded even when curriculum data is already present.",
     "Improved topic-to-exam relationship labels to preserve the difference between direct syllabus matches and broader enrichment connections."
