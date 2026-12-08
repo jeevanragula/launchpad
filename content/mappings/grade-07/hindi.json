@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "grade": 7,
+  "subject": "hindi",
+  "topics": {
+    "g7-g7-s5-1": {
+      "grade": 7,
+      "subject": "Hindi",
+      "topic": "गद्य और पद्य पठन",
+      "connections": [
+        {
+          "examId": "silverzone-hindi",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g7-g7-s5-2": {
+      "grade": 7,
+      "subject": "Hindi",
+      "topic": "शब्द भंडार",
+      "connections": [
+        {
+          "examId": "silverzone-hindi",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g7-g7-s5-3": {
+      "grade": 7,
+      "subject": "Hindi",
+      "topic": "संज्ञा सर्वनाम विशेषण क्रिया",
+      "connections": [
+        {
+          "examId": "silverzone-hindi",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g7-g7-s5-4": {
+      "grade": 7,
+      "subject": "Hindi",
+      "topic": "काल और वाक्य रचना",
+      "connections": [
+        {
+          "examId": "silverzone-hindi",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g7-g7-s5-5": {
+      "grade": 7,
+      "subject": "Hindi",
+      "topic": "अपठित गद्यांश",
+      "connections": [
+        {
+          "examId": "silverzone-hindi",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g7-g7-s5-6": {
+      "grade": 7,
+      "subject": "Hindi",
+      "topic": "अनुच्छेद और पत्र लेखन",
+      "connections": [
+        {
+          "examId": "silverzone-hindi",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    }
+  }
+}

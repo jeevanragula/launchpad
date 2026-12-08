@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 1,
+  "grade": 11,
+  "subject": "physics",
+  "topics": {
+    "g11-g11-s2-1": {
+      "grade": 11,
+      "subject": "Physics",
+      "topic": "Units and measurements",
+      "connections": [
+        {
+          "examId": "nsejs",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsep",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsea",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "neet-ug",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g11-g11-s2-2": {
+      "grade": 11,
+      "subject": "Physics",
+      "topic": "Motion in a straight line and plane",
+      "connections": [
+        {
+          "examId": "nsejs",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsep",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsea",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "neet-ug",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g11-g11-s2-3": {
+      "grade": 11,
+      "subject": "Physics",
+      "topic": "Laws of motion",
+      "connections": [
+        {
+          "examId": "nsejs",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsep",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsea",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "neet-ug",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g11-g11-s2-4": {
+      "grade": 11,
+      "subject": "Physics",
+      "topic": "Work energy power",
+      "connections": [
+        {
+          "examId": "nsejs",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsep",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsea",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "neet-ug",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g11-g11-s2-5": {
+      "grade": 11,
+      "subject": "Physics",
+      "topic": "System of particles",
+      "connections": [
+        {
+          "examId": "nsejs",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsep",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsea",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "neet-ug",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g11-g11-s2-6": {
+      "grade": 11,
+      "subject": "Physics",
+      "topic": "Gravitation",
+      "connections": [
+        {
+          "examId": "nsejs",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsep",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsea",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "neet-ug",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g11-g11-s2-7": {
+      "grade": 11,
+      "subject": "Physics",
+      "topic": "Mechanical properties of solids and fluids",
+      "connections": [
+        {
+          "examId": "nsejs",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsep",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsea",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "neet-ug",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g11-g11-s2-8": {
+      "grade": 11,
+      "subject": "Physics",
+      "topic": "Thermal properties",
+      "connections": [
+        {
+          "examId": "nsejs",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsep",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsea",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "neet-ug",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g11-g11-s2-9": {
+      "grade": 11,
+      "subject": "Physics",
+      "topic": "Thermodynamics",
+      "connections": [
+        {
+          "examId": "nsejs",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsep",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsea",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "neet-ug",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g11-g11-s2-10": {
+      "grade": 11,
+      "subject": "Physics",
+      "topic": "Kinetic theory",
+      "connections": [
+        {
+          "examId": "nsejs",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsep",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsea",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "neet-ug",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g11-g11-s2-11": {
+      "grade": 11,
+      "subject": "Physics",
+      "topic": "Oscillations and waves",
+      "connections": [
+        {
+          "examId": "nsejs",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsep",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nsea",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "neet-ug",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    }
+  }
+}

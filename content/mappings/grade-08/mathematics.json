@@ -1,0 +1,878 @@
+{
+  "schemaVersion": 1,
+  "grade": 8,
+  "subject": "mathematics",
+  "topics": {
+    "g8-g8-s1-1": {
+      "grade": 8,
+      "subject": "Mathematics",
+      "topic": "Rational numbers",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-math",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nstse",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "math-kangaroo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "ioqm",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-stem",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g8-g8-s1-2": {
+      "grade": 8,
+      "subject": "Mathematics",
+      "topic": "Linear equations in one variable",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-math",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nstse",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "math-kangaroo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "ioqm",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-stem",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g8-g8-s1-3": {
+      "grade": 8,
+      "subject": "Mathematics",
+      "topic": "Understanding quadrilaterals",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-math",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nstse",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "math-kangaroo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "ioqm",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-stem",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g8-g8-s1-4": {
+      "grade": 8,
+      "subject": "Mathematics",
+      "topic": "Data handling",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-math",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nstse",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "math-kangaroo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "ioqm",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-stem",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g8-g8-s1-5": {
+      "grade": 8,
+      "subject": "Mathematics",
+      "topic": "Squares and square roots",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-math",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nstse",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "math-kangaroo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "ioqm",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-stem",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g8-g8-s1-6": {
+      "grade": 8,
+      "subject": "Mathematics",
+      "topic": "Cubes and cube roots",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-math",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nstse",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "math-kangaroo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "ioqm",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-stem",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g8-g8-s1-7": {
+      "grade": 8,
+      "subject": "Mathematics",
+      "topic": "Comparing quantities",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-math",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nstse",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "math-kangaroo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "ioqm",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-stem",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g8-g8-s1-8": {
+      "grade": 8,
+      "subject": "Mathematics",
+      "topic": "Algebraic expressions and identities",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-math",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nstse",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "math-kangaroo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "ioqm",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-stem",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g8-g8-s1-9": {
+      "grade": 8,
+      "subject": "Mathematics",
+      "topic": "Mensuration",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-math",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nstse",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "math-kangaroo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "ioqm",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-stem",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g8-g8-s1-10": {
+      "grade": 8,
+      "subject": "Mathematics",
+      "topic": "Exponents and powers",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-math",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nstse",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "math-kangaroo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "ioqm",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-stem",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g8-g8-s1-11": {
+      "grade": 8,
+      "subject": "Mathematics",
+      "topic": "Direct and inverse proportion",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-math",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nstse",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "math-kangaroo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "ioqm",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-stem",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g8-g8-s1-12": {
+      "grade": 8,
+      "subject": "Mathematics",
+      "topic": "Factorisation",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-math",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nstse",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "math-kangaroo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "ioqm",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-stem",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g8-g8-s1-13": {
+      "grade": 8,
+      "subject": "Mathematics",
+      "topic": "Introduction to graphs",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-math",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nstse",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "math-kangaroo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "ioqm",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-stem",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    }
+  }
+}

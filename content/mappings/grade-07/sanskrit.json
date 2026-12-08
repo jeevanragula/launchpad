@@ -1,0 +1,463 @@
+{
+  "schemaVersion": 1,
+  "grade": 7,
+  "subject": "sanskrit",
+  "topics": {
+    "g7-g7-s6-1": {
+      "grade": 7,
+      "subject": "Sanskrit",
+      "topic": "शब्दरूप और धातुरूप",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "sof-igko",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-gk",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uceed",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-reasoning",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-heritage",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g7-g7-s6-2": {
+      "grade": 7,
+      "subject": "Sanskrit",
+      "topic": "संधि",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "sof-igko",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-gk",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uceed",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-reasoning",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-heritage",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g7-g7-s6-3": {
+      "grade": 7,
+      "subject": "Sanskrit",
+      "topic": "कारक",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "sof-igko",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-gk",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uceed",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-reasoning",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-heritage",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g7-g7-s6-4": {
+      "grade": 7,
+      "subject": "Sanskrit",
+      "topic": "सर्वनाम",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "sof-igko",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-gk",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uceed",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-reasoning",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-heritage",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g7-g7-s6-5": {
+      "grade": 7,
+      "subject": "Sanskrit",
+      "topic": "संख्या",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "sof-igko",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-gk",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uceed",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-reasoning",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-heritage",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g7-g7-s6-6": {
+      "grade": 7,
+      "subject": "Sanskrit",
+      "topic": "सरल वाक्य रचना",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "sof-igko",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-gk",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uceed",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-reasoning",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-heritage",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g7-g7-s6-7": {
+      "grade": 7,
+      "subject": "Sanskrit",
+      "topic": "अपठित गद्यांश",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "sof-igko",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-gk",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uceed",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-reasoning",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-heritage",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g7-g7-s6-8": {
+      "grade": 7,
+      "subject": "Sanskrit",
+      "topic": "श्लोक और संवाद",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "sof-igko",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-gk",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uceed",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-reasoning",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-heritage",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    }
+  }
+}

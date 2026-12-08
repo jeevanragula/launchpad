@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 9,
+  "subjectId": "mathematics",
+  "subjectName": "Mathematics",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "NCERT Grade 9 Mathematics / Ganita Prakash",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "mathematics-01",
+      "title": "Number systems"
+    },
+    {
+      "id": "mathematics-02",
+      "title": "Polynomials"
+    },
+    {
+      "id": "mathematics-03",
+      "title": "Coordinate geometry"
+    },
+    {
+      "id": "mathematics-04",
+      "title": "Linear equations in two variables"
+    },
+    {
+      "id": "mathematics-05",
+      "title": "Euclid’s geometry"
+    },
+    {
+      "id": "mathematics-06",
+      "title": "Lines and angles"
+    },
+    {
+      "id": "mathematics-07",
+      "title": "Triangles"
+    },
+    {
+      "id": "mathematics-08",
+      "title": "Quadrilaterals"
+    },
+    {
+      "id": "mathematics-09",
+      "title": "Circles"
+    },
+    {
+      "id": "mathematics-10",
+      "title": "Heron’s formula"
+    },
+    {
+      "id": "mathematics-11",
+      "title": "Surface areas and volumes"
+    },
+    {
+      "id": "mathematics-12",
+      "title": "Statistics"
+    }
+  ]
+}

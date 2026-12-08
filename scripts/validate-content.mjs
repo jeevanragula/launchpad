@@ -6,6 +6,11 @@ const mapping = read("../public/topic-exam-map.json").topics;
 const enrichment = read("../public/enrichment-practice.json").modules;
 const gaps = read("../public/curriculum-gaps.json").gaps;
 const resources = read("../public/resources.json").topics;
+const textbooks = read("../public/textbooks.json").books;
+const popularTopics = read("../public/popular-exam-topics.json").categories;
+const gradeCatalogue = read("../public/grade-curricula-7-12.json");
+const gradeExams = read("../public/grade-exams-7-12.json").exams;
+const gradeTopicMap = read("../public/topic-exam-map-7-12.json").topics;
 const curriculumSource = fs.readFileSync(new URL("../public/data.js", import.meta.url), "utf8");
 
 const errors = [];
@@ -55,5 +60,44 @@ for (const module of enrichment) {
   }
 }
 for (const gap of gaps) for (const examId of gap.sourceExamIds || []) if (!examIdSet.has(examId)) errors.push("Curriculum gap " + gap.topic + " references unknown exam " + examId);
+const textbookIds = textbooks.map(book => book.id);
+if (new Set(textbookIds).size !== textbookIds.length) errors.push("Duplicate NCERT textbook IDs");
+for (const book of textbooks) {
+  if (!book.officialUrl?.startsWith("https://")) errors.push("Textbook " + book.id + " has no HTTPS NCERT link");
+  if (book.chapterTitles && book.chapters !== book.chapterTitles.length) errors.push("Textbook " + book.id + " chapter count does not match its chapter list");
+}
+const popularTopicIds = popularTopics.map(group => group.id);
+if (new Set(popularTopicIds).size !== popularTopicIds.length) errors.push("Duplicate popular exam topic groups");
+for (const group of popularTopics) {
+  if (!group.topics?.length) errors.push("Popular topic group " + group.id + " is empty");
+  for (const examId of group.exams || []) if (!examIdSet.has(examId)) errors.push("Popular topic group " + group.id + " references unknown exam " + examId);
+}
+const gradeIds = gradeCatalogue.grades.map(g => g.grade);
+if (gradeIds.join(",") !== "7,8,9,10,11,12") errors.push("Grade 7–12 catalogue must contain every grade exactly once");
+for (const grade of gradeCatalogue.grades) {
+  if (!grade.subjects?.length) errors.push("Grade " + grade.grade + " has no subjects");
+  const subjectIds = grade.subjects.map(s => s.id);
+  if (new Set(subjectIds).size !== subjectIds.length) errors.push("Grade " + grade.grade + " has duplicate subject IDs");
+  for (const subject of grade.subjects) {
+    if (!subject.textbookUrl?.startsWith("https://")) errors.push("Grade " + grade.grade + " subject " + subject.id + " has no HTTPS textbook link");
+    if (!subject.syllabusUrl?.startsWith("https://")) errors.push("Grade " + grade.grade + " subject " + subject.id + " has no HTTPS syllabus link");
+    if (!subject.topics?.length) errors.push("Grade " + grade.grade + " subject " + subject.id + " has no topics");
+    subject.topics.forEach((topic, index) => {
+      const key = "g" + grade.grade + "-" + subject.id + "-" + (index + 1);
+      if (!gradeTopicMap[key]) errors.push("Missing Grade " + grade.grade + " topic exam map for " + key);
+    });
+  }
+}
+const gradeExamIds = gradeExams.map(e => e.id);
+if (new Set(gradeExamIds).size !== gradeExamIds.length) errors.push("Duplicate Grade 7–12 exam IDs");
+const gradeExamIdSet = new Set(gradeExamIds);
+for (const exam of gradeExams) {
+  if (!exam.url?.startsWith("https://") || !exam.syllabusUrl?.startsWith("https://")) errors.push("Grade exam " + exam.id + " is missing HTTPS official links");
+  if (!exam.topics?.length || !exam.grades || !exam.status) errors.push("Grade exam " + exam.id + " is missing eligibility/status/topics");
+}
+for (const [key, item] of Object.entries(gradeTopicMap)) {
+  if (!gradeIds.includes(item.grade)) errors.push("Grade topic map has invalid grade at " + key);
+  for (const connection of item.connections || []) if (!gradeExamIdSet.has(connection.examId)) errors.push("Grade topic map " + key + " references unknown exam " + connection.examId);
+}
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
-console.log("Content validation passed: " + chapterMatches.length + " chapters, " + expectedIds.length + " topics, " + Object.keys(mapping).length + " mapped topics, " + exams.length + " exams, " + enrichment.length + " enrichment modules, " + enrichment.reduce((n, m) => n + m.questions.length, 0) + " questions, " + Object.keys(resources).length + " curated resource records.");
+console.log("Content validation passed: " + chapterMatches.length + " Grade 6 chapters, " + expectedIds.length + " Grade 6 topics, " + exams.length + " Grade 6 exams, " + gradeIds.length + " additional grades, " + gradeExams.length + " Grade 7–12 exam pathways, " + Object.keys(gradeTopicMap).length + " mapped Grade 7–12 topics, " + enrichment.length + " enrichment modules.");

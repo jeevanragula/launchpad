@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 8,
+  "subjectId": "mathematics",
+  "subjectName": "Mathematics",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Ganita Prakash — NCERT Grade 8",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://www.ncert.nic.in/pdf/Bridge_Programme/Grade8/Bridge_Programme-Mathematics-Grade_8.pdf",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": "New Grade 8 mathematics textbook title verified by NCERT bridge programme; chapter-level inventory still requires current book contents review.",
+  "topics": [
+    {
+      "id": "mathematics-01",
+      "title": "Rational numbers"
+    },
+    {
+      "id": "mathematics-02",
+      "title": "Linear equations in one variable"
+    },
+    {
+      "id": "mathematics-03",
+      "title": "Understanding quadrilaterals"
+    },
+    {
+      "id": "mathematics-04",
+      "title": "Data handling"
+    },
+    {
+      "id": "mathematics-05",
+      "title": "Squares and square roots"
+    },
+    {
+      "id": "mathematics-06",
+      "title": "Cubes and cube roots"
+    },
+    {
+      "id": "mathematics-07",
+      "title": "Comparing quantities"
+    },
+    {
+      "id": "mathematics-08",
+      "title": "Algebraic expressions and identities"
+    },
+    {
+      "id": "mathematics-09",
+      "title": "Mensuration"
+    },
+    {
+      "id": "mathematics-10",
+      "title": "Exponents and powers"
+    },
+    {
+      "id": "mathematics-11",
+      "title": "Direct and inverse proportion"
+    },
+    {
+      "id": "mathematics-12",
+      "title": "Factorisation"
+    },
+    {
+      "id": "mathematics-13",
+      "title": "Introduction to graphs"
+    }
+  ]
+}

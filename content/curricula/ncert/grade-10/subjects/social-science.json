@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 10,
+  "subjectId": "social-science",
+  "subjectName": "Social Science",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "History, Geography, Political Science, Economics (NCERT)",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "social-science-01",
+      "title": "Nationalism in Europe and India"
+    },
+    {
+      "id": "social-science-02",
+      "title": "Global world"
+    },
+    {
+      "id": "social-science-03",
+      "title": "Industrialisation"
+    },
+    {
+      "id": "social-science-04",
+      "title": "Print culture"
+    },
+    {
+      "id": "social-science-05",
+      "title": "Resources and development"
+    },
+    {
+      "id": "social-science-06",
+      "title": "Forest and wildlife"
+    },
+    {
+      "id": "social-science-07",
+      "title": "Water resources"
+    },
+    {
+      "id": "social-science-08",
+      "title": "Agriculture"
+    },
+    {
+      "id": "social-science-09",
+      "title": "Minerals and energy"
+    },
+    {
+      "id": "social-science-10",
+      "title": "Manufacturing"
+    },
+    {
+      "id": "social-science-11",
+      "title": "Power sharing"
+    },
+    {
+      "id": "social-science-12",
+      "title": "Federalism"
+    },
+    {
+      "id": "social-science-13",
+      "title": "Democracy"
+    },
+    {
+      "id": "social-science-14",
+      "title": "Political parties"
+    },
+    {
+      "id": "social-science-15",
+      "title": "Development"
+    },
+    {
+      "id": "social-science-16",
+      "title": "Sectors"
+    },
+    {
+      "id": "social-science-17",
+      "title": "Money and credit"
+    },
+    {
+      "id": "social-science-18",
+      "title": "Globalisation"
+    }
+  ]
+}

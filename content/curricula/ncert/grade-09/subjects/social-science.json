@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 9,
+  "subjectId": "social-science",
+  "subjectName": "Social Science",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "NCERT Grade 9 Social Science syllabus",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "social-science-01",
+      "title": "India and the contemporary world"
+    },
+    {
+      "id": "social-science-02",
+      "title": "Physical geography of India and the world"
+    },
+    {
+      "id": "social-science-03",
+      "title": "Democracy and constitutional design"
+    },
+    {
+      "id": "social-science-04",
+      "title": "Electoral politics"
+    },
+    {
+      "id": "social-science-05",
+      "title": "Working of institutions"
+    },
+    {
+      "id": "social-science-06",
+      "title": "Economics and development"
+    },
+    {
+      "id": "social-science-07",
+      "title": "Poverty and food security"
+    },
+    {
+      "id": "social-science-08",
+      "title": "People as resource"
+    },
+    {
+      "id": "social-science-09",
+      "title": "Climate and environment"
+    }
+  ]
+}

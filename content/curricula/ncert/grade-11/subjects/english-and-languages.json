@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 11,
+  "subjectId": "english-and-languages",
+  "subjectName": "English and Languages",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Hornbill; Snapshots; prescribed language texts",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "english-and-languages-01",
+      "title": "Reading comprehension"
+    },
+    {
+      "id": "english-and-languages-02",
+      "title": "Literature"
+    },
+    {
+      "id": "english-and-languages-03",
+      "title": "Writing skills"
+    },
+    {
+      "id": "english-and-languages-04",
+      "title": "Grammar in context"
+    },
+    {
+      "id": "english-and-languages-05",
+      "title": "Speaking and listening"
+    }
+  ]
+}

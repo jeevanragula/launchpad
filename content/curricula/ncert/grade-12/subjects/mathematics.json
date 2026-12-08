@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 12,
+  "subjectId": "mathematics",
+  "subjectName": "Mathematics",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Mathematics / Applied Mathematics (stream choice)",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "mathematics-01",
+      "title": "Relations and functions"
+    },
+    {
+      "id": "mathematics-02",
+      "title": "Inverse trigonometric functions"
+    },
+    {
+      "id": "mathematics-03",
+      "title": "Matrices"
+    },
+    {
+      "id": "mathematics-04",
+      "title": "Determinants"
+    },
+    {
+      "id": "mathematics-05",
+      "title": "Continuity and differentiability"
+    },
+    {
+      "id": "mathematics-06",
+      "title": "Applications of derivatives"
+    },
+    {
+      "id": "mathematics-07",
+      "title": "Integrals"
+    },
+    {
+      "id": "mathematics-08",
+      "title": "Applications of integrals"
+    },
+    {
+      "id": "mathematics-09",
+      "title": "Differential equations"
+    },
+    {
+      "id": "mathematics-10",
+      "title": "Vectors"
+    },
+    {
+      "id": "mathematics-11",
+      "title": "Three-dimensional geometry"
+    },
+    {
+      "id": "mathematics-12",
+      "title": "Linear programming"
+    },
+    {
+      "id": "mathematics-13",
+      "title": "Probability"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 7,
+  "subjectId": "mathematics",
+  "subjectName": "Mathematics",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Ganita Prakash — Part I (NCERT)",
+  "textbookUrl": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+  "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+  "verificationStatus": "verified",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [
+    "Large Numbers Around Us",
+    "Arithmetic Expressions",
+    "A Peek Beyond the Point",
+    "Expressions using Letter-Numbers",
+    "Parallel and Intersecting Lines",
+    "Number Play",
+    "A Tale of Three Intersecting Lines",
+    "Working with Fractions"
+  ],
+  "chapterInventoryStatus": "Verified from NCERT Ganita Prakash Grade 7 Part I contents. This list is Part I only; use the portal to check for any additional volume.",
+  "topics": [
+    {
+      "id": "mathematics-01",
+      "title": "Number patterns"
+    },
+    {
+      "id": "mathematics-02",
+      "title": "Integers"
+    },
+    {
+      "id": "mathematics-03",
+      "title": "Fractions and decimals"
+    },
+    {
+      "id": "mathematics-04",
+      "title": "Rational numbers"
+    },
+    {
+      "id": "mathematics-05",
+      "title": "Algebraic expressions"
+    },
+    {
+      "id": "mathematics-06",
+      "title": "Equations"
+    },
+    {
+      "id": "mathematics-07",
+      "title": "Lines and angles"
+    },
+    {
+      "id": "mathematics-08",
+      "title": "Triangles and congruence"
+    },
+    {
+      "id": "mathematics-09",
+      "title": "Comparing quantities"
+    },
+    {
+      "id": "mathematics-10",
+      "title": "Perimeter and area"
+    },
+    {
+      "id": "mathematics-11",
+      "title": "Data handling"
+    },
+    {
+      "id": "mathematics-12",
+      "title": "Symmetry and visualisation"
+    }
+  ]
+}

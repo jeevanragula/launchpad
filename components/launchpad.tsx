@@ -36,7 +36,15 @@ type ExamRecord = { id: string; name: string; organiser: string; grade: string; 
 type TopicExamMap = Record<string, { topic: string; subject: string; chapter: string; exams: { examId: string; relationship: string; note: string }[] }>;
 type EnrichmentModule = { id: string; subject: string; title: string; sourceExams: string[]; goals: string[]; example: string; questions: { prompt: string; options: string[]; answer: string; explanation: string }[] };
 type CurriculumGap = { subject: string; topic: string; why: string; sourceExamIds: string[]; kind: string };
+type TextbookRecord = { id: string; subject: string; title: string; language: string; chapters: number | null; chapterTitles?: string[]; officialUrl: string; linkType: string; coverage: string };
+type PopularTopicGroup = { id: string; name: string; topics: string[]; exams: string[] };
 type Curriculum = { subjects: { name: string; book: string; chapters: number; course?: string | null }[]; chapters: Chapter[]; resources: { mathCourse: string; ciet: string } };
+type GradeSubject = { id: string; name: string; book: string; topics: string[]; textbookUrl: string; syllabusUrl: string; sourceStatus: string; chapterTitles?: string[]; chapterInventoryStatus?: string; verifiedSourceUrl?: string };
+type GradeEntry = { grade: number; stage: string; academicYear: string; curriculumAuthority: string; status: string; subjects: GradeSubject[] };
+type GradeExam = { id: string; name: string; organiser: string; grades: string; category: string; subjects: string[]; url: string; syllabusUrl: string; status: string; topics: string[] };
+type GradeCatalogue = { grades: GradeEntry[]; officialResources: { title: string; url: string; description: string }[]; notes: string[] };
+type GradeExamCatalogue = { exams: GradeExam[]; note: string };
+type GradeTopicExamMap = Record<string, { grade: number; subject: string; topic: string; connections: { examId: string; relationship: string; note: string }[] }>; 
 declare global { interface Window { LAUNCHPAD_DATA?: Curriculum } }
 
 const LOCAL_KEY = "launchpad-learning-v3";
@@ -65,7 +73,13 @@ const subjectTone = (subject: string) => subject === "Mathematics" ? "math" : su
 export default function Launchpad() {
   const [curriculum, setCurriculum] = useState<Curriculum | null>(null);
   const [store, setStore] = useState<Store>(emptyStore);
-  const [active, setActive] = useState<"today" | "learn" | "revision" | "exams" | "parent">("today");
+  const [active, setActive] = useState<"today" | "learn" | "revision" | "exams" | "grades" | "parent">("today");
+  const [gradeCatalogue, setGradeCatalogue] = useState<GradeCatalogue | null>(null);
+  const [gradeExamCatalogue, setGradeExamCatalogue] = useState<GradeExamCatalogue | null>(null);
+  const [gradeTopicExamMap, setGradeTopicExamMap] = useState<GradeTopicExamMap>({});
+  const [selectedGrade, setSelectedGrade] = useState(7);
+  const [gradeSearch, setGradeSearch] = useState("");
+  const [gradeProgress, setGradeProgress] = useState<Record<string, boolean>>({});
   const [subject, setSubject] = useState("Mathematics");
   const [chapterId, setChapterId] = useState("m1");
   const [topicId, setTopicId] = useState<string | null>(null);
@@ -84,6 +98,8 @@ export default function Launchpad() {
   const [dateLabel, setDateLabel] = useState("Today");
   const [resourceCatalog, setResourceCatalog] = useState<Record<string, CuratedTopicResources>>({});
   const [examCatalog, setExamCatalog] = useState<ExamRecord[]>([]);
+  const [textbookCatalog, setTextbookCatalog] = useState<TextbookRecord[]>([]);
+  const [popularTopicGroups, setPopularTopicGroups] = useState<PopularTopicGroup[]>([]);
   const [enrichmentModules, setEnrichmentModules] = useState<EnrichmentModule[]>([]);
   const [curriculumGaps, setCurriculumGaps] = useState<CurriculumGap[]>([]);
   const [topicExamMap, setTopicExamMap] = useState<TopicExamMap>({});
@@ -96,6 +112,7 @@ export default function Launchpad() {
   useEffect(() => {
     const local = readLocal();
     setStore(local);
+    try { setGradeProgress(JSON.parse(localStorage.getItem("launchpad-grade-progress-v1") || "{}")); } catch { setGradeProgress({}); }
     setDateLabel(new Date().toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long" }));
     if (window.LAUNCHPAD_DATA) {
       setCurriculum(window.LAUNCHPAD_DATA);
@@ -106,18 +123,25 @@ export default function Launchpad() {
       script.onerror = () => setNotice("Curriculum data could not be loaded. Please refresh.");
       document.head.appendChild(script);
     }
+    fetch("/grade-curricula-7-12.json").then(r => r.ok ? r.json() : null).then(data => { if (data?.grades) setGradeCatalogue(data as GradeCatalogue); }).catch(() => setGradeCatalogue(null));
+    fetch("/grade-exams-7-12.json").then(r => r.ok ? r.json() : null).then(data => { if (data?.exams) setGradeExamCatalogue(data as GradeExamCatalogue); }).catch(() => setGradeExamCatalogue(null));
+    fetch("/topic-exam-map-7-12.json").then(r => r.ok ? r.json() : null).then(data => { if (data?.topics) setGradeTopicExamMap(data.topics as GradeTopicExamMap); }).catch(() => setGradeTopicExamMap({}));
     fetch("/resources.json").then(r => r.ok ? r.json() : null).then(data => {
       if (data?.topics) setResourceCatalog(data.topics as Record<string, CuratedTopicResources>);
     }).catch(() => setResourceCatalog({}));
-    Promise.all([fetch("/exams.json"), fetch("/topic-exam-map.json"), fetch("/enrichment-practice.json"), fetch("/curriculum-gaps.json")]).then(async ([a,b,c,d]) => {
-      if (!a.ok || !b.ok || !c.ok || !d.ok) throw new Error("Exam catalogue unavailable");
-      const [catalog, mapping, enrichment, gapData] = await Promise.all([a.json(), b.json(), c.json(), d.json()]);
+    Promise.all([fetch("/exams.json"), fetch("/topic-exam-map.json"), fetch("/enrichment-practice.json"), fetch("/curriculum-gaps.json"), fetch("/textbooks.json"), fetch("/popular-exam-topics.json")]).then(async ([a,b,c,d,e,f]) => {
+      if (!a.ok || !b.ok || !c.ok || !d.ok || !e.ok || !f.ok) throw new Error("Learning catalogue unavailable");
+      const [catalog, mapping, enrichment, gapData, books, topicData] = await Promise.all([a.json(), b.json(), c.json(), d.json(), e.json(), f.json()]);
       setExamCatalog(catalog.exams || []);
       setTopicExamMap(mapping.topics || {});
       setEnrichmentModules(enrichment.modules || []);
       setCurriculumGaps(gapData.gaps || []);
+      setTextbookCatalog(books.books || []);
+      setPopularTopicGroups(topicData.categories || []);
     }).catch(() => setNotice("Exam catalogue could not be loaded. Please refresh."));
   }, []);
+
+  useEffect(() => { localStorage.setItem("launchpad-grade-progress-v1", JSON.stringify(gradeProgress)); }, [gradeProgress]);
 
   useEffect(() => {
     const apiKey = process.env.NEXT_PUBLIC_FIREBASE_API_KEY;
@@ -378,6 +402,15 @@ export default function Launchpad() {
         <div className="subject-tabs">{["All","Olympiad","International mathematics challenge","National mathematics contest","Online computational-thinking challenge","Junior science olympiad pathway"].map(x=><button key={x} className={cx("subject-tab",examFilter===x&&"active")} onClick={()=>setExamFilter(x)}>{x}</button>)}</div>
         <div className="revision-list">{filtered.map(e=><article className="revision-card" key={e.id}><div><span className="daily-subject">{e.organiser} · {e.grade}</span><h3>{e.name}</h3><p>{e.format}</p><small className="muted">{e.status} · {e.sourceStatus}</small><p className="muted tiny">{e.eligibility}</p><div className="goal-list">{e.syllabus.map(x=><span className="status-pill" key={x}>{x}</span>)}</div></div><div className="revision-actions"><a className="button button-soft" href={e.url} target="_blank" rel="noreferrer">Official syllabus <ExternalLink size={13}/></a><a className="button button-primary" href={e.registrationUrl} target="_blank" rel="noreferrer">Registration info <ExternalLink size={13}/></a></div></article>)}</div>
       </section>
+      <section className="panel"><div className="panel-title"><div><span className="section-kicker">OFFICIAL TEXTBOOK LIBRARY</span><h2>NCERT Class 6 books and PDFs</h2></div><BookOpen size={20}/></div>
+        <p className="muted">Open the official NCERT portal to read or download complete books and individual chapters. Launchpad links to NCERT and does not host or redistribute textbook PDFs.</p>
+        <div className="revision-list">{textbookCatalog.map(book=><article className="revision-card" key={book.id}><div><span className="daily-subject">{book.subject} · {book.language}{book.chapters ? ` · ${book.chapters} chapters` : ""}</span><h3>{book.title}</h3><p>{book.coverage}</p><small className="muted">{book.linkType}</small>{book.chapterTitles?.length ? <details><summary>View all {book.chapterTitles.length} chapters</summary><ol className="parent-tips">{book.chapterTitles.map((title,i)=><li key={i}>{title}</li>)}</ol></details> : null}</div><div className="revision-actions"><a className="button button-primary" href={book.officialUrl} target="_blank" rel="noreferrer">Open NCERT book <ExternalLink size={13}/></a></div></article>)}</div>
+        <p className="muted tiny"><a href="https://ncert.nic.in/division/pd/pdf/list_of_publication.pdf" target="_blank" rel="noreferrer">NCERT Class VI publication catalogue</a> · <a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noreferrer">NCERT textbook portal</a></p>
+      </section>
+      <section className="panel"><div className="panel-title"><div><span className="section-kicker">POPULAR EXAM TOPIC MAP</span><h2>What Olympiads commonly test</h2></div><Target size={20}/></div>
+        <p className="muted">A combined discovery checklist from the official Class 6 syllabi in this catalogue. It is not one organiser’s official syllabus; use each exam’s syllabus link above for exact requirements.</p>
+        <div className="revision-list">{popularTopicGroups.map(group=><article className="revision-card" key={group.id}><div><h3>{group.name}</h3><div className="goal-list">{group.topics.map(topic=><span className="status-pill" key={topic}>{topic}</span>)}</div><small className="muted">Relevant exams: {group.exams.map(id=>examCatalog.find(e=>e.id===id)?.name || id).join(" · ")}</small></div></article>)}</div>
+      </section>
       <section className="panel"><div className="panel-title"><div><span className="section-kicker">CURRICULUM GAP REVIEW</span><h2>Topics to add beyond NCERT</h2></div><Lightbulb size={20}/></div>
         <p className="muted">These are enrichment topics identified by comparing the current Grade 6 outline with published exam syllabi. They are not all missing NCERT requirements.</p>
         <div className="revision-list">{curriculumGaps.map(g=><div className="support-row" key={g.topic}><div><b>{g.topic}</b><small>{g.subject} · {g.kind}</small><small>{g.why}</small></div><small>{g.sourceExamIds.map(id=>examCatalog.find(e=>e.id===id)?.name || id).join(" · ")}</small></div>)}</div>
@@ -389,6 +422,37 @@ export default function Launchpad() {
       <section className="panel"><div className="panel-title"><div><span className="section-kicker">HOW TO PREPARE</span><h2>Learn deeply, then challenge yourself</h2></div><Target size={20}/></div>
         <div className="interval-grid"><div><b>1 · Understand</b><span>NCERT concept and examples</span></div><div><b>2 · Apply</b><span>Unfamiliar and real-life problems</span></div><div><b>3 · Challenge</b><span>Olympiad-style reasoning</span></div><div><b>4 · Reflect</b><span>Explain errors and retry</span></div></div>
         <p className="muted tiny">Dates, fees and eligibility change annually. This catalogue intentionally asks parents to verify current rules on the organiser's official website before registering.</p>
+      </section>
+    </div>;
+  };
+
+
+  const renderGradeLibrary = () => {
+    const grade = gradeCatalogue?.grades.find(g => g.grade === selectedGrade);
+    const query = gradeSearch.trim().toLowerCase();
+    const subjects = (grade?.subjects || []).filter(item => !query || (item.name + " " + item.book + " " + item.topics.join(" ")).toLowerCase().includes(query));
+    const exams = (gradeExamCatalogue?.exams || []).filter(e => {
+      const match = e.grades.match(/\d+/g)?.map(Number) || [];
+      const gradeMatch = e.grades.includes("1–12") || e.grades.includes("1-12") || e.grades.includes("School students") || (match.length === 1 && selectedGrade === match[0]) || (match.length >= 2 && selectedGrade >= match[0] && selectedGrade <= match[match.length - 1]);
+      return gradeMatch && (!query || (e.name + " " + e.organiser + " " + e.subjects.join(" ") + " " + e.topics.join(" ")).toLowerCase().includes(query));
+    });
+    return <div className="page-content">
+      <div className="page-heading"><div><div className="eyebrow">NCERT · CBSE · MIDDLE TO SENIOR SECONDARY</div><h1>Explore Grades 7–12</h1><p>Choose a grade to browse its subject pathways, learning topics, official textbooks and exam opportunities.</p></div></div>
+      <section className="panel">
+        <div className="subject-tabs">{[7,8,9,10,11,12].map(g=><button key={g} className={cx("subject-tab",selectedGrade===g&&"active")} onClick={()=>{setSelectedGrade(g);setGradeSearch("");}}>{"Grade " + g}</button>)}</div>
+        {grade && <><div className="panel-title"><div><span className="section-kicker">{grade.stage.toUpperCase()} · {grade.academicYear}</span><h2>{"Grade " + grade.grade + " curriculum"}</h2></div><GraduationCap size={20}/></div>
+          <p className="muted">{grade.status}</p><p className="muted tiny">{grade.curriculumAuthority}</p>
+          <div className="search-box"><Search size={16}/><input value={gradeSearch} onChange={e=>setGradeSearch(e.target.value)} placeholder="Search subjects, books or topics…"/>{gradeSearch&&<button onClick={()=>setGradeSearch("")}><X size={14}/></button>}</div>
+          <div className="revision-list">{subjects.map(item=>{const completed=item.topics.filter((_,i)=>!!gradeProgress["g"+selectedGrade+"-"+item.id+"-"+i]).length;return <article className="revision-card" key={item.id}><div><span className="daily-subject">{item.name} · {completed}/{item.topics.length} topics explored</span><h3>{item.book}</h3><div className="goal-list">{item.topics.map((t,index)=>{const key="g"+selectedGrade+"-"+item.id+"-"+index;const mapped=gradeTopicExamMap["g"+selectedGrade+"-"+item.id+"-"+(index+1)];const names=(mapped?.connections||[]).map(c=>gradeExamCatalogue?.exams.find(e=>e.id===c.examId)?.name).filter(Boolean);return <div className="topic-exam-detail" key={t}><label className="grade-topic-progress"><input type="checkbox" checked={!!gradeProgress[key]} onChange={e=>setGradeProgress(prev=>({...prev,[key]:e.target.checked}))}/><span className="status-pill">{t}</span></label><details><summary>Exam connections</summary><small>{names.length ? names.join(" · ") : "No mapped exam pathway yet"}</small></details></div>;})}</div><small className="muted">{item.sourceStatus}</small>{item.chapterTitles?.length ? <details><summary>Verified chapter inventory ({item.chapterTitles.length})</summary><ol className="parent-tips">{item.chapterTitles.map((title,i)=><li key={i}>{title}</li>)}</ol></details> : null}{item.chapterInventoryStatus ? <small className="muted">{item.chapterInventoryStatus}</small> : null}{item.verifiedSourceUrl ? <small><a href={item.verifiedSourceUrl} target="_blank" rel="noreferrer">View NCERT source <ExternalLink size={12}/></a></small> : null}</div><div className="revision-actions"><a className="button button-primary" href={item.textbookUrl} target="_blank" rel="noreferrer">NCERT textbook PDFs <ExternalLink size={13}/></a><a className="button button-soft" href={item.syllabusUrl} target="_blank" rel="noreferrer">Official syllabus <ExternalLink size={13}/></a></div></article>;})}</div>
+        </>}
+      </section>
+      <section className="panel"><div className="panel-title"><div><span className="section-kicker">COMPETITIONS & CAREER PATHWAYS</span><h2>{"Exams relevant to Grade " + selectedGrade}</h2></div><Target size={20}/></div>
+        <p className="muted">{gradeExamCatalogue?.note}</p>
+        <div className="revision-list">{exams.map(e=><article className="revision-card" key={e.id}><div><span className="daily-subject">{e.organiser} · {e.category} · Grades {e.grades}</span><h3>{e.name}</h3><p>{e.status}</p><div className="goal-list">{e.topics.map(t=><span className="status-pill" key={t}>{t}</span>)}</div></div><div className="revision-actions"><a className="button button-primary" href={e.url} target="_blank" rel="noreferrer">Official website <ExternalLink size={13}/></a><a className="button button-soft" href={e.syllabusUrl} target="_blank" rel="noreferrer">Syllabus / rules <ExternalLink size={13}/></a></div></article>)}</div>
+      </section>
+      <section className="panel"><div className="panel-title"><div><span className="section-kicker">OFFICIAL SOURCES</span><h2>Textbooks and curriculum</h2></div><BookOpen size={20}/></div>
+        <div className="revision-list">{(gradeCatalogue?.officialResources||[]).map(r=><div className="support-row" key={r.title}><div><b>{r.title}</b><small>{r.description}</small></div><a href={r.url} target="_blank" rel="noreferrer">Open <ExternalLink size={13}/></a></div>)}</div>
+        <ul className="parent-tips">{(gradeCatalogue?.notes||[]).map(n=><li key={n}>{n}</li>)}</ul>
       </section>
     </div>;
   };
@@ -406,18 +470,19 @@ export default function Launchpad() {
     {mobileNav && <button className="mobile-scrim" onClick={() => setMobileNav(false)} aria-label="Close navigation"/>}
     <aside className={cx("app-sidebar", mobileNav && "open")}><div className="brand"><span className="brand-logo">L</span><span><b>launchpad</b><small>LEARN WITH CURIOSITY</small></span><button className="close-mobile" onClick={() => setMobileNav(false)}><X size={18}/></button></div>
       <div className="nav-caption">YOUR SPACE</div><button className={cx("nav-item", active === "today" && "active")} onClick={() => { setActive("today"); setTopicId(null); setMobileNav(false); }}><Home size={18}/>Today</button><button className={cx("nav-item", active === "learn" && "active")} onClick={() => { setActive("learn"); setTopicId(null); setMobileNav(false); }}><Compass size={18}/>Explore learning</button><button className={cx("nav-item", active === "revision" && "active")} onClick={() => { setActive("revision"); setTopicId(null); setMobileNav(false); }}><RefreshCw size={18}/>Revision corner{dueTopics.length > 0 && <span className="nav-count">{dueTopics.length}</span>}</button><button className={cx("nav-item", active === "exams" && "active")} onClick={() => { setActive("exams"); setTopicId(null); setMobileNav(false); }}><GraduationCap size={18}/>Exams & Olympiads</button>
-      <div className="nav-divider"/><div className="nav-caption">FOR PARENTS</div><button className={cx("nav-item", active === "parent" && "active")} onClick={() => { setActive("parent"); setTopicId(null); setMobileNav(false); }}><Activity size={18}/>Learning snapshot</button>
+      <button className={cx("nav-item", active === "grades" && "active")} onClick={() => { setActive("grades"); setTopicId(null); setMobileNav(false); }}><Library size={18}/>Grades 7–12</button><div className="nav-divider"/><div className="nav-caption">FOR PARENTS</div><button className={cx("nav-item", active === "parent" && "active")} onClick={() => { setActive("parent"); setTopicId(null); setMobileNav(false); }}><Activity size={18}/>Learning snapshot</button>
       <div className="sidebar-grade"><GraduationCap size={18}/><div><b>Grade 6</b><small>NCERT · 2026–27</small></div><span>ACTIVE</span></div>
       <div className="sidebar-bottom"><div className="sync-line"><span className={cx("sync-dot", !!user && cloudReady && "online")}/><span>{syncing ? "Syncing progress…" : authMessage}</span></div>{user ? <div className="user-row"><span className="user-avatar">{(user.displayName || user.email || "S").charAt(0).toUpperCase()}</span><span className="user-meta"><b>{user.displayName || "Family account"}</b><small>{user.email}</small></span><button className="icon-button" onClick={signOutNow} title="Sign out"><LogOut size={16}/></button></div> : <button className="google-signin" onClick={signIn}><LogIn size={16}/> Sign in with Google</button>}<small className="sidebar-version">A calm place to learn, one idea at a time.</small></div>
     </aside>
-    <main className="main-area"><header className="top-header"><button className="menu-button" onClick={() => setMobileNav(true)}><Menu size={20}/></button><div className="breadcrumb">LAUNCHPAD <ChevronRight size={13}/> <span>{active === "today" ? "TODAY" : active === "learn" ? "EXPLORE" : active === "revision" ? "REVISION" : active === "exams" ? "EXAMS & OLYMPIADS" : "PARENT VIEW"}</span></div><div className="header-actions"><span className={cx("cloud-status", !!user && cloudReady && "saved")}><Cloud size={15}/>{syncing ? "Saving…" : user && cloudReady ? "Cloud saved" : "Saved on device"}</span><span className="grade-chip">GRADE 6</span></div></header>
+    <main className="main-area"><header className="top-header"><button className="menu-button" onClick={() => setMobileNav(true)}><Menu size={20}/></button><div className="breadcrumb">LAUNCHPAD <ChevronRight size={13}/> <span>{active === "today" ? "TODAY" : active === "learn" ? "EXPLORE" : active === "revision" ? "REVISION" : active === "exams" ? "EXAMS & OLYMPIADS" : active === "grades" ? "GRADES 7–12" : "PARENT VIEW"}</span></div><div className="header-actions"><span className={cx("cloud-status", !!user && cloudReady && "saved")}><Cloud size={15}/>{syncing ? "Saving…" : user && cloudReady ? "Cloud saved" : "Saved on device"}</span><span className="grade-chip">{active === "grades" ? "GRADE " + selectedGrade : "GRADE 6"}</span></div></header>
       {notice && <div className="notice"><span>{notice}</span><button onClick={() => setNotice("")}><X size={15}/></button></div>}
       {active === "today" && renderToday()}
       {active === "learn" && renderLearn()}
       {active === "revision" && renderRevision()}
       {active === "exams" && renderExams()}
+      {active === "grades" && renderGradeLibrary()}
       {active === "parent" && renderParent()}
-      <footer className="app-footer"><span>Made for curious minds.</span><span>NCERT · CBSE · Grade 6 · 2026–27</span></footer>
+      <footer className="app-footer"><span>Made for curious minds.</span><span>NCERT · CBSE · Grades 6–12 · 2026–27</span></footer>
     </main>
   </div>;
 }

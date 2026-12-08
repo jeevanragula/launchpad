@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 11,
+  "subjectId": "chemistry",
+  "subjectName": "Chemistry",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Chemistry (NCERT)",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "chemistry-01",
+      "title": "Some basic concepts"
+    },
+    {
+      "id": "chemistry-02",
+      "title": "Atomic structure"
+    },
+    {
+      "id": "chemistry-03",
+      "title": "Periodicity"
+    },
+    {
+      "id": "chemistry-04",
+      "title": "Chemical bonding"
+    },
+    {
+      "id": "chemistry-05",
+      "title": "Thermodynamics"
+    },
+    {
+      "id": "chemistry-06",
+      "title": "Equilibrium"
+    },
+    {
+      "id": "chemistry-07",
+      "title": "Redox reactions"
+    },
+    {
+      "id": "chemistry-08",
+      "title": "Organic chemistry basics"
+    },
+    {
+      "id": "chemistry-09",
+      "title": "Hydrocarbons"
+    }
+  ]
+}

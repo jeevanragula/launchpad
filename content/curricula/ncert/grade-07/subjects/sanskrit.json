@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 7,
+  "subjectId": "sanskrit",
+  "subjectName": "Sanskrit",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Deepakam",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://ncert.nic.in/list-publication.php?ln=en",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "sanskrit-01",
+      "title": "शब्दरूप और धातुरूप"
+    },
+    {
+      "id": "sanskrit-02",
+      "title": "संधि"
+    },
+    {
+      "id": "sanskrit-03",
+      "title": "कारक"
+    },
+    {
+      "id": "sanskrit-04",
+      "title": "सर्वनाम"
+    },
+    {
+      "id": "sanskrit-05",
+      "title": "संख्या"
+    },
+    {
+      "id": "sanskrit-06",
+      "title": "सरल वाक्य रचना"
+    },
+    {
+      "id": "sanskrit-07",
+      "title": "अपठित गद्यांश"
+    },
+    {
+      "id": "sanskrit-08",
+      "title": "श्लोक और संवाद"
+    }
+  ]
+}

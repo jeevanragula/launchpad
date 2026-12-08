@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 12,
+  "subjectId": "chemistry",
+  "subjectName": "Chemistry",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Chemistry (NCERT)",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "chemistry-01",
+      "title": "Solutions"
+    },
+    {
+      "id": "chemistry-02",
+      "title": "Electrochemistry"
+    },
+    {
+      "id": "chemistry-03",
+      "title": "Chemical kinetics"
+    },
+    {
+      "id": "chemistry-04",
+      "title": "d- and f-block elements"
+    },
+    {
+      "id": "chemistry-05",
+      "title": "Coordination compounds"
+    },
+    {
+      "id": "chemistry-06",
+      "title": "Haloalkanes and haloarenes"
+    },
+    {
+      "id": "chemistry-07",
+      "title": "Alcohols phenols ethers"
+    },
+    {
+      "id": "chemistry-08",
+      "title": "Aldehydes ketones carboxylic acids"
+    },
+    {
+      "id": "chemistry-09",
+      "title": "Amines"
+    },
+    {
+      "id": "chemistry-10",
+      "title": "Biomolecules"
+    }
+  ]
+}

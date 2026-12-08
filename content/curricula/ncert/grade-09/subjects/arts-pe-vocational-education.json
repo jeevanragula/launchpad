@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 9,
+  "subjectId": "arts-pe-vocational-education",
+  "subjectName": "Arts, PE & Vocational Education",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "NCERT/CBSE Grade 9 curriculum",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "arts-pe-vocational-education-01",
+      "title": "Art forms and creative process"
+    },
+    {
+      "id": "arts-pe-vocational-education-02",
+      "title": "Physical fitness"
+    },
+    {
+      "id": "arts-pe-vocational-education-03",
+      "title": "Sports and yoga"
+    },
+    {
+      "id": "arts-pe-vocational-education-04",
+      "title": "Work education"
+    },
+    {
+      "id": "arts-pe-vocational-education-05",
+      "title": "Design thinking"
+    },
+    {
+      "id": "arts-pe-vocational-education-06",
+      "title": "Vocational skills"
+    },
+    {
+      "id": "arts-pe-vocational-education-07",
+      "title": "Projects and portfolios"
+    }
+  ]
+}

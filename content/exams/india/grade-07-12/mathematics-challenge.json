@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "category": "mathematics-challenge",
+  "lastReviewed": "2026-12-08",
+  "exams": [
+    {
+      "id": "math-kangaroo",
+      "name": "Math Kangaroo India",
+      "organiser": "Math Kangaroo India",
+      "grades": "1–12 (category by grade)",
+      "category": "Mathematics challenge",
+      "subjects": [
+        "Mathematics",
+        "Problem solving"
+      ],
+      "url": "https://www.mathkangaroo.in/",
+      "syllabusUrl": "https://www.mathkangaroo.in/contest/syllabus",
+      "status": "Annual; category and dates vary by cycle",
+      "topics": [
+        "Non-routine mathematics",
+        "Logic",
+        "Combinatorics",
+        "Geometry",
+        "Number theory",
+        "Visual problem solving"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "cbse-aryabhata",
+      "name": "CBSE Aryabhata Ganit Challenge",
+      "organiser": "CBSE",
+      "grades": "8–10 (current circular applies)",
+      "category": "Mathematics challenge",
+      "subjects": [
+        "Mathematics",
+        "Reasoning"
+      ],
+      "url": "https://cbseacademic.nic.in/",
+      "syllabusUrl": "https://cbseacademic.nic.in/",
+      "status": "Circular-based; check current year notification",
+      "topics": [
+        "Mathematical reasoning",
+        "Numeracy",
+        "Real-life mathematics",
+        "Problem solving"
+      ],
+      "region": "IN"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 10,
+  "stage": "Secondary stage",
+  "academicYear": "2026–27",
+  "status": "Existing textbooks continue in 2026–27; new Grade 10 NCERT books scheduled for 2027–28",
+  "subjects": [
+    {
+      "id": "mathematics",
+      "name": "Mathematics",
+      "file": "subjects/mathematics.json",
+      "topicCount": 12
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "file": "subjects/science.json",
+      "topicCount": 15
+    },
+    {
+      "id": "social-science",
+      "name": "Social Science",
+      "file": "subjects/social-science.json",
+      "topicCount": 18
+    },
+    {
+      "id": "english",
+      "name": "English",
+      "file": "subjects/english.json",
+      "topicCount": 7
+    },
+    {
+      "id": "hindi-other-languages",
+      "name": "Hindi / Other Languages",
+      "file": "subjects/hindi-other-languages.json",
+      "topicCount": 6
+    },
+    {
+      "id": "computer-applications-optional",
+      "name": "Computer Applications / Optional",
+      "file": "subjects/computer-applications-optional.json",
+      "topicCount": 8
+    }
+  ]
+}

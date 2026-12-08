@@ -1,0 +1,11 @@
+import fs from "node:fs";
+import path from "node:path";
+const root=process.cwd(),base=path.join(root,"content"),out=path.join(root,"public");
+const read=p=>JSON.parse(fs.readFileSync(path.join(base,p),"utf8"));
+const write=(p,v)=>fs.writeFileSync(path.join(out,p),JSON.stringify(v,null,2)+"\n");
+const ix=read("curricula/ncert/index.json");
+const grades=ix.grades.map(({grade})=>{const d="curricula/ncert/grade-"+String(grade).padStart(2,"0"),m=read(d+"/manifest.json");return {grade,stage:m.stage,academicYear:m.academicYear,curriculumAuthority:"NCERT / CBSE",status:m.status,subjects:m.subjects.map(s=>{const r=read(d+"/"+s.file);return {id:"g"+grade+"-"+s.id,name:r.subjectName,book:r.textbookTitle,topics:r.topics.map(t=>t.title),textbookUrl:r.textbookUrl,syllabusUrl:r.syllabusUrl,sourceStatus:r.verificationStatus==="verified"?"Verified chapter inventory; check edition on official source.":"Editorial learning outline; verify against current board syllabus.",...(r.chapterTitles.length?{chapterTitles:r.chapterTitles,chapterInventoryStatus:r.chapterInventoryStatus,verifiedSourceUrl:r.source.url}:{})};})};});
+write("grade-curricula-7-12.json",{schemaVersion:1,lastReviewed:ix.lastReviewed,academicYear:ix.academicYear,officialResources:ix.officialResources,grades,notes:ix.notes});
+const em=read("exams/india/grade-07-12/manifest.json"),ex=em.categories.flatMap(c=>read("exams/india/grade-07-12/"+c.file).exams);write("grade-exams-7-12.json",{lastReviewed:ix.lastReviewed,note:em.note,exams:ex});
+const tm={};for(const g of grades){const d="mappings/grade-"+String(g.grade).padStart(2,"0"),m=read(d+"/manifest.json");for(const s of m.subjects)Object.assign(tm,read(d+"/"+s.file).topics);}write("topic-exam-map-7-12.json",{schemaVersion:1,lastReviewed:ix.lastReviewed,note:"Broad theme connections only; verify exact coverage against current official exam syllabi.",topics:tm});
+console.log("Generated runtime catalogues from "+grades.length+" grade manifests and "+grades.reduce((n,g)=>n+g.subjects.length,0)+" subject files.");

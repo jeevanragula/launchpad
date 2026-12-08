@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 7,
+  "subjectId": "hindi",
+  "subjectName": "Hindi",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Malhar",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://ncert.nic.in/list-publication.php?ln=en",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "hindi-01",
+      "title": "गद्य और पद्य पठन"
+    },
+    {
+      "id": "hindi-02",
+      "title": "शब्द भंडार"
+    },
+    {
+      "id": "hindi-03",
+      "title": "संज्ञा सर्वनाम विशेषण क्रिया"
+    },
+    {
+      "id": "hindi-04",
+      "title": "काल और वाक्य रचना"
+    },
+    {
+      "id": "hindi-05",
+      "title": "अपठित गद्यांश"
+    },
+    {
+      "id": "hindi-06",
+      "title": "अनुच्छेद और पत्र लेखन"
+    }
+  ]
+}

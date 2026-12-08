@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 8,
+  "subjectId": "science",
+  "subjectName": "Science",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Curiosity",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://ncert.nic.in/list-publication.php?ln=en",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "science-01",
+      "title": "Crop production"
+    },
+    {
+      "id": "science-02",
+      "title": "Microorganisms"
+    },
+    {
+      "id": "science-03",
+      "title": "Synthetic fibres and plastics"
+    },
+    {
+      "id": "science-04",
+      "title": "Metals and non-metals"
+    },
+    {
+      "id": "science-05",
+      "title": "Coal and petroleum"
+    },
+    {
+      "id": "science-06",
+      "title": "Combustion"
+    },
+    {
+      "id": "science-07",
+      "title": "Conservation of plants and animals"
+    },
+    {
+      "id": "science-08",
+      "title": "Cell structure"
+    },
+    {
+      "id": "science-09",
+      "title": "Reproduction in animals"
+    },
+    {
+      "id": "science-10",
+      "title": "Adolescence"
+    },
+    {
+      "id": "science-11",
+      "title": "Force and pressure"
+    },
+    {
+      "id": "science-12",
+      "title": "Friction"
+    },
+    {
+      "id": "science-13",
+      "title": "Sound"
+    },
+    {
+      "id": "science-14",
+      "title": "Chemical effects of electric current"
+    },
+    {
+      "id": "science-15",
+      "title": "Light"
+    },
+    {
+      "id": "science-16",
+      "title": "Natural phenomena"
+    },
+    {
+      "id": "science-17",
+      "title": "Stars and solar system"
+    },
+    {
+      "id": "science-18",
+      "title": "Pollution"
+    }
+  ]
+}

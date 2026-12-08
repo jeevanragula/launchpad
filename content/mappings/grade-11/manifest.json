@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "grade": 11,
+  "subjects": [
+    {
+      "subject": "mathematics",
+      "file": "mathematics.json",
+      "count": 12
+    },
+    {
+      "subject": "physics",
+      "file": "physics.json",
+      "count": 11
+    },
+    {
+      "subject": "chemistry",
+      "file": "chemistry.json",
+      "count": 9
+    },
+    {
+      "subject": "biology",
+      "file": "biology.json",
+      "count": 9
+    },
+    {
+      "subject": "accountancy",
+      "file": "accountancy.json",
+      "count": 10
+    },
+    {
+      "subject": "business-studies",
+      "file": "business-studies.json",
+      "count": 10
+    },
+    {
+      "subject": "economics",
+      "file": "economics.json",
+      "count": 10
+    },
+    {
+      "subject": "humanities-electives",
+      "file": "humanities-electives.json",
+      "count": 7
+    },
+    {
+      "subject": "english-and-languages",
+      "file": "english-and-languages.json",
+      "count": 5
+    }
+  ]
+}

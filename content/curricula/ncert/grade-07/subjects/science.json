@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 7,
+  "subjectId": "science",
+  "subjectName": "Science",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Curiosity",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://ncert.nic.in/list-publication.php?ln=en",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "science-01",
+      "title": "Nutrition in plants and animals"
+    },
+    {
+      "id": "science-02",
+      "title": "Heat and temperature"
+    },
+    {
+      "id": "science-03",
+      "title": "Acids bases and salts"
+    },
+    {
+      "id": "science-04",
+      "title": "Physical and chemical changes"
+    },
+    {
+      "id": "science-05",
+      "title": "Weather climate and adaptations"
+    },
+    {
+      "id": "science-06",
+      "title": "Respiration"
+    },
+    {
+      "id": "science-07",
+      "title": "Transportation in plants and animals"
+    },
+    {
+      "id": "science-08",
+      "title": "Reproduction in plants"
+    },
+    {
+      "id": "science-09",
+      "title": "Motion and time"
+    },
+    {
+      "id": "science-10",
+      "title": "Electric current and circuits"
+    },
+    {
+      "id": "science-11",
+      "title": "Light"
+    },
+    {
+      "id": "science-12",
+      "title": "Forests and water"
+    }
+  ]
+}

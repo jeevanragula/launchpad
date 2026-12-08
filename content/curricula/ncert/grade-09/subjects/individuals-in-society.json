@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 9,
+  "subjectId": "individuals-in-society",
+  "subjectName": "Individuals in Society",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "NCERT Grade 9 curriculum",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "individuals-in-society-01",
+      "title": "Identity and belonging"
+    },
+    {
+      "id": "individuals-in-society-02",
+      "title": "Family and community"
+    },
+    {
+      "id": "individuals-in-society-03",
+      "title": "Diversity"
+    },
+    {
+      "id": "individuals-in-society-04",
+      "title": "Rights and responsibilities"
+    },
+    {
+      "id": "individuals-in-society-05",
+      "title": "Social institutions"
+    },
+    {
+      "id": "individuals-in-society-06",
+      "title": "Civic participation"
+    },
+    {
+      "id": "individuals-in-society-07",
+      "title": "Well-being and relationships"
+    }
+  ]
+}

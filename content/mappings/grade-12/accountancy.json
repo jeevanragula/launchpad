@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "grade": 12,
+  "subject": "accountancy",
+  "topics": {
+    "g12-g12-s5-1": {
+      "grade": 12,
+      "subject": "Accountancy",
+      "topic": "Partnership fundamentals",
+      "connections": []
+    },
+    "g12-g12-s5-2": {
+      "grade": 12,
+      "subject": "Accountancy",
+      "topic": "Goodwill",
+      "connections": []
+    },
+    "g12-g12-s5-3": {
+      "grade": 12,
+      "subject": "Accountancy",
+      "topic": "Admission, retirement and death of partner",
+      "connections": []
+    },
+    "g12-g12-s5-4": {
+      "grade": 12,
+      "subject": "Accountancy",
+      "topic": "Dissolution",
+      "connections": []
+    },
+    "g12-g12-s5-5": {
+      "grade": 12,
+      "subject": "Accountancy",
+      "topic": "Share capital",
+      "connections": []
+    },
+    "g12-g12-s5-6": {
+      "grade": 12,
+      "subject": "Accountancy",
+      "topic": "Debentures",
+      "connections": []
+    },
+    "g12-g12-s5-7": {
+      "grade": 12,
+      "subject": "Accountancy",
+      "topic": "Financial statements",
+      "connections": []
+    },
+    "g12-g12-s5-8": {
+      "grade": 12,
+      "subject": "Accountancy",
+      "topic": "Cash flow statement",
+      "connections": []
+    },
+    "g12-g12-s5-9": {
+      "grade": 12,
+      "subject": "Accountancy",
+      "topic": "Ratio analysis",
+      "connections": []
+    },
+    "g12-g12-s5-10": {
+      "grade": 12,
+      "subject": "Accountancy",
+      "topic": "Computerised accounting",
+      "connections": []
+    }
+  }
+}

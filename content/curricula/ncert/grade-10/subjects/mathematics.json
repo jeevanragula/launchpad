@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 10,
+  "subjectId": "mathematics",
+  "subjectName": "Mathematics",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Mathematics (NCERT)",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "mathematics-01",
+      "title": "Real numbers"
+    },
+    {
+      "id": "mathematics-02",
+      "title": "Polynomials"
+    },
+    {
+      "id": "mathematics-03",
+      "title": "Pair of linear equations"
+    },
+    {
+      "id": "mathematics-04",
+      "title": "Quadratic equations"
+    },
+    {
+      "id": "mathematics-05",
+      "title": "Arithmetic progressions"
+    },
+    {
+      "id": "mathematics-06",
+      "title": "Triangles"
+    },
+    {
+      "id": "mathematics-07",
+      "title": "Coordinate geometry"
+    },
+    {
+      "id": "mathematics-08",
+      "title": "Trigonometry"
+    },
+    {
+      "id": "mathematics-09",
+      "title": "Circles"
+    },
+    {
+      "id": "mathematics-10",
+      "title": "Areas related to circles"
+    },
+    {
+      "id": "mathematics-11",
+      "title": "Surface areas and volumes"
+    },
+    {
+      "id": "mathematics-12",
+      "title": "Statistics and probability"
+    }
+  ]
+}

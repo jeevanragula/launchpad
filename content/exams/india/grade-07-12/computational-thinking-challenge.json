@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "category": "computational-thinking-challenge",
+  "lastReviewed": "2026-12-08",
+  "exams": [
+    {
+      "id": "bebras",
+      "name": "Bebras Computational Thinking Challenge",
+      "organiser": "Bebras India",
+      "grades": "School students; age-group rules apply",
+      "category": "Computational thinking challenge",
+      "subjects": [
+        "Computing",
+        "Logic"
+      ],
+      "url": "https://www.bebras.in/",
+      "syllabusUrl": "https://www.bebras.in/",
+      "status": "Annual; verify current age groups and school coordinator registration",
+      "topics": [
+        "Algorithms",
+        "Abstraction",
+        "Pattern recognition",
+        "Decomposition",
+        "Logical problem solving"
+      ],
+      "region": "IN"
+    }
+  ]
+}

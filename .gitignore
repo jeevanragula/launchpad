@@ -6,3 +6,7 @@ out
 .env.*.local
 .DS_Store
 *.log
+# Generated grade 7-12 runtime catalogues
+/public/grade-curricula-7-12.json
+/public/grade-exams-7-12.json
+/public/topic-exam-map-7-12.json

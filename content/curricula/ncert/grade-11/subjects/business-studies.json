@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 11,
+  "subjectId": "business-studies",
+  "subjectName": "Business Studies",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Business Studies (NCERT/CBSE)",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "business-studies-01",
+      "title": "Nature and purpose of business"
+    },
+    {
+      "id": "business-studies-02",
+      "title": "Forms of organisation"
+    },
+    {
+      "id": "business-studies-03",
+      "title": "Public and private enterprises"
+    },
+    {
+      "id": "business-studies-04",
+      "title": "Business services"
+    },
+    {
+      "id": "business-studies-05",
+      "title": "Emerging modes"
+    },
+    {
+      "id": "business-studies-06",
+      "title": "Social responsibility"
+    },
+    {
+      "id": "business-studies-07",
+      "title": "Sources of finance"
+    },
+    {
+      "id": "business-studies-08",
+      "title": "Small business"
+    },
+    {
+      "id": "business-studies-09",
+      "title": "Internal trade"
+    },
+    {
+      "id": "business-studies-10",
+      "title": "International business"
+    }
+  ]
+}

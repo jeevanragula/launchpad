@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 9,
+  "stage": "Secondary stage",
+  "academicYear": "2026–27",
+  "status": "New NCERT Grade 9 textbooks and syllabus for 2026–27; check the live catalogue for edition updates",
+  "subjects": [
+    {
+      "id": "mathematics",
+      "name": "Mathematics",
+      "file": "subjects/mathematics.json",
+      "topicCount": 12
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "file": "subjects/science.json",
+      "topicCount": 13
+    },
+    {
+      "id": "social-science",
+      "name": "Social Science",
+      "file": "subjects/social-science.json",
+      "topicCount": 9
+    },
+    {
+      "id": "english",
+      "name": "English",
+      "file": "subjects/english.json",
+      "topicCount": 7
+    },
+    {
+      "id": "hindi-other-languages",
+      "name": "Hindi / Other Languages",
+      "file": "subjects/hindi-other-languages.json",
+      "topicCount": 6
+    },
+    {
+      "id": "individuals-in-society",
+      "name": "Individuals in Society",
+      "file": "subjects/individuals-in-society.json",
+      "topicCount": 7
+    },
+    {
+      "id": "computational-thinking-ai",
+      "name": "Computational Thinking & AI",
+      "file": "subjects/computational-thinking-ai.json",
+      "topicCount": 8
+    },
+    {
+      "id": "arts-pe-vocational-education",
+      "name": "Arts, PE & Vocational Education",
+      "file": "subjects/arts-pe-vocational-education.json",
+      "topicCount": 7
+    }
+  ]
+}

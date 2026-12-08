@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "grade": 12,
+  "subject": "economics",
+  "topics": {
+    "g12-g12-s7-1": {
+      "grade": 12,
+      "subject": "Economics",
+      "topic": "National income",
+      "connections": []
+    },
+    "g12-g12-s7-2": {
+      "grade": 12,
+      "subject": "Economics",
+      "topic": "Money and banking",
+      "connections": []
+    },
+    "g12-g12-s7-3": {
+      "grade": 12,
+      "subject": "Economics",
+      "topic": "Income and employment",
+      "connections": []
+    },
+    "g12-g12-s7-4": {
+      "grade": 12,
+      "subject": "Economics",
+      "topic": "Government budget",
+      "connections": []
+    },
+    "g12-g12-s7-5": {
+      "grade": 12,
+      "subject": "Economics",
+      "topic": "Balance of payments",
+      "connections": []
+    },
+    "g12-g12-s7-6": {
+      "grade": 12,
+      "subject": "Economics",
+      "topic": "Economic reforms",
+      "connections": []
+    },
+    "g12-g12-s7-7": {
+      "grade": 12,
+      "subject": "Economics",
+      "topic": "Human capital",
+      "connections": []
+    },
+    "g12-g12-s7-8": {
+      "grade": 12,
+      "subject": "Economics",
+      "topic": "Rural development",
+      "connections": []
+    },
+    "g12-g12-s7-9": {
+      "grade": 12,
+      "subject": "Economics",
+      "topic": "Employment",
+      "connections": []
+    },
+    "g12-g12-s7-10": {
+      "grade": 12,
+      "subject": "Economics",
+      "topic": "Infrastructure",
+      "connections": []
+    },
+    "g12-g12-s7-11": {
+      "grade": 12,
+      "subject": "Economics",
+      "topic": "Environment and sustainable development",
+      "connections": []
+    }
+  }
+}

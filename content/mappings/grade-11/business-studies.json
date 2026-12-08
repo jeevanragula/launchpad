@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "grade": 11,
+  "subject": "business-studies",
+  "topics": {
+    "g11-g11-s6-1": {
+      "grade": 11,
+      "subject": "Business Studies",
+      "topic": "Nature and purpose of business",
+      "connections": []
+    },
+    "g11-g11-s6-2": {
+      "grade": 11,
+      "subject": "Business Studies",
+      "topic": "Forms of organisation",
+      "connections": []
+    },
+    "g11-g11-s6-3": {
+      "grade": 11,
+      "subject": "Business Studies",
+      "topic": "Public and private enterprises",
+      "connections": []
+    },
+    "g11-g11-s6-4": {
+      "grade": 11,
+      "subject": "Business Studies",
+      "topic": "Business services",
+      "connections": []
+    },
+    "g11-g11-s6-5": {
+      "grade": 11,
+      "subject": "Business Studies",
+      "topic": "Emerging modes",
+      "connections": []
+    },
+    "g11-g11-s6-6": {
+      "grade": 11,
+      "subject": "Business Studies",
+      "topic": "Social responsibility",
+      "connections": []
+    },
+    "g11-g11-s6-7": {
+      "grade": 11,
+      "subject": "Business Studies",
+      "topic": "Sources of finance",
+      "connections": []
+    },
+    "g11-g11-s6-8": {
+      "grade": 11,
+      "subject": "Business Studies",
+      "topic": "Small business",
+      "connections": []
+    },
+    "g11-g11-s6-9": {
+      "grade": 11,
+      "subject": "Business Studies",
+      "topic": "Internal trade",
+      "connections": []
+    },
+    "g11-g11-s6-10": {
+      "grade": 11,
+      "subject": "Business Studies",
+      "topic": "International business",
+      "connections": []
+    }
+  }
+}

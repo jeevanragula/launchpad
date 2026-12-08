@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "grade": 11,
+  "subject": "economics",
+  "topics": {
+    "g11-g11-s7-1": {
+      "grade": 11,
+      "subject": "Economics",
+      "topic": "Collection and presentation of data",
+      "connections": []
+    },
+    "g11-g11-s7-2": {
+      "grade": 11,
+      "subject": "Economics",
+      "topic": "Statistical measures",
+      "connections": []
+    },
+    "g11-g11-s7-3": {
+      "grade": 11,
+      "subject": "Economics",
+      "topic": "Correlation",
+      "connections": []
+    },
+    "g11-g11-s7-4": {
+      "grade": 11,
+      "subject": "Economics",
+      "topic": "Index numbers",
+      "connections": []
+    },
+    "g11-g11-s7-5": {
+      "grade": 11,
+      "subject": "Economics",
+      "topic": "Introduction to microeconomics",
+      "connections": []
+    },
+    "g11-g11-s7-6": {
+      "grade": 11,
+      "subject": "Economics",
+      "topic": "Consumer behaviour",
+      "connections": []
+    },
+    "g11-g11-s7-7": {
+      "grade": 11,
+      "subject": "Economics",
+      "topic": "Demand",
+      "connections": []
+    },
+    "g11-g11-s7-8": {
+      "grade": 11,
+      "subject": "Economics",
+      "topic": "Producer behaviour",
+      "connections": []
+    },
+    "g11-g11-s7-9": {
+      "grade": 11,
+      "subject": "Economics",
+      "topic": "Cost and revenue",
+      "connections": []
+    },
+    "g11-g11-s7-10": {
+      "grade": 11,
+      "subject": "Economics",
+      "topic": "Market forms",
+      "connections": []
+    }
+  }
+}

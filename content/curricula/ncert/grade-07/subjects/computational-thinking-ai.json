@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 7,
+  "subjectId": "computational-thinking-ai",
+  "subjectName": "Computational Thinking & AI",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "NCERT/CBSE CT & AI modules",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://ncert.nic.in/list-publication.php?ln=en",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "computational-thinking-ai-01",
+      "title": "Decomposition"
+    },
+    {
+      "id": "computational-thinking-ai-02",
+      "title": "Pattern recognition"
+    },
+    {
+      "id": "computational-thinking-ai-03",
+      "title": "Algorithms"
+    },
+    {
+      "id": "computational-thinking-ai-04",
+      "title": "Data representation"
+    },
+    {
+      "id": "computational-thinking-ai-05",
+      "title": "Digital citizenship"
+    },
+    {
+      "id": "computational-thinking-ai-06",
+      "title": "AI concepts"
+    },
+    {
+      "id": "computational-thinking-ai-07",
+      "title": "Bias and responsible AI"
+    },
+    {
+      "id": "computational-thinking-ai-08",
+      "title": "Block-based programming"
+    }
+  ]
+}

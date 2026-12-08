@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "grade": 12,
+  "subject": "business-studies",
+  "topics": {
+    "g12-g12-s6-1": {
+      "grade": 12,
+      "subject": "Business Studies",
+      "topic": "Nature and significance of management",
+      "connections": []
+    },
+    "g12-g12-s6-2": {
+      "grade": 12,
+      "subject": "Business Studies",
+      "topic": "Principles of management",
+      "connections": []
+    },
+    "g12-g12-s6-3": {
+      "grade": 12,
+      "subject": "Business Studies",
+      "topic": "Business environment",
+      "connections": []
+    },
+    "g12-g12-s6-4": {
+      "grade": 12,
+      "subject": "Business Studies",
+      "topic": "Planning",
+      "connections": []
+    },
+    "g12-g12-s6-5": {
+      "grade": 12,
+      "subject": "Business Studies",
+      "topic": "Organising",
+      "connections": []
+    },
+    "g12-g12-s6-6": {
+      "grade": 12,
+      "subject": "Business Studies",
+      "topic": "Staffing",
+      "connections": []
+    },
+    "g12-g12-s6-7": {
+      "grade": 12,
+      "subject": "Business Studies",
+      "topic": "Directing",
+      "connections": []
+    },
+    "g12-g12-s6-8": {
+      "grade": 12,
+      "subject": "Business Studies",
+      "topic": "Controlling",
+      "connections": []
+    },
+    "g12-g12-s6-9": {
+      "grade": 12,
+      "subject": "Business Studies",
+      "topic": "Financial management",
+      "connections": []
+    },
+    "g12-g12-s6-10": {
+      "grade": 12,
+      "subject": "Business Studies",
+      "topic": "Marketing",
+      "connections": []
+    },
+    "g12-g12-s6-11": {
+      "grade": 12,
+      "subject": "Business Studies",
+      "topic": "Consumer protection",
+      "connections": []
+    }
+  }
+}

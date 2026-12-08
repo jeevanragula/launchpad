@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 8,
+  "subjectId": "arts-pe-vocational-education",
+  "subjectName": "Arts, PE & Vocational Education",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Kriti; Khel Yatra; Kaushal Bodh",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://ncert.nic.in/list-publication.php?ln=en",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "arts-pe-vocational-education-01",
+      "title": "Visual communication"
+    },
+    {
+      "id": "arts-pe-vocational-education-02",
+      "title": "Music and performance"
+    },
+    {
+      "id": "arts-pe-vocational-education-03",
+      "title": "Theatre and puppetry"
+    },
+    {
+      "id": "arts-pe-vocational-education-04",
+      "title": "Dance"
+    },
+    {
+      "id": "arts-pe-vocational-education-05",
+      "title": "Sports skills"
+    },
+    {
+      "id": "arts-pe-vocational-education-06",
+      "title": "Fitness and nutrition"
+    },
+    {
+      "id": "arts-pe-vocational-education-07",
+      "title": "Entrepreneurship"
+    },
+    {
+      "id": "arts-pe-vocational-education-08",
+      "title": "Design and fabrication"
+    }
+  ]
+}

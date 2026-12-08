@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 12,
+  "subjectId": "business-studies",
+  "subjectName": "Business Studies",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Business Studies (NCERT/CBSE)",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "business-studies-01",
+      "title": "Nature and significance of management"
+    },
+    {
+      "id": "business-studies-02",
+      "title": "Principles of management"
+    },
+    {
+      "id": "business-studies-03",
+      "title": "Business environment"
+    },
+    {
+      "id": "business-studies-04",
+      "title": "Planning"
+    },
+    {
+      "id": "business-studies-05",
+      "title": "Organising"
+    },
+    {
+      "id": "business-studies-06",
+      "title": "Staffing"
+    },
+    {
+      "id": "business-studies-07",
+      "title": "Directing"
+    },
+    {
+      "id": "business-studies-08",
+      "title": "Controlling"
+    },
+    {
+      "id": "business-studies-09",
+      "title": "Financial management"
+    },
+    {
+      "id": "business-studies-10",
+      "title": "Marketing"
+    },
+    {
+      "id": "business-studies-11",
+      "title": "Consumer protection"
+    }
+  ]
+}

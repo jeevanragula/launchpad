@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 7,
+  "subjectId": "arts-pe-vocational-education",
+  "subjectName": "Arts, PE & Vocational Education",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Kriti; Khel Yatra; Kaushal Bodh",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://ncert.nic.in/list-publication.php?ln=en",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "arts-pe-vocational-education-01",
+      "title": "Visual arts"
+    },
+    {
+      "id": "arts-pe-vocational-education-02",
+      "title": "Music and rhythm"
+    },
+    {
+      "id": "arts-pe-vocational-education-03",
+      "title": "Theatre and storytelling"
+    },
+    {
+      "id": "arts-pe-vocational-education-04",
+      "title": "Dance and movement"
+    },
+    {
+      "id": "arts-pe-vocational-education-05",
+      "title": "Fitness and games"
+    },
+    {
+      "id": "arts-pe-vocational-education-06",
+      "title": "Yoga"
+    },
+    {
+      "id": "arts-pe-vocational-education-07",
+      "title": "Design thinking"
+    },
+    {
+      "id": "arts-pe-vocational-education-08",
+      "title": "Making and prototyping"
+    },
+    {
+      "id": "arts-pe-vocational-education-09",
+      "title": "Community projects"
+    }
+  ]
+}

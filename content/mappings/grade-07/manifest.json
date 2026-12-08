@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "grade": 7,
+  "subjects": [
+    {
+      "subject": "mathematics",
+      "file": "mathematics.json",
+      "count": 12
+    },
+    {
+      "subject": "science",
+      "file": "science.json",
+      "count": 12
+    },
+    {
+      "subject": "social-science",
+      "file": "social-science.json",
+      "count": 12
+    },
+    {
+      "subject": "english",
+      "file": "english.json",
+      "count": 6
+    },
+    {
+      "subject": "hindi",
+      "file": "hindi.json",
+      "count": 6
+    },
+    {
+      "subject": "sanskrit",
+      "file": "sanskrit.json",
+      "count": 8
+    },
+    {
+      "subject": "computational-thinking-ai",
+      "file": "computational-thinking-ai.json",
+      "count": 8
+    },
+    {
+      "subject": "arts-pe-vocational-education",
+      "file": "arts-pe-vocational-education.json",
+      "count": 9
+    }
+  ]
+}

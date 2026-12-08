@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "lastReviewed": "2026-12-08",
+  "academicYear": "2026–27",
+  "officialResources": [
+    {
+      "title": "NCERT online textbooks (Classes I–XII)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "description": "Official NCERT portal to download complete books or individual chapters. Links only; NCERT copyright prohibits third-party re-hosting."
+    },
+    {
+      "title": "NCERT Textbook Catalogue 2026–27",
+      "url": "https://www.ncert.nic.in/list-publication.php?ln=en",
+      "description": "Official current publication catalogue."
+    },
+    {
+      "title": "CBSE Curriculum 2026–27",
+      "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+      "description": "Official class and subject-wise curriculum for IX–XII."
+    },
+    {
+      "title": "NCERT Grade 9 syllabus and transition advisory",
+      "url": "https://ncert.nic.in/pdf/announcement/notices/Advisory_ncertbooks.pdf",
+      "description": "Grade 9 new textbooks introduced in 2026–27; Grades 10 and 11 new textbooks planned for 2027–28; Grade 12 subject to subsequent transition."
+    }
+  ],
+  "grades": [
+    {
+      "grade": 7,
+      "file": "grade-07/manifest.json",
+      "subjectCount": 8
+    },
+    {
+      "grade": 8,
+      "file": "grade-08/manifest.json",
+      "subjectCount": 8
+    },
+    {
+      "grade": 9,
+      "file": "grade-09/manifest.json",
+      "subjectCount": 8
+    },
+    {
+      "grade": 10,
+      "file": "grade-10/manifest.json",
+      "subjectCount": 6
+    },
+    {
+      "grade": 11,
+      "file": "grade-11/manifest.json",
+      "subjectCount": 9
+    },
+    {
+      "grade": 12,
+      "file": "grade-12/manifest.json",
+      "subjectCount": 9
+    }
+  ],
+  "notes": [
+    "Classes 7–8 use the NCF-SE 2023 middle-stage curriculum and new NCERT textbooks. Exact book/part availability varies by subject and language.",
+    "Class 9 uses the new NCERT/CBSE curriculum for 2026–27; Kaveri (English) and Exploration (Science) are current Grade 9 titles. The official NCERT portal is the authoritative place for current chapter PDFs.",
+    "For 2026–27, NCERT says Grades 10 and 11 continue with existing textbooks; new Grades 10 and 11 textbooks are planned for 2027–28. Grade 12 follows the current CBSE/NCERT prescribed syllabus. Do not assume the same textbook set across years.",
+    "Grades 11–12 are stream- and school-subject-dependent. This catalogue lists common Science, Commerce and Humanities subjects; it is not a claim that every student takes every subject.",
+    "Topic lists are broad syllabus-level outlines for planning. They are not substitutes for official detailed syllabi or a claim of exact NCERT chapter wording."
+  ]
+}

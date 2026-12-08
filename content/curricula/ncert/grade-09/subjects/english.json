@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 9,
+  "subjectId": "english",
+  "subjectName": "English",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Kaveri — NCERT Grade 9 English",
+  "textbookUrl": "https://www.ncert.nic.in/textbook/pdf/iebe1ps.pdf",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "english-01",
+      "title": "Literature"
+    },
+    {
+      "id": "english-02",
+      "title": "Poetry"
+    },
+    {
+      "id": "english-03",
+      "title": "Reading comprehension"
+    },
+    {
+      "id": "english-04",
+      "title": "Vocabulary"
+    },
+    {
+      "id": "english-05",
+      "title": "Grammar and usage"
+    },
+    {
+      "id": "english-06",
+      "title": "Analytical and descriptive writing"
+    },
+    {
+      "id": "english-07",
+      "title": "Speaking and listening"
+    }
+  ]
+}

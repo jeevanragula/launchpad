@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 9,
+  "subjectId": "science",
+  "subjectName": "Science",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Exploration — NCERT Grade 9 Science",
+  "textbookUrl": "https://ncert.nic.in/textbook/pdf/iesc1ps.pdf",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "science-01",
+      "title": "Matter and its nature"
+    },
+    {
+      "id": "science-02",
+      "title": "Mixtures and separation"
+    },
+    {
+      "id": "science-03",
+      "title": "Atoms and molecules"
+    },
+    {
+      "id": "science-04",
+      "title": "Structure of atom"
+    },
+    {
+      "id": "science-05",
+      "title": "Cell and tissues"
+    },
+    {
+      "id": "science-06",
+      "title": "Motion"
+    },
+    {
+      "id": "science-07",
+      "title": "Force and laws of motion"
+    },
+    {
+      "id": "science-08",
+      "title": "Gravitation"
+    },
+    {
+      "id": "science-09",
+      "title": "Work and energy"
+    },
+    {
+      "id": "science-10",
+      "title": "Sound"
+    },
+    {
+      "id": "science-11",
+      "title": "Natural resources"
+    },
+    {
+      "id": "science-12",
+      "title": "Improvement in food resources"
+    },
+    {
+      "id": "science-13",
+      "title": "Scientific investigation and data"
+    }
+  ]
+}

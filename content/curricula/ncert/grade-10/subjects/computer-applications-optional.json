@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 10,
+  "subjectId": "computer-applications-optional",
+  "subjectName": "Computer Applications / Optional",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "CBSE academic elective syllabus",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "computer-applications-optional-01",
+      "title": "Networking"
+    },
+    {
+      "id": "computer-applications-optional-02",
+      "title": "Internet services"
+    },
+    {
+      "id": "computer-applications-optional-03",
+      "title": "Cyber safety"
+    },
+    {
+      "id": "computer-applications-optional-04",
+      "title": "HTML and web applications"
+    },
+    {
+      "id": "computer-applications-optional-05",
+      "title": "Digital documentation"
+    },
+    {
+      "id": "computer-applications-optional-06",
+      "title": "Spreadsheets"
+    },
+    {
+      "id": "computer-applications-optional-07",
+      "title": "Database concepts"
+    },
+    {
+      "id": "computer-applications-optional-08",
+      "title": "Practical project"
+    }
+  ]
+}

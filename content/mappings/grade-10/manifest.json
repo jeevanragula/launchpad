@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "grade": 10,
+  "subjects": [
+    {
+      "subject": "mathematics",
+      "file": "mathematics.json",
+      "count": 12
+    },
+    {
+      "subject": "science",
+      "file": "science.json",
+      "count": 15
+    },
+    {
+      "subject": "social-science",
+      "file": "social-science.json",
+      "count": 18
+    },
+    {
+      "subject": "english",
+      "file": "english.json",
+      "count": 7
+    },
+    {
+      "subject": "hindi-other-languages",
+      "file": "hindi-other-languages.json",
+      "count": 6
+    },
+    {
+      "subject": "computer-applications-optional",
+      "file": "computer-applications-optional.json",
+      "count": 8
+    }
+  ]
+}

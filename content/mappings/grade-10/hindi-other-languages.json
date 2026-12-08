@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "grade": 10,
+  "subject": "hindi-other-languages",
+  "topics": {
+    "g10-g10-s5-1": {
+      "grade": 10,
+      "subject": "Hindi / Other Languages",
+      "topic": "Literature",
+      "connections": [
+        {
+          "examId": "silverzone-hindi",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g10-g10-s5-2": {
+      "grade": 10,
+      "subject": "Hindi / Other Languages",
+      "topic": "Grammar",
+      "connections": [
+        {
+          "examId": "silverzone-hindi",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g10-g10-s5-3": {
+      "grade": 10,
+      "subject": "Hindi / Other Languages",
+      "topic": "Reading comprehension",
+      "connections": [
+        {
+          "examId": "silverzone-hindi",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g10-g10-s5-4": {
+      "grade": 10,
+      "subject": "Hindi / Other Languages",
+      "topic": "Writing",
+      "connections": [
+        {
+          "examId": "silverzone-hindi",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g10-g10-s5-5": {
+      "grade": 10,
+      "subject": "Hindi / Other Languages",
+      "topic": "Language conventions",
+      "connections": [
+        {
+          "examId": "silverzone-hindi",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g10-g10-s5-6": {
+      "grade": 10,
+      "subject": "Hindi / Other Languages",
+      "topic": "Oral communication",
+      "connections": [
+        {
+          "examId": "silverzone-hindi",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    }
+  }
+}

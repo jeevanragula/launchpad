@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Exam pathway",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "name",
+    "region",
+    "category",
+    "officialUrl"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "region": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "organiser": {
+      "type": "string"
+    },
+    "grades": {
+      "type": "string"
+    },
+    "subjects": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "officialUrl": {
+      "type": "string",
+      "format": "uri"
+    },
+    "syllabusUrl": {
+      "type": "string",
+      "format": "uri"
+    },
+    "eligibility": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    }
+  }
+}

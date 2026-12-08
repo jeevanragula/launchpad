@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 12,
+  "subjectId": "economics",
+  "subjectName": "Economics",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Introductory Macroeconomics; Indian Economic Development",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "economics-01",
+      "title": "National income"
+    },
+    {
+      "id": "economics-02",
+      "title": "Money and banking"
+    },
+    {
+      "id": "economics-03",
+      "title": "Income and employment"
+    },
+    {
+      "id": "economics-04",
+      "title": "Government budget"
+    },
+    {
+      "id": "economics-05",
+      "title": "Balance of payments"
+    },
+    {
+      "id": "economics-06",
+      "title": "Economic reforms"
+    },
+    {
+      "id": "economics-07",
+      "title": "Human capital"
+    },
+    {
+      "id": "economics-08",
+      "title": "Rural development"
+    },
+    {
+      "id": "economics-09",
+      "title": "Employment"
+    },
+    {
+      "id": "economics-10",
+      "title": "Infrastructure"
+    },
+    {
+      "id": "economics-11",
+      "title": "Environment and sustainable development"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "grade": "Class 6",
+  "lastReviewed": "2026-12-08",
+  "note": "This is a cross-organiser topic discovery index, not a combined official syllabus. A topic may be tested differently by each organiser; consult the linked official syllabus for exact coverage and pattern. Topics not in NCERT Grade 6 are tagged enrichment.",
+  "categories": [
+    {
+      "id": "math",
+      "name": "Mathematics and mathematical reasoning",
+      "topics": [
+        "Number sense, place value and operations",
+        "Number patterns, sequences and visual patterns",
+        "Factors, multiples, divisibility rules, primes",
+        "HCF and LCM",
+        "Fractions and decimals",
+        "Percentages",
+        "Ratio and proportion",
+        "Profit and loss",
+        "Algebraic thinking and simple equations",
+        "Lines, rays, angles and angle properties",
+        "Triangles and quadrilaterals",
+        "Circles and geometric constructions",
+        "Symmetry and transformations",
+        "Perimeter, area and mensuration",
+        "3D shapes, cubes and cuboids",
+        "Data handling, tables, pictographs and bar graphs",
+        "Calendar and clock problems",
+        "Magic squares and number puzzles",
+        "Mathematical logic and multi-step word problems"
+      ],
+      "exams": [
+        "sof-imo-6",
+        "math-kangaroo-benjamin",
+        "nmtc-gauss",
+        "silverzone-iom-6",
+        "unified-uimo-6",
+        "unified-nstse-6",
+        "silverzone-irao-6"
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Science and scientific reasoning",
+      "topics": [
+        "Scientific observation, questions and fair investigations",
+        "Food components, nutrients and balanced diet",
+        "Living things, biodiversity, plants and animals",
+        "Habitats, adaptations and life cycles",
+        "Materials, properties and classification",
+        "Mixtures and separation techniques",
+        "States of water and changes of state",
+        "Air, water and natural resources",
+        "Magnets, poles and compass",
+        "Measurement, units, motion and temperature",
+        "Light, shadows, reflection and transparency",
+        "Electricity, circuits, conductors and insulators",
+        "Earth, Sun, Moon, planets and space",
+        "Human body, bones, joints and movement",
+        "Interpret experiments, tables, graphs and evidence"
+      ],
+      "exams": [
+        "sof-iso-6",
+        "silverzone-ios-6",
+        "silverzone-stem-6",
+        "unified-nstse-6"
+      ]
+    },
+    {
+      "id": "english",
+      "name": "English language and communication",
+      "topics": [
+        "Parts of speech: nouns, pronouns, verbs, adjectives and adverbs",
+        "Articles, prepositions, conjunctions and punctuation",
+        "Tenses, subject-verb agreement, voice and narration",
+        "Spellings, vocabulary, synonyms and antonyms",
+        "Idioms, phrasal verbs and collocations",
+        "Reading comprehension and inference",
+        "Reading information in notices, timetables, brochures and letters",
+        "Functional language: requests, refusals, apologies and agreement",
+        "Spoken and written expression",
+        "Jumbled words, sentences and paragraphs"
+      ],
+      "exams": [
+        "sof-ieo-6",
+        "silverzone-ioel-6"
+      ]
+    },
+    {
+      "id": "social",
+      "name": "Social studies, geography and general awareness",
+      "topics": [
+        "Locating places, maps, globes, directions and scale",
+        "Continents, oceans, landforms and physical geography",
+        "Early humans, early settlements and Indian civilisation",
+        "Historical timelines and sources",
+        "India’s cultural roots, heritage and diversity",
+        "Family, community and social relationships",
+        "Democracy, governance and local government",
+        "Livelihoods, work and economic life",
+        "India and the world: countries, capitals and institutions",
+        "Environment, conservation and natural hazards"
+      ],
+      "exams": [
+        "sof-isso-6",
+        "sof-igko-6",
+        "silverzone-gk-6",
+        "silverzone-isso-6"
+      ]
+    },
+    {
+      "id": "computing",
+      "name": "Computers, coding, AI and digital literacy",
+      "topics": [
+        "Computer fundamentals, hardware, software and input/output",
+        "Memory, storage and computer generations",
+        "Operating systems and file management",
+        "Word processing, spreadsheets and presentations",
+        "Internet, networking and cyber safety",
+        "Computer languages and basic HTML/CSS",
+        "Algorithms, flowcharts and decomposition",
+        "Block coding, variables, conditionals and loops",
+        "AI concepts, robotics and emerging technologies"
+      ],
+      "exams": [
+        "sof-icso-6",
+        "silverzone-computer-6",
+        "silverzone-stem-6",
+        "bebras-brahmagupta",
+        "silverzone-aio-6"
+      ]
+    },
+    {
+      "id": "gk",
+      "name": "General knowledge and life skills",
+      "topics": [
+        "Current affairs and recent developments",
+        "India: history, geography, polity and culture",
+        "World geography, countries, capitals and currencies",
+        "Plants, animals, environment and universe",
+        "Science, technology and inventions",
+        "Books, authors, language, arts and entertainment",
+        "Sports, tournaments and sportspersons",
+        "Quantitative aptitude and everyday reasoning",
+        "Empathy, communication, decision-making and problem-solving"
+      ],
+      "exams": [
+        "sof-igko-6",
+        "silverzone-gk-6",
+        "silverzone-isso-6"
+      ]
+    },
+    {
+      "id": "reasoning",
+      "name": "Logical reasoning and computational thinking",
+      "topics": [
+        "Verbal and non-verbal reasoning",
+        "Number and letter series",
+        "Coding-decoding and analogies",
+        "Classification and odd-one-out",
+        "Direction sense, ranking and ordering",
+        "Mirror images, embedded figures and visual patterns",
+        "Deduction, inductive reasoning and systematic listing",
+        "Abstraction, decomposition, pattern recognition and algorithms",
+        "Evaluation, constraints and optimisation",
+        "Higher-order thinking and unfamiliar problem solving"
+      ],
+      "exams": [
+        "sof-imo-6",
+        "sof-iso-6",
+        "sof-ieo-6",
+        "sof-icso-6",
+        "math-kangaroo-benjamin",
+        "nmtc-gauss",
+        "bebras-brahmagupta",
+        "unified-nstse-6",
+        "unified-uimo-6",
+        "silverzone-iom-6",
+        "silverzone-ios-6",
+        "silverzone-irao-6",
+        "silverzone-abho-6",
+        "silverzone-aio-6",
+        "silverzone-ioel-6"
+      ]
+    }
+  ]
+}

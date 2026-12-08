@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 10,
+  "subjectId": "science",
+  "subjectName": "Science",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Science (NCERT)",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "science-01",
+      "title": "Chemical reactions"
+    },
+    {
+      "id": "science-02",
+      "title": "Acids bases and salts"
+    },
+    {
+      "id": "science-03",
+      "title": "Metals and non-metals"
+    },
+    {
+      "id": "science-04",
+      "title": "Carbon compounds"
+    },
+    {
+      "id": "science-05",
+      "title": "Periodic classification"
+    },
+    {
+      "id": "science-06",
+      "title": "Life processes"
+    },
+    {
+      "id": "science-07",
+      "title": "Control and coordination"
+    },
+    {
+      "id": "science-08",
+      "title": "Reproduction"
+    },
+    {
+      "id": "science-09",
+      "title": "Heredity and evolution"
+    },
+    {
+      "id": "science-10",
+      "title": "Light"
+    },
+    {
+      "id": "science-11",
+      "title": "Human eye"
+    },
+    {
+      "id": "science-12",
+      "title": "Electricity"
+    },
+    {
+      "id": "science-13",
+      "title": "Magnetic effects"
+    },
+    {
+      "id": "science-14",
+      "title": "Energy sources"
+    },
+    {
+      "id": "science-15",
+      "title": "Environment"
+    }
+  ]
+}

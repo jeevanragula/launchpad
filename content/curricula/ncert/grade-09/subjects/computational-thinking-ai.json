@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 9,
+  "subjectId": "computational-thinking-ai",
+  "subjectName": "Computational Thinking & AI",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "CBSE/NCERT Grade 9 CT & AI",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "computational-thinking-ai-01",
+      "title": "Computational thinking"
+    },
+    {
+      "id": "computational-thinking-ai-02",
+      "title": "Data literacy"
+    },
+    {
+      "id": "computational-thinking-ai-03",
+      "title": "Algorithms"
+    },
+    {
+      "id": "computational-thinking-ai-04",
+      "title": "AI foundations"
+    },
+    {
+      "id": "computational-thinking-ai-05",
+      "title": "Machine learning"
+    },
+    {
+      "id": "computational-thinking-ai-06",
+      "title": "AI ethics"
+    },
+    {
+      "id": "computational-thinking-ai-07",
+      "title": "Digital safety"
+    },
+    {
+      "id": "computational-thinking-ai-08",
+      "title": "Project-based problem solving"
+    }
+  ]
+}

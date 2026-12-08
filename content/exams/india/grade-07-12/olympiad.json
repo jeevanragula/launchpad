@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "category": "olympiad",
+  "lastReviewed": "2026-12-08",
+  "exams": [
+    {
+      "id": "sof-imo",
+      "name": "SOF International Mathematics Olympiad (IMO)",
+      "organiser": "Science Olympiad Foundation",
+      "grades": "1–12",
+      "category": "Olympiad",
+      "subjects": [
+        "Mathematics",
+        "Logical reasoning"
+      ],
+      "url": "https://sofworld.org/imo",
+      "syllabusUrl": "https://sofworld.org/imo",
+      "status": "Annual; verify school registration and current syllabus",
+      "topics": [
+        "Number systems",
+        "Algebra",
+        "Geometry",
+        "Mensuration",
+        "Data handling",
+        "Logical reasoning",
+        "HOTS"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "sof-iso",
+      "name": "SOF International Science Olympiad (ISO / NSO)",
+      "organiser": "Science Olympiad Foundation",
+      "grades": "1–12",
+      "category": "Olympiad",
+      "subjects": [
+        "Science"
+      ],
+      "url": "https://sofworld.org/nso",
+      "syllabusUrl": "https://sofworld.org/nso",
+      "status": "Annual; verify school registration and current syllabus",
+      "topics": [
+        "Physics concepts",
+        "Chemistry concepts",
+        "Biology and environment",
+        "Scientific reasoning",
+        "Everyday science",
+        "HOTS"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "sof-ieo",
+      "name": "SOF International English Olympiad (IEO)",
+      "organiser": "Science Olympiad Foundation",
+      "grades": "1–12",
+      "category": "Olympiad",
+      "subjects": [
+        "English"
+      ],
+      "url": "https://sofworld.org/ieo",
+      "syllabusUrl": "https://sofworld.org/ieo",
+      "status": "Annual; verify school registration and current syllabus",
+      "topics": [
+        "Grammar",
+        "Vocabulary",
+        "Reading comprehension",
+        "Functional English",
+        "Writing and communication"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "sof-igko",
+      "name": "SOF International General Knowledge Olympiad (IGKO)",
+      "organiser": "Science Olympiad Foundation",
+      "grades": "1–10",
+      "category": "Olympiad",
+      "subjects": [
+        "General knowledge"
+      ],
+      "url": "https://sofworld.org/igko",
+      "syllabusUrl": "https://sofworld.org/igko",
+      "status": "Annual; verify current class range",
+      "topics": [
+        "Current affairs",
+        "India and world",
+        "Science and technology",
+        "History and geography",
+        "Sports",
+        "Culture"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "sof-isso",
+      "name": "SOF International Social Studies Olympiad (ISSO)",
+      "organiser": "Science Olympiad Foundation",
+      "grades": "3–10",
+      "category": "Olympiad",
+      "subjects": [
+        "Social studies"
+      ],
+      "url": "https://sofworld.org/isso",
+      "syllabusUrl": "https://sofworld.org/isso",
+      "status": "Annual; verify school registration and current syllabus",
+      "topics": [
+        "History",
+        "Geography",
+        "Civics",
+        "Economics",
+        "Social reasoning"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "sof-icso",
+      "name": "SOF International Computer Science Olympiad (ICSO)",
+      "organiser": "Science Olympiad Foundation",
+      "grades": "1–10",
+      "category": "Olympiad",
+      "subjects": [
+        "Computers",
+        "IT"
+      ],
+      "url": "https://sofworld.org/icso",
+      "syllabusUrl": "https://sofworld.org/icso",
+      "status": "Annual; verify school registration and current syllabus",
+      "topics": [
+        "Computer fundamentals",
+        "Productivity tools",
+        "Internet and cyber safety",
+        "Programming",
+        "AI and technology"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "silverzone-math",
+      "name": "SilverZone International Olympiad of Mathematics (iOM)",
+      "organiser": "SilverZone Foundation",
+      "grades": "1–12",
+      "category": "Olympiad",
+      "subjects": [
+        "Mathematics"
+      ],
+      "url": "https://www.silverzone.org/iom",
+      "syllabusUrl": "https://www.silverzone.org/iom",
+      "status": "Annual; verify current cycle",
+      "topics": [
+        "Arithmetic",
+        "Algebra",
+        "Geometry",
+        "Mensuration",
+        "Data handling",
+        "Reasoning"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "silverzone-science",
+      "name": "SilverZone International Olympiad of Science (iOS)",
+      "organiser": "SilverZone Foundation",
+      "grades": "1–12",
+      "category": "Olympiad",
+      "subjects": [
+        "Science"
+      ],
+      "url": "https://www.silverzone.org/ios",
+      "syllabusUrl": "https://www.silverzone.org/ios",
+      "status": "Annual; verify current cycle",
+      "topics": [
+        "Physics",
+        "Chemistry",
+        "Biology",
+        "Environment",
+        "Scientific reasoning"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "silverzone-english",
+      "name": "SilverZone International Olympiad of English Language (iOEL)",
+      "organiser": "SilverZone Foundation",
+      "grades": "1–12",
+      "category": "Olympiad",
+      "subjects": [
+        "English"
+      ],
+      "url": "https://www.silverzone.org/English-Olympiad/",
+      "syllabusUrl": "https://www.silverzone.org/English-Olympiad/",
+      "status": "Annual; verify current cycle",
+      "topics": [
+        "Grammar",
+        "Vocabulary",
+        "Comprehension",
+        "Language usage",
+        "Excellence Zone"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "silverzone-gk",
+      "name": "SilverZone International General Knowledge Olympiad (iGK)",
+      "organiser": "SilverZone Foundation",
+      "grades": "1–12",
+      "category": "Olympiad",
+      "subjects": [
+        "General knowledge"
+      ],
+      "url": "https://www.silverzone.org/General-Knowledge-Olympiad",
+      "syllabusUrl": "https://www.silverzone.org/General-Knowledge-Olympiad",
+      "status": "Annual; verify current cycle",
+      "topics": [
+        "Current affairs",
+        "India and world",
+        "Science",
+        "History",
+        "Geography",
+        "Sports and culture"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "silverzone-ai",
+      "name": "SilverZone International Artificial Intelligence Olympiad (iAIO)",
+      "organiser": "SilverZone Foundation",
+      "grades": "1–10",
+      "category": "Olympiad",
+      "subjects": [
+        "AI",
+        "Computing"
+      ],
+      "url": "https://test.silverzone.org/ai-Olympiad/",
+      "syllabusUrl": "https://test.silverzone.org/ai-Olympiad/",
+      "status": "Annual; verify school cohort and current rules",
+      "topics": [
+        "AI concepts",
+        "Python",
+        "Machine learning",
+        "Data visualisation",
+        "Neural networks",
+        "AI ethics"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "silverzone-computer",
+      "name": "SilverZone International Computer Science Olympiad (iCSO)",
+      "organiser": "SilverZone Foundation",
+      "grades": "1–12",
+      "category": "Olympiad",
+      "subjects": [
+        "Computing"
+      ],
+      "url": "https://www.silverzone.org/Computer-Olympiad/",
+      "syllabusUrl": "https://www.silverzone.org/Computer-Olympiad/",
+      "status": "Annual; verify current cycle",
+      "topics": [
+        "Computer fundamentals",
+        "Programming",
+        "Algorithms",
+        "Office tools",
+        "Internet"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "silverzone-social",
+      "name": "SilverZone International Social Studies Olympiad (iSSO)",
+      "organiser": "SilverZone Foundation",
+      "grades": "1–10",
+      "category": "Olympiad",
+      "subjects": [
+        "Social studies"
+      ],
+      "url": "https://www.silverzone.org/Social-Studies-Olympiad",
+      "syllabusUrl": "https://www.silverzone.org/Social-Studies-Olympiad",
+      "status": "Annual; verify current cycle",
+      "topics": [
+        "History",
+        "Geography",
+        "Civics",
+        "Economics",
+        "Culture"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "nstse",
+      "name": "National Science Talent Search Examination (NSTSE)",
+      "organiser": "Unified Council",
+      "grades": "1–10",
+      "category": "Olympiad",
+      "subjects": [
+        "Mathematics",
+        "Science",
+        "Critical thinking"
+      ],
+      "url": "https://www.unifiedcouncil.com/",
+      "syllabusUrl": "https://www.unifiedcouncil.com/documents/syllabus/NSTSE-Syllabus.pdf",
+      "status": "Annual; verify current eligibility and registration",
+      "topics": [
+        "Mathematics",
+        "Physics",
+        "Chemistry",
+        "Biology",
+        "Critical thinking"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "uimo",
+      "name": "Unified International Mathematics Olympiad (UIMO)",
+      "organiser": "Unified Council",
+      "grades": "1–10",
+      "category": "Olympiad",
+      "subjects": [
+        "Mathematics",
+        "Reasoning"
+      ],
+      "url": "https://register.unifiedcouncil.com/exam/uimo",
+      "syllabusUrl": "https://register.unifiedcouncil.com/exam/uimo",
+      "status": "Annual; verify current eligibility and registration",
+      "topics": [
+        "Mathematics",
+        "Logical reasoning",
+        "Critical thinking"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "silverzone-reasoning",
+      "name": "SilverZone International Reasoning and Mental Ability Olympiad (iRAO)",
+      "organiser": "SilverZone Foundation",
+      "grades": "1–12",
+      "category": "Olympiad",
+      "subjects": [
+        "Reasoning",
+        "Mental ability"
+      ],
+      "url": "https://www.silverzone.org/Reasoning-Olympiad",
+      "syllabusUrl": "https://www.silverzone.org/Reasoning-Olympiad",
+      "status": "Annual; verify current cycle",
+      "topics": [
+        "Verbal reasoning",
+        "Non-verbal reasoning",
+        "Quantitative aptitude",
+        "Patterns and series",
+        "Analytical reasoning"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "silverzone-hindi",
+      "name": "SilverZone Akhil Bharatiya Hindi Olympiad (ABHO)",
+      "organiser": "SilverZone Foundation",
+      "grades": "1–10",
+      "category": "Olympiad",
+      "subjects": [
+        "Hindi"
+      ],
+      "url": "https://test.silverzone.org/Hindi-Olympiad/",
+      "syllabusUrl": "https://test.silverzone.org/Hindi-Olympiad/",
+      "status": "Annual; verify current cycle",
+      "topics": [
+        "Hindi grammar",
+        "Vocabulary",
+        "Comprehension",
+        "Language usage"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "silverzone-stem",
+      "name": "SilverZone STEM Innovation Olympiad",
+      "organiser": "SilverZone Foundation",
+      "grades": "1–10",
+      "category": "Olympiad",
+      "subjects": [
+        "Science",
+        "Technology",
+        "Engineering",
+        "Mathematics"
+      ],
+      "url": "https://www.silverzone.org/stem",
+      "syllabusUrl": "https://www.silverzone.org/stem",
+      "status": "Annual; verify current cycle",
+      "topics": [
+        "Science applications",
+        "Engineering design",
+        "Mathematics",
+        "Technology",
+        "Problem solving"
+      ],
+      "region": "IN"
+    }
+  ]
+}

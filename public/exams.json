@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "lastReviewed": "2026-12-08",
-  "reviewPolicy": "Re-check official organiser pages before each annual registration cycle. Eligibility and dates are never inferred from prior years.",
+  "reviewPolicy": "Catalogue covers popular Class 6 opportunities found in official organiser sources. This is not a claim that every local/private contest is listed. Re-check current prospectus, school registration route, eligibility, dates and fees before each annual cycle; syllabus details can change.",
   "exams": [
     {
       "id": "sof-imo-6",
@@ -241,6 +241,433 @@
         "Broad secondary-level science and mathematics; lower-grade knowledge is included"
       ],
       "format": "Keep as a future pathway, not a current Grade 6 opportunity."
+    },
+    {
+      "id": "sof-isso-6",
+      "name": "SOF International Social Studies Olympiad (ISSO)",
+      "organiser": "Science Olympiad Foundation",
+      "grade": "Class 6",
+      "subjects": [
+        "Social Studies",
+        "History",
+        "Geography",
+        "Civics"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Classes 3–10; school-coordinated registration. Confirm the current cycle with SOF/school.",
+      "url": "https://sofworld.org/isso/class-6/isso-syllabus/isso-syllabus-class-6",
+      "registrationUrl": "https://sofworld.org/isso",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official Class 6 syllabus",
+      "syllabus": [
+        "Locating places on Earth",
+        "Oceans and continents",
+        "Landforms and life",
+        "Studying the past",
+        "Beginnings of Indian civilisation",
+        "India’s cultural roots",
+        "Unity in diversity",
+        "Family and community",
+        "Governance at central level",
+        "Rural and urban local government",
+        "Economic life around us",
+        "Higher-order thinking"
+      ],
+      "format": "50 questions, 1 hour for Classes 5–8; current syllabus includes social studies and an achievers section."
+    },
+    {
+      "id": "sof-icso-6",
+      "name": "SOF International Computer Science Olympiad (ICSO)",
+      "organiser": "Science Olympiad Foundation",
+      "grade": "Class 6",
+      "subjects": [
+        "Computer Science",
+        "Digital literacy",
+        "AI",
+        "Robotics",
+        "Logical reasoning"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Classes 1–10; school-coordinated registration. Confirm current cycle with SOF/school.",
+      "url": "https://sofworld.org/icso/class-6/icso-syllabus/icso-syllabus-class-6",
+      "registrationUrl": "https://sofworld.org/icso",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official Class 6 syllabus",
+      "syllabus": [
+        "Computer fundamentals, hardware, software and I/O devices",
+        "History and generations of computers",
+        "Windows 11",
+        "Word, PowerPoint, charts and tables",
+        "Networking and cyber safety",
+        "HTML and CSS basics",
+        "Scratch",
+        "Memory and storage devices",
+        "AI, robotics and IT developments",
+        "Verbal and non-verbal reasoning",
+        "Higher-order thinking"
+      ],
+      "format": "50 questions, 1 hour for Classes 5–10; syllabus includes computer science, IT/AI and reasoning."
+    },
+    {
+      "id": "silverzone-iom-6",
+      "name": "SilverZone International Olympiad of Mathematics (iOM)",
+      "organiser": "SilverZone Foundation",
+      "grade": "Class 6",
+      "subjects": [
+        "Mathematics",
+        "Reasoning"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Classes 1–12; confirm school registration and current cycle details with SilverZone.",
+      "url": "https://www.silverzone.org/iom",
+      "registrationUrl": "https://www.silverzone.org/",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official Class 6 syllabus",
+      "syllabus": [
+        "Number systems and operations",
+        "Factors and multiples",
+        "Fractions and decimals",
+        "Algebra",
+        "Ratio and proportion",
+        "Geometry and mensuration",
+        "Data handling",
+        "Reasoning and aptitude",
+        "Scholar’s Zone / HOTS"
+      ],
+      "format": "Class 6 syllabus page publishes section-wise topic coverage; verify current paper pattern and dates with organiser."
+    },
+    {
+      "id": "silverzone-ios-6",
+      "name": "SilverZone International Olympiad of Science (iOS)",
+      "organiser": "SilverZone Foundation",
+      "grade": "Class 6",
+      "subjects": [
+        "Science",
+        "Reasoning"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Classes 1–12; confirm school registration and current cycle details with SilverZone.",
+      "url": "https://www.silverzone.org/ios",
+      "registrationUrl": "https://www.silverzone.org/",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official Class 6 syllabus",
+      "syllabus": [
+        "Food and components of food",
+        "Materials and separation of substances",
+        "Living world, plants and animals",
+        "Motion and measurement",
+        "Electricity, magnets and light",
+        "Air",
+        "Reasoning and aptitude",
+        "Scholar’s Zone / HOTS"
+      ],
+      "format": "Class 6 syllabus includes science, reasoning and a scholar’s-zone section."
+    },
+    {
+      "id": "silverzone-stem-6",
+      "name": "SilverZone STEM Innovation Olympiad",
+      "organiser": "SilverZone Foundation",
+      "grade": "Class 6",
+      "subjects": [
+        "Science",
+        "Technology",
+        "Engineering",
+        "Mathematics",
+        "AI",
+        "Coding"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Check current class-wise eligibility and school registration with SilverZone.",
+      "url": "https://www.silverzone.org/stem",
+      "registrationUrl": "https://www.silverzone.org/",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official Class 6 syllabus",
+      "syllabus": [
+        "Materials and separation of mixtures",
+        "Motion and measurement",
+        "Light, shadows and reflection",
+        "Magnets and compass",
+        "Electricity and circuits",
+        "Human skeletal system and movement",
+        "Introduction to AI",
+        "Block coding, algorithms, variables, conditionals and loops",
+        "Technology and engineering applications"
+      ],
+      "format": "Integrated science, technology and engineering challenge; the official Class 6 syllabus includes AI and block coding."
+    },
+    {
+      "id": "silverzone-computer-6",
+      "name": "SilverZone International Computer Science Olympiad (iCSO)",
+      "organiser": "SilverZone Foundation",
+      "grade": "Class 6",
+      "subjects": [
+        "Computers",
+        "Programming",
+        "Algorithms",
+        "Reasoning"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Check current class-wise eligibility and school registration with SilverZone.",
+      "url": "https://www.silverzone.org/Computer-Olympiad/",
+      "registrationUrl": "https://www.silverzone.org/",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official Class 6 syllabus",
+      "syllabus": [
+        "Computer languages",
+        "Small Basic",
+        "Algorithms and flowcharts",
+        "Mail merge and word processing",
+        "Spreadsheets and presentations",
+        "Internet",
+        "Reasoning and aptitude",
+        "Scholar’s Zone"
+      ],
+      "format": "Class 6 syllabus includes computer languages, Small Basic, algorithms/flowcharts and office productivity."
+    },
+    {
+      "id": "silverzone-gk-6",
+      "name": "SilverZone International General Knowledge Olympiad (iGK)",
+      "organiser": "SilverZone Foundation",
+      "grade": "Class 6",
+      "subjects": [
+        "General Knowledge",
+        "India and world",
+        "History",
+        "Geography",
+        "Science",
+        "Sports",
+        "Current affairs"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Check current class-wise eligibility and school registration with SilverZone.",
+      "url": "https://www.silverzone.org/General-Knowledge-Olympiad",
+      "registrationUrl": "https://www.silverzone.org/",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official Class 6 syllabus page",
+      "syllabus": [
+        "History and important people/events",
+        "Geography and world facts",
+        "India and the world",
+        "Science and everyday knowledge",
+        "Sports and games",
+        "Books, authors, culture and institutions",
+        "Current affairs",
+        "Scholar’s Zone"
+      ],
+      "format": "Broad general-awareness contest; use the current Class 6 syllabus page for exact topic list and paper structure."
+    },
+    {
+      "id": "unified-nstse-6",
+      "name": "Unified Council National Science Talent Search Examination (NSTSE)",
+      "organiser": "Unified Council",
+      "grade": "Class 6",
+      "subjects": [
+        "Mathematics",
+        "Physics",
+        "Chemistry",
+        "Biology",
+        "Critical thinking"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Classes 1–10; individual registration is offered through the organiser’s portal. Verify current cycle.",
+      "url": "https://www.unifiedcouncil.com/documents/syllabus/NSTSE-Syllabus.pdf",
+      "registrationUrl": "https://register.unifiedcouncil.com/exam/nstse",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official Class-wise syllabus PDF and registration page",
+      "syllabus": [
+        "Mathematics: patterns, lines and angles, number play, data handling, factors, perimeter and area, fractions, constructions",
+        "Physics: magnets, measurement, motion and temperature",
+        "Chemistry: materials and states of water",
+        "Biology: living world, food and health",
+        "Critical thinking, logical and inductive reasoning, real-life application"
+      ],
+      "format": "Classes 6–10: 60 objective questions in 1 hour; mathematics, physics, chemistry, biology and critical thinking."
+    },
+    {
+      "id": "unified-uimo-6",
+      "name": "Unified International Mathematics Olympiad (UIMO)",
+      "organiser": "Unified Council",
+      "grade": "Class 6",
+      "subjects": [
+        "Mathematics",
+        "Logical reasoning",
+        "Critical thinking"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Classes 1–10; confirm current cycle and registration mode with Unified Council.",
+      "url": "https://register.unifiedcouncil.com/exam/uimo",
+      "registrationUrl": "https://register.unifiedcouncil.com/exam/uimo",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official exam structure and registration page",
+      "syllabus": [
+        "Mathematical reasoning",
+        "Multiple-correct-answer mathematics",
+        "Logical reasoning",
+        "Critical thinking",
+        "Class-level number, arithmetic, geometry, fractions, decimals, data handling and algebra"
+      ],
+      "format": "Classes 6–10: 50 questions, 60 marks, 1 hour; includes single/multiple-correct mathematics, logical reasoning and critical thinking."
+    },
+    {
+      "id": "silverzone-ioel-6",
+      "name": "SilverZone International Olympiad of English Language (iOEL)",
+      "organiser": "SilverZone Foundation",
+      "grade": "Class 6",
+      "subjects": [
+        "English",
+        "Grammar",
+        "Vocabulary",
+        "Reading",
+        "Writing"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Classes 1–12; school-coordinated registration. Check current school registration requirements.",
+      "url": "https://www.silverzone.org/English-Olympiad/",
+      "registrationUrl": "https://www.silverzone.org/",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official Class 6 syllabus and sample paper",
+      "syllabus": [
+        "Parts of speech, articles, determiners and modals",
+        "Subject-verb agreement, tenses, gerunds and infinitives",
+        "Error finding",
+        "Jumbled words, synonyms, antonyms and one-word substitutions",
+        "Spelling, idioms and phrases",
+        "Reading comprehension",
+        "Writing and speaking ability",
+        "Excellence Zone"
+      ],
+      "format": "Classes 6–8: 35 questions, 40 minutes; school registration."
+    },
+    {
+      "id": "silverzone-aio-6",
+      "name": "SilverZone International Artificial Intelligence Olympiad (iAIO)",
+      "organiser": "SilverZone Foundation",
+      "grade": "Class 6",
+      "subjects": [
+        "Artificial Intelligence",
+        "Python",
+        "Machine learning",
+        "Data visualisation",
+        "AI ethics"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Classes 1–10; single level through schools. Current site states a minimum school cohort; confirm with organiser.",
+      "url": "https://test.silverzone.org/ai-Olympiad/",
+      "registrationUrl": "https://www.silverzone.org/",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official Class 6 syllabus and FAQ",
+      "syllabus": [
+        "The world of AI",
+        "Python programming: getting started",
+        "Simple machine learning with Python",
+        "Data and visualisation",
+        "Neural networks",
+        "AI and the Internet of Things",
+        "Ethics and safety in AI",
+        "Scholar’s Zone"
+      ],
+      "format": "Classes 6–8: 35 questions, 40 minutes; school registration."
+    },
+    {
+      "id": "silverzone-isso-6",
+      "name": "SilverZone International Social Studies Olympiad (iSSO)",
+      "organiser": "SilverZone Foundation",
+      "grade": "Class 6",
+      "subjects": [
+        "History",
+        "Geography",
+        "Civics",
+        "Economics",
+        "Culture"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Classes 1–10; school-coordinated registration. Check current school registration requirements.",
+      "url": "https://www.silverzone.org/Social-Studies-Olympiad",
+      "registrationUrl": "https://www.silverzone.org/",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official Class 6 syllabus",
+      "syllabus": [
+        "India and the world: locating places, oceans, continents, landforms",
+        "Timeline and sources of history",
+        "India, That Is Bharat",
+        "Beginnings of Indian civilisation",
+        "India’s cultural roots and unity in diversity",
+        "Family and community",
+        "Governance and democracy",
+        "Rural and urban local government",
+        "Value of work and economic activities",
+        "Scholar’s Zone"
+      ],
+      "format": "Classes 6–8: 35 questions, 40 minutes; five themes plus Scholar’s Zone."
+    },
+    {
+      "id": "silverzone-irao-6",
+      "name": "SilverZone International Reasoning and Mental Ability Olympiad (iRAO)",
+      "organiser": "SilverZone Foundation",
+      "grade": "Class 6",
+      "subjects": [
+        "Mental ability",
+        "Quantitative aptitude",
+        "Logical reasoning"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Check current class-wise eligibility and school registration requirements with SilverZone.",
+      "url": "https://www.silverzone.org/Reasoning-Olympiad",
+      "registrationUrl": "https://www.silverzone.org/",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official organiser syllabus and registration information",
+      "syllabus": [
+        "Mental ability and verbal reasoning",
+        "Visual and non-verbal reasoning",
+        "Quantitative aptitude",
+        "Patterns, series and classification",
+        "Problem solving and analytical reasoning",
+        "Scholar’s Zone"
+      ],
+      "format": "Reasoning-focused school Olympiad; verify the current Class 6 paper pattern and topic details with the organiser."
+    },
+    {
+      "id": "silverzone-abho-6",
+      "name": "SilverZone Akhil Bharatiya Hindi Olympiad (ABHO)",
+      "organiser": "SilverZone Foundation",
+      "grade": "Class 6",
+      "subjects": [
+        "Hindi",
+        "Grammar",
+        "Vocabulary",
+        "Reading comprehension"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Check current class-wise eligibility and school registration requirements with SilverZone.",
+      "url": "https://test.silverzone.org/Hindi-Olympiad/",
+      "registrationUrl": "https://www.silverzone.org/",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official organiser FAQ and Class 6 syllabus overview",
+      "syllabus": [
+        "Language knowledge",
+        "Hindi grammar",
+        "Sandhi and samas",
+        "Prefixes and suffixes",
+        "Idioms",
+        "Synonyms and antonyms",
+        "Unseen prose and poetry comprehension",
+        "Scholar’s Zone"
+      ],
+      "format": "Hindi-language Olympiad; exact paper structure and annual rules should be confirmed with the organiser."
     }
   ]
 }

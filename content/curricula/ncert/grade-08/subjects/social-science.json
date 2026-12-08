@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 8,
+  "subjectId": "social-science",
+  "subjectName": "Social Science",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Exploring Society: India and Beyond",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://ncert.nic.in/list-publication.php?ln=en",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "social-science-01",
+      "title": "Resources and development"
+    },
+    {
+      "id": "social-science-02",
+      "title": "Agriculture and industries"
+    },
+    {
+      "id": "social-science-03",
+      "title": "Human resources"
+    },
+    {
+      "id": "social-science-04",
+      "title": "Colonialism and resistance"
+    },
+    {
+      "id": "social-science-05",
+      "title": "National movement"
+    },
+    {
+      "id": "social-science-06",
+      "title": "Constitution and secularism"
+    },
+    {
+      "id": "social-science-07",
+      "title": "Parliament and lawmaking"
+    },
+    {
+      "id": "social-science-08",
+      "title": "Judiciary"
+    },
+    {
+      "id": "social-science-09",
+      "title": "Public facilities"
+    },
+    {
+      "id": "social-science-10",
+      "title": "Social justice"
+    },
+    {
+      "id": "social-science-11",
+      "title": "Markets and global connections"
+    },
+    {
+      "id": "social-science-12",
+      "title": "India’s cultural and scientific heritage"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "grade": "Class 6",
+  "curriculumYear": "2026–27",
+  "source": "NCERT official textbook portal",
+  "notice": "Use the official NCERT reader to open/download chapter PDFs or the complete book. NCERT copyright terms prohibit republishing or re-hosting the PDFs; Launchpad links to NCERT instead. Where a direct subject selector has not been independently confirmed, the catalogue links to the NCERT portal rather than guessing a code.",
+  "portalUrl": "https://ncert.nic.in/textbook.php",
+  "books": [
+    {
+      "id": "math",
+      "subject": "Mathematics",
+      "title": "Ganita Prakash",
+      "language": "English",
+      "chapters": 10,
+      "officialUrl": "https://ncert.nic.in/textbook.php?fegp1=0-10",
+      "linkType": "NCERT Class 6 book/chapter selector",
+      "coverage": "Launchpad has chapter and topic-level coverage for all 10 chapters."
+    },
+    {
+      "id": "science",
+      "subject": "Science",
+      "title": "Curiosity",
+      "language": "English",
+      "chapters": 12,
+      "officialUrl": "https://ncert.nic.in/textbook.php?fecu1=0-12",
+      "linkType": "NCERT Class 6 book/chapter selector",
+      "coverage": "Launchpad has chapter and topic-level coverage for all 12 chapters."
+    },
+    {
+      "id": "social",
+      "subject": "Social Science",
+      "title": "Exploring Society: India and Beyond",
+      "language": "English",
+      "chapters": 14,
+      "officialUrl": "https://ncert.nic.in/textbook.php?fees1=0-14",
+      "linkType": "NCERT Class 6 book/chapter selector; confirm edition on portal",
+      "coverage": "Launchpad has chapter and topic-level coverage for all 14 chapters."
+    },
+    {
+      "id": "english",
+      "subject": "English",
+      "title": "Poorvi",
+      "language": "English",
+      "chapters": 5,
+      "officialUrl": "https://ncert.nic.in/textbook.php?fepr1=0-5",
+      "linkType": "NCERT Class 6 book/chapter selector",
+      "coverage": "Launchpad has chapter and topic-level coverage for all 5 units."
+    },
+    {
+      "id": "hindi",
+      "subject": "Hindi",
+      "title": "Malhar",
+      "language": "Hindi",
+      "chapters": 13,
+      "officialUrl": "https://ncert.nic.in/textbook.php?fhml1=0-13",
+      "linkType": "NCERT Class 6 book/chapter selector",
+      "coverage": "Chapter inventory added from the current NCERT book contents; activity/lesson-level subtopics and learner tracking are not yet broken out.",
+      "chapterTitles": [
+        "मातृभूमि",
+        "गोल",
+        "पहली बूँद",
+        "हार की जीत",
+        "रहीम के दोहे",
+        "मेरी माँ",
+        "जलाते चलो",
+        "सत्रिया और बिहू नृत्य",
+        "मैया मैं नहिं माखन खायो",
+        "परीक्षा",
+        "चेतक की वीरता",
+        "हिंद महासागर में छोटा-सा हिंदुस्तान",
+        "पेड़ की बात"
+      ]
+    },
+    {
+      "id": "sanskrit",
+      "subject": "Sanskrit",
+      "title": "Deepakam",
+      "language": "Sanskrit",
+      "chapters": 16,
+      "officialUrl": "https://ncert.nic.in/textbook.php?fsde1=0-15",
+      "linkType": "NCERT Class 6 book/chapter selector",
+      "coverage": "Chapter inventory added from the current NCERT book contents; activity/lesson-level subtopics and learner tracking are not yet broken out.",
+      "chapterTitles": [
+        "वयं वर्णमालां पठामः",
+        "संयुक्त-व्यञ्जनानि",
+        "एषः कः? एषा का? एतत् किम्?",
+        "अहं च त्वं च",
+        "संख्यागणना ननु सरला",
+        "अहं प्रातः उत्तिष्ठामि",
+        "शूराः वयं धीराः वयम्",
+        "सः एव महान् चित्रकारः",
+        "अतिथिदेवो भव",
+        "बुद्धिः सर्वार्थसाधिका",
+        "यः जानाति सः पण्डितः",
+        "त्वम् आपणं गच्छ",
+        "पृथिव्यां त्रीणि रत्नानि",
+        "आलस्यं हि मनुष्याणां शरीरस्थः महान् रिपुः",
+        "माधवस्य प्रियम् अङ्गम्",
+        "वृक्षाः सत्पुरुषाः इव"
+      ]
+    },
+    {
+      "id": "arts",
+      "subject": "Arts Education",
+      "title": "Kriti – I",
+      "language": "English",
+      "chapters": 22,
+      "officialUrl": "https://ncert.nic.in/textbook.php",
+      "linkType": "NCERT textbook portal — select Class VI, Arts Education, Kriti-I",
+      "coverage": "Chapter inventory added from the current NCERT book contents; activity/lesson-level subtopics and learner tracking are not yet broken out.",
+      "chapterTitles": [
+        "Objects and Still Life",
+        "Changing the Typical Picture",
+        "Portraying People",
+        "Paper Crafts",
+        "Seals to Prints",
+        "Music and Your Emotions",
+        "Musical Instruments",
+        "Taal or Talam and Raga or Ragam in Indian Music",
+        "Melodies of Diversity",
+        "Songwriting",
+        "Music and Society",
+        "My Body in Motion",
+        "Breaking Barriers with Dance",
+        "Harmony in Motion",
+        "Dances of Our Land",
+        "Emotions Unveiled!",
+        "Let’s Design",
+        "In the Company of Theatre",
+        "Stories of Shadows and Strings — Puppetry",
+        "The Grand Finale",
+        "Integration of All Art Forms",
+        "Assessment"
+      ]
+    },
+    {
+      "id": "pe",
+      "subject": "Physical Education and Well-being",
+      "title": "Khel Yatra",
+      "language": "English",
+      "chapters": 5,
+      "officialUrl": "https://ncert.nic.in/textbook.php",
+      "linkType": "NCERT textbook portal — select Class VI, Physical Education, Khel Yatra",
+      "coverage": "Chapter inventory added from the current NCERT book contents; activity/lesson-level subtopics and learner tracking are not yet broken out.",
+      "chapterTitles": [
+        "Importance of Physical Education and Well-being",
+        "Motor Fitness",
+        "Fundamental Skills of Kho-Kho",
+        "Fundamental Skills of Handball",
+        "Yoga"
+      ]
+    },
+    {
+      "id": "vocational",
+      "subject": "Vocational Education",
+      "title": "Kaushal Bodh",
+      "language": "English",
+      "chapters": 6,
+      "officialUrl": "https://ncert.nic.in/textbook.php",
+      "linkType": "NCERT textbook portal — select Class VI, Vocational Education, Kaushal Bodh",
+      "coverage": "Chapter inventory added from the current NCERT book contents; activity/lesson-level subtopics and learner tracking are not yet broken out.",
+      "chapterTitles": [
+        "School Kitchen Garden",
+        "Biodiversity Register",
+        "Maker Skills",
+        "Animation and Games",
+        "School Museum",
+        "Cooking without Fire"
+      ]
+    }
+  ],
+  "cataloguePdf": "https://ncert.nic.in/division/pd/pdf/list_of_publication.pdf"
+}

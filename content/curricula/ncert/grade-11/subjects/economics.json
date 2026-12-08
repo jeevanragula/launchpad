@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 11,
+  "subjectId": "economics",
+  "subjectName": "Economics",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Statistics for Economics; Introductory Microeconomics",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "economics-01",
+      "title": "Collection and presentation of data"
+    },
+    {
+      "id": "economics-02",
+      "title": "Statistical measures"
+    },
+    {
+      "id": "economics-03",
+      "title": "Correlation"
+    },
+    {
+      "id": "economics-04",
+      "title": "Index numbers"
+    },
+    {
+      "id": "economics-05",
+      "title": "Introduction to microeconomics"
+    },
+    {
+      "id": "economics-06",
+      "title": "Consumer behaviour"
+    },
+    {
+      "id": "economics-07",
+      "title": "Demand"
+    },
+    {
+      "id": "economics-08",
+      "title": "Producer behaviour"
+    },
+    {
+      "id": "economics-09",
+      "title": "Cost and revenue"
+    },
+    {
+      "id": "economics-10",
+      "title": "Market forms"
+    }
+  ]
+}

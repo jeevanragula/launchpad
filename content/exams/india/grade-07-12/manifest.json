@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "note": "Popular India-accessible competitions and entrance pathways. This is a curated list, not every regional contest. Eligibility varies by year, school nomination, board, age and stage; always verify the organiser's current rules. Entrance tests are shown separately from Olympiads.",
+  "categories": [
+    {
+      "id": "olympiad",
+      "file": "olympiad.json",
+      "count": 18
+    },
+    {
+      "id": "mathematics-challenge",
+      "file": "mathematics-challenge.json",
+      "count": 2
+    },
+    {
+      "id": "national-olympiad",
+      "file": "national-olympiad.json",
+      "count": 7
+    },
+    {
+      "id": "entrance-examination",
+      "file": "entrance-examination.json",
+      "count": 7
+    },
+    {
+      "id": "computational-thinking-challenge",
+      "file": "computational-thinking-challenge.json",
+      "count": 1
+    },
+    {
+      "id": "quiz",
+      "file": "quiz.json",
+      "count": 1
+    }
+  ]
+}

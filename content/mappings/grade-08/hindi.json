@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "grade": 8,
+  "subject": "hindi",
+  "topics": {
+    "g8-g8-s5-1": {
+      "grade": 8,
+      "subject": "Hindi",
+      "topic": "गद्य और काव्य",
+      "connections": [
+        {
+          "examId": "silverzone-hindi",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g8-g8-s5-2": {
+      "grade": 8,
+      "subject": "Hindi",
+      "topic": "व्याकरण",
+      "connections": [
+        {
+          "examId": "silverzone-hindi",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g8-g8-s5-3": {
+      "grade": 8,
+      "subject": "Hindi",
+      "topic": "समास और संधि",
+      "connections": [
+        {
+          "examId": "silverzone-hindi",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g8-g8-s5-4": {
+      "grade": 8,
+      "subject": "Hindi",
+      "topic": "वाक्य परिवर्तन",
+      "connections": [
+        {
+          "examId": "silverzone-hindi",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g8-g8-s5-5": {
+      "grade": 8,
+      "subject": "Hindi",
+      "topic": "मुहावरे और लोकोक्तियाँ",
+      "connections": [
+        {
+          "examId": "silverzone-hindi",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g8-g8-s5-6": {
+      "grade": 8,
+      "subject": "Hindi",
+      "topic": "अपठित बोध",
+      "connections": [
+        {
+          "examId": "silverzone-hindi",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g8-g8-s5-7": {
+      "grade": 8,
+      "subject": "Hindi",
+      "topic": "रचनात्मक लेखन",
+      "connections": [
+        {
+          "examId": "silverzone-hindi",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    }
+  }
+}

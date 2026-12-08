@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 12,
+  "subjectId": "physics",
+  "subjectName": "Physics",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Physics (NCERT)",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "physics-01",
+      "title": "Electric charges and fields"
+    },
+    {
+      "id": "physics-02",
+      "title": "Electrostatic potential"
+    },
+    {
+      "id": "physics-03",
+      "title": "Current electricity"
+    },
+    {
+      "id": "physics-04",
+      "title": "Moving charges and magnetism"
+    },
+    {
+      "id": "physics-05",
+      "title": "Magnetism and matter"
+    },
+    {
+      "id": "physics-06",
+      "title": "Electromagnetic induction"
+    },
+    {
+      "id": "physics-07",
+      "title": "Alternating current"
+    },
+    {
+      "id": "physics-08",
+      "title": "Electromagnetic waves"
+    },
+    {
+      "id": "physics-09",
+      "title": "Ray optics"
+    },
+    {
+      "id": "physics-10",
+      "title": "Wave optics"
+    },
+    {
+      "id": "physics-11",
+      "title": "Dual nature"
+    },
+    {
+      "id": "physics-12",
+      "title": "Atoms"
+    },
+    {
+      "id": "physics-13",
+      "title": "Nuclei"
+    },
+    {
+      "id": "physics-14",
+      "title": "Semiconductor electronics"
+    }
+  ]
+}

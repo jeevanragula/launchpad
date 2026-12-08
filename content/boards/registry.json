@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "boards": [
+    {
+      "id": "ncert",
+      "name": "NCERT / CBSE",
+      "region": "IN",
+      "authority": "NCERT / CBSE",
+      "officialUrl": "https://ncert.nic.in/textbook.php",
+      "curriculumUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+      "status": "content-available"
+    },
+    {
+      "id": "telangana-state-board",
+      "name": "Telangana State Board",
+      "region": "IN-TG",
+      "authority": "SCERT Telangana / Board of Secondary Education Telangana",
+      "officialUrl": "https://scert.telangana.gov.in/",
+      "curriculumUrl": "https://scert.telangana.gov.in/",
+      "status": "source-registered-content-pending"
+    },
+    {
+      "id": "cisce",
+      "name": "CISCE (ICSE / ISC)",
+      "region": "IN",
+      "authority": "Council for the Indian School Certificate Examinations",
+      "officialUrl": "https://cisce.org/",
+      "curriculumUrl": "https://cisce.org/regulations-and-syllabuses/",
+      "status": "source-registered-content-pending"
+    },
+    {
+      "id": "cambridge-igcse",
+      "name": "Cambridge International IGCSE",
+      "region": "INTL",
+      "authority": "Cambridge International Education",
+      "officialUrl": "https://www.cambridgeinternational.org/",
+      "curriculumUrl": "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-upper-secondary/igcse/",
+      "status": "source-registered-content-pending"
+    }
+  ]
+}

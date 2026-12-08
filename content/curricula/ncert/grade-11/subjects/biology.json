@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 11,
+  "subjectId": "biology",
+  "subjectName": "Biology",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Biology (NCERT)",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "biology-01",
+      "title": "Living world"
+    },
+    {
+      "id": "biology-02",
+      "title": "Biological classification"
+    },
+    {
+      "id": "biology-03",
+      "title": "Plant and animal kingdoms"
+    },
+    {
+      "id": "biology-04",
+      "title": "Morphology and anatomy"
+    },
+    {
+      "id": "biology-05",
+      "title": "Cell biology"
+    },
+    {
+      "id": "biology-06",
+      "title": "Biomolecules"
+    },
+    {
+      "id": "biology-07",
+      "title": "Cell cycle"
+    },
+    {
+      "id": "biology-08",
+      "title": "Plant physiology"
+    },
+    {
+      "id": "biology-09",
+      "title": "Human physiology"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 11,
+  "subjectId": "mathematics",
+  "subjectName": "Mathematics",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Mathematics / Applied Mathematics (stream choice)",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "mathematics-01",
+      "title": "Sets"
+    },
+    {
+      "id": "mathematics-02",
+      "title": "Relations and functions"
+    },
+    {
+      "id": "mathematics-03",
+      "title": "Trigonometric functions"
+    },
+    {
+      "id": "mathematics-04",
+      "title": "Complex numbers"
+    },
+    {
+      "id": "mathematics-05",
+      "title": "Linear inequalities"
+    },
+    {
+      "id": "mathematics-06",
+      "title": "Permutations and combinations"
+    },
+    {
+      "id": "mathematics-07",
+      "title": "Binomial theorem"
+    },
+    {
+      "id": "mathematics-08",
+      "title": "Sequences and series"
+    },
+    {
+      "id": "mathematics-09",
+      "title": "Straight lines"
+    },
+    {
+      "id": "mathematics-10",
+      "title": "Conic sections"
+    },
+    {
+      "id": "mathematics-11",
+      "title": "Limits and derivatives"
+    },
+    {
+      "id": "mathematics-12",
+      "title": "Statistics and probability"
+    }
+  ]
+}

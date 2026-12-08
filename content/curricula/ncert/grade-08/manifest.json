@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 8,
+  "stage": "Middle stage",
+  "academicYear": "2026–27",
+  "status": "Official NCERT/CBSE syllabus links; textbook editions and school subject choices vary",
+  "subjects": [
+    {
+      "id": "mathematics",
+      "name": "Mathematics",
+      "file": "subjects/mathematics.json",
+      "topicCount": 13
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "file": "subjects/science.json",
+      "topicCount": 18
+    },
+    {
+      "id": "social-science",
+      "name": "Social Science",
+      "file": "subjects/social-science.json",
+      "topicCount": 12
+    },
+    {
+      "id": "english",
+      "name": "English",
+      "file": "subjects/english.json",
+      "topicCount": 8
+    },
+    {
+      "id": "hindi",
+      "name": "Hindi",
+      "file": "subjects/hindi.json",
+      "topicCount": 7
+    },
+    {
+      "id": "sanskrit",
+      "name": "Sanskrit",
+      "file": "subjects/sanskrit.json",
+      "topicCount": 8
+    },
+    {
+      "id": "computational-thinking-ai",
+      "name": "Computational Thinking & AI",
+      "file": "subjects/computational-thinking-ai.json",
+      "topicCount": 7
+    },
+    {
+      "id": "arts-pe-vocational-education",
+      "name": "Arts, PE & Vocational Education",
+      "file": "subjects/arts-pe-vocational-education.json",
+      "topicCount": 8
+    }
+  ]
+}

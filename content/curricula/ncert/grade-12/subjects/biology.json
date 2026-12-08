@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 12,
+  "subjectId": "biology",
+  "subjectName": "Biology",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Biology (NCERT)",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "biology-01",
+      "title": "Reproduction"
+    },
+    {
+      "id": "biology-02",
+      "title": "Human reproduction"
+    },
+    {
+      "id": "biology-03",
+      "title": "Reproductive health"
+    },
+    {
+      "id": "biology-04",
+      "title": "Principles of inheritance"
+    },
+    {
+      "id": "biology-05",
+      "title": "Molecular basis of inheritance"
+    },
+    {
+      "id": "biology-06",
+      "title": "Evolution"
+    },
+    {
+      "id": "biology-07",
+      "title": "Human health and disease"
+    },
+    {
+      "id": "biology-08",
+      "title": "Microbes"
+    },
+    {
+      "id": "biology-09",
+      "title": "Biotechnology"
+    },
+    {
+      "id": "biology-10",
+      "title": "Organisms and populations"
+    },
+    {
+      "id": "biology-11",
+      "title": "Ecosystem"
+    },
+    {
+      "id": "biology-12",
+      "title": "Biodiversity and conservation"
+    }
+  ]
+}

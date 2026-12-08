@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 7,
+  "subjectId": "social-science",
+  "subjectName": "Social Science",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Exploring Society: India and Beyond",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://ncert.nic.in/list-publication.php?ln=en",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "social-science-01",
+      "title": "Earth and maps"
+    },
+    {
+      "id": "social-science-02",
+      "title": "Climate and weather"
+    },
+    {
+      "id": "social-science-03",
+      "title": "Landforms"
+    },
+    {
+      "id": "social-science-04",
+      "title": "Natural resources"
+    },
+    {
+      "id": "social-science-05",
+      "title": "Early kingdoms and new ideas"
+    },
+    {
+      "id": "social-science-06",
+      "title": "Medieval societies"
+    },
+    {
+      "id": "social-science-07",
+      "title": "India’s cultural heritage"
+    },
+    {
+      "id": "social-science-08",
+      "title": "Diversity and inclusion"
+    },
+    {
+      "id": "social-science-09",
+      "title": "State government"
+    },
+    {
+      "id": "social-science-10",
+      "title": "Democracy and equality"
+    },
+    {
+      "id": "social-science-11",
+      "title": "Markets and livelihoods"
+    },
+    {
+      "id": "social-science-12",
+      "title": "Money and banking"
+    }
+  ]
+}

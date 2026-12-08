@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "category": "entrance-examination",
+  "lastReviewed": "2026-12-08",
+  "exams": [
+    {
+      "id": "jee-main",
+      "name": "JEE Main",
+      "organiser": "National Testing Agency",
+      "grades": "12 (Class 12 appearing/passed eligibility)",
+      "category": "Entrance examination",
+      "subjects": [
+        "Physics",
+        "Chemistry",
+        "Mathematics"
+      ],
+      "url": "https://jeemain.nta.nic.in/",
+      "syllabusUrl": "https://jeemain.nta.nic.in/",
+      "status": "Annual; check current information bulletin",
+      "topics": [
+        "Physics",
+        "Chemistry",
+        "Mathematics",
+        "Computer-based problem solving"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "jee-advanced",
+      "name": "JEE Advanced",
+      "organiser": "Joint Admission Board / IITs",
+      "grades": "12 (JEE Main qualification and other criteria)",
+      "category": "Entrance examination",
+      "subjects": [
+        "Physics",
+        "Chemistry",
+        "Mathematics"
+      ],
+      "url": "https://jeeadv.ac.in/",
+      "syllabusUrl": "https://jeeadv.ac.in/",
+      "status": "Annual; strict attempt, age and qualification rules apply",
+      "topics": [
+        "Advanced physics",
+        "Advanced chemistry",
+        "Advanced mathematics",
+        "Multi-concept reasoning"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "neet-ug",
+      "name": "NEET UG",
+      "organiser": "National Testing Agency",
+      "grades": "12 (qualifying subject and age rules apply)",
+      "category": "Entrance examination",
+      "subjects": [
+        "Physics",
+        "Chemistry",
+        "Biology"
+      ],
+      "url": "https://neet.nta.nic.in/",
+      "syllabusUrl": "https://neet.nta.nic.in/",
+      "status": "Annual; check current bulletin and NMC syllabus",
+      "topics": [
+        "Physics",
+        "Chemistry",
+        "Botany",
+        "Zoology"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "cuet-ug",
+      "name": "CUET UG",
+      "organiser": "National Testing Agency",
+      "grades": "12 (subject and university criteria apply)",
+      "category": "Entrance examination",
+      "subjects": [
+        "Languages",
+        "Domain subjects",
+        "General test"
+      ],
+      "url": "https://cuet.nta.nic.in/",
+      "syllabusUrl": "https://cuet.nta.nic.in/",
+      "status": "Annual; eligibility and subject combinations vary by university",
+      "topics": [
+        "Language comprehension",
+        "Domain subjects",
+        "General aptitude",
+        "Logical reasoning"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "clat",
+      "name": "Common Law Admission Test (CLAT UG)",
+      "organiser": "Consortium of NLUs",
+      "grades": "12 (appearing/passed eligibility)",
+      "category": "Entrance examination",
+      "subjects": [
+        "English",
+        "Current affairs",
+        "Legal reasoning",
+        "Logical reasoning",
+        "Quantitative techniques"
+      ],
+      "url": "https://consortiumofnlus.ac.in/",
+      "syllabusUrl": "https://consortiumofnlus.ac.in/",
+      "status": "Annual; check current notification",
+      "topics": [
+        "Reading comprehension",
+        "Current affairs",
+        "Legal reasoning",
+        "Logical reasoning",
+        "Quantitative techniques"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "uceed",
+      "name": "UCEED",
+      "organiser": "IIT Bombay",
+      "grades": "12 (subject and attempt rules apply)",
+      "category": "Entrance examination",
+      "subjects": [
+        "Design aptitude",
+        "Visual reasoning"
+      ],
+      "url": "https://uceed.iitb.ac.in/",
+      "syllabusUrl": "https://uceed.iitb.ac.in/",
+      "status": "Annual; check current eligibility and admission rules",
+      "topics": [
+        "Visualisation",
+        "Spatial reasoning",
+        "Observation",
+        "Design aptitude",
+        "Analytical reasoning"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "nda",
+      "name": "NDA & NA Examination",
+      "organiser": "Union Public Service Commission",
+      "grades": "12 (age and subject requirements differ by wing)",
+      "category": "Entrance examination",
+      "subjects": [
+        "Mathematics",
+        "English",
+        "General knowledge"
+      ],
+      "url": "https://upsc.gov.in/",
+      "syllabusUrl": "https://upsc.gov.in/",
+      "status": "Twice yearly; check age, education and physical standards",
+      "topics": [
+        "Mathematics",
+        "English",
+        "Physics",
+        "Chemistry",
+        "General science",
+        "History",
+        "Geography",
+        "Current affairs"
+      ],
+      "region": "IN"
+    }
+  ]
+}

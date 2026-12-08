@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "category": "national-olympiad",
+  "lastReviewed": "2026-12-08",
+  "exams": [
+    {
+      "id": "ioqm",
+      "name": "Indian Olympiad Qualifier in Mathematics (IOQM)",
+      "organiser": "Mathematics Teachers’ Association (India) and partners",
+      "grades": "8–12 (eligibility rules apply)",
+      "category": "National Olympiad",
+      "subjects": [
+        "Mathematics"
+      ],
+      "url": "https://olympiads.hbcse.tifr.res.in/",
+      "syllabusUrl": "https://olympiads.hbcse.tifr.res.in/",
+      "status": "Annual; age, class and enrolment criteria must be checked in current brochure",
+      "topics": [
+        "Number theory",
+        "Algebra",
+        "Geometry",
+        "Combinatorics",
+        "Proof and mathematical reasoning"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "nsejs",
+      "name": "National Standard Examination in Junior Science (NSEJS)",
+      "organiser": "IAPT / HBCSE",
+      "grades": "8–10 (age and eligibility rules apply)",
+      "category": "National Olympiad",
+      "subjects": [
+        "Physics",
+        "Chemistry",
+        "Biology"
+      ],
+      "url": "https://www.iapt.org.in/",
+      "syllabusUrl": "https://olympiads.hbcse.tifr.res.in/",
+      "status": "Annual; current age and class rules apply",
+      "topics": [
+        "Physics",
+        "Chemistry",
+        "Biology",
+        "Scientific reasoning"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "nsep",
+      "name": "National Standard Examination in Physics (NSEP)",
+      "organiser": "IAPT / HBCSE",
+      "grades": "11–12 (age and eligibility rules apply)",
+      "category": "National Olympiad",
+      "subjects": [
+        "Physics"
+      ],
+      "url": "https://www.iapt.org.in/",
+      "syllabusUrl": "https://olympiads.hbcse.tifr.res.in/",
+      "status": "Annual; current eligibility and stage rules apply",
+      "topics": [
+        "Mechanics",
+        "Thermal physics",
+        "Electricity and magnetism",
+        "Optics",
+        "Modern physics"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "nsec",
+      "name": "National Standard Examination in Chemistry (NSEC)",
+      "organiser": "IAPT / HBCSE",
+      "grades": "11–12 (age and eligibility rules apply)",
+      "category": "National Olympiad",
+      "subjects": [
+        "Chemistry"
+      ],
+      "url": "https://www.iapt.org.in/",
+      "syllabusUrl": "https://olympiads.hbcse.tifr.res.in/",
+      "status": "Annual; current eligibility and stage rules apply",
+      "topics": [
+        "Physical chemistry",
+        "Inorganic chemistry",
+        "Organic chemistry",
+        "Chemical reasoning"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "nseb",
+      "name": "National Standard Examination in Biology (NSEB)",
+      "organiser": "IAPT / HBCSE",
+      "grades": "11–12 (age and eligibility rules apply)",
+      "category": "National Olympiad",
+      "subjects": [
+        "Biology"
+      ],
+      "url": "https://www.iapt.org.in/",
+      "syllabusUrl": "https://olympiads.hbcse.tifr.res.in/",
+      "status": "Annual; current eligibility and stage rules apply",
+      "topics": [
+        "Cell biology",
+        "Genetics",
+        "Physiology",
+        "Ecology",
+        "Evolution"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "nsea",
+      "name": "National Standard Examination in Astronomy (NSEA)",
+      "organiser": "IAPT / HBCSE",
+      "grades": "11–12 (age and eligibility rules apply)",
+      "category": "National Olympiad",
+      "subjects": [
+        "Astronomy",
+        "Physics"
+      ],
+      "url": "https://www.iapt.org.in/",
+      "syllabusUrl": "https://olympiads.hbcse.tifr.res.in/",
+      "status": "Annual; current eligibility and stage rules apply",
+      "topics": [
+        "Mechanics",
+        "Gravitation",
+        "Optics",
+        "Astronomy",
+        "Astrophysics"
+      ],
+      "region": "IN"
+    },
+    {
+      "id": "ioi",
+      "name": "Indian Computing Olympiad (ICO)",
+      "organiser": "Indian Association for Research in Computing Science (IARCS)",
+      "grades": "School students; grade/age eligibility per annual rules",
+      "category": "National Olympiad",
+      "subjects": [
+        "Computer science",
+        "Algorithms"
+      ],
+      "url": "https://www.iarcs.org.in/inoi/",
+      "syllabusUrl": "https://www.iarcs.org.in/inoi/",
+      "status": "Annual; check current eligibility and rounds",
+      "topics": [
+        "Algorithms",
+        "Programming",
+        "Data structures",
+        "Computational problem solving"
+      ],
+      "region": "IN"
+    }
+  ]
+}

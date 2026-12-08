@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 8,
+  "subjectId": "hindi",
+  "subjectName": "Hindi",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Malhar",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://ncert.nic.in/list-publication.php?ln=en",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "hindi-01",
+      "title": "गद्य और काव्य"
+    },
+    {
+      "id": "hindi-02",
+      "title": "व्याकरण"
+    },
+    {
+      "id": "hindi-03",
+      "title": "समास और संधि"
+    },
+    {
+      "id": "hindi-04",
+      "title": "वाक्य परिवर्तन"
+    },
+    {
+      "id": "hindi-05",
+      "title": "मुहावरे और लोकोक्तियाँ"
+    },
+    {
+      "id": "hindi-06",
+      "title": "अपठित बोध"
+    },
+    {
+      "id": "hindi-07",
+      "title": "रचनात्मक लेखन"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 11,
+  "subjectId": "accountancy",
+  "subjectName": "Accountancy",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "Accountancy (NCERT/CBSE)",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+    "reviewedAt": "2026-12-08"
+  },
+  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "chapterTitles": [],
+  "chapterInventoryStatus": null,
+  "topics": [
+    {
+      "id": "accountancy-01",
+      "title": "Accounting concepts"
+    },
+    {
+      "id": "accountancy-02",
+      "title": "Accounting equation"
+    },
+    {
+      "id": "accountancy-03",
+      "title": "Journal and ledger"
+    },
+    {
+      "id": "accountancy-04",
+      "title": "Trial balance"
+    },
+    {
+      "id": "accountancy-05",
+      "title": "Cash book"
+    },
+    {
+      "id": "accountancy-06",
+      "title": "Bank reconciliation"
+    },
+    {
+      "id": "accountancy-07",
+      "title": "Depreciation"
+    },
+    {
+      "id": "accountancy-08",
+      "title": "Bills of exchange"
+    },
+    {
+      "id": "accountancy-09",
+      "title": "Financial statements"
+    },
+    {
+      "id": "accountancy-10",
+      "title": "Computerised accounting"
+    }
+  ]
+}

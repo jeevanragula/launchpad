@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 11,
+  "stage": "Senior secondary",
+  "academicYear": "2026–27",
+  "status": "Official NCERT/CBSE syllabus links; textbook editions and school subject choices vary",
+  "subjects": [
+    {
+      "id": "mathematics",
+      "name": "Mathematics",
+      "file": "subjects/mathematics.json",
+      "topicCount": 12
+    },
+    {
+      "id": "physics",
+      "name": "Physics",
+      "file": "subjects/physics.json",
+      "topicCount": 11
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "file": "subjects/chemistry.json",
+      "topicCount": 9
+    },
+    {
+      "id": "biology",
+      "name": "Biology",
+      "file": "subjects/biology.json",
+      "topicCount": 9
+    },
+    {
+      "id": "accountancy",
+      "name": "Accountancy",
+      "file": "subjects/accountancy.json",
+      "topicCount": 10
+    },
+    {
+      "id": "business-studies",
+      "name": "Business Studies",
+      "file": "subjects/business-studies.json",
+      "topicCount": 10
+    },
+    {
+      "id": "economics",
+      "name": "Economics",
+      "file": "subjects/economics.json",
+      "topicCount": 10
+    },
+    {
+      "id": "humanities-electives",
+      "name": "Humanities electives",
+      "file": "subjects/humanities-electives.json",
+      "topicCount": 7
+    },
+    {
+      "id": "english-and-languages",
+      "name": "English and Languages",
+      "file": "subjects/english-and-languages.json",
+      "topicCount": 5
+    }
+  ]
+}
