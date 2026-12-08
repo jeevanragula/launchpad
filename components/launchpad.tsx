@@ -44,9 +44,9 @@ type ReasoningBank = { id: string; title: string; grade: number; ageRange: { min
 type ReasoningBankIndex = { banks: { id: string; title: string; boardId: string; grade: number; ageRange: { min: number; max: number }; path: string }[] };
 
 type Curriculum = { subjects: { name: string; book: string; chapters: number; course?: string | null }[]; chapters: Chapter[]; resources: { mathCourse: string; ciet: string } };
-type GradeTopicDetail = { id: string; title: string; description?: string; learningObjectives?: string[]; examples?: string[]; misconceptions?: string[]; activities?: string[]; videos?: { title: string; provider: string; url: string; status?: string; sourceUrl?: string }[]; activityUrl?: string | null };
+type GradeTopicDetail = { id: string; title: string; chapterId?: string; chapterTitle?: string; chapterNumber?: number; description?: string; learningObjectives?: string[]; examples?: string[]; misconceptions?: string[]; activities?: string[]; videos?: { title: string; provider: string; url: string; status?: string; sourceUrl?: string }[]; activityUrl?: string | null };
 type GradeChapterVideo = { title: string; provider: string; url: string; status?: string; sourceUrl?: string };
-type GradeSubject = { id: string; name: string; book: string; topics: string[]; topicDetails?: GradeTopicDetail[]; chapterVideos?: GradeChapterVideo[]; chapters?: { id: string; number: number; title: string; summary: string }[]; textbookLinks?: { title: string; url: string; sourceStatus?: string }[]; textbookUrl: string; syllabusUrl: string; sourceStatus: string; chapterTitles?: string[]; chapterInventoryStatus?: string; verifiedSourceUrl?: string };
+type GradeSubject = { id: string; name: string; book: string; topics: string[]; learningResources?: { provider: string; title: string; url: string; alignment: string; note: string }[]; topicDetails?: GradeTopicDetail[]; chapterVideos?: GradeChapterVideo[]; chapters?: { id: string; number: number; title: string; summary: string }[]; textbookLinks?: { title: string; url: string; sourceStatus?: string }[]; textbookUrl: string; syllabusUrl: string; sourceStatus: string; chapterTitles?: string[]; chapterInventoryStatus?: string; verifiedSourceUrl?: string };
 type GradeEntry = { grade: number; stage: string; academicYear: string; curriculumAuthority: string; status: string; subjects: GradeSubject[] };
 type GradeExam = { id: string; name: string; organiser: string; grades: string; category: string; subjects: string[]; url: string; syllabusUrl: string; status: string; topics: string[] };
 type GradeCatalogue = { grades: GradeEntry[]; officialResources: { title: string; url: string; description: string }[]; notes: string[] };
@@ -556,12 +556,14 @@ export default function Launchpad() {
                   </div></details>}
                   <div className="resource-row">
                     {(detail?.videos||[]).map(video=><a key={video.url} href={video.url} target="_blank" rel="noreferrer"><Youtube size={14}/> {video.title}</a>)}
-                    <a href={"https://www.khanacademy.org/search?page_search_query="+encodeURIComponent(item.name+" "+t+" grade "+selectedGrade)} target="_blank" rel="noreferrer"><BookOpen size={14}/> Khan Academy lessons & practice</a>
+                    {item.learningResources?.some(resource=>resource.provider==="Khan Academy") && <a href={"https://www.khanacademy.org/search?page_search_query="+encodeURIComponent(item.name+" "+t+" grade "+selectedGrade)} target="_blank" rel="noreferrer"><BookOpen size={14}/> Find Khan Academy practice</a>}
                     <a href={searchUrl} target="_blank" rel="noreferrer"><Youtube size={14}/> Find YouTube lessons</a>
                   </div>
                   <details><summary>Exam connections</summary><small>{names.length ? names.join(" · ") : "No mapped exam pathway for this topic yet"}</small></details>
                 </div>;
               })}</div>
+              {item.learningResources?.length ? <div className="resource-row">{item.learningResources.map(resource=><a key={resource.url} href={resource.url} target="_blank" rel="noreferrer"><BookOpen size={14}/> {resource.title}</a>)}</div> : null}
+              {item.learningResources?.map(resource=><small className="muted" key={resource.url}>{resource.provider} · {resource.note}</small>)}
               <small className="muted">{item.sourceStatus}</small>
               {item.chapterTitles?.length ? <details><summary>Chapter list ({item.chapterTitles.length})</summary><ol className="parent-tips">{item.chapterTitles.map((title,i)=><li key={i}>{title}</li>)}</ol></details> : null}
               {item.chapterInventoryStatus ? <small className="muted">{item.chapterInventoryStatus}</small> : null}
