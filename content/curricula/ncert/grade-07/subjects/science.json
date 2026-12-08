@@ -51,6 +51,22 @@
       ],
       "activities": [
         "Make a labelled diagram or observation table, then write a short evidence-based explanation."
+      ],
+      "videos": [
+        {
+          "title": "Life Processes in Animals",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=ZBkfl9EdZBQ",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+        },
+        {
+          "title": "Life Processes in Plants",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=ZS2gZt7EOx4",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+        }
       ]
     },
     {
@@ -75,9 +91,9 @@
       ],
       "videos": [
         {
-          "title": "Light: Shadows and Reflections",
+          "title": "Heat Transfer in Nature",
           "provider": "KVS eContent video directory",
-          "url": "https://www.youtube.com/watch?v=rVdvifWp5-4",
+          "url": "https://www.youtube.com/watch?v=eNs6gVUAJWs",
           "status": "source-listed; preview before use",
           "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
         }
@@ -105,9 +121,9 @@
       ],
       "videos": [
         {
-          "title": "Heat Transfer in Nature",
+          "title": "Exploring Substances: Acidic, Basic, and Neutral",
           "provider": "KVS eContent video directory",
-          "url": "https://www.youtube.com/watch?v=eNs6gVUAJWs",
+          "url": "https://www.youtube.com/watch?v=25jFGibqriw",
           "status": "source-listed; preview before use",
           "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
         }
@@ -135,9 +151,9 @@
       ],
       "videos": [
         {
-          "title": "Measurement of Time and Motion",
+          "title": "Changes Around Us: Physical and Chemical",
           "provider": "KVS eContent video directory",
-          "url": "https://www.youtube.com/watch?v=z95wouWVXKQ",
+          "url": "https://www.youtube.com/watch?v=u4iGqMzF8KE",
           "status": "source-listed; preview before use",
           "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
         }
@@ -183,6 +199,15 @@
       ],
       "activities": [
         "Make a labelled diagram or observation table, then write a short evidence-based explanation."
+      ],
+      "videos": [
+        {
+          "title": "Life Processes in Animals",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=ZBkfl9EdZBQ",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+        }
       ]
     },
     {
@@ -204,6 +229,22 @@
       ],
       "activities": [
         "Make a labelled diagram or observation table, then write a short evidence-based explanation."
+      ],
+      "videos": [
+        {
+          "title": "Life Processes in Animals",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=ZBkfl9EdZBQ",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+        },
+        {
+          "title": "Life Processes in Plants",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=ZS2gZt7EOx4",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+        }
       ]
     },
     {
@@ -249,9 +290,9 @@
       ],
       "videos": [
         {
-          "title": "Life Processes in Plants",
+          "title": "Measurement of Time and Motion",
           "provider": "KVS eContent video directory",
-          "url": "https://www.youtube.com/watch?v=ZS2gZt7EOx4",
+          "url": "https://www.youtube.com/watch?v=z95wouWVXKQ",
           "status": "source-listed; preview before use",
           "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
         }
@@ -276,6 +317,15 @@
       ],
       "activities": [
         "Make a labelled diagram or observation table, then write a short evidence-based explanation."
+      ],
+      "videos": [
+        {
+          "title": "Electricity: Circuits and their Components",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=kxK8s7wJ2g8",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+        }
       ]
     },
     {
@@ -297,6 +347,15 @@
       ],
       "activities": [
         "Make a labelled diagram or observation table, then write a short evidence-based explanation."
+      ],
+      "videos": [
+        {
+          "title": "Light: Shadows and Reflections",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=rVdvifWp5-4",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+        }
       ]
     },
     {
