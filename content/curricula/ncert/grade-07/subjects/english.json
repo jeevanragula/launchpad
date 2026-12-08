@@ -261,5 +261,97 @@
       "status": "source-listed; preview before use",
       "sourceUrl": "https://nvsecontent.com/english/class-7/video-lesson/"
     }
+  ],
+  "chapters": [
+    {
+      "id": "english-chapter-01",
+      "number": 1,
+      "title": "The Day the River Spoke",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "english-chapter-02",
+      "number": 2,
+      "title": "Try Again",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "english-chapter-03",
+      "number": 3,
+      "title": "Three Days to See",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "english-chapter-04",
+      "number": 4,
+      "title": "Animals, Birds, and Dr. Dolittle",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "english-chapter-05",
+      "number": 5,
+      "title": "A Funny Man",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "english-chapter-06",
+      "number": 6,
+      "title": "Say the Right Thing",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "english-chapter-07",
+      "number": 7,
+      "title": "My Brother's Great Invention",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "english-chapter-08",
+      "number": 8,
+      "title": "Paper Boats",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "english-chapter-09",
+      "number": 9,
+      "title": "North, South, East, West",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "english-chapter-10",
+      "number": 10,
+      "title": "The Tunnel",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "english-chapter-11",
+      "number": 11,
+      "title": "Travel",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "english-chapter-12",
+      "number": 12,
+      "title": "Conquering the Summit",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "english-chapter-13",
+      "number": 13,
+      "title": "A Homage to Our Brave Soldiers",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "english-chapter-14",
+      "number": 14,
+      "title": "My Dear Soldiers",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "english-chapter-15",
+      "number": 15,
+      "title": "Rani Abbakka",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    }
   ]
 }
