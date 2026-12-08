@@ -6,336 +6,176 @@
     "g7-g7-computational-thinking-ai-1": {
       "grade": 7,
       "subject": "Computational Thinking & AI",
-      "topic": "Decomposition",
+      "topic": "Decomposition and Abstraction",
       "connections": [
-        {
-          "examId": "sof-icso",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
         {
           "examId": "silverzone-ai",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         },
         {
           "examId": "silverzone-computer",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "ioi",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "cuet-ug",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "clat",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         },
         {
           "examId": "bebras",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         }
       ]
     },
     "g7-g7-computational-thinking-ai-2": {
       "grade": 7,
       "subject": "Computational Thinking & AI",
-      "topic": "Pattern recognition",
+      "topic": "Pattern Recognition and Generalisation",
       "connections": [
-        {
-          "examId": "sof-icso",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
         {
           "examId": "silverzone-ai",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         },
         {
           "examId": "silverzone-computer",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "ioi",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "cuet-ug",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "clat",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         },
         {
           "examId": "bebras",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         }
       ]
     },
     "g7-g7-computational-thinking-ai-3": {
       "grade": 7,
       "subject": "Computational Thinking & AI",
-      "topic": "Algorithms",
+      "topic": "Algorithm Design and Conditional Logic",
       "connections": [
-        {
-          "examId": "sof-icso",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
         {
           "examId": "silverzone-ai",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         },
         {
           "examId": "silverzone-computer",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "ioi",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "cuet-ug",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "clat",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         },
         {
           "examId": "bebras",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         }
       ]
     },
     "g7-g7-computational-thinking-ai-4": {
       "grade": 7,
       "subject": "Computational Thinking & AI",
-      "topic": "Data representation",
+      "topic": "Constraint Reasoning and Optimisation",
       "connections": [
-        {
-          "examId": "sof-icso",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
         {
           "examId": "silverzone-ai",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         },
         {
           "examId": "silverzone-computer",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "ioi",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "cuet-ug",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "clat",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         },
         {
           "examId": "bebras",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         }
       ]
     },
     "g7-g7-computational-thinking-ai-5": {
       "grade": 7,
       "subject": "Computational Thinking & AI",
-      "topic": "Digital citizenship",
+      "topic": "AI Domains and Applications",
       "connections": [
-        {
-          "examId": "sof-icso",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
         {
           "examId": "silverzone-ai",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         },
         {
           "examId": "silverzone-computer",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "ioi",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "cuet-ug",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "clat",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         },
         {
           "examId": "bebras",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         }
       ]
     },
     "g7-g7-computational-thinking-ai-6": {
       "grade": 7,
       "subject": "Computational Thinking & AI",
-      "topic": "AI concepts",
+      "topic": "AI in Industries",
       "connections": [
-        {
-          "examId": "sof-icso",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
         {
           "examId": "silverzone-ai",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         },
         {
           "examId": "silverzone-computer",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "ioi",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "cuet-ug",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "clat",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         },
         {
           "examId": "bebras",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         }
       ]
     },
     "g7-g7-computational-thinking-ai-7": {
       "grade": 7,
       "subject": "Computational Thinking & AI",
-      "topic": "Bias and responsible AI",
+      "topic": "Data Visualization and Analysis",
       "connections": [
-        {
-          "examId": "sof-icso",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
         {
           "examId": "silverzone-ai",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         },
         {
           "examId": "silverzone-computer",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "ioi",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "cuet-ug",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "clat",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         },
         {
           "examId": "bebras",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         }
       ]
     },
     "g7-g7-computational-thinking-ai-8": {
       "grade": 7,
       "subject": "Computational Thinking & AI",
-      "topic": "Block-based programming",
+      "topic": "Ethics and AI Bias Awareness",
       "connections": [
-        {
-          "examId": "sof-icso",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
         {
           "examId": "silverzone-ai",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         },
         {
           "examId": "silverzone-computer",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "ioi",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "cuet-ug",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
-        },
-        {
-          "examId": "clat",
-          "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         },
         {
           "examId": "bebras",
           "relationship": "broad-theme-connection",
-          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+          "note": "Broad skill connection only; verify the current competition syllabus and grade eligibility."
         }
       ]
     }
