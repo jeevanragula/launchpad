@@ -106,4 +106,4 @@ GitHub Actions runs content validation, TypeScript checks and the production bui
 
 ## Current limitations
 
-The existing child and parent screens are being migrated incrementally to consume the new lesson catalogue. The content authoring foundation is in place, but a visual multi-editor CMS, teacher/parent publishing roles, and the full mastery/session analytics experience remain separate product milestones. Do not treat a lesson file being present as proof that it has been reviewed or is already shown in the learner UI.
+The child topic view now discovers and renders published lesson files automatically. The new-topic CLI currently provides no-code curriculum additions for the active NCERT Grade 6 catalogue; other board/grade curriculum migrations will follow the same schema. A visual multi-editor CMS, teacher/parent publishing roles, evidence-based mastery, session analytics, streaks, weekly goals and rest/screen-time controls remain separate product milestones. Draft files are never shipped to the public lesson catalogue.
