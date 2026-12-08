@@ -547,11 +547,11 @@ export default function Launchpad() {
           <p className="muted">{grade.status}</p><p className="muted tiny">{grade.curriculumAuthority}</p>
           <div className="search-box"><Search size={16}/><input value={gradeSearch} onChange={e=>setGradeSearch(e.target.value)} placeholder="Search subjects, books or topics…"/>{gradeSearch&&<button onClick={()=>setGradeSearch("")}><X size={14}/></button>}</div>
           <div className="revision-list">{subjects.map(item=>{
-            const completed=item.topics.filter((_,i)=>!!gradeProgress["g"+selectedGrade+"-"+item.id+"-"+(item.topicDetails?.[i]?.chapterId || i)]).length;
+            const completed=item.topics.filter((_,i)=>!!gradeProgress["g"+selectedGrade+"-"+item.id+"-"+(selectedGrade===7 && item.topicDetails?.[i]?.chapterId ? item.topicDetails[i].chapterId : i)]).length;
             return <article className="revision-card" key={item.id}><div>
               <span className="daily-subject">{item.name} · {completed}/{item.topics.length} topics explored</span><h3>{item.book}</h3>
               <div className="goal-list">{item.topics.map((t,index)=>{
-                const key="g"+selectedGrade+"-"+item.id+"-"+(item.topicDetails?.[index]?.chapterId || index);
+                const key="g"+selectedGrade+"-"+item.id+"-"+(selectedGrade===7 && item.topicDetails?.[index]?.chapterId ? item.topicDetails[index].chapterId : index);
                 const detail=item.topicDetails?.[index];
                 const mapped=gradeTopicExamMap["g"+selectedGrade+"-"+item.id+"-"+(index+1)];
                 const names=(mapped?.connections||[]).map(c=>gradeExamCatalogue?.exams.find(e=>e.id===c.examId)?.name).filter(Boolean);
