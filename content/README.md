@@ -35,6 +35,7 @@ content/
 │   └── grade-07..grade-12/
 └── reasoning/
     └── ncert/grade-06.json
+    └── ncert/grade-07.json
 ```
 
 ### Current layout conventions
@@ -86,6 +87,10 @@ To add a grade or age band:
 - Hints support learning without revealing the answer immediately.
 - Learners are invited to explain their thinking.
 - Visual/spatial items should use accessible diagrams with alt text rather than emoji or colour alone.
+
+## Khan Academy and YouTube learning resources
+
+Grade 6 and Grade 7 topic cards show a Khan Academy search link generated from the grade, subject and topic, plus a YouTube discovery link. These searches help learners find relevant lessons and practice but are not curated or individually verified course mappings. When a direct Khan Academy lesson is confirmed, store its exact URL and verification date in the topic resource data rather than replacing the discovery link.
 
 ## YouTube and external learning videos
 
