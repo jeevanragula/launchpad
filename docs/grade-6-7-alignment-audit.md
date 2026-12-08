@@ -1,58 +1,62 @@
-# Grade 6–7 alignment and resource audit
+# Grade 6–7 alignment and Grade 7 content-quality audit
 
 Reviewed: 2026-12-09  
-Scope: canonical NCERT grade manifests, Grade 7 subject JSON files, topic-resource UI, reasoning-bank catalogue generation and Olympiad navigation.
+Scope: canonical NCERT grade manifests, Grade 7 topic guides, chapter relationships, learning resources, reasoning banks, exam mappings and organiser schedules.
 
-## Structural comparison
+## Structural alignment
 
-| Area | Grade 6 | Grade 7 | Finding |
-|---|---:|---:|---|
-| Subject files | 4 | 8 | Same manifest → subject-file model; Grade 7 includes additional language and enrichment subjects |
-| Topic count in manifest | 124 | 73 | Counts are manifest declarations; Grade 7 has a smaller but broader subject catalogue |
-| Subject-level learning guides | Yes | Yes | Both use topic-level learning records |
-| Chapter inventories | Chapter objects in core subjects | Available for Mathematics, Science, Social Science and English; absent for Hindi and Sanskrit | Similar but not yet uniform |
-| Direct topic YouTube links | Curated resource catalogue and topic discovery | Selected direct links in Mathematics, Science and Social Science; none in English, Hindi, Sanskrit, CT/AI or Arts/PE | Uneven |
-| Khan Academy | Existing Grade 6 resource records | No curated Grade 7 per-topic mappings | Topic-search discovery links are now shown in the grade library for all topics; they are not verified lesson mappings |
-| Logical reasoning | Published bank | Published bank added in this change | Both grades available; Grade 7 needs editorial/classroom review |
+Grades 6 and 7 share the same source-of-truth pattern: board → grade manifest → one subject JSON per subject → topic-level learning records. Grade 7 has eight subject files and Grade 6 has four core subjects. The broader Grade 7 subject set is intentional; optional subjects should not be mistaken for a claim that every school offers them.
 
-## Grade 7 subject-level snapshot
+Grade 7 now has 76 topic records across eight subjects. Every topic has a subject-specific description, learning objectives, examples, misconceptions and an activity. Manifest counts and topic IDs are checked against the subject files.
 
-The eight Grade 7 subject files contain 73 topic records in total. The core subject files contain chapter inventories: Mathematics (15), Science (12), Social Science (12) and English (15). Hindi and Sanskrit currently have no chapter inventory. Computational Thinking & AI and Arts/PE/Vocational Education are structured as topic outlines.
+| Subject | Topics | Chapter inventory | Topic-to-chapter links | Topic video links |
+|---|---:|---:|---:|---:|
+| Mathematics | 15 | 15 | 15 | 12 |
+| Science | 12 | 12 | 12 | 8 |
+| Social Science | 12 | 12 | 12 | 10 |
+| English | 6 skill strands | 15 literature chapters | Skill strands intentionally not forced onto individual chapters | 0 |
+| Hindi | 6 skill strands | Not supplied | Not applicable | 0 |
+| Sanskrit | 8 skill strands | Not supplied | Not applicable | 0 |
+| Computational Thinking & AI | 8 skill strands | Not a textbook chapter inventory | Not applicable | 0 |
+| Arts, PE & Vocational Education | 9 skill strands | Not supplied | Not applicable | 0 |
 
-Direct topic video counts at review time:
+For Mathematics, the 15 topic guides now follow the 15 Ganita Prakash chapter titles. For Science and Social Science, the 12 topic guides follow the listed 12-chapter inventories. Chapter IDs are explicit in the topic records and displayed on the topic cards. The English strand remains a set of reading/writing/speaking skills; the 15 literature chapter titles are shown separately rather than inventing a false one-to-one mapping. Hindi and Sanskrit chapter inventories remain unfilled until the prescribed textbook edition is confirmed.
 
-| Subject | Topics | Direct videos |
-|---|---:|---:|
-| Mathematics | 12 | 12 |
-| Science | 12 | 11 |
-| Social Science | 12 | 10 |
-| English | 6 | 0 |
-| Hindi | 6 | 0 |
-| Sanskrit | 8 | 0 |
-| Computational Thinking & AI | 8 | 0 |
-| Arts, PE & Vocational Education | 9 | 0 |
+## Learning-resource policy
 
-The absence of a direct video does not mean a topic has no external learning resource: the UI provides a topic-specific YouTube discovery link and now a Khan Academy search link. Search results must be previewed for grade fit and correctness.
+- Mathematics links directly to Khan Academy's **KA Math Class 7 (New NCF)** course: https://www.khanacademy.org/math/ka-math-class-7-ncf. Its 15-unit sequence matches the current 15 chapter titles.
+- Science links to Khan Academy's **Practice Course Grade 7 Science** as supplemental practice only: https://www.khanacademy.org/science/grade-7-science. It includes topics outside the current NCERT chapter list and is not labelled as NCERT-aligned.
+- Khan Academy topic-search links appear only for subjects with an explicit Khan Academy course record. Language, Arts and other subjects no longer show irrelevant generic Khan Academy links.
+- All topics retain YouTube discovery links. Direct videos remain labelled source-listed and should be previewed before classroom use. Existing KVS eContent video links were retained and mapped to matching Science chapter topics; the links are not presented as independently reviewed endorsements.
+- No direct video is invented for a topic simply to fill a count. Subjects without a suitable direct video use a topic-specific YouTube search link.
 
-## Changes in this update
+## Logical reasoning
 
-- Added `content/reasoning/ncert/grade-07.json`: 15 original questions across number patterns, mathematical reasoning, analogies, spatial visualization, arrangements, syllogisms and multi-step puzzles. Each question has a difficulty, hint, worked reasoning explanation and a prompt asking the learner to justify the method.
-- The existing content generator recursively discovers published reasoning banks and generates the runtime index, so the Grade 7 bank appears in the reasoning selector after `npm run build:content`.
-- Added Khan Academy search links beside YouTube discovery on every topic card in the grade library. These are search links, not claims that a particular Khan Academy lesson has been checked against the topic.
-- Added the Grade 7–12 exam pathway catalogue to the main Exams & Olympiads view, in addition to the grade library's existing exam section.
-- Archived the standalone root-level `olympiads.html` under `docs/archive/`. A root HTML file is not an App Router page and was not part of the Next.js route structure. The in-app catalogue now displays Grade 7–12 pathways, but the standalone page's dated 2026–27 calendar has not yet been migrated into structured data.
+Grade 6 and Grade 7 now both have published NCERT reasoning banks. Grade 7 contains 15 original questions across seven skills: number patterns, mathematical reasoning, analogies, spatial visualization, arrangements, syllogisms and multi-step puzzles. The question bank includes Foundation, Core and Challenge questions, hints, worked explanations and prompts for learners to justify their reasoning. The answer keys and option sets pass structural checks; teacher/classroom review is still recommended for pedagogical calibration.
 
-## Remaining content-quality work
+## Exam mappings and calendar
 
-1. Grade 7 is not yet at Grade 6's depth. Some language and enrichment subject files reuse broad example patterns; they need subject-specific worked examples, misconceptions, activities and assessments.
-2. Chapter inventories and topic-to-chapter relationships need to be made consistent across all Grade 7 subjects. Do not infer a chapter mapping where the source does not support it.
-3. Curate direct Khan Academy course/unit/lesson URLs for each suitable topic and record a verification date. Current links are discovery searches only.
-4. Add suitable, reviewed video and reading resources for English, Hindi, Sanskrit, Computational Thinking & AI, and Arts/PE/Vocational Education.
-5. Migrate the archived Olympiad calendar into canonical JSON with source, published-date, eligibility, date-status and review metadata. Annual dates must be checked against organiser notices before being presented as current.
-6. Validate question answers and difficulty with a teacher or learner pilot; automated schema validation cannot establish pedagogical quality.
+- Rebuilt Grade 7 topic-to-exam mapping keys to match the application’s actual subject IDs and topic order. The former mapping keys used shorthand subject IDs and did not match the UI lookup keys.
+- Updated the Grade 7 Mathematics mapping count from 12 to 15 and mapped every topic across all eight subjects.
+- Migrated the dated Olympiad schedule into canonical `content/exams/india/grade-07-12/manifest.json` data. The build now emits the calendar into the runtime catalogue, and the main Exams & Olympiads page plus grade-specific pages render it.
+- The calendar includes 40 event records spanning SOF, SilverZone live schedule references, Unified Council, HBCSE/IAPT and IARCS. Official schedule links and eligibility caveats are shown with each record. SilverZone dates are deliberately not copied from the archived prototype because the current official schedule is embedded in a live page and the dates could not be independently extracted; Launchpad links to the current official schedule instead.
+- Past and upcoming dates are labelled dynamically. Unannounced dates remain pending; tentative months are not rendered as confirmed dates.
+- Grade eligibility is explicit. For example, IOQM/RMO/INMO and NSEJS are not shown as Grade 7 eligible; they appear only for their applicable grade ranges.
 
-## Validation performed in this review
+## Validation performed
 
-- Checked Grade 6 and Grade 7 manifest structure and subject counts.
-- Checked Grade 7 reasoning question IDs are unique, every answer appears in its options, and all seven declared skills are represented.
-- No GitHub Actions were dispatched. A local npm/typecheck/production build was not run from this environment; run the documented validation commands after pulling the changes.
+- Compared all eight Grade 7 subject files with the Grade 7 curriculum manifest and mapping manifest.
+- Checked all 76 topic records have descriptions, objectives, examples, misconceptions and activities.
+- Checked Mathematics, Science and Social Science topic-to-chapter IDs resolve to existing chapter records.
+- Checked direct video counts, learning-resource metadata, and duplicate examples/activities.
+- Checked all Grade 7 topic mapping keys exist and align to topic indices.
+- Checked 15 Grade 7 reasoning questions have unique IDs and answer values present in their option lists.
+- Checked the 40 calendar event records have unique IDs, official HTTPS URLs and explicit grade ranges.
+- GitHub Actions were not dispatched. A local npm install/typecheck/production build could not be run in this environment because the GitHub repository could not be cloned; run the repository's documented local validation commands after pulling these commits.
+
+## Remaining editorial review
+
+1. Confirm Hindi and Sanskrit chapter inventories against the exact school-prescribed NCERT/state-board editions before adding chapter IDs.
+2. Preview each linked YouTube video and record a human review status; source-directory presence alone is not an endorsement.
+3. Review Grade 7 explanations and activities with a teacher or learner pilot, especially sensitive health topics and the age calibration of reasoning challenges.
+4. Keep annual dates and eligibility under review as organisers publish updates. The organiser notice takes precedence over this calendar.
