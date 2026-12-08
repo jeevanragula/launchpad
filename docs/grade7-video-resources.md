@@ -8,6 +8,10 @@ Grade 7 subject files keep video references with the relevant topic or chapter:
 - `content/curricula/ncert/grade-07/subjects/english.json`
 - `content/curricula/ncert/grade-07/subjects/hindi.json`
 - `content/curricula/ncert/grade-07/subjects/sanskrit.json`
+- `content/curricula/ncert/grade-07/subjects/computational-thinking-ai.json`
+- `content/curricula/ncert/grade-07/subjects/art-education.json`
+- `content/curricula/ncert/grade-07/subjects/physical-education-wellbeing.json`
+- `content/curricula/ncert/grade-07/subjects/vocational-education.json`
 
 Each subject may contain:
 - `topics[].videos[]`: a direct video linked to a topic when the match is meaningful.
