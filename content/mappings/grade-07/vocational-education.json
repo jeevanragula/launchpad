@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "grade": 7,
+  "subject": "vocational-education",
+  "topics": {
+    "g7-g7-vocational-education-1": {
+      "grade": 7,
+      "subject": "Vocational Education",
+      "topic": "Design Thinking",
+      "connections": []
+    },
+    "g7-g7-vocational-education-2": {
+      "grade": 7,
+      "subject": "Vocational Education",
+      "topic": "Making and Prototyping",
+      "connections": []
+    },
+    "g7-g7-vocational-education-3": {
+      "grade": 7,
+      "subject": "Vocational Education",
+      "topic": "Community Projects",
+      "connections": []
+    }
+  }
+}
