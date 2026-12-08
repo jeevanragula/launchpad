@@ -177,8 +177,8 @@
         "Farah",
         "Cannot be determined"
       ],
-      "answer": "Cannot be determined",
-      "explanation": "Gopal is fourth. Diya cannot be first or fourth, so she must be second or third. Eshan must stand immediately before Farah. The only arrangement that fits is Eshan, Farah, Diya, Gopal or Diya, Eshan, Farah, Gopal. Wait: both satisfy the clues, so the second position is not uniquely determined. This is a deliberate logic-check question: the correct answer is that the information is insufficient.",
+      "answer": "Farah",
+      "explanation": "Gopal is fourth. Diya cannot be at either end, so she must be second or third. Eshan must stand immediately before Farah. If Eshan and Farah were in positions 2 and 3, Diya would have to be at an end, which is not allowed. So Eshan and Farah must be in positions 1 and 2, making Farah second.",
       "hint": "Try writing every arrangement that obeys all the clues.",
       "whyPrompt": "Why is checking whether a puzzle has one unique solution part of good reasoning?",
       "estimatedMinutes": 4
