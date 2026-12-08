@@ -33,7 +33,7 @@ const g6runtime={subjects:g6subjectIndex,chapters:g6chapters,resources:{
   mathCourse:"https://www.khanacademy.org/math/class-6-ncf",
   ciet:"https://ciet.ncert.gov.in/activity/grade6"
 },curriculumVersion:"NCERT Grade 6 · 2026–27"};
-fs.writeFileSync(path.join(out,"data.js"),"(function(){\\nwindow.LAUNCHPAD_DATA="+JSON.stringify(g6runtime)+";\\n})();\\n");
+fs.writeFileSync(path.join(out,"data.js"),`(function(){\nwindow.LAUNCHPAD_DATA=${JSON.stringify(g6runtime)};\n})();\n`);
 
 // Publish authored reasoning banks as static data. Content stays canonical under content/.
 const reasoningRoot=path.join(base,"reasoning");
