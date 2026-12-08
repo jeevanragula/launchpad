@@ -17,7 +17,8 @@ content/
 │   └── ncert/
 │       ├── index.json
 │       ├── grade-06/
-│       │   ├── runtime.js
+│       │   ├── manifest.json
+│       │   ├── subjects/ (one JSON file per subject)
 │       │   ├── textbooks.json
 │       │   ├── resources/
 │       │   ├── mappings/
@@ -42,12 +43,12 @@ content/
 - `schemas/` contains JSON Schemas for the supported content contracts.
 - `curricula/ncert/index.json` is the grade catalogue for NCERT source content.
 - Grades 7–12 use one `manifest.json` and one file per subject under `subjects/`.
-- Grade 6 retains a richer, earlier content layout: its runtime curriculum source is `curricula/ncert/grade-06/runtime.js`; related resources, mappings, enrichment, gaps, popular topics, exam catalogue and textbook metadata are grouped in their own subdirectories.
+- Grade 6 and Grades 7–12 now share the same grade manifest and one-subject-per-file convention. Grade 6 subject files retain chapter-level detail and flattened topic records; Grades 7–12 use the same subject envelope with topic outlines and optional chapter inventories.
 - Grade 7–12 exam pathways are grouped under `exams/india/grade-07-12/`.
 - Grade 7–12 topic-to-exam mappings are separated under `mappings/grade-XX/`.
 - Reasoning banks are cross-curricular and live separately under `reasoning/<board>/`.
 
-The Grade 6 source layout and Grade 7–12 layout are not yet fully normalized. Do not assume the same manifest or subject-file convention exists for every grade. The generator in `scripts/build-content.mjs` is the executable source of truth for which files are read and which runtime catalogues are produced.
+The Grade 6 source layout and Grade 7–12 layout are not yet fully normalized. Do not assume the same manifest or subject-file convention exists for every grade. The generator in `scripts/build-content.mjs` is the executable source of truth for which files are read and which runtime catalogues are produced. Grade 6's `public/data.js` is generated from its subject JSON files, not maintained as a separate source file.
 
 ## Adding or updating curriculum content
 
@@ -85,6 +86,10 @@ To add a grade or age band:
 - Learners are invited to explain their thinking.
 - Visual/spatial items should use accessible diagrams with alt text rather than emoji or colour alone.
 
+## YouTube and external learning videos
+
+Each topic in the grade library exposes a topic-specific YouTube search link. Grade 7 also includes direct chapter video links where a matching video was listed in the KVS eContent directory. These links are marked `source-listed; preview before use`; they are not independently endorsed or guaranteed to remain available. Preview the creator, language, age suitability and accuracy before assigning a video. See [Grade 7 video sources](../docs/grade7-video-resources.md).
+
 ## Validation and generated output
 
 ```bash
@@ -99,7 +104,7 @@ Generated runtime files include Grade 6 catalogues, Grade 7–12 curriculum/exam
 
 ## Coverage and limitations
 
-- The currently published reasoning bank is NCERT Grade 6 (approximately ages 10–12).
+- The currently published reasoning bank is NCERT Grade 6 (approximately ages 10–12). Grade 7 now has original topic-level learning guides and a chapter video index for Mathematics, Science, Social Science and English; remaining subjects have topic-level guides and YouTube discovery links.
 - Grade 6 curriculum content is an editorial learning outline; do not claim exhaustive textbook transcription.
 - Grades 7–12 contain curriculum and exam discovery catalogues, not complete lesson libraries.
 - Telangana State Board, ICSE/ISC and Cambridge IGCSE are registered expansion targets; add verified content before describing them as populated.
