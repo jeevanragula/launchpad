@@ -34,7 +34,7 @@ const defaultTopic = (): TopicRecord => ({ status: "Not started", steps: [false,
 const cx = (...parts: (string | false | undefined)[]) => parts.filter(Boolean).join(" ");
 const topicKey = (chapterId: string, index: number) => chapterId + "-" + index;
 const readLocal = (): Store => {
-  try { return JSON.parse(localStorage.getItem(LOCAL_KEY) || '{"topics":{}}') as Store; }
+  try { return JSON.parse(localStorage.getItem(LOCAL_KEY) || localStorage.getItem("launchpad-learning-v2") || '{"topics":{}}') as Store; }
   catch { return emptyStore; }
 };
 const mergeStores = (local: Store, cloud: Store): Store => {
@@ -192,7 +192,7 @@ export default function Launchpad() {
   }), [curriculum, allTopics, getState]);
   const dueTopics = useMemo(() => allTopics.filter(t => {
     const state = getState(t.id);
-    return state.reviewAt && state.reviewAt <= Date.now() && state.status !== "Mastered";
+    return state.reviewAt && state.reviewAt <= Date.now();
   }).sort((a, b) => (getState(a.id).reviewAt || 0) - (getState(b.id).reviewAt || 0)), [allTopics, getState]);
   const currentTopic = allTopics.find(t => t.id === topicId) || null;
   const currentChapter = curriculum?.chapters.find(c => c.id === chapterId) || null;
