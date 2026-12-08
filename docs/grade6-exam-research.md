@@ -44,8 +44,13 @@ SOF Class 6 topics include current NCERT chapter themes plus reasoning and highe
 - International Olympiad of Mathematics (iOM): https://www.silverzone.org/iom
 - International Olympiad of Science (iOS): https://www.silverzone.org/ios
 - STEM Innovation Olympiad: https://www.silverzone.org/stem
-- Computer Olympiad: https://www.silverzone.org/Computer-Olympiad/
+- International Computer Science Olympiad (iCSO): https://www.silverzone.org/Computer-Olympiad/
 - General Knowledge Olympiad: https://www.silverzone.org/General-Knowledge-Olympiad
+- English Language Olympiad (iOEL): https://www.silverzone.org/English-Olympiad/
+- Artificial Intelligence Olympiad (iAIO): https://test.silverzone.org/ai-Olympiad/
+- Social Studies Olympiad (iSSO): https://www.silverzone.org/Social-Studies-Olympiad
+- Reasoning and Mental Ability Olympiad (iRAO): https://www.silverzone.org/Reasoning-Olympiad
+- Hindi Olympiad (ABHO): https://test.silverzone.org/Hindi-Olympiad/
 
 ### Computational thinking
 
@@ -55,7 +60,7 @@ Bebras is a computational-thinking challenge, not a conventional subject olympia
 
 ## Cross-exam topic synthesis
 
-The companion `public/popular-exam-topics.json` groups recurring topics across organiser syllabi:
+The current catalogue contains 22 pathways (including future NSEJS as a non-eligible pathway), with 14 current-grade school competition entries. The SilverZone list also includes iOEL, iAIO, iSSO, iRAO and ABHO. The companion `public/popular-exam-topics.json` groups recurring topics across organiser syllabi:
 
 - Mathematics: number sense, patterns, factors/multiples, primes, HCF/LCM, fractions/decimals, percentages, ratio, profit/loss, algebraic thinking, geometry, mensuration, data handling, calendar/clock puzzles and mathematical logic.
 - Science: scientific method, food/nutrition, biodiversity, materials and mixtures, water, air/resources, magnets, measurement/motion/temperature, light, electricity, space and evidence interpretation.
