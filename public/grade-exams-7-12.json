@@ -457,23 +457,6 @@
       ]
     },
     {
-      "id": "nsecc",
-      "name": "National Standard Examination in Astronomy/Junior Science pathways",
-      "organiser": "IAPT / HBCSE",
-      "grades": "Check current HBCSE programme",
-      "category": "National Olympiad pathway",
-      "subjects": [
-        "Science"
-      ],
-      "url": "https://olympiads.hbcse.tifr.res.in/",
-      "syllabusUrl": "https://olympiads.hbcse.tifr.res.in/",
-      "status": "Check current programme names and rules",
-      "topics": [
-        "Science reasoning",
-        "Problem solving"
-      ]
-    },
-    {
       "id": "ioi",
       "name": "Indian Computing Olympiad (ICO)",
       "organiser": "Indian Association for Research in Computing Science (IARCS)",
@@ -645,6 +628,154 @@
         "History",
         "Geography",
         "Current affairs"
+      ]
+    },
+    {
+      "id": "silverzone-reasoning",
+      "name": "SilverZone International Reasoning and Mental Ability Olympiad (iRAO)",
+      "organiser": "SilverZone Foundation",
+      "grades": "1–12",
+      "category": "Olympiad",
+      "subjects": [
+        "Reasoning",
+        "Mental ability"
+      ],
+      "url": "https://www.silverzone.org/Reasoning-Olympiad",
+      "syllabusUrl": "https://www.silverzone.org/Reasoning-Olympiad",
+      "status": "Annual; verify current cycle",
+      "topics": [
+        "Verbal reasoning",
+        "Non-verbal reasoning",
+        "Quantitative aptitude",
+        "Patterns and series",
+        "Analytical reasoning"
+      ]
+    },
+    {
+      "id": "silverzone-hindi",
+      "name": "SilverZone Akhil Bharatiya Hindi Olympiad (ABHO)",
+      "organiser": "SilverZone Foundation",
+      "grades": "1–10",
+      "category": "Olympiad",
+      "subjects": [
+        "Hindi"
+      ],
+      "url": "https://test.silverzone.org/Hindi-Olympiad/",
+      "syllabusUrl": "https://test.silverzone.org/Hindi-Olympiad/",
+      "status": "Annual; verify current cycle",
+      "topics": [
+        "Hindi grammar",
+        "Vocabulary",
+        "Comprehension",
+        "Language usage"
+      ]
+    },
+    {
+      "id": "silverzone-stem",
+      "name": "SilverZone STEM Innovation Olympiad",
+      "organiser": "SilverZone Foundation",
+      "grades": "1–10",
+      "category": "Olympiad",
+      "subjects": [
+        "Science",
+        "Technology",
+        "Engineering",
+        "Mathematics"
+      ],
+      "url": "https://www.silverzone.org/stem",
+      "syllabusUrl": "https://www.silverzone.org/stem",
+      "status": "Annual; verify current cycle",
+      "topics": [
+        "Science applications",
+        "Engineering design",
+        "Mathematics",
+        "Technology",
+        "Problem solving"
+      ]
+    },
+    {
+      "id": "bebras",
+      "name": "Bebras Computational Thinking Challenge",
+      "organiser": "Bebras India",
+      "grades": "School students; age-group rules apply",
+      "category": "Computational thinking challenge",
+      "subjects": [
+        "Computing",
+        "Logic"
+      ],
+      "url": "https://www.bebras.in/",
+      "syllabusUrl": "https://www.bebras.in/",
+      "status": "Annual; verify current age groups and school coordinator registration",
+      "topics": [
+        "Algorithms",
+        "Abstraction",
+        "Pattern recognition",
+        "Decomposition",
+        "Logical problem solving"
+      ]
+    },
+    {
+      "id": "cbse-aryabhata",
+      "name": "CBSE Aryabhata Ganit Challenge",
+      "organiser": "CBSE",
+      "grades": "8–10 (current circular applies)",
+      "category": "Mathematics challenge",
+      "subjects": [
+        "Mathematics",
+        "Reasoning"
+      ],
+      "url": "https://cbseacademic.nic.in/",
+      "syllabusUrl": "https://cbseacademic.nic.in/",
+      "status": "Circular-based; check current year notification",
+      "topics": [
+        "Mathematical reasoning",
+        "Numeracy",
+        "Real-life mathematics",
+        "Problem solving"
+      ]
+    },
+    {
+      "id": "cbse-heritage",
+      "name": "CBSE Heritage India Quiz",
+      "organiser": "CBSE",
+      "grades": "6–12 (current circular applies)",
+      "category": "Quiz",
+      "subjects": [
+        "History",
+        "Culture",
+        "Heritage",
+        "General knowledge"
+      ],
+      "url": "https://cbseacademic.nic.in/",
+      "syllabusUrl": "https://cbseacademic.nic.in/",
+      "status": "Circular-based; check current year notification",
+      "topics": [
+        "Indian heritage",
+        "History",
+        "Culture",
+        "Architecture",
+        "Traditions"
+      ]
+    },
+    {
+      "id": "nso-junior",
+      "name": "National Science Olympiad pathway (NSEJS)",
+      "organiser": "IAPT / HBCSE",
+      "grades": "8–10 (age and eligibility rules apply)",
+      "category": "National Olympiad",
+      "subjects": [
+        "Physics",
+        "Chemistry",
+        "Biology"
+      ],
+      "url": "https://www.iapt.org.in/",
+      "syllabusUrl": "https://olympiads.hbcse.tifr.res.in/",
+      "status": "Annual; current age and class rules apply",
+      "topics": [
+        "Physics",
+        "Chemistry",
+        "Biology",
+        "Scientific reasoning"
       ]
     }
   ]
