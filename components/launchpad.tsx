@@ -36,7 +36,7 @@ type ExamRecord = { id: string; name: string; organiser: string; grade: string; 
 type TopicExamMap = Record<string, { topic: string; subject: string; chapter: string; exams: { examId: string; relationship: string; note: string }[] }>;
 type EnrichmentModule = { id: string; subject: string; title: string; sourceExams: string[]; goals: string[]; example: string; questions: { prompt: string; options: string[]; answer: string; explanation: string }[] };
 type CurriculumGap = { subject: string; topic: string; why: string; sourceExamIds: string[]; kind: string };
-type TextbookRecord = { id: string; subject: string; title: string; language: string; chapters: number | null; officialUrl: string; linkType: string; coverage: string };
+type TextbookRecord = { id: string; subject: string; title: string; language: string; chapters: number | null; chapterTitles?: string[]; officialUrl: string; linkType: string; coverage: string };
 type PopularTopicGroup = { id: string; name: string; topics: string[]; exams: string[] };
 type Curriculum = { subjects: { name: string; book: string; chapters: number; course?: string | null }[]; chapters: Chapter[]; resources: { mathCourse: string; ciet: string } };
 declare global { interface Window { LAUNCHPAD_DATA?: Curriculum } }
@@ -386,7 +386,7 @@ export default function Launchpad() {
       </section>
       <section className="panel"><div className="panel-title"><div><span className="section-kicker">OFFICIAL TEXTBOOK LIBRARY</span><h2>NCERT Class 6 books and PDFs</h2></div><BookOpen size={20}/></div>
         <p className="muted">Open the official NCERT portal to read or download complete books and individual chapters. Launchpad links to NCERT and does not host or redistribute textbook PDFs.</p>
-        <div className="revision-list">{textbookCatalog.map(book=><article className="revision-card" key={book.id}><div><span className="daily-subject">{book.subject} · {book.language}{book.chapters ? ` · ${book.chapters} chapters` : ""}</span><h3>{book.title}</h3><p>{book.coverage}</p><small className="muted">{book.linkType}</small></div><div className="revision-actions"><a className="button button-primary" href={book.officialUrl} target="_blank" rel="noreferrer">Open NCERT book <ExternalLink size={13}/></a></div></article>)}</div>
+        <div className="revision-list">{textbookCatalog.map(book=><article className="revision-card" key={book.id}><div><span className="daily-subject">{book.subject} · {book.language}{book.chapters ? ` · ${book.chapters} chapters` : ""}</span><h3>{book.title}</h3><p>{book.coverage}</p><small className="muted">{book.linkType}</small>{book.chapterTitles?.length ? <details><summary>View all {book.chapterTitles.length} chapters</summary><ol className="parent-tips">{book.chapterTitles.map((title,i)=><li key={i}>{title}</li>)}</ol></details> : null}</div><div className="revision-actions"><a className="button button-primary" href={book.officialUrl} target="_blank" rel="noreferrer">Open NCERT book <ExternalLink size={13}/></a></div></article>)}</div>
         <p className="muted tiny"><a href="https://ncert.nic.in/division/pd/pdf/list_of_publication.pdf" target="_blank" rel="noreferrer">NCERT Class VI publication catalogue</a> · <a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noreferrer">NCERT textbook portal</a></p>
       </section>
       <section className="panel"><div className="panel-title"><div><span className="section-kicker">POPULAR EXAM TOPIC MAP</span><h2>What Olympiads commonly test</h2></div><Target size={20}/></div>
