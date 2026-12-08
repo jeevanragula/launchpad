@@ -17,4 +17,23 @@ const ga6=read(g6+"curriculum-gaps/manifest.json"), ga6all=ga6.groups.flatMap(g=
 write("textbooks.json",read(g6+"textbooks.json"));
 const po6=read(g6+"popular-topics/manifest.json");write("popular-exam-topics.json",{schemaVersion:1,grade:po6.grade,lastReviewed:po6.lastReviewed,note:po6.note,categories:po6.categories.map(c=>read(g6+"popular-topics/"+c.file).category)});
 fs.copyFileSync(path.join(base,g6+"runtime.js"),path.join(out,"data.js"));
-console.log("Generated runtime catalogues from canonical board/grade/subject content.");
+
+// Publish authored reasoning banks as static data. Content stays canonical under content/.
+const reasoningRoot=path.join(base,"reasoning");
+const reasoningOut=path.join(out,"reasoning");
+fs.rmSync(reasoningOut,{recursive:true,force:true});
+if(fs.existsSync(reasoningRoot)){
+  const copyReasoning=(directory)=>{
+    for(const entry of fs.readdirSync(directory,{withFileTypes:true})){
+      const source=path.join(directory,entry.name);
+      const target=path.join(reasoningOut,path.relative(reasoningRoot,source));
+      if(entry.isDirectory()) copyReasoning(source);
+      else if(entry.isFile() && entry.name.endsWith(".json")){
+        fs.mkdirSync(path.dirname(target),{recursive:true});
+        fs.copyFileSync(source,target);
+      }
+    }
+  };
+  copyReasoning(reasoningRoot);
+}
+console.log("Generated runtime catalogues, including authored reasoning banks.");
