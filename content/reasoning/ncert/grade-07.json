@@ -104,7 +104,7 @@
         "88",
         "94"
       ],
-      "answer": "94",
+      "answer": "82",
       "explanation": "Term 1 is 4. Term 2 is 4×3−2=10. Term 3 is 10×3−2=28. Term 4 is 28×3−2=82. The correct answer is 82.",
       "hint": "Apply both operations to the previous term each time.",
       "whyPrompt": "Why must you complete the subtraction before starting the next term?",
@@ -241,17 +241,17 @@
       "skill": "arrangements",
       "difficulty": "core",
       "type": "multiple-choice",
-      "prompt": "Five books P, Q, R, S and T are arranged on a shelf. P is immediately left of Q. R is at the far right. S is somewhere left of P. Which statement must be true?",
+      "prompt": "Five books P, Q, R, S and T are arranged on a shelf. T is first. R is last. P is immediately left of Q. S is somewhere between T and P. Which book must be second?",
       "options": [
-        "S is first",
-        "T is first",
-        "Q is second",
-        "P is third"
+        "P",
+        "Q",
+        "R",
+        "S"
       ],
-      "answer": "S is first",
-      "explanation": "R is fifth. P and Q are an adjacent pair, so they cannot occupy positions 4 and 5. S must be left of P. Testing the remaining positions shows S can be first, but it is not forced if T may be before S. Thus the stated clues do not determine a unique answer.",
-      "hint": "Try more than one arrangement before deciding what must be true.",
-      "whyPrompt": "What does this tell you about the difference between a possible arrangement and a necessary conclusion?",
+      "answer": "S",
+      "explanation": "T is first and R is fifth. P must be immediately before Q, leaving positions 2–4 for S, P and Q. Since S is before P, S must be second.",
+      "hint": "Place the fixed books first, then fit the adjacent P–Q pair.",
+      "whyPrompt": "Which clues fix positions, and which clue fixes the order of the remaining books?",
       "estimatedMinutes": 4
     },
     {
@@ -335,11 +335,11 @@
       "options": [
         "38 km/h",
         "40 km/h",
-        "42 km/h",
-        "45 km/h"
+        "45.6 km/h",
+        "48 km/h"
       ],
-      "answer": "38 km/h",
-      "explanation": "Total distance is 48+36+30=114 km. Total time is 2.5 hours. Average speed = 114÷2.5 = 45.6 km/h. None of the listed options matches, so this question needs correction.",
+      "answer": "45.6 km/h",
+      "explanation": "Total distance is 48+36+30=114 km. Total time is 1+1+0.5=2.5 hours. Average speed = 114÷2.5 = 45.6 km/h.",
       "hint": "Average speed is total distance divided by total time.",
       "whyPrompt": "Why is averaging the three speed figures without considering time intervals unreliable?",
       "estimatedMinutes": 4
