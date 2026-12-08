@@ -79,6 +79,7 @@ export default function Launchpad() {
   const [gradeTopicExamMap, setGradeTopicExamMap] = useState<GradeTopicExamMap>({});
   const [selectedGrade, setSelectedGrade] = useState(7);
   const [gradeSearch, setGradeSearch] = useState("");
+  const [gradeProgress, setGradeProgress] = useState<Record<string, boolean>>({});
   const [subject, setSubject] = useState("Mathematics");
   const [chapterId, setChapterId] = useState("m1");
   const [topicId, setTopicId] = useState<string | null>(null);
@@ -111,6 +112,7 @@ export default function Launchpad() {
   useEffect(() => {
     const local = readLocal();
     setStore(local);
+    try { setGradeProgress(JSON.parse(localStorage.getItem("launchpad-grade-progress-v1") || "{}")); } catch { setGradeProgress({}); }
     setDateLabel(new Date().toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long" }));
     if (window.LAUNCHPAD_DATA) {
       setCurriculum(window.LAUNCHPAD_DATA);
@@ -138,6 +140,8 @@ export default function Launchpad() {
       setPopularTopicGroups(topicData.categories || []);
     }).catch(() => setNotice("Exam catalogue could not be loaded. Please refresh."));
   }, []);
+
+  useEffect(() => { localStorage.setItem("launchpad-grade-progress-v1", JSON.stringify(gradeProgress)); }, [gradeProgress]);
 
   useEffect(() => {
     const apiKey = process.env.NEXT_PUBLIC_FIREBASE_API_KEY;
@@ -439,7 +443,7 @@ export default function Launchpad() {
         {grade && <><div className="panel-title"><div><span className="section-kicker">{grade.stage.toUpperCase()} · {grade.academicYear}</span><h2>{"Grade " + grade.grade + " curriculum"}</h2></div><GraduationCap size={20}/></div>
           <p className="muted">{grade.status}</p><p className="muted tiny">{grade.curriculumAuthority}</p>
           <div className="search-box"><Search size={16}/><input value={gradeSearch} onChange={e=>setGradeSearch(e.target.value)} placeholder="Search subjects, books or topics…"/>{gradeSearch&&<button onClick={()=>setGradeSearch("")}><X size={14}/></button>}</div>
-          <div className="revision-list">{subjects.map(item=><article className="revision-card" key={item.id}><div><span className="daily-subject">{item.name}</span><h3>{item.book}</h3><div className="goal-list">{item.topics.map((t,index)=>{const mapped=gradeTopicExamMap["g"+selectedGrade+"-"+item.id+"-"+(index+1)];const names=(mapped?.connections||[]).map(c=>gradeExamCatalogue?.exams.find(e=>e.id===c.examId)?.name).filter(Boolean);return <details className="topic-exam-detail" key={t}><summary className="status-pill">{t}</summary><small>{names.length ? "Related exam pathways: "+names.join(" · ") : "No mapped exam pathway yet"}</small></details>;})}</div><small className="muted">{item.sourceStatus}</small>{item.chapterTitles?.length ? <details><summary>Verified chapter inventory ({item.chapterTitles.length})</summary><ol className="parent-tips">{item.chapterTitles.map((title,i)=><li key={i}>{title}</li>)}</ol></details> : null}{item.chapterInventoryStatus ? <small className="muted">{item.chapterInventoryStatus}</small> : null}{item.verifiedSourceUrl ? <small><a href={item.verifiedSourceUrl} target="_blank" rel="noreferrer">View NCERT source <ExternalLink size={12}/></a></small> : null}</div><div className="revision-actions"><a className="button button-primary" href={item.textbookUrl} target="_blank" rel="noreferrer">NCERT textbook PDFs <ExternalLink size={13}/></a><a className="button button-soft" href={item.syllabusUrl} target="_blank" rel="noreferrer">Official syllabus <ExternalLink size={13}/></a></div></article>)}</div>
+          <div className="revision-list">{subjects.map(item=>{const completed=item.topics.filter((_,i)=>!!gradeProgress["g"+selectedGrade+"-"+item.id+"-"+i]).length;return <article className="revision-card" key={item.id}><div><span className="daily-subject">{item.name} · {completed}/{item.topics.length} topics explored</span><h3>{item.book}</h3><div className="goal-list">{item.topics.map((t,index)=>{const key="g"+selectedGrade+"-"+item.id+"-"+index;const mapped=gradeTopicExamMap["g"+selectedGrade+"-"+item.id+"-"+(index+1)];const names=(mapped?.connections||[]).map(c=>gradeExamCatalogue?.exams.find(e=>e.id===c.examId)?.name).filter(Boolean);return <div className="topic-exam-detail" key={t}><label className="grade-topic-progress"><input type="checkbox" checked={!!gradeProgress[key]} onChange={e=>setGradeProgress(prev=>({...prev,[key]:e.target.checked}))}/><span className="status-pill">{t}</span></label><details><summary>Exam connections</summary><small>{names.length ? names.join(" · ") : "No mapped exam pathway yet"}</small></details></div>;})}</div><small className="muted">{item.sourceStatus}</small>{item.chapterTitles?.length ? <details><summary>Verified chapter inventory ({item.chapterTitles.length})</summary><ol className="parent-tips">{item.chapterTitles.map((title,i)=><li key={i}>{title}</li>)}</ol></details> : null}{item.chapterInventoryStatus ? <small className="muted">{item.chapterInventoryStatus}</small> : null}{item.verifiedSourceUrl ? <small><a href={item.verifiedSourceUrl} target="_blank" rel="noreferrer">View NCERT source <ExternalLink size={12}/></a></small> : null}</div><div className="revision-actions"><a className="button button-primary" href={item.textbookUrl} target="_blank" rel="noreferrer">NCERT textbook PDFs <ExternalLink size={13}/></a><a className="button button-soft" href={item.syllabusUrl} target="_blank" rel="noreferrer">Official syllabus <ExternalLink size={13}/></a></div></article>;})}</div>
         </>}
       </section>
       <section className="panel"><div className="panel-title"><div><span className="section-kicker">COMPETITIONS & CAREER PATHWAYS</span><h2>{"Exams relevant to Grade " + selectedGrade}</h2></div><Target size={20}/></div>
