@@ -51,7 +51,5 @@ The directory pages link to YouTube videos and identify their chapter context. H
 - English: 15 chapter-level video references; the six broader language-skill topics use YouTube search links rather than an unverified direct match.
 - Hindi: 10 chapter-level video references from the Malhar video directory; no topic-level video is forced onto the six language-skill strands.
 - Sanskrit: 21 video references across Deepakam lessons and grammar appendices; no topic-level video is forced onto the eight skill strands.
-- Hindi: 10 chapter-level video references from the Malhar video directory; no topic-level video is forced onto the six language-skill strands.
-- Sanskrit: 21 video references across Deepakam lessons and grammar appendices; no topic-level video is forced onto the eight skill strands.
 
 Computational Thinking & AI links to the official CBSE Grade 7 handbook and the current CBSE resource page. Arts/PE/Vocational Education link to the official Khel Yatra textbook where relevant and to their available resource directories. No direct video course is claimed for those areas where the source directory lists no videos. Grades 6 and 8–12 continue to receive topic-specific YouTube search links until direct resources are reviewed and added. A search result is not treated as a vetted learning resource.
