@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "grade": 7,
+  "subject": "art-education",
+  "topics": {
+    "g7-g7-art-education-1": {
+      "grade": 7,
+      "subject": "Art Education",
+      "topic": "Visual Arts",
+      "connections": []
+    },
+    "g7-g7-art-education-2": {
+      "grade": 7,
+      "subject": "Art Education",
+      "topic": "Music and Rhythm",
+      "connections": []
+    },
+    "g7-g7-art-education-3": {
+      "grade": 7,
+      "subject": "Art Education",
+      "topic": "Theatre and Storytelling",
+      "connections": []
+    },
+    "g7-g7-art-education-4": {
+      "grade": 7,
+      "subject": "Art Education",
+      "topic": "Dance and Movement",
+      "connections": []
+    }
+  }
+}
