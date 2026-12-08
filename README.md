@@ -1,24 +1,30 @@
-# Mastery OS — 7-Year Learning Roadmap (2026–2033)
+# Launchpad — NCERT Learning Workspace
 
-A responsive, static learning dashboard for a Grade 6 learner building foundations through Grade 12 and exploring Indian undergraduate entrance pathways.
+Launchpad is a mobile-friendly, static learning workspace. The first content release focuses on the current NCERT Grade 6 textbooks: **Ganita Prakash (Mathematics)** and **Curiosity (Science)**.
 
 ## Run locally
-Open `index.html` in a browser, or serve the folder with `python3 -m http.server 8000`. No npm install, build step, framework, or backend is required.
+Open `index.html` or run `python3 -m http.server 8000` in this directory. No npm install, framework, bundler or build step is required.
 
-## Netlify
-Connect the GitHub repository to Netlify. The included `netlify.toml` publishes the repository root. No build command is required.
+## Deploy on Netlify
+- Build command: leave empty
+- Publish directory: `.`
 
-## Features
-- Plain HTML, CSS and vanilla JavaScript; no React, Vite, JSX or package dependencies
-- Mobile-friendly dashboard, grade playbooks, concept tracker, search and subject filters
-- Full seven-year curriculum with all 47 detailed focus areas, rationale and suggested resources
-- Four-step mastery ladder, grade habits, study rhythm, contests and books
-- Entrance readiness explorer and curated resource library
-- Four-step concept checklist, mastery status, personal notes and custom links
-- XP, ranks, progress indicators, localStorage persistence and JSON backup/restore
+## Current Grade 6 scope
+- Mathematics: 10 chapters, with topic and subtopic breakdowns
+- Science: 12 chapters, with topic and subtopic breakdowns
+- Per-topic resources: official NCERT textbook, Khan Academy course/topic search for mathematics, NCERT CIET/DIKSHA activities where mapped, topic-specific YouTube search, and relevant interactive science resources
+- Topic progress: Not started, Learning, Practising, Mastered
+- Four-step learning checklist and personal notes
+- Local browser persistence and JSON export/import
 
-## UI
-Custom shadcn-inspired cards, badges, tabs, dialogs, forms and navigation; Pico CSS base stylesheet and Lucide icons. shadcn/ui itself is React-based and is not included in this framework-free version.
+## Resource quality notes
+- NCERT textbook and CIET/DIKSHA URLs point to official NCERT ecosystem resources.
+- Khan Academy Class 6 Maths is the NCERT-aligned course. Topic search links are labelled as searches, not individual lessons.
+- YouTube links open a topic-specific search, not a pre-approved individual video. Preview the creator and lesson before use.
+- Some topics do not yet have a dedicated DIKSHA activity. Those topics still link to the official textbook and other topic discovery resources.
 
-## Data notes
-The detailed curriculum has 47 focus areas; the separate interactive tracker has 49 broader concepts. Progress is stored in this browser and does not automatically sync between devices. Export a JSON backup before changing devices. Readiness measures topic completion, not admission chances. Verify future exam dates, eligibility, syllabi and official resources each year. Add Biology coverage where relevant for IAT/NEST.
+## Data and privacy
+Progress is stored in localStorage on the current browser/device. It does not sync across devices and no student account or personal data is sent to a server. Export a JSON backup before changing devices or clearing browser storage.
+
+## Roadmap
+Grade 6 is the active content release. The same chapter/topic/resource data model is designed to add Grades 7–12 in later iterations.
