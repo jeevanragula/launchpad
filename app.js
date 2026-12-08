@@ -9,12 +9,15 @@ let chapterId = 'm1';
 let expandedTopic = null;
 let searchTerm = '';
 let mobileOpen = false;
+let authUser = null;
+let cloudState = 'local';
+let cloudMessage = 'Progress saved on this device';
 const $ = (s,root=document) => root.querySelector(s);
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function readStore(){ try{return JSON.parse(localStorage.getItem(KEY)) || {topics:{}}}catch{return {topics:{}}} }
-function save(){ localStorage.setItem(KEY,JSON.stringify(store)); }
+function save(){ localStorage.setItem(KEY,JSON.stringify(store)); if(window.LaunchpadFirebase) window.LaunchpadFirebase.sync(store); }
 function topicState(id){ return store.topics[id] || {status:'Not started',steps:[false,false,false,false],notes:''}; }
-function updateTopic(id,patch){ store.topics[id]={...topicState(id),...patch};save();render(); }
+function updateTopic(id,patch){ store.topics[id]={...topicState(id),...patch,_updatedAt:Date.now()};save();render(); }
 function allTopics(){ return D.chapters.flatMap(ch=>ch.topics.map((t,i)=>({id:ch.id+'-'+i,chapter:ch,...{title:t[0],subtopics:t[1],diksha:t[2]}}))); }
 function counts(ch){ const rows=ch.topics.map((t,i)=>topicState(ch.id+'-'+i));return {total:rows.length,done:rows.filter(x=>x.status==='Mastered').length,started:rows.filter(x=>x.status!=='Not started').length}; }
 function subjectCounts(name){ const rows=D.chapters.filter(c=>c.subject===name);const total=rows.reduce((n,c)=>n+c.topics.length,0);const done=rows.reduce((n,c)=>n+counts(c).done,0);return {chapters:rows.length,total,done,percent:total?Math.round(done/total*100):0}; }
@@ -36,8 +39,12 @@ function nav(){
  const items=[['curriculum','Curriculum','▤'],['overview','Overview','⌂'],['resources','Resource shelf','↗'],['progress','Progress & backup','◷']];
  return '<aside class="sidebar '+(mobileOpen?'is-open':'')+'"><div class="brand"><span class="brand-symbol">L</span><span><b>LAUNCHPAD</b><small>LEARNING WORKSPACE</small></span><button class="mobile-x" onclick="LP.mobile(false)">×</button></div><div class="side-label">LEARNING</div>'+items.map(([id,label,ic])=>'<button class="nav-link '+(page===id?'active':'')+'" onclick="LP.page(\''+id+'\')"><span>'+ic+'</span>'+label+'</button>').join('')+'<div class="side-divider"></div><div class="side-label">CURRENT CURRICULUM</div><div class="side-grade"><span class="grade-dot"></span><div><b>Grade 6</b><small>NCERT · 2026–27</small></div><span class="current-tag">ACTIVE</span></div><div class="side-subjects">'+D.subjects.map(s=>'<button onclick="LP.subject(\''+s.name+'\')"><span>'+ (s.name==='Mathematics'?'∑':'⚗')+'</span>'+s.name+'<small>'+subjectCounts(s.name).done+'/'+subjectCounts(s.name).total+'</small></button>').join('')+'</div><div class="side-footer"><span class="avatar">S</span><div><b>Student workspace</b><small>Progress saved on this device</small></div></div></aside>'+(mobileOpen?'<button class="mobile-scrim" onclick="LP.mobile(false)"></button>':'');
 }
+function accountBar(){
+ if(authUser) return '<div class="account-bar"><span class="account-name">'+esc(authUser.displayName||authUser.email||'Google account')+'</span><button class="account-button" onclick="LP.signOut()">Sign out</button></div>';
+ return '<button class="google-button" onclick="LP.signIn()"><span class="google-g">G</span> Sign in with Google</button>';
+}
 function shell(body){
- return nav()+'<main class="main"><header class="topbar"><button class="mobile-menu" onclick="LP.mobile(true)">☰</button><div class="crumb">GRADE 6 <span>/</span> '+(page==='curriculum'?subject.toUpperCase():page.toUpperCase())+'</div><div class="topbar-right"><span class="save-indicator"><i></i> Saved locally</span><button class="topbar-avatar" title="Student workspace">S</button></div></header><div class="page-wrap">'+body+'</div></main>';
+ return nav()+'<main class="main"><header class="topbar"><button class="mobile-menu" onclick="LP.mobile(true)">☰</button><div class="crumb">GRADE 6 <span>/</span> '+(page==='curriculum'?subject.toUpperCase():page.toUpperCase())+'</div><div class="topbar-right"><span class="save-indicator '+(cloudState==='cloud'?'cloud-saved':'')+'"><i></i> '+esc(cloudMessage)+'</span>'+accountBar()+'</div></header><div class="page-wrap">'+body+'</div></main>';
 }
 function chapterButton(ch){
  const c=counts(ch),selected=chapterId===ch.id;
@@ -95,12 +102,14 @@ function expand(id){expandedTopic=expandedTopic===id?null:id;render();}
 function openTopic(ch,id){chapterId=ch;subject=D.chapters.find(c=>c.id===ch).subject;expandedTopic=id;page='curriculum';render();setTimeout(()=>{const el=$('.topic-item.expanded');if(el)el.scrollIntoView({behavior:'smooth',block:'nearest'});},0);}
 function step(id,i,v){const s=topicState(id),steps=s.steps.slice();steps[i]=v;updateTopic(id,{steps});}
 function setStatus(id,v){updateTopic(id,{status:v});}
-function setNotes(id,v){store.topics[id]={...topicState(id),notes:v};save();}
+function setNotes(id,v){store.topics[id]={...topicState(id),notes:v,_updatedAt:Date.now()};save();}
 function search(v){searchTerm=v;const pos=$('.topic-search')?.selectionStart;render();const el=$('.topic-search');if(el){el.focus();el.setSelectionRange(pos??v.length,pos??v.length);}}
 function mobile(v){mobileOpen=v;render();}
 function exportData(){const blob=new Blob([JSON.stringify({version:2,exportedAt:new Date().toISOString(),store},null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='launchpad-grade6-progress.json';a.click();URL.revokeObjectURL(url);}
 function importData(e){const file=e.target.files?.[0];if(!file)return;const reader=new FileReader();reader.onload=()=>{try{const parsed=JSON.parse(reader.result);if(!parsed.store?.topics)throw new Error('Invalid format');store=parsed.store;save();render();alert('Progress imported.');}catch{alert('This does not look like a Launchpad progress backup.');}};reader.readAsText(file);}
 function reset(){if(confirm('Reset all Launchpad topic progress and notes on this device?')){store={topics:{}};save();render();}}
-window.LP={page:setPage,subject:setSubject,chapter:setChapter,expand,openTopic,step,status:setStatus,notes:setNotes,search,mobile,export:exportData,import:importData,reset};
+window.LP={page:setPage,subject:setSubject,chapter:setChapter,expand,openTopic,step,status:setStatus,notes:setNotes,search,mobile,export:exportData,import:importData,reset,signIn:()=>window.LaunchpadFirebase?.signIn(),signOut:()=>window.LaunchpadFirebase?.signOut()};
+window.addEventListener('launchpad-auth',event=>{authUser=event.detail.user||null;cloudState=event.detail.state||'local';cloudMessage=event.detail.message|| (authUser?'Syncing progress…':'Progress saved on this device');render();});
+window.addEventListener('launchpad-cloud-merged',event=>{store=event.detail.store||store;localStorage.setItem(KEY,JSON.stringify(store));cloudState='cloud';cloudMessage='Synced to cloud';render();});
 render();
 })();
