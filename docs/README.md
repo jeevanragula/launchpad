@@ -18,12 +18,12 @@ Start here, depending on what you are changing.
 - Canonical learning content lives in `content/`.
 - `public/` contains generated runtime catalogues and static assets. Regenerate it with `npm run build:content`; do not hand-edit generated catalogues.
 - The generator and validators in `scripts/` define the executable content pipeline.
-- The old root-level `olympiads.html` was a standalone prototype, not a Next.js route; it is retained under `docs/archive/` for reference. Grade 7–12 pathways are surfaced in the in-app Exams & Olympiads view. The full dated calendar still needs a structured migration before it can be considered part of the product.
+- The old root-level `olympiads.html` was a standalone prototype, not a Next.js route; it is retained under `docs/archive/` for reference. Grade 7–12 pathways and the source-reviewed 2026–27 calendar are now generated from canonical JSON and surfaced in the in-app Exams & Olympiads view.
 - Research documents explain the sources and limitations behind catalogue entries. They do not override the canonical data or current official organiser/board notices.
 
 ## Current scope at a glance
 
-- Grades 6 and 7 use the same board → grade → subject → topic source structure. Grade 6 remains the more mature learning experience; Grade 7 has subject manifests, topic guides, selected chapter videos, Khan Academy/YouTube discovery and its own reasoning bank. Grade 7 still has uneven subject depth and resource coverage.
+- Grades 6 and 7 use the same board → grade → subject → topic source structure. Grade 6 remains the more mature learning experience; Grade 7 has 76 subject-specific topic guides across eight subjects, chapter mappings for Mathematics/Science/Social Science, Khan Academy course links where relevant, YouTube discovery, its own reasoning bank and an integrated 2026–27 competition calendar. Hindi/Sanskrit chapter inventories and direct video coverage for several subjects remain intentionally incomplete until reliable sources are verified.
 - Grades 8–12 have curriculum discovery and exam-pathway catalogues, not complete lesson libraries.
 - NCERT/CBSE is the first populated board; Telangana State Board, ICSE/ISC and Cambridge IGCSE remain expansion targets until verified content is added.
 - Published logical reasoning banks cover NCERT Grades 6 and 7. Grade 7 is a new original question set and still needs classroom/editorial review.
