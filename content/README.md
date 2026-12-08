@@ -31,6 +31,7 @@ content/
 │           └── subjects/
 ├── exams/
 │   └── india/grade-07-12/
+│       ├── manifest.json (catalogue + dated calendar events)
 ├── mappings/
 │   └── grade-07..grade-12/
 └── reasoning/
@@ -46,7 +47,7 @@ content/
 - Every populated grade (6–12) has one `manifest.json` and one JSON file per subject under `subjects/`.
 - Every subject uses the same top-level envelope: board, grade, subject identity, academic year, textbook/source metadata and topic records. Chapter inventories, chapter summaries, direct videos and other lesson fields are optional extensions, not separate formats.
 - Grade 6 retains companion folders for resources, mappings, enrichment, curriculum gaps, popular topics and exam catalogue data; these are additive to the shared manifest/subject layout.
-- Grade 7–12 exam pathways are grouped under `exams/india/grade-07-12/`.
+- Grade 7–12 exam pathways and the organiser-sourced 2026–27 calendar are grouped under `exams/india/grade-07-12/manifest.json`; event data follows `schemas/olympiad-calendar.schema.json`.
 - Grade 7–12 topic-to-exam mappings are separated under `mappings/grade-XX/`.
 - Reasoning banks are cross-curricular and live separately under `reasoning/<board>/`.
 
