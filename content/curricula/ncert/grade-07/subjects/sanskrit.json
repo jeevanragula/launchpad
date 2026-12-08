@@ -15,7 +15,7 @@
     "url": "https://ncert.nic.in/list-publication.php?ln=en",
     "reviewedAt": "2026-12-09"
   },
-  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority. Topic-level learning guides editorially revised on 2026-12-09; confirm the prescribed board syllabus and textbook edition before treating this outline as official.",
+  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority. Topic-level learning guides editorially revised on 2026-12-09; confirm the prescribed board syllabus and textbook edition before treating this outline as official. Added official textbook/curriculum links and source-listed learning resources on 2026-12-09; preview third-party directory videos before assigning.",
   "chapterTitles": [],
   "chapterInventoryStatus": null,
   "topics": [
@@ -170,6 +170,171 @@
         "श्लोक याद करना ही उसका अर्थ समझना है।",
         "संवाद में हर वाक्य का अनुवाद शब्दशः ही करना चाहिए।"
       ]
+    }
+  ],
+  "learningResources": [
+    {
+      "provider": "KVS eContent directory",
+      "title": "Grade 7 Deepakam chapter video library",
+      "url": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "alignment": "chapter-video-directory",
+      "note": "Lists 21 videos across 15 Deepakam lesson/grammar entries, including multipart lessons. Preview before use; the independent site is not endorsed by KVS."
+    },
+    {
+      "provider": "NCERT",
+      "title": "Official NCERT textbook portal",
+      "url": "https://ncert.nic.in/textbook.php",
+      "alignment": "official-textbook-portal",
+      "note": "Select Grade 7 Sanskrit and confirm the prescribed Deepakam edition."
+    }
+  ],
+  "chapterVideos": [
+    {
+      "title": "पाठ 1 – वन्दे भारतमातरम् (भाग 1)",
+      "url": "https://www.youtube.com/watch?v=2uha6T7owfo",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 1 – वन्दे भारतमातरम् (भाग 2)",
+      "url": "https://www.youtube.com/watch?v=FM7IFEvtZbM",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 2 – नित्यं पिबामः सुभाषितरसम् (भाग 1)",
+      "url": "https://www.youtube.com/watch?v=y9XO3ZiqUVQ",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 2 – नित्यं पिबामः सुभाषितरसम् (भाग 2)",
+      "url": "https://www.youtube.com/watch?v=om2OqTnHIEw",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 3 – मित्राय नमः",
+      "url": "https://www.youtube.com/watch?v=JZhQNPK9p6Y",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 4 – न लभ्यते चेत् अम्लं द्राक्षाफलम्",
+      "url": "https://www.youtube.com/watch?v=LNZEx6VOiwk",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 5 – सेवा हि परमो धर्मः",
+      "url": "https://www.youtube.com/watch?v=ODqqRA0bRQs",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 6 – क्रीडाम वयं श्लोकान्त्याक्षरीम्",
+      "url": "https://www.youtube.com/watch?v=ageEjHuTYSw",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 7 – ईशावास्यमिदं सर्वम्",
+      "url": "https://www.youtube.com/watch?v=wa3LzTmxszY",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 8 – हितं मनोहारि च दुर्लभं वचः (भाग 1)",
+      "url": "https://www.youtube.com/watch?v=JRd2VB50G4M",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 8 – हितं मनोहारि च दुर्लभं वचः (भाग 2)",
+      "url": "https://www.youtube.com/watch?v=PdaAj-LZGFM",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 9 – अन्नाद् भवन्ति भूतानि",
+      "url": "https://www.youtube.com/watch?v=GC10JPek_7I",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 10 – दशमः कः?",
+      "url": "https://www.youtube.com/watch?v=alSpkwmzKYM",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 11 – द्वीपेषु रम्यः द्वीपः अण्डमानः",
+      "url": "https://www.youtube.com/watch?v=8dnJmAgcQTY",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 12 – वीराङ्गना पन्नाधाया (भाग 1)",
+      "url": "https://www.youtube.com/watch?v=yPIbDUWN1NU",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 12 – वीराङ्गना पन्नाधाया (भाग 2)",
+      "url": "https://www.youtube.com/watch?v=YdE8KEootQM",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 13 – वर्णमात्रापरिचयः",
+      "url": "https://www.youtube.com/watch?v=5PNcDUaqZZ4",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 14 – शब्दरूपाणि",
+      "url": "https://www.youtube.com/watch?v=hi-jd6ttMd0",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 15 – धातुरूपाणि (भाग 1)",
+      "url": "https://www.youtube.com/watch?v=0H3fiboQGak",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 15 – धातुरूपाणि (भाग 2)",
+      "url": "https://www.youtube.com/watch?v=thDK9ZyjlFE",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 15 – धातुरूपाणि (भाग 3)",
+      "url": "https://www.youtube.com/watch?v=PRq0115HiqE",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/sanskrit/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
     }
   ]
 }
