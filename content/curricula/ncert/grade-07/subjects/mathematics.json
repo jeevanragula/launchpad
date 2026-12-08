@@ -54,6 +54,15 @@
       ],
       "activities": [
         "Solve one example in two different ways, then explain which method is more efficient."
+      ],
+      "videos": [
+        {
+          "title": "Number Play",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=NPtCR7--fyE",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
+        }
       ]
     },
     {
@@ -96,6 +105,15 @@
       ],
       "activities": [
         "Solve one example in two different ways, then explain which method is more efficient."
+      ],
+      "videos": [
+        {
+          "title": "Working with Fractions",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=8Y3SLPxb9I0",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
+        }
       ]
     },
     {
@@ -141,9 +159,9 @@
       ],
       "videos": [
         {
-          "title": "Parallel and Intersecting Lines",
+          "title": "Expressions using Letter-Numbers",
           "provider": "KVS eContent video directory",
-          "url": "https://www.youtube.com/watch?v=DUXqg7BegaE",
+          "url": "https://www.youtube.com/watch?v=L_eUomqI6D8",
           "status": "source-listed; preview before use",
           "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
         }
@@ -192,9 +210,9 @@
       ],
       "videos": [
         {
-          "title": "A Tale of Three Intersecting Lines",
+          "title": "Parallel and Intersecting Lines",
           "provider": "KVS eContent video directory",
-          "url": "https://www.youtube.com/watch?v=qgm-tyNcCZs",
+          "url": "https://www.youtube.com/watch?v=DUXqg7BegaE",
           "status": "source-listed; preview before use",
           "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
         }
@@ -219,6 +237,15 @@
       ],
       "activities": [
         "Solve one example in two different ways, then explain which method is more efficient."
+      ],
+      "videos": [
+        {
+          "title": "A Tale of Three Intersecting Lines",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=qgm-tyNcCZs",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
+        }
       ]
     },
     {
