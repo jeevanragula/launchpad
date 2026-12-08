@@ -1,6 +1,6 @@
 # Launchpad — NCERT Learning Workspace
 
-Launchpad is a mobile-friendly, static learning workspace. The first content release focuses on the current NCERT Grade 6 textbooks: **Ganita Prakash (Mathematics)** and **Curiosity (Science)**.
+Launchpad is a mobile-friendly, static learning workspace. The first content release focuses on four NCERT Grade 6 subject areas: **Ganita Prakash (Mathematics)**, **Curiosity (Science)**, **Exploring Society: India and Beyond (Social Science)** and **Poorvi (English)**.
 
 ## Run locally
 Open `index.html` or run `python3 -m http.server 8000` in this directory. No npm install, framework, bundler or build step is required.
