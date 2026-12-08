@@ -6,169 +6,185 @@
   "subjectName": "Computational Thinking & AI",
   "academicYear": "2026–27",
   "language": "English",
-  "textbookTitle": "NCERT/CBSE CT & AI modules",
-  "textbookUrl": "https://ncert.nic.in/textbook.php",
-  "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
-  "verificationStatus": "editorial-outline",
+  "textbookTitle": "CBSE Computational Thinking and Artificial Intelligence — Grade 7 Student Handbook",
+  "textbookUrl": "https://cbseacademic.nic.in/web_material/CurriculumMain27/CTAI_Pri7SH_2026-27.pdf",
+  "syllabusUrl": "https://cbseacademic.nic.in/ct-ai.html",
+  "verificationStatus": "partially-verified",
   "source": {
-    "authority": "NCERT / CBSE",
-    "url": "https://ncert.nic.in/list-publication.php?ln=en",
+    "authority": "CBSE",
+    "url": "https://cbseacademic.nic.in/ct-ai.html",
     "reviewedAt": "2026-12-09"
   },
-  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority. Topic-level learning guides editorially revised on 2026-12-09; confirm the prescribed board syllabus and textbook edition before treating this outline as official. Added official textbook/curriculum links and source-listed learning resources on 2026-12-09; preview third-party directory videos before assigning.",
+  "sourceStatus": "Original Launchpad learning guides informed by the official CBSE Grade 7 CT & AI Student Handbook (2026–27). These are skill strands, not a claim to reproduce the handbook's chapter sequence.",
   "chapterTitles": [],
   "chapterInventoryStatus": null,
   "topics": [
     {
       "id": "computational-thinking-ai-01",
-      "title": "Decomposition",
-      "description": "Decomposition",
-      "learningObjectives": "Break a complex task into smaller subproblems that can be solved and tested independently. Combine the parts into a complete solution.",
-      "examples": [
+      "title": "Decomposition and Abstraction",
+      "description": "Break a complex task into smaller parts and focus on the information that matters. Abstraction helps ignore irrelevant details while preserving the structure needed to solve the problem.",
+      "learningObjectives": [
         "Identify inputs, outputs and smaller tasks in a problem.",
-        "Separate essential steps from optional details.",
-        "Explain how the parts fit into the final solution."
+        "Separate essential information from irrelevant details.",
+        "Explain how subproblems combine into a complete solution."
+      ],
+      "examples": [
+        "Break planning a class trip into transport, permissions, budget and schedule.",
+        "Simplify a map by keeping roads and landmarks while removing decorative detail."
       ],
       "misconceptions": [
-        "Break planning a class trip into transport, permissions, budget and schedule.",
-        "Split a school library search into locating, filtering and checking a book."
+        "Decomposition means solving parts without considering how they connect.",
+        "Abstraction means deleting any information that looks complicated."
       ],
       "activities": [
-        "Breaking a task into parts means ignoring how the parts connect.",
-        "Every subproblem must be solved by a computer."
+        "Decompose a familiar task into steps and label which details are essential for each step."
       ]
     },
     {
       "id": "computational-thinking-ai-02",
-      "title": "Pattern recognition",
-      "description": "Pattern recognition",
-      "learningObjectives": "Find repeated structures in data or tasks and use them to simplify a problem. Check whether a pattern is supported by enough examples.",
-      "examples": [
+      "title": "Pattern Recognition and Generalisation",
+      "description": "Find repeated structures in data, shapes or tasks and use them to form a rule. Test the rule beyond the examples that first suggested it.",
+      "learningObjectives": [
         "Identify repeated features across examples.",
-        "Distinguish a useful pattern from a coincidence.",
-        "Use a discovered pattern to predict or classify a new case."
+        "Distinguish a useful pattern from coincidence.",
+        "State a rule and test it on new cases."
+      ],
+      "examples": [
+        "Find a rule in a sequence and test it on the next two terms.",
+        "Compare two timetables and identify recurring structures."
       ],
       "misconceptions": [
-        "Find a rule in a small sequence of numbers and test it on another term.",
-        "Compare two school timetables and identify repeated structures."
+        "A pattern seen in two examples must continue forever.",
+        "A pattern is valid even when a counterexample exists."
       ],
       "activities": [
-        "A pattern found in two examples must always continue.",
-        "Similar-looking data must have the same cause."
+        "Collect ten observations, propose a pattern and test it on three new observations."
       ]
     },
     {
       "id": "computational-thinking-ai-03",
-      "title": "Algorithms",
-      "description": "Algorithms",
-      "learningObjectives": "Design a finite, unambiguous sequence of steps for solving a problem. Use sequence, selection and repetition and test the algorithm with different inputs.",
-      "examples": [
+      "title": "Algorithm Design and Conditional Logic",
+      "description": "Design a finite, unambiguous sequence of steps. Use sequence, selection and repetition to handle different inputs and outcomes.",
+      "learningObjectives": [
         "Write ordered steps with clear start and end conditions.",
         "Use decisions and loops in a simple algorithm.",
-        "Trace an algorithm and identify errors."
+        "Trace an algorithm and identify where a condition changes the path."
+      ],
+      "examples": [
+        "Write steps for finding the largest of three numbers.",
+        "Create a flowchart that classifies a number as positive, negative or zero."
       ],
       "misconceptions": [
-        "Write steps for finding the largest of three numbers.",
-        "Create a flowchart that decides whether a number is even or odd."
+        "An algorithm is the same thing as a programming language.",
+        "A flowchart is correct even when a decision branch has no outcome."
       ],
       "activities": [
-        "An algorithm is the same as a programming language.",
-        "A correct algorithm needs no testing."
+        "Write an algorithm in plain language, trace it with two test cases and revise unclear steps."
       ]
     },
     {
       "id": "computational-thinking-ai-04",
-      "title": "Data representation",
-      "description": "Data representation",
-      "learningObjectives": "Represent information using tables, categories, binary digits and simple charts. Understand that the chosen representation affects what is easy to store or interpret.",
+      "title": "Constraint Reasoning and Optimisation",
+      "description": "Solve problems with several conditions by tracking what is allowed, comparing alternatives and choosing a solution that meets the constraints.",
+      "learningObjectives": [
+        "List constraints and distinguish them from preferences.",
+        "Compare multiple possible solutions systematically.",
+        "Explain why a solution is valid and how it could be improved."
+      ],
       "examples": [
-        "Organise data into fields and records.",
-        "Interpret simple binary patterns or digital symbols.",
-        "Choose a representation that suits the information."
+        "Plan a class event within a fixed budget, time and room capacity.",
+        "Find a route that meets distance and safety conditions."
       ],
       "misconceptions": [
-        "Represent five students' book choices in a table.",
-        "Explain how a black-and-white image can be represented as a grid of 0s and 1s."
+        "The first valid solution is always the best solution.",
+        "Optimisation means improving one measure while ignoring every other constraint."
       ],
       "activities": [
-        "Data and information are identical in every context.",
-        "A digital device stores pictures exactly as visible coloured pixels without encoding."
+        "Solve a small scheduling puzzle by making a constraint table and explaining why rejected options fail."
       ]
     },
     {
       "id": "computational-thinking-ai-05",
-      "title": "Digital citizenship",
-      "description": "Digital citizenship",
-      "learningObjectives": "Use digital services safely, respectfully and responsibly. Protect personal information, evaluate sources and understand how online actions can persist.",
+      "title": "AI Domains and Applications",
+      "description": "Explore how AI systems use data and computational methods in areas such as computer vision, language, prediction and data science. Understand that different tasks require different approaches.",
+      "learningObjectives": [
+        "Identify examples of computer vision, language processing and prediction.",
+        "Describe the role of data in an AI application.",
+        "Distinguish a rule-based system from a system that learns patterns from examples."
+      ],
       "examples": [
-        "Identify personal and sensitive information that should not be shared publicly.",
-        "Recognise suspicious messages, misleading claims and unsafe links.",
-        "Practise respectful communication and report harmful behaviour to a trusted adult."
+        "Compare a fixed rule that filters spam words with a model trained on labelled messages.",
+        "Explain how a photo classifier uses image examples to recognise objects."
       ],
       "misconceptions": [
-        "Compare a strong passphrase with a short predictable password without sharing real credentials.",
-        "Check the author, date and evidence behind an online claim."
+        "Every automated device uses AI.",
+        "An AI model understands an image exactly as a person does."
       ],
       "activities": [
-        "A private account makes every post completely private.",
-        "A message from a familiar name is automatically trustworthy."
+        "Sort familiar digital services into rule-based automation, AI-supported prediction or unclear cases; justify each choice."
       ]
     },
     {
       "id": "computational-thinking-ai-06",
-      "title": "AI concepts",
-      "description": "AI concepts",
-      "learningObjectives": "Understand AI as a set of methods that find patterns or generate outputs from data. Distinguish examples of AI from ordinary rule-based automation.",
+      "title": "AI in Industries",
+      "description": "Investigate how AI is used in healthcare, education, transport, communication and other fields. Consider both benefits and limits, including the need for human oversight.",
+      "learningObjectives": [
+        "Describe one AI use in at least three sectors.",
+        "Identify who benefits and who could be harmed by an AI-supported decision.",
+        "Explain why human review remains important in high-impact situations."
+      ],
       "examples": [
-        "Describe how examples or data can help a model learn patterns.",
-        "Distinguish training data, model and output at a basic level.",
-        "Identify tasks where AI may be useful and where human judgement is needed."
+        "A navigation system estimates traffic and suggests a route.",
+        "A learning platform recommends practice but a teacher checks whether it is suitable."
       ],
       "misconceptions": [
-        "Compare a fixed rule that sorts numbers with a model that classifies pictures.",
-        "Explain why an AI image classifier needs examples of different objects."
+        "An AI recommendation is always objective.",
+        "If AI saves time, it must be the best choice for every user."
       ],
       "activities": [
-        "AI understands every output in the same way a person does.",
-        "A confident AI answer is necessarily correct."
+        "Choose one industry and create a benefit-risk table for an AI application used there."
       ]
     },
     {
       "id": "computational-thinking-ai-07",
-      "title": "Bias and responsible AI",
-      "description": "Bias and responsible AI",
-      "learningObjectives": "Investigate how incomplete data, design choices and evaluation can create unfair AI outcomes. Consider privacy, transparency and human oversight.",
+      "title": "Data Visualization and Analysis",
+      "description": "Collect, organise and display data so that patterns and comparisons can be understood. Choose charts carefully and avoid misleading scales or labels.",
+      "learningObjectives": [
+        "Organise information in a table with clear categories.",
+        "Choose a suitable chart for a small dataset.",
+        "Interpret trends and identify what the data does not prove."
+      ],
       "examples": [
-        "Give examples of representation bias and measurement bias.",
-        "Compare model performance across different groups using a small fictional dataset.",
-        "Suggest safeguards such as review, transparency and data minimisation."
+        "Display a class survey using a bar chart and explain the most common response.",
+        "Compare two charts that use different vertical scales."
       ],
       "misconceptions": [
-        "Test a fictional school-club recommender trained only on last year's members.",
-        "Explain why a face classifier trained on a narrow image set may fail for other users."
+        "A chart proves that one event caused another.",
+        "A graph is accurate even if its axes or categories are unclear."
       ],
       "activities": [
-        "More data automatically removes every kind of bias.",
-        "An AI decision is fair if the same algorithm is used for everyone."
+        "Create two charts from the same small dataset and explain which communicates the comparison more honestly."
       ]
     },
     {
       "id": "computational-thinking-ai-08",
-      "title": "Block-based programming",
-      "description": "Block-based programming",
-      "learningObjectives": "Create programs by arranging visual blocks that represent instructions. Use events, sequence, loops, conditions and variables to build and debug interactive projects.",
+      "title": "Ethics and AI Bias Awareness",
+      "description": "Investigate how incomplete data, design choices and evaluation can create unfair AI outcomes. Consider privacy, fairness, transparency and human accountability.",
+      "learningObjectives": [
+        "Give examples of representation and measurement bias.",
+        "Explain why a model can perform differently for different groups.",
+        "Suggest safeguards such as review, transparency and data minimisation."
+      ],
       "examples": [
-        "Identify events, sequences, loops and conditions in a block program.",
-        "Use variables to store and update values.",
-        "Test and debug a simple interactive program."
+        "A face classifier trained on a narrow image set may fail for under-represented users.",
+        "A school recommender trained only on last year's participants may overlook new interests."
       ],
       "misconceptions": [
-        "Create a sprite that moves 10 steps when a key is pressed.",
-        "Use a loop to draw a square and explain why four repetitions are needed."
+        "More data automatically removes every kind of bias.",
+        "An AI decision is fair if the same algorithm is applied to everyone."
       ],
       "activities": [
-        "Blocks remove the need to think logically about program order.",
-        "A program that runs once is automatically correct."
+        "Use a fictional dataset to identify who is missing and propose a more representative way to collect examples."
       ]
     }
   ],
