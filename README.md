@@ -90,6 +90,8 @@ In Firebase Console, enable Google sign-in, authorize localhost and the deployed
 - Keep exact textbook page numbers, lesson links and exam eligibility unset until checked against the authoritative source.
 - Label broad topic-to-exam relationships as enrichment or theme connections, not guaranteed exam coverage.
 - Record source URLs, academic year, review date and verification status where the schema supports them.
+- Give every topic a topic-specific YouTube discovery link; add direct videos only when the topic match is meaningful and the source can be traced.
+- Keep chapter-wide video playlists separate from topic-level resources, and mark unreviewed links as source-listed rather than verified.
 - Prefer small, independently reviewable JSON files and stable IDs.
 - Do not re-host copyrighted textbooks or copy proprietary question banks.
 
