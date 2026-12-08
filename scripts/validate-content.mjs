@@ -30,6 +30,8 @@ for (const match of chapterMatches) {
 if (!chapterMatches.length) errors.push("No curriculum chapters were parsed from public/data.js");
 if (new Set(expectedIds).size !== expectedIds.length) errors.push("Duplicate curriculum topic IDs");
 for (const id of expectedIds) if (!mapping[id]) errors.push("Curriculum topic " + id + " has no exam mapping");
+for (const id of expectedIds) if (!resources[id]) errors.push("Curriculum topic " + id + " has no resource record");
+for (const id of expectedIds) if (resources[id] && !resources[id].textbook?.chapterUrl) errors.push("Curriculum topic " + id + " has no official textbook chapter link");
 for (const id of Object.keys(mapping)) {
   if (!expectedIds.includes(id)) errors.push("Exam mapping references unknown topic " + id);
   if (!mapping[id].exams?.length) errors.push("Topic " + id + " has no exam/skill mapping");
