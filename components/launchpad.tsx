@@ -22,6 +22,13 @@ import {
 type TopicRecord = { status?: string; steps?: boolean[]; notes?: string; _updatedAt?: number; confidence?: number; reviewAt?: number; lastReviewed?: number; dailyDone?: string };
 type Store = { topics: Record<string, TopicRecord> };
 type FamilyProfile = { id: string; email?: string; displayName?: string; topics: Record<string, TopicRecord> };
+type CuratedTopicResources = {
+  textbook?: { book?: string; chapter?: number; chapterUrl?: string; printedPageStart?: number | null; printedPageEnd?: number | null; topicPageStart?: number | null; topicPageEnd?: number | null; mappingStatus?: string };
+  khanAcademy?: { courseTitle?: string; unitTitle?: string; lessonTitle?: string; courseUrl?: string; lessonUrl?: string; status?: string; verifiedOn?: string };
+  videos?: { title: string; provider: string; url: string; duration?: string; language?: string; status?: string; note?: string }[];
+  articles?: { title: string; publisher: string; url: string; readingMinutes?: number; status?: string; note?: string }[];
+  practice?: { title?: string; url?: string; status?: string };
+};
 type TopicTuple = [string, string[], string | null];
 type Chapter = { id: string; subject: string; number: number; title: string; book: string; course?: string | null; summary: string; topics: TopicTuple[] };
 type Curriculum = { subjects: { name: string; book: string; chapters: number; course?: string | null }[]; chapters: Chapter[]; resources: { mathCourse: string; ciet: string } };
@@ -68,6 +75,7 @@ export default function Launchpad() {
   const [answerDraft, setAnswerDraft] = useState("");
   const [scheduleMinutes, setScheduleMinutes] = useState(90);
   const [dateLabel, setDateLabel] = useState("Today");
+  const [resourceCatalog, setResourceCatalog] = useState<Record<string, CuratedTopicResources>>({});
   const [isParent, setIsParent] = useState(false);
   const [familyProfiles, setFamilyProfiles] = useState<FamilyProfile[]>([]);
   const [viewingLearnerId, setViewingLearnerId] = useState<string | null>(null);
@@ -82,6 +90,9 @@ export default function Launchpad() {
     script.onload = () => setCurriculum(window.LAUNCHPAD_DATA || null);
     script.onerror = () => setNotice("Curriculum data could not be loaded. Please refresh.");
     document.head.appendChild(script);
+    fetch("/resources.json").then(r => r.ok ? r.json() : null).then(data => {
+      if (data?.topics) setResourceCatalog(data.topics as Record<string, CuratedTopicResources>);
+    }).catch(() => setResourceCatalog({}));
   }, []);
 
   useEffect(() => {
@@ -233,15 +244,21 @@ export default function Launchpad() {
 
   const resourceLinks = (item: typeof allTopics[number]) => {
     const topic = item.title, ch = item.chapter, search = encodeURIComponent("NCERT Class 6 " + ch.subject + " " + topic);
+    const curated = resourceCatalog[item.id];
+    const book = curated?.textbook;
     const links: { icon: typeof BookOpen; label: string; description: string; href: string; kind: string; quality: string }[] = [
-      { icon: BookOpen, label: "NCERT textbook · " + (curriculum.subjects.find(s => s.name === ch.subject)?.book || "Textbook"), description: "Official chapter-level textbook reference. Exact printed page mapping is awaiting verification.", href: ch.book, kind: "Read", quality: "Official · chapter mapped" }
+      { icon: BookOpen, label: "NCERT textbook · " + (book?.book || curriculum.subjects.find(s => s.name === ch.subject)?.book || "Textbook"), description: book?.printedPageStart ? "Printed pages " + book.printedPageStart + "–" + book.printedPageEnd + ". " + (book.mappingStatus || "") : (book?.mappingStatus || "Official chapter-level textbook reference. Exact printed page mapping is awaiting verification."), href: book?.chapterUrl || ch.book, kind: "Read", quality: book?.printedPageStart ? "Chapter pages mapped · topic pages pending" : "Official · chapter mapped" }
     ];
     if (ch.subject === "Mathematics") {
-      links.push({ icon: GraduationCap, label: "Khan Academy · Class 6 Maths", description: "Open the aligned course and find the relevant unit.", href: curriculum.resources.mathCourse, kind: "Practise", quality: "Course link · lesson mapping pending" });
-      links.push({ icon: Target, label: "Find this topic on Khan Academy", description: "Search for a matching lesson; confirm the concept and grade before assigning.", href: "https://www.khanacademy.org/search?page_search_query=" + encodeURIComponent(topic), kind: "Practise", quality: "Discovery search · not a verified lesson" });
+      if (curated?.khanAcademy?.lessonUrl) links.push({ icon: GraduationCap, label: "Khan Academy · " + (curated.khanAcademy.lessonTitle || topic), description: (curated.khanAcademy.unitTitle || "Class 6 Maths") + " · direct lesson", href: curated.khanAcademy.lessonUrl, kind: "Practise", quality: "Direct lesson · " + (curated.khanAcademy.status || "reviewed") });
+      else links.push({ icon: GraduationCap, label: "Khan Academy · Class 6 Maths", description: "Open the aligned course and find the relevant unit.", href: curriculum.resources.mathCourse, kind: "Practise", quality: "Course link · lesson mapping pending" });
+      if (curated?.practice?.url) links.push({ icon: Target, label: curated.practice.title || "Khan Academy practice", description: curated.practice.status || "Practice resource", href: curated.practice.url, kind: "Practise", quality: "Course practice" });
+      else if (!curated?.khanAcademy?.lessonUrl) links.push({ icon: Target, label: "Find this topic on Khan Academy", description: "Search for a matching lesson; confirm the concept and grade before assigning.", href: "https://www.khanacademy.org/search?page_search_query=" + encodeURIComponent(topic), kind: "Practise", quality: "Discovery search · not a verified lesson" });
     }
-    links.push({ icon: Youtube, label: "Video explanations for " + topic, description: "Topic-specific video search. A parent should preview the creator, language and accuracy.", href: "https://www.youtube.com/results?search_query=" + search + "+explained", kind: "Watch", quality: "Discovery search · not curated" });
-    links.push({ icon: FileText, label: "Further reading · " + topic, description: "Find an age-appropriate explanation or article from a trusted educational publisher.", href: "https://www.google.com/search?q=" + encodeURIComponent(topic + " explained for kids grade 6"), kind: "Explore", quality: "Discovery search · review before use" });
+    if (curated?.videos?.length) curated.videos.forEach(video => links.push({ icon: Youtube, label: video.title, description: video.provider + (video.duration ? " · " + video.duration : "") + (video.language ? " · " + video.language : "") + (video.note ? " · " + video.note : ""), href: video.url, kind: "Watch", quality: video.status === "verified" ? "Direct video · reviewed" : "Video · needs review" }));
+    else links.push({ icon: Youtube, label: "Video explanations for " + topic, description: "Topic-specific video search. A parent should preview the creator, language and accuracy.", href: "https://www.youtube.com/results?search_query=" + search + "+explained", kind: "Watch", quality: "Discovery search · not curated" });
+    if (curated?.articles?.length) curated.articles.forEach(article => links.push({ icon: FileText, label: article.title, description: article.publisher + (article.readingMinutes ? " · " + article.readingMinutes + " min read" : "") + (article.note ? " · " + article.note : ""), href: article.url, kind: "Explore", quality: article.status === "reviewed" ? "Direct article · reviewed" : "Article · needs review" }));
+    else links.push({ icon: FileText, label: "Further reading · " + topic, description: "Find an age-appropriate explanation or article from a trusted educational publisher.", href: "https://www.google.com/search?q=" + encodeURIComponent(topic + " explained for kids grade 6"), kind: "Explore", quality: "Discovery search · review before use" });
     if (ch.subject === "Science") links.push({ icon: Activity, label: "PhET interactive simulations", description: "Explore a related hands-on simulation where available.", href: "https://phet.colorado.edu/en/simulations/filter?subjects=biology,chemistry,earth-science,physics&type=html", kind: "Explore", quality: "Interactive catalogue · topic match pending" });
     if (item.diksha) links.push({ icon: Library, label: "DIKSHA activity · " + topic, description: "Existing Grade 6 activity mapping; check the resource title and learning objective.", href: item.diksha, kind: "Explore", quality: "Mapped activity · verify title" });
     return links;
