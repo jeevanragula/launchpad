@@ -21,7 +21,7 @@
       "id": "sof-imo",
       "title": "SOF International Mathematics Olympiad syllabus and question patterns",
       "url": "https://sofworld.org/imo/class-6/imo-syllabus/imo-syllabus-class-6",
-      "use": "Topic taxonomy inspiration: patterns, analogy, ranking, figure grouping, embedded figures and coding-decoding."
+      "use": "Grade 6 uses the verbal/non-verbal reasoning and higher-order-thinking structure. Related Grade 5 topic labels help guide age-appropriate practice types."
     },
     {
       "id": "logiqids",
@@ -40,6 +40,12 @@
       "title": "NRICH reasoning activities",
       "url": "https://nrich.maths.org/reasoning-1",
       "use": "Open-ended explanation, mathematical thinking and problem-solving pedagogy."
+    },
+    {
+      "id": "sof-imo-grade-5",
+      "title": "SOF International Mathematics Olympiad syllabus — Class 5",
+      "url": "https://sofworld.org/imo/class-5/imo-syllabus/imo-syllabus-class-5",
+      "use": "Specific topic vocabulary for patterns, analogy, classification, direction sense, ranking, alphabet tests, coding-decoding and clock/calendar reasoning."
     }
   ],
   "skills": [
@@ -54,6 +60,11 @@
       "description": "Use clues and constraints to work out what must be true."
     },
     {
+      "id": "ranking",
+      "name": "Ranking & ordering",
+      "description": "Combine relative positions, comparisons and ordering clues to find what must be true."
+    },
+    {
       "id": "coding",
       "name": "Codes & symbols",
       "description": "Discover simple rules that transform letters, numbers or symbols."
@@ -62,6 +73,11 @@
       "id": "spatial",
       "name": "Spatial & visual reasoning",
       "description": "Imagine positions, rotations, routes and relationships between objects."
+    },
+    {
+      "id": "classification",
+      "name": "Classification & odd one out",
+      "description": "Identify shared properties, categories and the rule that separates one item from the rest."
     },
     {
       "id": "verbal",
@@ -398,6 +414,114 @@
       "hint": "Count the gaps between strikes, not the strikes themselves.",
       "whyPrompt": "Why are there always one fewer gaps than strikes?",
       "estimatedMinutes": 3
+    },
+    {
+      "id": "r1",
+      "skill": "ranking",
+      "difficulty": "foundation",
+      "type": "multiple-choice",
+      "prompt": "In a race, Meera finishes before Arjun. Arjun finishes before Kavya. Who finishes last?",
+      "options": [
+        "Meera",
+        "Arjun",
+        "Kavya",
+        "Cannot be known"
+      ],
+      "answer": "Kavya",
+      "explanation": "The order from first to last is Meera, Arjun, Kavya. Kavya is last.",
+      "hint": "Write the names in the order described.",
+      "whyPrompt": "Which two comparisons place Kavya behind the others?",
+      "estimatedMinutes": 1
+    },
+    {
+      "id": "r2",
+      "skill": "ranking",
+      "difficulty": "core",
+      "type": "multiple-choice",
+      "prompt": "Four students stand in a line. Raj is ahead of Nila. Nila stands immediately ahead of Omar. Priya is behind Omar. Who is at the front?",
+      "options": [
+        "Raj",
+        "Nila",
+        "Omar",
+        "Priya"
+      ],
+      "answer": "Raj",
+      "explanation": "The clues create one order: Raj, Nila, Omar, Priya. Raj is at the front.",
+      "hint": "Start with the pair that must stand next to each other.",
+      "whyPrompt": "Can you show why no other student can be in front of Raj?",
+      "estimatedMinutes": 2
+    },
+    {
+      "id": "r3",
+      "skill": "ranking",
+      "difficulty": "challenge",
+      "type": "multiple-choice",
+      "prompt": "Four friends have different heights. Dev is taller than Asha. Asha is taller than Bala. Charu is shorter than Bala. Who is the second tallest?",
+      "options": [
+        "Dev",
+        "Asha",
+        "Bala",
+        "Charu"
+      ],
+      "answer": "Asha",
+      "explanation": "The height order is Dev, Asha, Bala, Charu. Asha is second tallest.",
+      "hint": "Turn each comparison into a chain from tallest to shortest.",
+      "whyPrompt": "How many comparisons do you need to place all four friends?",
+      "estimatedMinutes": 2
+    },
+    {
+      "id": "o1",
+      "skill": "classification",
+      "difficulty": "foundation",
+      "type": "multiple-choice",
+      "prompt": "Which item does not belong with the others?",
+      "options": [
+        "Cube",
+        "Sphere",
+        "Cylinder",
+        "Triangle"
+      ],
+      "answer": "Triangle",
+      "explanation": "A cube, sphere and cylinder are three-dimensional solids. A triangle is a two-dimensional flat shape.",
+      "hint": "Think about which objects have volume.",
+      "whyPrompt": "What other two-dimensional shape could replace the triangle?",
+      "estimatedMinutes": 1
+    },
+    {
+      "id": "o2",
+      "skill": "classification",
+      "difficulty": "core",
+      "type": "multiple-choice",
+      "prompt": "Three numbers share a property: 12, 18 and 21. Which number does not fit the group?",
+      "options": [
+        "24",
+        "27",
+        "30",
+        "25"
+      ],
+      "answer": "25",
+      "explanation": "12, 18, 21, 24, 27 and 30 are multiples of 3 except 25. The odd one out is 25.",
+      "hint": "Check whether each number can be divided by 3 with no remainder.",
+      "whyPrompt": "Can you state the group rule without mentioning the individual numbers?",
+      "estimatedMinutes": 2
+    },
+    {
+      "id": "o3",
+      "skill": "classification",
+      "difficulty": "challenge",
+      "type": "multiple-choice",
+      "prompt": "A club groups words by how they are used. Which word does not belong: compass, ruler, protractor, thermometer?",
+      "options": [
+        "Compass",
+        "Ruler",
+        "Protractor",
+        "Thermometer"
+      ],
+      "answer": "Thermometer",
+      "explanation": "A compass, ruler and protractor are commonly used for geometry and drawing. A thermometer measures temperature.",
+      "hint": "Look for the shared school subject or task.",
+      "whyPrompt": "Can you invent a different valid grouping rule for these four objects?",
+      "estimatedMinutes": 2
     }
   ]
 }
