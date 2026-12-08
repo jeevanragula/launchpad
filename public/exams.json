@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "lastReviewed": "2026-12-08",
+  "reviewPolicy": "Re-check official organiser pages before each annual registration cycle. Eligibility and dates are never inferred from prior years.",
+  "exams": [
+    {
+      "id": "sof-imo-6",
+      "name": "SOF International Mathematics Olympiad (IMO)",
+      "organiser": "Science Olympiad Foundation",
+      "grade": "Class 6",
+      "subjects": [
+        "Mathematics",
+        "Logical reasoning"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Classes 1–12; school-coordinated registration. Confirm current year's rules with SOF/school.",
+      "url": "https://sofworld.org/imo/class-6/imo-syllabus/imo-syllabus-class-6",
+      "registrationUrl": "https://sofworld.org/imo",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official class-specific syllabus",
+      "syllabus": [
+        "Verbal and non-verbal reasoning",
+        "Patterns in Mathematics",
+        "Lines and Angles",
+        "Number Play",
+        "Data Handling and Presentation",
+        "Prime Time",
+        "Perimeter and Area",
+        "Fractions",
+        "Playing with Constructions",
+        "Symmetry",
+        "The Other Side of Zero"
+      ],
+      "format": "Class 6: 50 questions, 1 hour; includes reasoning and higher-order-thinking sections. Check current sample paper for latest structure.",
+      "sampleUrl": "https://sofworld.org/imo/class-6/imo-syllabus/imo-syllabus-class-6"
+    },
+    {
+      "id": "sof-iso-6",
+      "name": "SOF International Science Olympiad (ISO; formerly NSO)",
+      "organiser": "Science Olympiad Foundation",
+      "grade": "Class 6",
+      "subjects": [
+        "Science",
+        "Logical reasoning"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Classes 1–12; school-coordinated registration. Confirm current year's rules with SOF/school.",
+      "url": "https://sofworld.org/nso/class-6/nso-syllabus/nso-syllabus-class-6",
+      "registrationUrl": "https://sofworld.org/nso",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official class-specific syllabus",
+      "syllabus": [
+        "The Wonderful World of Science",
+        "Food and Its Components",
+        "Materials Around Us",
+        "A Journey through States of Water",
+        "Methods of Separation",
+        "The Living World and Its Diversity",
+        "Exploring Magnets",
+        "Measurement of Length and Motion",
+        "Temperature and Its Measurement",
+        "Beyond Earth",
+        "Natural Resources",
+        "Verbal and non-verbal reasoning"
+      ],
+      "format": "Class 6: 50 questions, 1 hour; science, logical reasoning and higher-order-thinking questions."
+    },
+    {
+      "id": "sof-ieo-6",
+      "name": "SOF International English Olympiad (IEO)",
+      "organiser": "Science Olympiad Foundation",
+      "grade": "Class 6",
+      "subjects": [
+        "English",
+        "Reading",
+        "Communication"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Classes 1–12; school-coordinated registration. Confirm current year's rules with SOF/school.",
+      "url": "https://sofworld.org/ieo/about-ieo-exam/ieo-exam-syllabus.html",
+      "registrationUrl": "https://sofworld.org/ieo",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official exam syllabus",
+      "syllabus": [
+        "Word and structure knowledge",
+        "Reading comprehension",
+        "Spoken and written expression",
+        "Higher-order thinking"
+      ],
+      "format": "For Classes 5–12: 50 questions, 1 hour. Tests functional language use and communication, not grammar memorisation alone."
+    },
+    {
+      "id": "sof-igko-6",
+      "name": "SOF International General Knowledge Olympiad (IGKO)",
+      "organiser": "Science Olympiad Foundation",
+      "grade": "Class 6",
+      "subjects": [
+        "General knowledge",
+        "Science",
+        "Social studies",
+        "Environment",
+        "English",
+        "Reasoning"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Classes 1–10; school-coordinated registration. Confirm current year's rules with SOF/school.",
+      "url": "https://sofworld.org/igko/class-6/igko-syllabus/igko-syllabus-class-6",
+      "registrationUrl": "https://sofworld.org/igko",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official class-specific syllabus",
+      "syllabus": [
+        "Plants and animals",
+        "India and the world",
+        "Science and technology",
+        "Earth and environment",
+        "Universe",
+        "Language and literature",
+        "Entertainment",
+        "Social studies",
+        "Sports",
+        "Quantitative aptitude and reasoning",
+        "Current affairs",
+        "Life skills"
+      ],
+      "format": "Class 6: 50 questions, 1 hour; general awareness, current affairs, life skills and achievers section."
+    },
+    {
+      "id": "math-kangaroo-benjamin",
+      "name": "Math Kangaroo – Benjamin (Grades 5–6)",
+      "organiser": "Math Kangaroo India",
+      "grade": "Grades 5–6",
+      "subjects": [
+        "Mathematics",
+        "Logic",
+        "Geometry"
+      ],
+      "type": "International mathematics challenge",
+      "level": "Current grade",
+      "eligibility": "Benjamin category is for Grades 5 and 6; verify annual India registration rules.",
+      "url": "https://www.mathkangaroo.in/contest/syllabus",
+      "registrationUrl": "https://www.mathkangaroo.in/",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official category syllabus",
+      "syllabus": [
+        "Addition, subtraction, multiplication and division",
+        "Magic squares",
+        "Fractions and decimals",
+        "Clock and calendar",
+        "Perimeter of polygons",
+        "Area of rectangles and triangles",
+        "Mathematical logic",
+        "Lines and rays on a surface",
+        "Cubes and rectangular solids",
+        "Acute, right and obtuse angles"
+      ],
+      "format": "Problem-solving contest; consult the current official India contest page for dates, format and registration."
+    },
+    {
+      "id": "nmtc-gauss",
+      "name": "National Mathematics Talent Contest (NMTC) – Gauss",
+      "organiser": "Association of Mathematics Teachers of India (AMTI)",
+      "grade": "Standards V–VI",
+      "subjects": [
+        "Mathematics",
+        "Logical reasoning"
+      ],
+      "type": "National mathematics contest",
+      "level": "Current grade",
+      "eligibility": "Gauss group is Standards V and VI. Verify current prospectus and school/centre registration.",
+      "url": "https://www.amtionline.com/",
+      "registrationUrl": "https://www.amtionline.com/",
+      "status": "Annual; verify current prospectus",
+      "sourceStatus": "AMTI prospectus reference; available PDF located is 2023 and must not be treated as current rules",
+      "syllabus": [
+        "Fractions",
+        "Percentages",
+        "Profit and loss",
+        "Divisibility tests",
+        "LCM and HCF",
+        "Ratio and proportion",
+        "Calendar",
+        "Triangles, quadrilaterals and circles",
+        "Algebra as literal arithmetic",
+        "Straight and parallel lines",
+        "Angle properties",
+        "Logical questions in basic mathematics"
+      ],
+      "format": "Gauss is the primary group (Standards V–VI). Topic list should be checked against the latest annual prospectus before registration."
+    },
+    {
+      "id": "bebras-brahmagupta",
+      "name": "Bebras Computational Thinking Challenge – Brahmagupta",
+      "organiser": "Bebras India / CSpathshala",
+      "grade": "Standards 5–6 (age group approx. 10–12)",
+      "subjects": [
+        "Computational thinking",
+        "Logic",
+        "Algorithms"
+      ],
+      "type": "Online computational-thinking challenge",
+      "level": "Current grade",
+      "eligibility": "Brahmagupta group; school registration is required. Individual student registration is not allowed.",
+      "url": "https://www.bebras.in/register",
+      "registrationUrl": "https://www.bebras.in/register",
+      "status": "Annual; school coordinator required",
+      "sourceStatus": "Official registration and challenge information",
+      "syllabus": [
+        "Abstraction",
+        "Algorithmic thinking",
+        "Decomposition",
+        "Evaluation",
+        "Patterns and generalisation",
+        "Systematic listing, counting and reasoning",
+        "Information processing"
+      ],
+      "format": "Online supervised challenge. Check current year's dates and rules; the 2026 page states school registration is required."
+    },
+    {
+      "id": "nsejs-future",
+      "name": "National Standard Examination in Junior Science (NSEJS)",
+      "organiser": "Indian Association of Physics Teachers (IAPT)",
+      "grade": "Future target; check current eligibility (typically Classes VIII–X with age/date conditions)",
+      "subjects": [
+        "Physics",
+        "Chemistry",
+        "Biology",
+        "Mathematics"
+      ],
+      "type": "Junior science olympiad pathway",
+      "level": "Future target",
+      "eligibility": "Not a Grade 6 registration target. Eligibility depends on the annual IAPT rules, class and date-of-birth window.",
+      "url": "https://jso.indapt.org.in/",
+      "registrationUrl": "https://iapt.org.in/",
+      "status": "Future pathway; not eligible by grade today",
+      "sourceStatus": "Official HBCSE notice directs NSEJS to IAPT; use current IAPT brochure",
+      "syllabus": [
+        "Broad secondary-level science and mathematics; lower-grade knowledge is included"
+      ],
+      "format": "Keep as a future pathway, not a current Grade 6 opportunity."
+    }
+  ]
+}
