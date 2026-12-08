@@ -15,7 +15,7 @@
     "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
     "reviewedAt": "2026-12-09"
   },
-  "sourceStatus": "Grade 7 topic outline with original learning guides. Part I and Part II chapter titles are cross-checked against NCERT textbook indexes and public school resource references; verify the school-prescribed edition and exact topic scope.",
+  "sourceStatus": "15 topic guides mapped one-to-one to the 15 Ganita Prakash chapter titles. Khan Academy's new Grade 7 NCF course has the same 15-unit sequence; it is linked as a practice companion, not as the official textbook. Topic guides revised on 2026-12-09 to align with the listed chapter inventory; review against the prescribed school edition.",
   "chapterTitles": [
     "Large Numbers Around Us",
     "Arithmetic Expressions",
@@ -37,142 +37,99 @@
   "topics": [
     {
       "id": "mathematics-01",
-      "title": "Number patterns",
-      "description": "Build a clear understanding of number patterns through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
+      "title": "Large Numbers Around Us",
+      "description": "Read, compare, round and express large quantities using Indian place-value names such as lakhs and crores. Connect place value to estimation and real-world data.",
       "learningObjectives": [
-        "Identify the rule connecting terms or figures.",
-        "Extend a sequence and predict a missing term.",
-        "Explain the pattern using words, tables or diagrams."
+        "Read and write numbers up to crores using the Indian place-value system.",
+        "Convert between Indian and international place-value groupings.",
+        "Round and estimate large quantities to check whether an answer is reasonable."
       ],
       "examples": [
-        "Continue 3, 6, 9, 12, … and explain the rule.",
-        "Compare a growing dot pattern with its number sequence."
+        "Write 4,08,35,216 in words using the Indian place-value system.",
+        "A city has 18,45,000 residents. Estimate its population to the nearest lakh."
       ],
       "misconceptions": [
-        "A sequence must always increase.",
-        "One or two matching terms are enough to prove a rule."
+        "A digit's value is the same wherever it appears.",
+        "Indian and international comma groupings use identical names."
       ],
       "activities": [
-        "Solve one example in two different ways, then explain which method is more efficient."
+        "Make a place-value chart for a number from a newspaper and explain the value of each digit."
       ],
-      "videos": [
-        {
-          "title": "Number Play",
-          "provider": "KVS eContent video directory",
-          "url": "https://www.youtube.com/watch?v=NPtCR7--fyE",
-          "status": "source-listed; preview before use",
-          "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
-        }
-      ]
+      "chapterId": "mathematics-chapter-01",
+      "chapterNumber": 1,
+      "chapterTitle": "Large Numbers Around Us"
     },
     {
       "id": "mathematics-02",
-      "title": "Integers",
-      "description": "Build a clear understanding of integers through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
+      "title": "Arithmetic Expressions",
+      "description": "Build and evaluate arithmetic expressions with brackets. Explain how grouping changes the order of operations and use properties to calculate efficiently.",
       "learningObjectives": [
-        "Represent positive and negative values or parts of a whole on a number line.",
-        "Compare and order values using equivalent forms.",
-        "Choose an operation that matches the context."
+        "Translate a word situation into an expression.",
+        "Evaluate expressions with brackets using a consistent order.",
+        "Use distributive, associative and commutative properties to simplify calculations."
       ],
       "examples": [
-        "Compare −3 and −8 on a number line.",
-        "Represent 0.75 as a fraction and explain the equivalence."
+        "Evaluate 48 − 3 × (7 + 5).",
+        "Show two ways to calculate 25 × 16 using the distributive property."
       ],
       "misconceptions": [
-        "A negative number with a larger absolute value is greater.",
-        "A longer decimal is always a larger number."
+        "Always calculate from left to right regardless of operation.",
+        "Brackets can be removed without changing the value."
       ],
       "activities": [
-        "Solve one example in two different ways, then explain which method is more efficient."
+        "Create two expressions using the same numbers and operations but different brackets; compare their values."
       ],
-      "videos": [
-        {
-          "title": "Operations with Integers",
-          "provider": "School resource calendar",
-          "url": "https://www.youtube.com/watch?v=awxjN9q-jz8",
-          "status": "source-listed; preview before use",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv024a04cc7c870cd1cea818dea66958/uploads/2026/04/2026043072.pdf#page=175"
-        }
-      ]
+      "chapterId": "mathematics-chapter-02",
+      "chapterNumber": 2,
+      "chapterTitle": "Arithmetic Expressions"
     },
     {
       "id": "mathematics-03",
-      "title": "Fractions and decimals",
-      "description": "Build a clear understanding of fractions and decimals through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
+      "title": "A Peek Beyond the Point",
+      "description": "Understand decimal place value beyond tenths and hundredths. Compare, represent and estimate decimal quantities in measurement and money contexts.",
       "learningObjectives": [
-        "Represent positive and negative values or parts of a whole on a number line.",
-        "Compare and order values using equivalent forms.",
-        "Choose an operation that matches the context."
+        "Identify tenths, hundredths and thousandths in a decimal.",
+        "Compare decimals by aligning place values.",
+        "Round decimals to a stated place and explain the approximation."
       ],
       "examples": [
-        "Compare −3 and −8 on a number line.",
-        "Represent 0.75 as a fraction and explain the equivalence."
+        "Place 3.407 and 3.47 on a number line.",
+        "Round ₹128.675 to the nearest rupee and explain the decision."
       ],
       "misconceptions": [
-        "A negative number with a larger absolute value is greater.",
-        "A longer decimal is always a larger number."
+        "A decimal with more digits is always larger.",
+        "Adding a zero to the end of a decimal changes its value."
       ],
       "activities": [
-        "Solve one example in two different ways, then explain which method is more efficient."
+        "Measure three objects in centimetres, record decimal lengths and order them from shortest to longest."
       ],
-      "videos": [
-        {
-          "title": "Working with Fractions",
-          "provider": "KVS eContent video directory",
-          "url": "https://www.youtube.com/watch?v=8Y3SLPxb9I0",
-          "status": "source-listed; preview before use",
-          "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
-        },
-        {
-          "title": "Another Peek Beyond the Point",
-          "provider": "School resource calendar",
-          "url": "https://www.youtube.com/watch?v=gIOteyX9rbk",
-          "status": "source-listed; preview before use",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv024a04cc7c870cd1cea818dea66958/uploads/2026/04/2026043072.pdf#page=175"
-        }
-      ]
+      "chapterId": "mathematics-chapter-03",
+      "chapterNumber": 3,
+      "chapterTitle": "A Peek Beyond the Point"
     },
     {
       "id": "mathematics-04",
-      "title": "Rational numbers",
-      "description": "Build a clear understanding of rational numbers through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
+      "title": "Expressions using Letter-Numbers",
+      "description": "Represent changing quantities with variables. Translate verbal rules into algebraic expressions and evaluate them for given values.",
       "learningObjectives": [
-        "Represent positive and negative values or parts of a whole on a number line.",
-        "Compare and order values using equivalent forms.",
-        "Choose an operation that matches the context."
+        "Identify variables, constants, coefficients and terms.",
+        "Translate phrases into algebraic expressions.",
+        "Evaluate an expression by substituting a value for its variable."
       ],
       "examples": [
-        "Compare −3 and −8 on a number line.",
-        "Represent 0.75 as a fraction and explain the equivalence."
+        "Write the perimeter of a rectangle with length l and breadth b.",
+        "Evaluate 3n + 5 when n = 7."
       ],
       "misconceptions": [
-        "A negative number with a larger absolute value is greater.",
-        "A longer decimal is always a larger number."
+        "The letters in algebra are labels rather than numbers.",
+        "3x means 3 + x rather than 3 × x."
       ],
       "activities": [
-        "Solve one example in two different ways, then explain which method is more efficient."
-      ]
-    },
-    {
-      "id": "mathematics-05",
-      "title": "Algebraic expressions",
-      "description": "Build a clear understanding of algebraic expressions through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
-      "learningObjectives": [
-        "Represent an unknown quantity with a variable.",
-        "Translate a verbal statement into an expression or equation.",
-        "Simplify or solve while preserving equality."
+        "Invent a real-life rule with one variable, write its expression and test it for three values."
       ],
-      "examples": [
-        "Write “five more than twice n” as 2n + 5.",
-        "Solve x + 7 = 19 and verify by substitution."
-      ],
-      "misconceptions": [
-        "A variable always represents one fixed number in every problem.",
-        "Changing one side of an equation does not require changing the other."
-      ],
-      "activities": [
-        "Solve one example in two different ways, then explain which method is more efficient."
-      ],
+      "chapterId": "mathematics-chapter-04",
+      "chapterNumber": 4,
+      "chapterTitle": "Expressions using Letter-Numbers",
       "videos": [
         {
           "title": "Expressions using Letter-Numbers",
@@ -184,55 +141,28 @@
       ]
     },
     {
-      "id": "mathematics-06",
-      "title": "Equations",
-      "description": "Build a clear understanding of equations through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
+      "id": "mathematics-05",
+      "title": "Parallel and Intersecting Lines",
+      "description": "Investigate angle relationships formed by intersecting and parallel lines. Use diagrams and angle facts to justify conclusions.",
       "learningObjectives": [
-        "Represent an unknown quantity with a variable.",
-        "Translate a verbal statement into an expression or equation.",
-        "Simplify or solve while preserving equality."
+        "Identify parallel, perpendicular and intersecting lines.",
+        "Recognise vertically opposite, adjacent and corresponding angle relationships.",
+        "Use angle facts to calculate unknown angles."
       ],
       "examples": [
-        "Write “five more than twice n” as 2n + 5.",
-        "Solve x + 7 = 19 and verify by substitution."
+        "If one angle at an intersection is 68°, find its vertically opposite and adjacent angles.",
+        "Draw two parallel lines crossed by a transversal and label a pair of corresponding angles."
       ],
       "misconceptions": [
-        "A variable always represents one fixed number in every problem.",
-        "Changing one side of an equation does not require changing the other."
+        "Adjacent angles are always equal.",
+        "A diagram is necessarily drawn to scale."
       ],
       "activities": [
-        "Solve one example in two different ways, then explain which method is more efficient."
+        "Use a ruler to draw parallel lines and a transversal; measure and compare corresponding angles."
       ],
-      "videos": [
-        {
-          "title": "Finding the Unknown",
-          "provider": "School resource calendar",
-          "url": "https://www.youtube.com/watch?v=pqR8O7KoRgQ",
-          "status": "source-listed; preview before use",
-          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv061558a66d5404eecccad19f8fd3b2/uploads/2026/06/2026060956.pdf#page=176"
-        }
-      ]
-    },
-    {
-      "id": "mathematics-07",
-      "title": "Lines and angles",
-      "description": "Build a clear understanding of lines and angles through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
-      "learningObjectives": [
-        "Use precise geometric vocabulary and labelled diagrams.",
-        "Identify properties, relationships and constraints in a figure.",
-        "Justify a geometric conclusion using those properties."
-      ],
-      "examples": [
-        "Classify an angle as acute, right, obtuse or straight.",
-        "Compare two triangles using their side and angle information."
-      ],
-      "misconceptions": [
-        "A diagram is always drawn to scale.",
-        "A shape's orientation changes its geometric properties."
-      ],
-      "activities": [
-        "Solve one example in two different ways, then explain which method is more efficient."
-      ],
+      "chapterId": "mathematics-chapter-05",
+      "chapterNumber": 5,
+      "chapterTitle": "Parallel and Intersecting Lines",
       "videos": [
         {
           "title": "Parallel and Intersecting Lines",
@@ -244,25 +174,61 @@
       ]
     },
     {
-      "id": "mathematics-08",
-      "title": "Triangles and congruence",
-      "description": "Build a clear understanding of triangles and congruence through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
+      "id": "mathematics-06",
+      "title": "Number Play",
+      "description": "Explore factors, multiples, divisibility and number patterns. Use systematic reasoning to discover and test number properties.",
       "learningObjectives": [
-        "Use precise geometric vocabulary and labelled diagrams.",
-        "Identify properties, relationships and constraints in a figure.",
-        "Justify a geometric conclusion using those properties."
+        "Find factors and multiples and distinguish prime from composite numbers.",
+        "Use divisibility tests to investigate number properties.",
+        "Explain a pattern with examples and a general rule."
       ],
       "examples": [
-        "Classify an angle as acute, right, obtuse or straight.",
-        "Compare two triangles using their side and angle information."
+        "Find all factor pairs of 36.",
+        "Explain why the sum of two odd numbers is even."
       ],
       "misconceptions": [
-        "A diagram is always drawn to scale.",
-        "A shape's orientation changes its geometric properties."
+        "Every odd number is prime.",
+        "A pattern observed in a few cases is automatically true for all numbers."
       ],
       "activities": [
-        "Solve one example in two different ways, then explain which method is more efficient."
+        "Choose a divisibility rule, test it on five numbers and explain why it works using place value."
       ],
+      "chapterId": "mathematics-chapter-06",
+      "chapterNumber": 6,
+      "chapterTitle": "Number Play",
+      "videos": [
+        {
+          "title": "Number Play",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=NPtCR7--fyE",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
+        }
+      ]
+    },
+    {
+      "id": "mathematics-07",
+      "title": "A Tale of Three Intersecting Lines",
+      "description": "Use angle relationships to reason about triangles formed by intersecting lines. Explain why the interior angles of a triangle have a fixed sum.",
+      "learningObjectives": [
+        "Classify triangles using side lengths and angle sizes.",
+        "Use the angle-sum property of a triangle.",
+        "Find unknown angles in intersecting-line and triangle diagrams."
+      ],
+      "examples": [
+        "Two angles of a triangle are 47° and 63°. Find the third angle.",
+        "Explain how a straight-line angle can help prove the triangle angle sum."
+      ],
+      "misconceptions": [
+        "The longest-looking side in a sketch determines the triangle type.",
+        "The angle sum changes when a triangle is rotated."
+      ],
+      "activities": [
+        "Cut the three corners from a paper triangle and arrange them along a straight line; explain the result."
+      ],
+      "chapterId": "mathematics-chapter-07",
+      "chapterNumber": 7,
+      "chapterTitle": "A Tale of Three Intersecting Lines",
       "videos": [
         {
           "title": "A Tale of Three Intersecting Lines",
@@ -270,6 +236,72 @@
           "url": "https://www.youtube.com/watch?v=qgm-tyNcCZs",
           "status": "source-listed; preview before use",
           "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
+        }
+      ]
+    },
+    {
+      "id": "mathematics-08",
+      "title": "Working with Fractions",
+      "description": "Represent fractions as parts of a whole and as numbers. Compare, add, subtract, multiply and divide fractions using visual models and equivalent fractions.",
+      "learningObjectives": [
+        "Generate equivalent fractions and compare unlike fractions.",
+        "Add and subtract fractions using a common denominator.",
+        "Multiply and divide fractions and interpret the result in context."
+      ],
+      "examples": [
+        "Calculate 2/3 + 3/4 using equivalent fractions.",
+        "Find 3/5 of 40 and explain what 'of' means."
+      ],
+      "misconceptions": [
+        "A larger denominator always means a larger fraction.",
+        "To add fractions, add both numerators and denominators."
+      ],
+      "activities": [
+        "Use a strip diagram to show why 1/2 + 1/3 is 5/6 rather than 2/5."
+      ],
+      "chapterId": "mathematics-chapter-08",
+      "chapterNumber": 8,
+      "chapterTitle": "Working with Fractions",
+      "videos": [
+        {
+          "title": "Working with Fractions",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=8Y3SLPxb9I0",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
+        }
+      ]
+    },
+    {
+      "id": "mathematics-09",
+      "title": "Geometric Twins",
+      "description": "Compare figures by shape and size. Explore congruence through matching sides and angles, and distinguish congruent figures from figures that are merely similar.",
+      "learningObjectives": [
+        "Identify corresponding vertices, sides and angles.",
+        "Test whether two figures are congruent using measurements or transformations.",
+        "Explain why orientation does not affect congruence."
+      ],
+      "examples": [
+        "Decide whether two differently rotated triangles with matching corresponding sides are congruent.",
+        "Find a pair of congruent shapes in a tiled pattern."
+      ],
+      "misconceptions": [
+        "Congruent figures must face the same direction.",
+        "Figures with the same area must be congruent."
+      ],
+      "activities": [
+        "Trace a polygon, rotate or reflect the tracing, and check which lengths and angles remain unchanged."
+      ],
+      "chapterId": "mathematics-chapter-09",
+      "chapterNumber": 9,
+      "chapterTitle": "Geometric Twins",
+      "videos": [
+        {
+          "title": "Geometric Twins",
+          "provider": "School resource calendar",
+          "url": "https://www.youtube.com/watch?v=yRpmcNwbJaE",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv024a04cc7c870cd1cea818dea66958/uploads/2026/04/2026043072.pdf#page=175"
         },
         {
           "title": "Geometric Twins",
@@ -281,51 +313,33 @@
       ]
     },
     {
-      "id": "mathematics-09",
-      "title": "Comparing quantities",
-      "description": "Build a clear understanding of comparing quantities through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
-      "learningObjectives": [
-        "Represent the idea using numbers, diagrams or symbols.",
-        "Choose a suitable strategy and show each step clearly.",
-        "Check whether the result is reasonable and explain why."
-      ],
-      "examples": [
-        "Use a familiar situation involving comparing quantities to build a mathematical model.",
-        "Create a second example and compare the strategies."
-      ],
-      "misconceptions": [
-        "A worked example is a rule to memorise rather than a method to understand.",
-        "A correct answer without checking the steps is always reliable."
-      ],
-      "activities": [
-        "Solve one example in two different ways, then explain which method is more efficient."
-      ]
-    },
-    {
       "id": "mathematics-10",
-      "title": "Perimeter and area",
-      "description": "Build a clear understanding of perimeter and area through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
+      "title": "Operations with Integers",
+      "description": "Use number lines and real contexts to add, subtract, multiply and divide positive and negative integers. Explain sign rules rather than memorising them.",
       "learningObjectives": [
-        "Select the correct measure and units for a situation.",
-        "Calculate and compare quantities using a clear method.",
-        "Explain how changing dimensions affects the result."
+        "Represent integers and their opposites on a number line.",
+        "Add and subtract integers using movement and inverse operations.",
+        "Multiply and divide integers and justify the sign of the result."
       ],
       "examples": [
-        "Find the perimeter of a rectangular garden.",
-        "Compare two offers using unit prices or percentages."
+        "Evaluate −8 + 13 − 6.",
+        "A temperature is −3°C and falls by 5°C. What is the new temperature?"
       ],
       "misconceptions": [
-        "Area and perimeter measure the same thing.",
-        "A larger perimeter always means a larger area."
+        "Subtracting a negative always makes a number smaller.",
+        "A negative answer means the calculation was performed incorrectly."
       ],
       "activities": [
-        "Solve one example in two different ways, then explain which method is more efficient."
+        "Model integer addition with a number line and explain why subtracting a negative reverses direction."
       ],
+      "chapterId": "mathematics-chapter-10",
+      "chapterNumber": 10,
+      "chapterTitle": "Operations with Integers",
       "videos": [
         {
-          "title": "Geometric Twins",
+          "title": "Operations with Integers",
           "provider": "School resource calendar",
-          "url": "https://www.youtube.com/watch?v=yRpmcNwbJaE",
+          "url": "https://www.youtube.com/watch?v=awxjN9q-jz8",
           "status": "source-listed; preview before use",
           "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv024a04cc7c870cd1cea818dea66958/uploads/2026/04/2026043072.pdf#page=175"
         }
@@ -333,24 +347,84 @@
     },
     {
       "id": "mathematics-11",
-      "title": "Data handling",
-      "description": "Build a clear understanding of data handling through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
+      "title": "Finding Common Ground",
+      "description": "Find common factors and common multiples to solve grouping and repeating-event problems. Connect the methods to greatest common factor and least common multiple.",
       "learningObjectives": [
-        "Organise observations into a suitable table or graph.",
-        "Read scales and compare categories accurately.",
-        "Use data to support a conclusion and note its limits."
+        "Find common factors and common multiples of two numbers.",
+        "Use prime factorisation or listing to find HCF and LCM.",
+        "Choose HCF or LCM based on the structure of a word problem."
       ],
       "examples": [
-        "Survey classmates' preferred sports and display the counts.",
-        "Explain why a graph with a truncated scale can mislead."
+        "Find the HCF and LCM of 18 and 30.",
+        "Two bells ring every 12 and 18 minutes. When will they ring together again?"
       ],
       "misconceptions": [
-        "A graph proves a cause-and-effect relationship.",
-        "A larger-looking bar is always proportionally larger."
+        "HCF and LCM are interchangeable.",
+        "The largest common multiple is the answer to every sharing problem."
       ],
       "activities": [
-        "Solve one example in two different ways, then explain which method is more efficient."
+        "Create one equal-grouping problem and one repeating-event problem; explain why they require different tools."
       ],
+      "chapterId": "mathematics-chapter-11",
+      "chapterNumber": 11,
+      "chapterTitle": "Finding Common Ground"
+    },
+    {
+      "id": "mathematics-12",
+      "title": "Another Peek Beyond the Point",
+      "description": "Perform decimal calculations with attention to place value, estimation and units. Interpret decimal results in measurement and money situations.",
+      "learningObjectives": [
+        "Add and subtract decimals by aligning place values.",
+        "Multiply and divide decimals using place-value reasoning.",
+        "Estimate first and use units to check the result."
+      ],
+      "examples": [
+        "Calculate 4.8 × 0.6 and explain why the product is less than 4.8.",
+        "A 2.4 kg bag is shared equally among 6 people. How much does each receive?"
+      ],
+      "misconceptions": [
+        "The decimal point can be placed by guessing the number of digits.",
+        "Multiplying always makes a number larger."
+      ],
+      "activities": [
+        "Estimate a decimal calculation before solving it exactly, then compare the estimate with the answer."
+      ],
+      "chapterId": "mathematics-chapter-12",
+      "chapterNumber": 12,
+      "chapterTitle": "Another Peek Beyond the Point",
+      "videos": [
+        {
+          "title": "Another Peek Beyond the Point",
+          "provider": "School resource calendar",
+          "url": "https://www.youtube.com/watch?v=gIOteyX9rbk",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv024a04cc7c870cd1cea818dea66958/uploads/2026/04/2026043072.pdf#page=175"
+        }
+      ]
+    },
+    {
+      "id": "mathematics-13",
+      "title": "Connecting the Dots...",
+      "description": "Organise data and choose suitable tables, charts or summaries. Interpret patterns while recognising that a graph can hide or exaggerate differences.",
+      "learningObjectives": [
+        "Collect and organise data in frequency tables.",
+        "Choose and interpret an appropriate graph.",
+        "Compare data using measures such as mean, median or mode where appropriate."
+      ],
+      "examples": [
+        "Survey reading time for a group and display the results in a bar graph.",
+        "Explain how changing a graph's vertical scale can alter its visual impression."
+      ],
+      "misconceptions": [
+        "A graph proves that one event caused another.",
+        "The mean always represents a typical value better than the median."
+      ],
+      "activities": [
+        "Create two graphs from the same small dataset using different scales and discuss which is clearer."
+      ],
+      "chapterId": "mathematics-chapter-13",
+      "chapterNumber": 13,
+      "chapterTitle": "Connecting the Dots...",
       "videos": [
         {
           "title": "Connecting the Dots...",
@@ -362,30 +436,66 @@
       ]
     },
     {
-      "id": "mathematics-12",
-      "title": "Symmetry and visualisation",
-      "description": "Build a clear understanding of symmetry and visualisation through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
+      "id": "mathematics-14",
+      "title": "Constructions and Tilings",
+      "description": "Use geometric tools and repeated shapes to construct figures and investigate tilings. Explain the role of angles, symmetry and congruence.",
       "learningObjectives": [
-        "Use precise geometric vocabulary and labelled diagrams.",
-        "Identify properties, relationships and constraints in a figure.",
-        "Justify a geometric conclusion using those properties."
+        "Construct and measure angles and simple geometric figures accurately.",
+        "Identify symmetry and repeating transformations in a tiling.",
+        "Explain why a shape or combination of shapes can cover a plane without gaps."
       ],
       "examples": [
-        "Classify an angle as acute, right, obtuse or straight.",
-        "Compare two triangles using their side and angle information."
+        "Test whether regular triangles, squares and regular pentagons tessellate by themselves.",
+        "Construct a pattern using translations, rotations or reflections."
       ],
       "misconceptions": [
-        "A diagram is always drawn to scale.",
-        "A shape's orientation changes its geometric properties."
+        "Any regular polygon tessellates by itself.",
+        "A visually repeating design must have no gaps or overlaps."
       ],
       "activities": [
-        "Solve one example in two different ways, then explain which method is more efficient."
+        "Build a paper tessellation and mark the angles meeting at one vertex to test whether they total 360°."
       ],
+      "chapterId": "mathematics-chapter-14",
+      "chapterNumber": 14,
+      "chapterTitle": "Constructions and Tilings",
       "videos": [
         {
           "title": "Constructions and Tilings",
           "provider": "School resource calendar",
           "url": "https://www.youtube.com/watch?v=-wlKtguoguA",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv061558a66d5404eecccad19f8fd3b2/uploads/2026/06/2026060956.pdf#page=176"
+        }
+      ]
+    },
+    {
+      "id": "mathematics-15",
+      "title": "Finding the Unknown",
+      "description": "Represent unknown values with equations and solve by preserving equality. Check a solution by substituting it into the original statement.",
+      "learningObjectives": [
+        "Translate a word problem into a one-variable equation.",
+        "Solve simple equations using inverse operations.",
+        "Verify a solution and explain each transformation."
+      ],
+      "examples": [
+        "Solve 4x + 7 = 31 and check by substitution.",
+        "A number decreased by 9 is 18. Write and solve an equation."
+      ],
+      "misconceptions": [
+        "An equation is solved by moving a term and changing its sign without a reason.",
+        "A solution need not satisfy the original equation."
+      ],
+      "activities": [
+        "Write an equation for a real-life unknown, solve it with a balance model and verify it."
+      ],
+      "chapterId": "mathematics-chapter-15",
+      "chapterNumber": 15,
+      "chapterTitle": "Finding the Unknown",
+      "videos": [
+        {
+          "title": "Finding the Unknown",
+          "provider": "School resource calendar",
+          "url": "https://www.youtube.com/watch?v=pqR8O7KoRgQ",
           "status": "source-listed; preview before use",
           "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3kv061558a66d5404eecccad19f8fd3b2/uploads/2026/06/2026060956.pdf#page=176"
         }
@@ -601,6 +711,22 @@
       "title": "Ganita Prakash · Part II (NCERT chapter portal)",
       "url": "https://ncert.nic.in/textbook.php?gegp2=1-7",
       "sourceStatus": "official-ncert"
+    }
+  ],
+  "learningResources": [
+    {
+      "provider": "Khan Academy",
+      "title": "KA Math Class 7 (New NCF) — full course",
+      "url": "https://www.khanacademy.org/math/ka-math-class-7-ncf",
+      "alignment": "direct-chapter-sequence",
+      "note": "The 15-unit course sequence matches the 15 chapter titles in the current Grade 7 Ganita Prakash outline. Use as a practice companion; check the school-prescribed edition."
+    },
+    {
+      "provider": "NCERT",
+      "title": "Official NCERT textbook portal",
+      "url": "https://ncert.nic.in/textbook.php",
+      "alignment": "official-textbook",
+      "note": "Use the prescribed school edition as the primary source."
     }
   ]
 }
