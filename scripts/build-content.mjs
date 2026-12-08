@@ -22,18 +22,30 @@ fs.copyFileSync(path.join(base,g6+"runtime.js"),path.join(out,"data.js"));
 const reasoningRoot=path.join(base,"reasoning");
 const reasoningOut=path.join(out,"reasoning");
 fs.rmSync(reasoningOut,{recursive:true,force:true});
+const reasoningBanks=[];
 if(fs.existsSync(reasoningRoot)){
   const copyReasoning=(directory)=>{
     for(const entry of fs.readdirSync(directory,{withFileTypes:true})){
       const source=path.join(directory,entry.name);
-      const target=path.join(reasoningOut,path.relative(reasoningRoot,source));
+      const relative=path.relative(reasoningRoot,source).split(path.sep).join("/");
+      const target=path.join(reasoningOut,relative);
       if(entry.isDirectory()) copyReasoning(source);
       else if(entry.isFile() && entry.name.endsWith(".json")){
+        const bank=JSON.parse(fs.readFileSync(source,"utf8"));
         fs.mkdirSync(path.dirname(target),{recursive:true});
         fs.copyFileSync(source,target);
+        if(bank.status==="published") reasoningBanks.push({
+          id:bank.id,title:bank.title,boardId:bank.boardId||"ncert",grade:bank.grade,
+          ageRange:bank.ageRange,path:"/reasoning/"+relative
+        });
       }
     }
   };
   copyReasoning(reasoningRoot);
 }
-console.log("Generated runtime catalogues, including authored reasoning banks.");
+fs.mkdirSync(reasoningOut,{recursive:true});
+fs.writeFileSync(path.join(reasoningOut,"index.json"),JSON.stringify({
+  schemaVersion:1,generatedAt:new Date().toISOString(),
+  banks:reasoningBanks.sort((a,b)=>a.grade-b.grade||a.title.localeCompare(b.title))
+},null,2)+"\\n");
+console.log("Generated runtime catalogues, including "+reasoningBanks.length+" published reasoning bank(s).");
