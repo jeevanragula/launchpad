@@ -9,7 +9,9 @@ const resources = read("../public/resources.json").topics;
 const textbooks = read("../public/textbooks.json").books;
 const popularTopics = read("../public/popular-exam-topics.json").categories;
 const gradeCatalogue = read("../public/grade-curricula.json");
-const gradeExams = read("../public/grade-exams-7-12.json").exams;
+const gradeExamCatalogue = read("../public/grade-exams-7-12.json");
+const gradeExams = gradeExamCatalogue.exams;
+const gradeCalendarEvents = gradeExamCatalogue.calendarEvents || [];
 const gradeTopicMap = read("../public/topic-exam-map-7-12.json").topics;
 const curriculumSource = fs.readFileSync(new URL("../public/data.js", import.meta.url), "utf8");
 
@@ -92,13 +94,21 @@ for (const grade of gradeCatalogue.grades) {
     if (!subject.syllabusUrl?.startsWith("https://")) errors.push("Grade " + grade.grade + " subject " + subject.id + " has no HTTPS syllabus link");
     if (!subject.topics?.length) errors.push("Grade " + grade.grade + " subject " + subject.id + " has no topics");
     if (subject.topicDetails && subject.topicDetails.length !== subject.topics.length) errors.push("Grade " + grade.grade + " subject " + subject.id + " topic detail count does not match topic labels");
-    for (const video of subject.chapterVideos || []) if (!video.url?.startsWith("https://www.youtube.com/watch?v=")) errors.push("Grade " + grade.grade + " subject " + subject.id + " has an invalid chapter video URL");
+    for (const video of subject.chapterVideos || []) {
+      if (!video.url?.startsWith("https://www.youtube.com/watch?v=")) errors.push("Grade " + grade.grade + " subject " + subject.id + " has an invalid chapter video URL");
+      if (video.sourceUrl && !video.sourceUrl.startsWith("https://")) errors.push("Grade " + grade.grade + " subject " + subject.id + " has a non-HTTPS video source URL");
+    }
+    for (const resource of subject.learningResources || []) if (!resource.url?.startsWith("https://") || !resource.note || !resource.alignment) errors.push("Grade " + grade.grade + " subject " + subject.id + " has incomplete external learning resource metadata");
     subject.topics.forEach((topic, index) => {
       const topicKey = "g" + grade.grade + "-" + subject.id + "-" + (index + 1);
       if (grade.grade >= 7 && !gradeTopicMap[topicKey]) errors.push("Missing Grade " + grade.grade + " topic exam map for " + topicKey);
       const detail = subject.topicDetails?.[index];
-      if (grade.grade === 7 && (!detail?.description || !detail.learningObjectives?.length || !detail.examples?.length || !detail.activities?.length)) errors.push("Grade 7 topic " + topicKey + " is missing its learning guide");
-      for (const video of detail?.videos || []) if (!video.url?.startsWith("https://www.youtube.com/watch?v=")) errors.push("Grade " + grade.grade + " topic " + topicKey + " has an invalid YouTube video URL");
+      if (grade.grade === 7 && (!detail?.description || !detail.learningObjectives?.length || !detail.examples?.length || !detail.misconceptions?.length || !detail.activities?.length)) errors.push("Grade 7 topic " + topicKey + " is missing a complete learning guide");
+      if (detail?.chapterId && !subject.chapters?.some(chapter => chapter.id === detail.chapterId)) errors.push("Grade " + grade.grade + " topic " + topicKey + " references an unknown chapter");
+      for (const video of detail?.videos || []) {
+        if (!video.url?.startsWith("https://www.youtube.com/watch?v=")) errors.push("Grade " + grade.grade + " topic " + topicKey + " has an invalid YouTube video URL");
+        if (video.sourceUrl && !video.sourceUrl.startsWith("https://")) errors.push("Grade " + grade.grade + " topic " + topicKey + " has a non-HTTPS video source URL");
+      }
     });
   }
 }
@@ -108,6 +118,15 @@ const gradeExamIdSet = new Set(gradeExamIds);
 for (const exam of gradeExams) {
   if (!exam.url?.startsWith("https://") || !exam.syllabusUrl?.startsWith("https://")) errors.push("Grade exam " + exam.id + " is missing HTTPS official links");
   if (!exam.topics?.length || !exam.grades || !exam.status) errors.push("Grade exam " + exam.id + " is missing eligibility/status/topics");
+}
+for (const source of gradeExamCatalogue.calendarSources || []) if (!source.url?.startsWith("https://")) errors.push("Olympiad calendar source " + source.name + " has a non-HTTPS URL");
+const calendarIds = gradeCalendarEvents.map(event => event.id);
+if (new Set(calendarIds).size !== calendarIds.length) errors.push("Duplicate Olympiad calendar event IDs");
+for (const event of gradeCalendarEvents) {
+  if (!event.officialUrl?.startsWith("https://")) errors.push("Calendar event " + event.id + " has no HTTPS official URL");
+  if (!Number.isInteger(event.gradeMin) || !Number.isInteger(event.gradeMax) || event.gradeMin > event.gradeMax) errors.push("Calendar event " + event.id + " has an invalid grade range");
+  if (!Array.isArray(event.examDates)) errors.push("Calendar event " + event.id + " has no examDates array");
+  for (const date of event.examDates || []) if (!/^\\d{4}-\\d{2}-\\d{2}$/.test(date.date) || Number.isNaN(Date.parse(date.date + "T00:00:00Z"))) errors.push("Calendar event " + event.id + " has an invalid ISO date");
 }
 for (const [key, item] of Object.entries(gradeTopicMap)) {
   if (!gradeIds.includes(item.grade)) errors.push("Grade topic map has invalid grade at " + key);
