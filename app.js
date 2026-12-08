@@ -26,6 +26,7 @@ function resourceLinks(ch,topic,index){
  ];
  if(ch.subject==='Mathematics') links.push({type:'Practice',label:'Khan Academy · Class 6 Maths',detail:'NCERT-aligned course with exercises and mastery checks',url:D.resources.mathCourse,official:true},{type:'Search',label:'Khan Academy · Find this topic',detail:'Search within Khan Academy for this exact concept',url:'https://www.khanacademy.org/search?page_search_query='+q,official:true});
  if(topic && ch.subject==='Science') links.push({type:'Explore',label:'PhET interactive science',detail:'Explore a relevant simulation or experiment',url:'https://phet.colorado.edu/',official:true});
+ if(ch.subject==='Social Science'||ch.subject==='English') links.push({type:'NCERT',label:'NCERT CIET · Grade 6 activities',detail:'Official digital activity catalogue for Grade 6',url:D.resources.ciet,official:true});
  links.push({type:'Video',label:'YouTube · Topic lessons',detail:'Search for focused explanations; preview the teacher and lesson before watching',url:'https://www.youtube.com/results?search_query='+encodeURIComponent('NCERT Class 6 '+ch.subject+' '+topic),official:false});
  if(ch.topics[index][2]) links.push({type:'DIKSHA',label:'NCERT / DIKSHA · '+topic,detail:'Mapped learning activity from NCERT CIET Grade 6 resource catalogue',url:ch.topics[index][2],official:true});
  return links;
