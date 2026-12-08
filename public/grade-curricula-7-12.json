@@ -284,7 +284,7 @@
         {
           "id": "g8-s4",
           "name": "English",
-          "book": "Poorvi",
+          "book": "Poorvi — NCERT Grade 8 English",
           "topics": [
             "Literature and poetry",
             "Comprehension and inference",
@@ -295,7 +295,7 @@
             "Formal and creative writing",
             "Oral communication"
           ],
-          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "textbookUrl": "https://www.ncert.nic.in/textbook/pdf/hepr1ps.pdf",
           "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
           "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
         },
