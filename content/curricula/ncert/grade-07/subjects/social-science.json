@@ -15,7 +15,7 @@
     "url": "https://ncert.nic.in/list-publication.php?ln=en",
     "reviewedAt": "2026-12-09"
   },
-  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority.",
+  "sourceStatus": "12 original topic guides mapped to the listed Social Science chapter-title inventory. Verify chapter titles and scope against the prescribed NCERT edition; no third-party course is presented as board-aligned. Topic guides revised on 2026-12-09 to align with the listed chapter inventory; review against the prescribed school edition.",
   "chapterTitles": [
     "Geographical Diversity of India",
     "Understanding the Weather",
@@ -34,25 +34,35 @@
   "topics": [
     {
       "id": "social-science-01",
-      "title": "Earth and maps",
-      "description": "Explore earth and maps using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "title": "Geographical Diversity of India",
+      "description": "Explore India's major physical regions and how landforms influence settlement, transport, livelihoods and patterns of life.",
       "learningObjectives": [
-        "Locate and describe relevant places or physical features using maps.",
-        "Explain relationships between climate, landforms and human activity.",
-        "Use evidence to compare environments without stereotyping them."
+        "Locate major physical divisions of India on a map.",
+        "Interpret map symbols, scale and direction.",
+        "Explain how relief influences human activities."
       ],
       "examples": [
-        "Compare a coastal area with a plateau using a map.",
-        "Read a weather map and explain what its symbols show."
+        "Compare the Himalayas, Northern Plains and Peninsular Plateau.",
+        "Use a map scale to estimate the distance between two places."
       ],
       "misconceptions": [
-        "Weather and climate mean the same thing.",
-        "Maps show every feature at the same scale and level of detail."
+        "A political boundary is the same as a physical region.",
+        "A small-scale map always shows more local detail."
       ],
       "activities": [
-        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+        "Create a labelled physical map and add one human activity influenced by each region."
       ],
+      "chapterId": "social-science-chapter-01",
+      "chapterNumber": 1,
+      "chapterTitle": "Geographical Diversity of India",
       "videos": [
+        {
+          "title": "Geographical Diversity of India",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=MIHrQtV4y1Y",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+        },
         {
           "title": "Geographical Diversity of India",
           "provider": "KVS eContent video directory",
@@ -64,24 +74,27 @@
     },
     {
       "id": "social-science-02",
-      "title": "Climate and weather",
-      "description": "Explore climate and weather using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "title": "Understanding the Weather",
+      "description": "Study daily weather elements and how they are measured. Distinguish short-term weather conditions from longer-term climate patterns.",
       "learningObjectives": [
-        "Locate and describe relevant places or physical features using maps.",
-        "Explain relationships between climate, landforms and human activity.",
-        "Use evidence to compare environments without stereotyping them."
+        "Identify temperature, rainfall, humidity, wind and air pressure as weather elements.",
+        "Read simple weather symbols and data tables.",
+        "Explain why weather can change from day to day."
       ],
       "examples": [
-        "Compare a coastal area with a plateau using a map.",
-        "Read a weather map and explain what its symbols show."
+        "Keep a five-day weather log and compare temperature and rainfall.",
+        "Interpret a simple weather forecast map."
       ],
       "misconceptions": [
         "Weather and climate mean the same thing.",
-        "Maps show every feature at the same scale and level of detail."
+        "A single day's weather describes a region's climate."
       ],
       "activities": [
-        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+        "Prepare a local weather chart using observations and explain which measurements would make it more reliable."
       ],
+      "chapterId": "social-science-chapter-02",
+      "chapterNumber": 2,
+      "chapterTitle": "Understanding the Weather",
       "videos": [
         {
           "title": "Understanding the Weather",
@@ -94,75 +107,75 @@
     },
     {
       "id": "social-science-03",
-      "title": "Landforms",
-      "description": "Explore landforms using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "title": "Climates of India",
+      "description": "Investigate India's climatic diversity, seasonal winds and rainfall patterns. Connect monsoon behaviour with geography and everyday life.",
       "learningObjectives": [
-        "Locate and describe relevant places or physical features using maps.",
-        "Explain relationships between climate, landforms and human activity.",
-        "Use evidence to compare environments without stereotyping them."
+        "Describe broad climatic differences across India.",
+        "Explain the role of monsoon winds in seasonal rainfall.",
+        "Interpret a simple climate graph."
       ],
       "examples": [
-        "Compare a coastal area with a plateau using a map.",
-        "Read a weather map and explain what its symbols show."
+        "Compare rainfall patterns of a coastal location and an inland location.",
+        "Explain why the Western Ghats influence rainfall on their windward side."
       ],
       "misconceptions": [
-        "Weather and climate mean the same thing.",
-        "Maps show every feature at the same scale and level of detail."
+        "The monsoon brings identical rainfall everywhere.",
+        "Climate is determined by latitude alone."
       ],
       "activities": [
-        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+        "Compare two city climate graphs and identify two similarities and two differences."
       ],
-      "videos": [
-        {
-          "title": "Geographical Diversity of India",
-          "provider": "KVS eContent video directory",
-          "url": "https://www.youtube.com/watch?v=MIHrQtV4y1Y",
-          "status": "source-listed; preview before use",
-          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
-        }
-      ]
+      "chapterId": "social-science-chapter-03",
+      "chapterNumber": 3,
+      "chapterTitle": "Climates of India"
     },
     {
       "id": "social-science-04",
-      "title": "Natural resources",
-      "description": "Explore natural resources using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "title": "New Beginnings: Cities and States",
+      "description": "Explore how settlements grew into towns and states through agriculture, trade, administration and changing social organisation.",
       "learningObjectives": [
-        "Explain how people produce, exchange and use goods or services.",
-        "Compare needs, resources and choices in an economic setting.",
-        "Use a simple example to describe fairness and interdependence."
+        "Identify factors that support the growth of settlements and towns.",
+        "Use archaeological or historical evidence to infer how people lived.",
+        "Explain how political organisation changed over time."
       ],
       "examples": [
-        "Compare barter with a money-based purchase.",
-        "Map how a local vegetable reaches a market."
+        "Compare a village settlement with an early town using a source image or map.",
+        "List evidence historians might use to understand an ancient city."
       ],
       "misconceptions": [
-        "Money has value only because of the material it is made from.",
-        "Every economic activity is paid work."
+        "Historical sources always tell the complete story.",
+        "A modern city and an ancient city developed for exactly the same reasons."
       ],
       "activities": [
-        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
-      ]
+        "Examine a historical artefact image and separate what it shows from what you can only infer."
+      ],
+      "chapterId": "social-science-chapter-04",
+      "chapterNumber": 4,
+      "chapterTitle": "New Beginnings: Cities and States"
     },
     {
       "id": "social-science-05",
-      "title": "Early kingdoms and new ideas",
-      "description": "Explore early kingdoms and new ideas using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "title": "The Rise of Empires",
+      "description": "Understand how empires expanded and governed diverse territories. Consider administration, communication, resources and the experiences of people living within empires.",
       "learningObjectives": [
-        "Place events and developments in a chronological sequence.",
-        "Use material, written and oral sources to support an interpretation.",
-        "Recognise regional diversity and change over time."
+        "Define empire and distinguish it from a smaller kingdom.",
+        "Describe methods used to administer large territories.",
+        "Use historical evidence to compare rulers and policies."
       ],
       "examples": [
-        "Build a timeline from three historical sources.",
-        "Compare what an inscription and an artefact can reveal."
+        "Draw a simple map showing how an empire's territory changed over time.",
+        "Explain why roads and messengers mattered to administration."
       ],
       "misconceptions": [
-        "A historical source is automatically unbiased.",
-        "A single dynasty or community represents the whole period."
+        "An empire's borders remained fixed throughout its history.",
+        "All people in an empire experienced rule in the same way."
       ],
       "activities": [
-        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+        "Compare two historical accounts of a ruler and note where their perspectives differ."
       ],
+      "chapterId": "social-science-chapter-05",
+      "chapterNumber": 5,
+      "chapterTitle": "The Rise of Empires",
       "videos": [
         {
           "title": "The Rise of Empires",
@@ -175,24 +188,27 @@
     },
     {
       "id": "social-science-06",
-      "title": "Medieval societies",
-      "description": "Explore medieval societies using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "title": "The Age of Reorganisation",
+      "description": "Investigate political and social change after major empires, including regional powers, new ideas and changing networks of trade and culture.",
       "learningObjectives": [
-        "Place events and developments in a chronological sequence.",
-        "Use material, written and oral sources to support an interpretation.",
-        "Recognise regional diversity and change over time."
+        "Describe examples of regional political change.",
+        "Explain how trade routes connect regions and communities.",
+        "Compare continuity and change across historical periods."
       ],
       "examples": [
-        "Build a timeline from three historical sources.",
-        "Compare what an inscription and an artefact can reveal."
+        "Create a timeline with three major developments from the period.",
+        "Trace how a trade route could connect producers, merchants and towns."
       ],
       "misconceptions": [
-        "A historical source is automatically unbiased.",
-        "A single dynasty or community represents the whole period."
+        "History moves forward in a simple uninterrupted line.",
+        "Political change affects every region in the same way."
       ],
       "activities": [
-        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+        "Make a continuity-and-change table for one region using evidence from a textbook passage."
       ],
+      "chapterId": "social-science-chapter-06",
+      "chapterNumber": 6,
+      "chapterTitle": "The Age of Reorganisation",
       "videos": [
         {
           "title": "The Age of Reorganisation",
@@ -205,24 +221,27 @@
     },
     {
       "id": "social-science-07",
-      "title": "India’s cultural heritage",
-      "description": "Explore india’s cultural heritage using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "title": "The Gupta Era",
+      "description": "Study developments associated with the Gupta period while recognising regional variation and the limits of historical evidence.",
       "learningObjectives": [
-        "Place events and developments in a chronological sequence.",
-        "Use material, written and oral sources to support an interpretation.",
-        "Recognise regional diversity and change over time."
+        "Identify key developments in administration, literature, science, art or trade.",
+        "Interpret inscriptions, coins or monuments as historical sources.",
+        "Avoid describing an entire age using only a single achievement."
       ],
       "examples": [
-        "Build a timeline from three historical sources.",
-        "Compare what an inscription and an artefact can reveal."
+        "Explain what information a coin can provide to a historian.",
+        "Compare two cultural or scientific developments from the period."
       ],
       "misconceptions": [
-        "A historical source is automatically unbiased.",
-        "A single dynasty or community represents the whole period."
+        "Every person experienced a so-called golden age equally.",
+        "A historical claim is reliable merely because it appears in one source."
       ],
       "activities": [
-        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+        "Choose one artefact or inscription and write what it tells us and what it cannot tell us."
       ],
+      "chapterId": "social-science-chapter-07",
+      "chapterNumber": 7,
+      "chapterTitle": "The Gupta Era",
       "videos": [
         {
           "title": "The Gupta Era",
@@ -235,45 +254,51 @@
     },
     {
       "id": "social-science-08",
-      "title": "Diversity and inclusion",
-      "description": "Explore diversity and inclusion using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "title": "How the Land Becomes Sacred",
+      "description": "Explore how landscapes, rivers, routes and places gain cultural or religious significance for different communities over time.",
       "learningObjectives": [
-        "Identify the key people, places, institutions or processes involved.",
-        "Interpret a map, timeline, source or real-world example.",
-        "Explain how the topic affects communities and everyday life."
+        "Explain how stories, practices and memory can shape a place's meaning.",
+        "Recognise that the same place may hold different meanings for different communities.",
+        "Discuss cultural heritage respectfully and with evidence."
       ],
       "examples": [
-        "Use a local or Indian example to explore diversity and inclusion.",
-        "Compare two places, periods or viewpoints using evidence."
+        "Map a cultural route and identify places connected by shared stories or practices.",
+        "Compare a local place's historical and present-day significance."
       ],
       "misconceptions": [
-        "A single source or viewpoint tells the whole story.",
-        "A broad pattern applies identically to every region and community."
+        "A place has only one meaning for everyone.",
+        "Cultural traditions never change over time."
       ],
       "activities": [
-        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
-      ]
+        "Create a respectful place-study using public information and distinguish historical evidence from belief or interpretation."
+      ],
+      "chapterId": "social-science-chapter-08",
+      "chapterNumber": 8,
+      "chapterTitle": "How the Land Becomes Sacred"
     },
     {
       "id": "social-science-09",
-      "title": "State government",
-      "description": "Explore state government using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "title": "Types of Governments",
+      "description": "Compare different forms of government and understand how authority, participation and accountability are organised.",
       "learningObjectives": [
-        "Describe the roles of institutions and levels of government.",
-        "Explain how rules, rights and representation support democracy.",
-        "Apply civic ideas to a realistic community situation."
+        "Describe basic features of democracy and other forms of government.",
+        "Explain why citizen participation and accountability matter.",
+        "Use examples to distinguish elected representation from unelected rule."
       ],
       "examples": [
-        "Trace how a local issue can be raised with a public body.",
-        "Identify a right and a responsibility in a school scenario."
+        "Compare how leaders are selected in a democracy and a monarchy.",
+        "Explain why regular elections alone do not guarantee every democratic value."
       ],
       "misconceptions": [
-        "Democracy is only about voting.",
-        "A constitution is only a list of government offices."
+        "All governments operate in the same way.",
+        "Democracy means only that the majority can do anything."
       ],
       "activities": [
-        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+        "Create a comparison table of representation, participation and accountability in two systems."
       ],
+      "chapterId": "social-science-chapter-09",
+      "chapterNumber": 9,
+      "chapterTitle": "Types of Governments",
       "videos": [
         {
           "title": "Types of Governments",
@@ -286,24 +311,27 @@
     },
     {
       "id": "social-science-10",
-      "title": "Democracy and equality",
-      "description": "Explore democracy and equality using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "title": "The Constitution of India",
+      "description": "Understand the Constitution as the framework for government, rights, duties and shared principles. Connect constitutional ideas to everyday civic situations.",
       "learningObjectives": [
-        "Describe the roles of institutions and levels of government.",
-        "Explain how rules, rights and representation support democracy.",
-        "Apply civic ideas to a realistic community situation."
+        "Explain why a country needs a Constitution.",
+        "Identify key constitutional values such as justice, liberty, equality and fraternity.",
+        "Describe how rights and institutions limit the exercise of power."
       ],
       "examples": [
-        "Trace how a local issue can be raised with a public body.",
-        "Identify a right and a responsibility in a school scenario."
+        "Match a school or community scenario to a constitutional value.",
+        "Explain why rules should apply fairly to everyone."
       ],
       "misconceptions": [
-        "Democracy is only about voting.",
-        "A constitution is only a list of government offices."
+        "Fundamental rights are rewards given only to people who follow every rule.",
+        "The Constitution concerns only government offices, not citizens' lives."
       ],
       "activities": [
-        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+        "Discuss a fictional fairness problem and identify which constitutional value is relevant."
       ],
+      "chapterId": "social-science-chapter-10",
+      "chapterNumber": 10,
+      "chapterTitle": "The Constitution of India",
       "videos": [
         {
           "title": "The Constitution of India",
@@ -316,25 +344,35 @@
     },
     {
       "id": "social-science-11",
-      "title": "Markets and livelihoods",
-      "description": "Explore markets and livelihoods using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "title": "From Barter to Money",
+      "description": "Trace how exchange systems developed from barter to money and modern payments. Understand the roles of trust, accepted value and financial institutions.",
       "learningObjectives": [
-        "Explain how people produce, exchange and use goods or services.",
-        "Compare needs, resources and choices in an economic setting.",
-        "Use a simple example to describe fairness and interdependence."
+        "Explain barter and its limitations, including the need for matching wants.",
+        "Describe basic functions of money.",
+        "Distinguish cash, bank deposits and digital payment methods."
       ],
       "examples": [
-        "Compare barter with a money-based purchase.",
-        "Map how a local vegetable reaches a market."
+        "Explain why a farmer who wants shoes may struggle to barter directly.",
+        "Compare the steps in a cash purchase and a digital payment."
       ],
       "misconceptions": [
-        "Money has value only because of the material it is made from.",
-        "Every economic activity is paid work."
+        "Money has value only because the material itself is useful.",
+        "A digital payment means money is physically transferred between phones."
       ],
       "activities": [
-        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+        "Design a simple trading game and identify where a common medium of exchange helps."
       ],
+      "chapterId": "social-science-chapter-11",
+      "chapterNumber": 11,
+      "chapterTitle": "From Barter to Money",
       "videos": [
+        {
+          "title": "From Barter to Money",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=usBIhj2Mu_E",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+        },
         {
           "title": "From Barter to Money",
           "provider": "KVS eContent video directory",
@@ -346,33 +384,27 @@
     },
     {
       "id": "social-science-12",
-      "title": "Money and banking",
-      "description": "Explore money and banking using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "title": "The Story of Indian Farming",
+      "description": "Explore how climate, soil, water, technology, labour and markets shape farming across India. Consider sustainability and the diversity of farmers' experiences.",
       "learningObjectives": [
-        "Explain how people produce, exchange and use goods or services.",
-        "Compare needs, resources and choices in an economic setting.",
-        "Use a simple example to describe fairness and interdependence."
+        "Identify major factors influencing crop choice.",
+        "Distinguish broad cropping seasons and examples of crops.",
+        "Explain how irrigation, soil health and markets affect farming."
       ],
       "examples": [
-        "Compare barter with a money-based purchase.",
-        "Map how a local vegetable reaches a market."
+        "Compare a crop grown in a wet season with one grown in a dry season.",
+        "Trace the journey of a crop from field to market."
       ],
       "misconceptions": [
-        "Money has value only because of the material it is made from.",
-        "Every economic activity is paid work."
+        "All farmers grow the same crops using the same methods.",
+        "Higher production always means farming is sustainable."
       ],
       "activities": [
-        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+        "Create a crop profile showing climate needs, water use and one sustainability challenge."
       ],
-      "videos": [
-        {
-          "title": "From Barter to Money",
-          "provider": "KVS eContent video directory",
-          "url": "https://www.youtube.com/watch?v=usBIhj2Mu_E",
-          "status": "source-listed; preview before use",
-          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
-        }
-      ]
+      "chapterId": "social-science-chapter-12",
+      "chapterNumber": 12,
+      "chapterTitle": "The Story of Indian Farming"
     }
   ],
   "chapterVideos": [
@@ -533,6 +565,15 @@
       "number": 12,
       "title": "The Story of Indian Farming",
       "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    }
+  ],
+  "learningResources": [
+    {
+      "provider": "NCERT",
+      "title": "Official NCERT textbook portal",
+      "url": "https://ncert.nic.in/textbook.php",
+      "alignment": "official-textbook",
+      "note": "Use the prescribed school edition as the primary source."
     }
   ]
 }
