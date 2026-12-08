@@ -12,7 +12,8 @@ content/
 ├── schemas/
 │   ├── curriculum.schema.json
 │   ├── exam.schema.json
-│   └── reasoning-bank.schema.json
+│   ├── reasoning-bank.schema.json
+│   └── olympiad-calendar.schema.json
 ├── curricula/
 │   └── ncert/
 │       ├── index.json
@@ -32,11 +33,13 @@ content/
 ├── exams/
 │   └── india/grade-07-12/
 │       ├── manifest.json (catalogue + dated calendar events)
+│       └── category files/
 ├── mappings/
 │   └── grade-07..grade-12/
 └── reasoning/
-    └── ncert/grade-06.json
-    └── ncert/grade-07.json
+    └── ncert/
+        ├── grade-06.json
+        └── grade-07.json
 ```
 
 ### Current layout conventions
