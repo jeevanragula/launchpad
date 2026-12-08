@@ -4,7 +4,8 @@
     "grade": "6",
     "chapters": 41,
     "topics": 124,
-    "scope": "NCERT Grade 6 Mathematics, Science, Social Science and English; canonical curriculum source is content/curricula/ncert/grade-06/runtime.js and generated runtime output is public/data.js."
+    "scope": "NCERT Grade 6 Mathematics, Science, Social Science and English; canonical source files are content/curricula/ncert/grade-06/subjects/*.json, with companion resources/mappings and generated runtime output at public/data.js.",
+    "sourceLayout": "Grade 6 companion-data folders remain in the legacy grade-06 directory; see docs/repository-structure.md for the migration boundary."
   },
   "checks": {
     "topicIdsUnique": true,
@@ -45,5 +46,6 @@
     "https://sofworld.org/ieo/about-ieo-exam/ieo-exam-syllabus.html",
     "https://sofworld.org/igko/class-6/igko-syllabus/igko-syllabus-class-6",
     "https://ncert.nic.in/textbook.php"
-  ]
+  ],
+  "auditNote": "Historical snapshot from 2026-12-08. Re-run local validators before treating these checks as current."
 }
