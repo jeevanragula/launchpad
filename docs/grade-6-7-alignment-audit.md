@@ -15,8 +15,8 @@ Grade 7 now has 80 topic records across ten subjects. Every topic has a subject-
 | Science | 12 | 12 | 12 | 18 chapter / 18 topic |
 | Social Science | 12 | 12 | 12 | 24 chapter / 24 topic |
 | English | 6 skill strands | 15 literature chapters | Skill strands intentionally not forced onto individual chapters | 15 chapter / 0 topic |
-| Hindi | 6 skill strands | Not supplied | Not applicable | 10 chapter / 0 topic |
-| Sanskrit | 8 skill strands | Not supplied | Not applicable | 21 chapter / 0 topic |
+| Hindi | 6 skill strands | Video-resource list only; official contents not verified | Not applicable | 10 chapter / 0 topic |
+| Sanskrit | 8 skill strands | Video-resource list only; official contents not verified | Not applicable | 21 chapter / 0 topic |
 | Computational Thinking & AI | 8 skill strands | Not a textbook chapter inventory | Not applicable | 0 direct videos; official handbook linked |
 | Art Education | 4 skill strands | Not supplied | Not applicable | 0 direct videos; resource directory linked |
 | Physical Education & Well-being | 6 topics | 6 Khel Yatra units | 6 | 0 direct videos; official NCERT textbook linked |
@@ -39,7 +39,7 @@ Grade 6 and Grade 7 now both have published NCERT reasoning banks. Grade 7 conta
 ## Exam mappings and calendar
 
 - Rebuilt Grade 7 topic-to-exam mapping keys to match the application’s actual subject IDs and topic order. The former mapping keys used shorthand subject IDs and did not match the UI lookup keys.
-- Updated the Grade 7 Mathematics mapping count from 12 to 15 and mapped every topic across all eight subjects.
+- Updated the Grade 7 Mathematics mapping count from 12 to 15 and aligned topic mapping keys across all ten subjects.
 - Migrated the dated Olympiad schedule into canonical `content/exams/india/grade-07-12/manifest.json` data. The build now emits the calendar into the runtime catalogue, and the main Exams & Olympiads page plus grade-specific pages render it.
 - The calendar includes 40 event records spanning SOF, SilverZone live schedule references, Unified Council, HBCSE/IAPT and IARCS. Official schedule links and eligibility caveats are shown with each record. SilverZone dates are deliberately not copied from the archived prototype because the current official schedule is embedded in a live page and the dates could not be independently extracted; Launchpad links to the current official schedule instead.
 - Past and upcoming dates are labelled dynamically. Unannounced dates remain pending; tentative months are not rendered as confirmed dates.
@@ -49,7 +49,7 @@ Grade 6 and Grade 7 now both have published NCERT reasoning banks. Grade 7 conta
 
 - Compared all eight Grade 7 subject files with the Grade 7 curriculum manifest and mapping manifest.
 - Checked all 80 topic records have descriptions, objectives, examples, misconceptions and activities.
-- Checked Mathematics, Science and Social Science topic-to-chapter IDs resolve to existing chapter records.
+- Checked Mathematics, Science, Social Science and Physical Education topic-to-chapter IDs resolve to existing chapter records.
 - Checked direct video counts, learning-resource metadata, and duplicate examples/activities.
 - Checked all Grade 7 topic mapping keys exist and align to topic indices.
 - Checked 15 Grade 7 reasoning questions have unique IDs and answer values present in their option lists.
