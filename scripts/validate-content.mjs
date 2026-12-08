@@ -8,12 +8,24 @@ const gaps = read("../public/curriculum-gaps.json").gaps;
 const resources = read("../public/resources.json").topics;
 const textbooks = read("../public/textbooks.json").books;
 const popularTopics = read("../public/popular-exam-topics.json").categories;
-const gradeCatalogue = read("../public/grade-curricula-7-12.json");
+const gradeCatalogue = read("../public/grade-curricula.json");
 const gradeExams = read("../public/grade-exams-7-12.json").exams;
 const gradeTopicMap = read("../public/topic-exam-map-7-12.json").topics;
 const curriculumSource = fs.readFileSync(new URL("../public/data.js", import.meta.url), "utf8");
 
 const errors = [];
+const grade6Manifest = read("../content/curricula/ncert/grade-06/manifest.json");
+if (grade6Manifest.grade !== 6 || grade6Manifest.subjects.length !== 4) errors.push("Grade 6 manifest must define four core subject files");
+for (const entry of grade6Manifest.subjects) {
+  const subject = read("../content/curricula/ncert/grade-06/" + entry.file);
+  if (subject.grade !== 6 || subject.subjectId !== entry.id) errors.push("Grade 6 subject identity mismatch for " + entry.id);
+  if (subject.topics.length !== entry.topicCount || subject.chapters.length !== entry.chapterCount) errors.push("Grade 6 manifest counts do not match " + entry.id);
+  const topicIds = subject.topics.map(topic => topic.id);
+  if (new Set(topicIds).size !== topicIds.length) errors.push("Grade 6 subject " + entry.id + " has duplicate topic IDs");
+  const chapterIds = new Set(subject.chapters.map(chapter => chapter.id));
+  for (const topic of subject.topics) if (!chapterIds.has(topic.chapterId)) errors.push("Grade 6 topic " + topic.id + " references an unknown chapter");
+}
+
 const examIds = exams.map((e) => e.id);
 if (new Set(examIds).size !== examIds.length) errors.push("Duplicate exam IDs");
 const examIdSet = new Set(examIds);
@@ -73,7 +85,7 @@ for (const group of popularTopics) {
   for (const examId of group.exams || []) if (!examIdSet.has(examId)) errors.push("Popular topic group " + group.id + " references unknown exam " + examId);
 }
 const gradeIds = gradeCatalogue.grades.map(g => g.grade);
-if (gradeIds.join(",") !== "7,8,9,10,11,12") errors.push("Grade 7–12 catalogue must contain every grade exactly once");
+if (gradeIds.join(",") !== "6,7,8,9,10,11,12") errors.push("Grade catalogue must contain Grades 6–12 exactly once");
 for (const grade of gradeCatalogue.grades) {
   if (!grade.subjects?.length) errors.push("Grade " + grade.grade + " has no subjects");
   const subjectIds = grade.subjects.map(s => s.id);
@@ -82,9 +94,16 @@ for (const grade of gradeCatalogue.grades) {
     if (!subject.textbookUrl?.startsWith("https://")) errors.push("Grade " + grade.grade + " subject " + subject.id + " has no HTTPS textbook link");
     if (!subject.syllabusUrl?.startsWith("https://")) errors.push("Grade " + grade.grade + " subject " + subject.id + " has no HTTPS syllabus link");
     if (!subject.topics?.length) errors.push("Grade " + grade.grade + " subject " + subject.id + " has no topics");
+    if (subject.topicDetails && subject.topicDetails.length !== subject.topics.length) errors.push("Grade " + grade.grade + " subject " + subject.id + " topic detail count does not match topic labels");
+    for (const video of subject.chapterVideos || []) if (!video.url?.startsWith("https://www.youtube.com/watch?v=")) errors.push("Grade " + grade.grade + " subject " + subject.id + " has an invalid chapter video URL");
     subject.topics.forEach((topic, index) => {
-      const key = "g" + grade.grade + "-" + subject.id + "-" + (index + 1);
-      if (!gradeTopicMap[key]) errors.push("Missing Grade " + grade.grade + " topic exam map for " + key);
+      if (grade.grade >= 7) {
+        const key = "g" + grade.grade + "-" + subject.id + "-" + (index + 1);
+        if (!gradeTopicMap[key]) errors.push("Missing Grade " + grade.grade + " topic exam map for " + key);
+      }
+      const detail = subject.topicDetails?.[index];
+      if (grade.grade === 7 && (!detail?.description || !detail.learningObjectives?.length || !detail.examples?.length || !detail.activities?.length)) errors.push("Grade 7 topic " + key + " is missing its learning guide");
+      for (const video of detail?.videos || []) if (!video.url?.startsWith("https://www.youtube.com/watch?v=")) errors.push("Grade " + grade.grade + " topic " + key + " has an invalid YouTube video URL");
     });
   }
 }
