@@ -16,11 +16,12 @@ import {
   browserLocalPersistence, signInWithPopup, signOut, type User
 } from "firebase/auth";
 import {
-  doc, getDoc, getFirestore, setDoc, serverTimestamp, type Firestore
+  doc, getDoc, getFirestore, setDoc, serverTimestamp, collection, getDocs, type Firestore
 } from "firebase/firestore";
 
 type TopicRecord = { status?: string; steps?: boolean[]; notes?: string; _updatedAt?: number; confidence?: number; reviewAt?: number; lastReviewed?: number; dailyDone?: string };
 type Store = { topics: Record<string, TopicRecord> };
+type FamilyProfile = { id: string; email?: string; displayName?: string; topics: Record<string, TopicRecord> };
 type TopicTuple = [string, string[], string | null];
 type Chapter = { id: string; subject: string; number: number; title: string; book: string; course?: string | null; summary: string; topics: TopicTuple[] };
 type Curriculum = { subjects: { name: string; book: string; chapters: number; course?: string | null }[]; chapters: Chapter[]; resources: { mathCourse: string; ciet: string } };
@@ -66,6 +67,9 @@ export default function Launchpad() {
   const [notice, setNotice] = useState("");
   const [answerDraft, setAnswerDraft] = useState("");
   const [scheduleMinutes, setScheduleMinutes] = useState(90);
+  const [isParent, setIsParent] = useState(false);
+  const [familyProfiles, setFamilyProfiles] = useState<FamilyProfile[]>([]);
+  const [viewingLearnerId, setViewingLearnerId] = useState<string | null>(null);
 
   useEffect(() => {
     const local = readLocal();
@@ -88,6 +92,7 @@ export default function Launchpad() {
       return;
     }
     const allowed = (process.env.NEXT_PUBLIC_ALLOWED_EMAILS || "").split(",").map(x => x.trim().toLowerCase()).filter(Boolean);
+    const parents = (process.env.NEXT_PUBLIC_PARENT_EMAILS || "").split(",").map(x => x.trim().toLowerCase()).filter(Boolean);
     if (!allowed.length) {
       setAuthMessage("Family access list needs to be configured");
     }
@@ -110,18 +115,33 @@ export default function Launchpad() {
         return;
       }
       setUser(nextUser);
+      const parentMode = parents.includes(email);
+      setIsParent(parentMode);
       setSyncing(true);
-      setAuthMessage("Loading your learning progress…");
+      setAuthMessage("Loading your family learning space…");
       try {
-        const ref = doc(firestore, "users", nextUser.uid, "launchpad", "grade6");
-        const snap = await getDoc(ref);
-        const remote = snap.exists() ? { topics: (snap.data().topics || {}) as Record<string, TopicRecord> } : emptyStore;
-        const merged = mergeStores(readLocal(), remote);
-        localStorage.setItem(LOCAL_KEY, JSON.stringify(merged));
-        setStore(merged);
-        await setDoc(ref, { topics: merged.topics, schemaVersion: 3, updatedAt: serverTimestamp() }, { merge: true });
-        setCloudReady(true);
-        setAuthMessage("Synced securely to your family cloud");
+        if (parentMode) {
+          const snap = await getDocs(collection(firestore, "families", "launchpad", "learners"));
+          const profiles = snap.docs.map(d => ({ id: d.id, ...(d.data() as Omit<FamilyProfile, "id">) }));
+          setFamilyProfiles(profiles);
+          const selected = profiles[0];
+          setViewingLearnerId(selected?.id || null);
+          const parentStore = selected ? { topics: selected.topics || {} } : emptyStore;
+          setStore(parentStore);
+          setCloudReady(true);
+          setAuthMessage(profiles.length ? "Parent view · Family progress loaded" : "Parent view · Waiting for a learner to sign in");
+        } else {
+          const ref = doc(firestore, "families", "launchpad", "learners", nextUser.uid);
+          const snap = await getDoc(ref);
+          const remote = snap.exists() ? { topics: (snap.data().topics || {}) as Record<string, TopicRecord> } : emptyStore;
+          const merged = mergeStores(readLocal(), remote);
+          localStorage.setItem(LOCAL_KEY, JSON.stringify(merged));
+          setStore(merged);
+          await setDoc(ref, { topics: merged.topics, email: nextUser.email, displayName: nextUser.displayName, schemaVersion: 3, updatedAt: serverTimestamp() }, { merge: true });
+          setViewingLearnerId(nextUser.uid);
+          setCloudReady(true);
+          setAuthMessage("Your learning progress is saved to the family cloud");
+        }
       } catch (error) {
         console.error(error);
         setAuthMessage("Cloud sync unavailable · Local progress is safe");
@@ -133,7 +153,7 @@ export default function Launchpad() {
   useEffect(() => {
     if (!curriculum) return;
     localStorage.setItem(LOCAL_KEY, JSON.stringify(store));
-    if (!user || !db || !cloudReady) return;
+    if (!user || !db || !cloudReady || isParent) return;
     const timer = window.setTimeout(async () => {
       setSyncing(true);
       try {
@@ -146,7 +166,7 @@ export default function Launchpad() {
       } finally { setSyncing(false); }
     }, 700);
     return () => window.clearTimeout(timer);
-  }, [store, user, db, cloudReady, curriculum]);
+  }, [store, user, db, cloudReady, curriculum, isParent]);
 
   const allTopics = useMemo(() => curriculum ? curriculum.chapters.flatMap(ch => ch.topics.map((t, i) => ({
     id: topicKey(ch.id, i), chapter: ch, index: i, title: t[0], points: t[1], diksha: t[2]
@@ -187,7 +207,7 @@ export default function Launchpad() {
     try { await signInWithPopup(getAuth(), new GoogleAuthProvider()); }
     catch (e) { console.error(e); setNotice("Google sign-in did not complete. Check Firebase Authentication and authorized domains."); }
   };
-  const signOutNow = async () => { await signOut(getAuth()); setCloudReady(false); };
+  const signOutNow = async () => { await signOut(getAuth()); setCloudReady(false); setIsParent(false); setFamilyProfiles([]); setViewingLearnerId(null); };\n  const selectLearner = (id: string) => { const profile = familyProfiles.find(p => p.id === id); if (!profile) return; setViewingLearnerId(id); setStore({ topics: profile.topics || {} }); };
   const openTopic = (id: string) => { setTopicId(id); setActive("learn"); setAnswerDraft(""); window.scrollTo({ top: 0, behavior: "smooth" }); };
   const markDailyDone = (id: string) => {
     const old = getState(id);
@@ -288,7 +308,7 @@ export default function Launchpad() {
   </div>;
 
   const renderParent = () => <div className="page-content"><div className="page-heading"><div><div className="eyebrow">PARENT COMPANION</div><h1>A helpful view of learning</h1><p>See what has been explored, what feels difficult and where a little support might help.</p></div><span className="privacy-chip"><ShieldCheck size={15}/> Learning progress only</span></div>
-    <div className="parent-hero"><div><span className="section-kicker">GRADE 6 · LEARNING SNAPSHOT</span><h2>{counts.percent}% of topics mastered</h2><p>{counts.mastered} of {counts.total} topics marked mastered. {weeklyTouched} topics have been updated in the last seven days.</p></div><div className="parent-ring"><b>{counts.percent}%</b><span>mastery</span></div></div>
+    {isParent && <section className="panel learner-picker"><div className="panel-title"><div><span className="section-kicker">FAMILY ACCOUNTS</span><h3>Choose a learner</h3></div><GraduationCap size={18}/></div>{familyProfiles.length ? <select value={viewingLearnerId || ""} onChange={e => selectLearner(e.target.value)}>{familyProfiles.map(p => <option key={p.id} value={p.id}>{p.displayName || p.email || "Learner"}</option>)}</select> : <p className="muted">No learner profile yet. Ask your child to sign in once using their Google account to create their learning profile.</p>}</section>}\n    <div className="parent-hero"><div><span className="section-kicker">GRADE 6 · LEARNING SNAPSHOT</span><h2>{counts.percent}% of topics mastered</h2><p>{counts.mastered} of {counts.total} topics marked mastered. {weeklyTouched} topics have been updated in the last seven days.</p></div><div className="parent-ring"><b>{counts.percent}%</b><span>mastery</span></div></div>
     <div className="section-heading"><div><span className="section-kicker">SUBJECT OVERVIEW</span><h2>Progress by subject</h2></div></div><div className="parent-subjects">{subjectStats.map(s => <div className="parent-subject" key={s.name}><div className={cx("subject-token", subjectTone(s.name))}>{subjectIcon(s.name)}</div><div className="parent-subject-main"><div><b>{s.name}</b><span>{s.mastered}/{s.total} mastered</span></div><div className="progress-track"><i style={{ width: s.percent + "%" }}/></div></div><strong>{s.percent}%</strong></div>)}</div>
     <div className="parent-columns"><section className="panel"><div className="panel-title"><div><span className="section-kicker">WHERE SUPPORT MAY HELP</span><h3>Topics to revisit</h3></div><MessageCircle size={19}/></div>{recentWeak.length ? recentWeak.map(t => <div className="support-row" key={t.id}><div><b>{t.title}</b><small>{t.chapter.subject} · confidence {getState(t.id).confidence}/5</small></div><button className="text-button" onClick={() => openTopic(t.id)}>Review <ArrowRight size={13}/></button></div>) : <p className="muted">No topics have been marked as difficult yet. Encourage your child to be honest when rating confidence.</p>}</section>
       <section className="panel"><div className="panel-title"><div><span className="section-kicker">A NOTE FOR PARENTS</span><h3>Support, don't supervise</h3></div><HeartIcon/></div><ul className="parent-tips"><li>Ask your child to teach you one thing they discovered today.</li><li>Celebrate curiosity and effort, not just the number of topics completed.</li><li>If a topic is difficult, revisit it together in a short, calm session.</li><li>Keep space for play, movement, reading and rest.</li></ul></section></div>
