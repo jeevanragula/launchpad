@@ -13,35 +13,253 @@
   "source": {
     "authority": "NCERT / CBSE",
     "url": "https://ncert.nic.in/list-publication.php?ln=en",
-    "reviewedAt": "2026-12-08"
+    "reviewedAt": "2026-12-09"
   },
-  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
-  "chapterTitles": [],
-  "chapterInventoryStatus": null,
+  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority.",
+  "chapterTitles": [
+    "The Day the River Spoke",
+    "Try Again",
+    "Three Days to See",
+    "Animals, Birds, and Dr. Dolittle",
+    "A Funny Man",
+    "Say the Right Thing",
+    "My Brother's Great Invention",
+    "Paper Boats",
+    "North, South, East, West",
+    "The Tunnel",
+    "Travel",
+    "Conquering the Summit",
+    "A Homage to Our Brave Soldiers",
+    "My Dear Soldiers",
+    "Rani Abbakka"
+  ],
+  "chapterInventoryStatus": "Chapter titles compiled from the Grade 7 Poorvi video/resource index; verify the current prescribed edition against NCERT.",
   "topics": [
     {
       "id": "english-01",
-      "title": "Reading comprehension"
+      "title": "Reading comprehension",
+      "description": "Develop English language and literary skills through reading comprehension. Practise understanding meaning, noticing how language works and expressing ideas clearly for a reader or listener.",
+      "learningObjectives": [
+        "Identify the main idea, supporting details and relevant evidence.",
+        "Explain the effect of vocabulary, structure or point of view.",
+        "Communicate an organised response in speech or writing."
+      ],
+      "examples": [
+        "Summarise a short passage in three sentences.",
+        "Support an interpretation with a phrase or detail from the text."
+      ],
+      "misconceptions": [
+        "A summary should include every detail from the original text.",
+        "A word always has the same meaning regardless of context."
+      ],
+      "activities": [
+        "Read a short text aloud, annotate unfamiliar words and write a response using evidence from the text."
+      ]
     },
     {
       "id": "english-02",
-      "title": "Poetry and prose"
+      "title": "Poetry and prose",
+      "description": "Develop English language and literary skills through poetry and prose. Practise understanding meaning, noticing how language works and expressing ideas clearly for a reader or listener.",
+      "learningObjectives": [
+        "Identify the main idea, supporting details and relevant evidence.",
+        "Explain the effect of vocabulary, structure or point of view.",
+        "Communicate an organised response in speech or writing."
+      ],
+      "examples": [
+        "Summarise a short passage in three sentences.",
+        "Support an interpretation with a phrase or detail from the text."
+      ],
+      "misconceptions": [
+        "A summary should include every detail from the original text.",
+        "A word always has the same meaning regardless of context."
+      ],
+      "activities": [
+        "Read a short text aloud, annotate unfamiliar words and write a response using evidence from the text."
+      ]
     },
     {
       "id": "english-03",
-      "title": "Vocabulary in context"
+      "title": "Vocabulary in context",
+      "description": "Develop English language and literary skills through vocabulary in context. Practise understanding meaning, noticing how language works and expressing ideas clearly for a reader or listener.",
+      "learningObjectives": [
+        "Identify the main idea, supporting details and relevant evidence.",
+        "Explain the effect of vocabulary, structure or point of view.",
+        "Communicate an organised response in speech or writing."
+      ],
+      "examples": [
+        "Summarise a short passage in three sentences.",
+        "Support an interpretation with a phrase or detail from the text."
+      ],
+      "misconceptions": [
+        "A summary should include every detail from the original text.",
+        "A word always has the same meaning regardless of context."
+      ],
+      "activities": [
+        "Read a short text aloud, annotate unfamiliar words and write a response using evidence from the text."
+      ]
     },
     {
       "id": "english-04",
-      "title": "Grammar and sentence structure"
+      "title": "Grammar and sentence structure",
+      "description": "Develop English language and literary skills through grammar and sentence structure. Practise understanding meaning, noticing how language works and expressing ideas clearly for a reader or listener.",
+      "learningObjectives": [
+        "Identify the main idea, supporting details and relevant evidence.",
+        "Explain the effect of vocabulary, structure or point of view.",
+        "Communicate an organised response in speech or writing."
+      ],
+      "examples": [
+        "Summarise a short passage in three sentences.",
+        "Support an interpretation with a phrase or detail from the text."
+      ],
+      "misconceptions": [
+        "A summary should include every detail from the original text.",
+        "A word always has the same meaning regardless of context."
+      ],
+      "activities": [
+        "Read a short text aloud, annotate unfamiliar words and write a response using evidence from the text."
+      ]
     },
     {
       "id": "english-05",
-      "title": "Writing paragraphs and letters"
+      "title": "Writing paragraphs and letters",
+      "description": "Develop English language and literary skills through writing paragraphs and letters. Practise understanding meaning, noticing how language works and expressing ideas clearly for a reader or listener.",
+      "learningObjectives": [
+        "Identify the main idea, supporting details and relevant evidence.",
+        "Explain the effect of vocabulary, structure or point of view.",
+        "Communicate an organised response in speech or writing."
+      ],
+      "examples": [
+        "Summarise a short passage in three sentences.",
+        "Support an interpretation with a phrase or detail from the text."
+      ],
+      "misconceptions": [
+        "A summary should include every detail from the original text.",
+        "A word always has the same meaning regardless of context."
+      ],
+      "activities": [
+        "Read a short text aloud, annotate unfamiliar words and write a response using evidence from the text."
+      ]
     },
     {
       "id": "english-06",
-      "title": "Speaking and listening"
+      "title": "Speaking and listening",
+      "description": "Develop English language and literary skills through speaking and listening. Practise understanding meaning, noticing how language works and expressing ideas clearly for a reader or listener.",
+      "learningObjectives": [
+        "Identify the main idea, supporting details and relevant evidence.",
+        "Explain the effect of vocabulary, structure or point of view.",
+        "Communicate an organised response in speech or writing."
+      ],
+      "examples": [
+        "Summarise a short passage in three sentences.",
+        "Support an interpretation with a phrase or detail from the text."
+      ],
+      "misconceptions": [
+        "A summary should include every detail from the original text.",
+        "A word always has the same meaning regardless of context."
+      ],
+      "activities": [
+        "Read a short text aloud, annotate unfamiliar words and write a response using evidence from the text."
+      ]
+    }
+  ],
+  "chapterVideos": [
+    {
+      "title": "The Day the River Spoke",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=8y1Ayps9WxM",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/english/class-7/video-lesson/"
+    },
+    {
+      "title": "Try Again",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=Fmg3KzF_cRE",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/english/class-7/video-lesson/"
+    },
+    {
+      "title": "Three Days to See",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=kRG2tg6jOx8",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/english/class-7/video-lesson/"
+    },
+    {
+      "title": "Animals, Birds, and Dr. Dolittle",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=Dp5rOGeocQo",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/english/class-7/video-lesson/"
+    },
+    {
+      "title": "A Funny Man",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=tH5xKowmkjs",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/english/class-7/video-lesson/"
+    },
+    {
+      "title": "Say the Right Thing",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=DV6BHO40LLQ",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/english/class-7/video-lesson/"
+    },
+    {
+      "title": "My Brother's Great Invention",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=FhVKqwIv99Y",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/english/class-7/video-lesson/"
+    },
+    {
+      "title": "Paper Boats",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=Nfj8CHvNOJs",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/english/class-7/video-lesson/"
+    },
+    {
+      "title": "North, South, East, West",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=mrb5p_nHFC0",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/english/class-7/video-lesson/"
+    },
+    {
+      "title": "The Tunnel",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=F0Xq-edukn4",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/english/class-7/video-lesson/"
+    },
+    {
+      "title": "Travel",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=ZXfXJLp6yxc",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/english/class-7/video-lesson/"
+    },
+    {
+      "title": "Conquering the Summit",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=ZyI7eZYVQdk",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/english/class-7/video-lesson/"
+    },
+    {
+      "title": "A Homage to Our Brave Soldiers",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=Ko_bCF61Rjw",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/english/class-7/video-lesson/"
+    },
+    {
+      "title": "My Dear Soldiers",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=ok5x5OT5AIg",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/english/class-7/video-lesson/"
     }
   ]
 }
