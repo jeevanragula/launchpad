@@ -8,6 +8,7 @@ Start here, depending on what you are changing.
 | [Content authoring guide](../content/README.md) | Canonical JSON/data layout, adding curriculum and reasoning content, validation |
 | [Grade 6 exam research](grade6-exam-research.md) | Competition syllabus references and Grade 6 topic synthesis |
 | [Grades 7–12 research](grade7-12-research.md) | NCERT/CBSE transition notes, subject catalogues and exam pathways |
+| [Grade 7 video resources](grade7-video-resources.md) | Source pages and editorial policy for linked Grade 7 YouTube videos |
 | [Content quality audit](content-quality-audit-2026-12-08.json) | Snapshot of Grade 6 topic coverage, automated integrity checks and editorial risks |
 
 ## Source-of-truth rules
@@ -20,8 +21,8 @@ Start here, depending on what you are changing.
 
 ## Current scope at a glance
 
-- Grade 6 is the primary implemented learning experience.
-- Grades 7–12 have curriculum discovery and exam-pathway catalogues, not complete lesson libraries.
+- Grades 6 and 7 use the same board → grade → subject → topic source structure. Grade 6 remains the primary full learning experience; Grade 7 now has original topic learning guides and chapter video links for core subjects.
+- Grades 8–12 have curriculum discovery and exam-pathway catalogues, not complete lesson libraries.
 - NCERT/CBSE is the first populated board; Telangana State Board, ICSE/ISC and Cambridge IGCSE remain expansion targets until verified content is added.
 - The published logical reasoning bank currently targets Grade 6 (approximately ages 10–12).
 
