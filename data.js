@@ -185,8 +185,8 @@ const chapters=[
 ['Earth in space',['Rotation and day/night','Revolution and seasons','Why we see phases of the Moon'],null]]}
 ];
 
-const socialBook='https://ncert.nic.in/textbook.php?fees1=0-14';
-const englishBook='https://ncert.nic.in/textbook.php?fepr1=0-5';
+const socialBook='https://ncert.nic.in/textbook.php?fees1=1-14';
+const englishBook='https://ncert.nic.in/textbook.php?gepr1=ps-2';
 chapters.push(
 { id:'ss1',subject:'Social Science',number:1,title:'Locating Places on the Earth',book:socialBook,summary:'Read maps and globes, use directions and coordinates, and understand how location is represented.',topics:[['Maps and globes',['Globe versus map','Physical and political maps','Map symbols and legends'],null],['Directions, scale and distance',['Cardinal directions','Map scale and distance','Use a map to describe a route'],null],['Latitudes and longitudes',['Equator and hemispheres','Latitude and longitude','Locate a place using coordinates and time zones'],null]]},
 { id:'ss2',subject:'Social Science',number:2,title:'Oceans and Continents',book:socialBook,summary:'Explore the major landmasses and oceans and understand their place in Earth’s geography.',topics:[['Continents and oceans',['Seven continents','Five oceans','Locate them on a world map'],null],['Earth’s surface',['Land and water distribution','Continental and ocean features','Compare regions using maps'],null]]},
