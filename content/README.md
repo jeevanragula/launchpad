@@ -92,9 +92,13 @@ To add a grade or age band:
 
 Grade 6 and Grade 7 topic cards show a Khan Academy search link generated from the grade, subject and topic, plus a YouTube discovery link. These searches help learners find relevant lessons and practice but are not curated or individually verified course mappings. When a direct Khan Academy lesson is confirmed, store its exact URL and verification date in the topic resource data rather than replacing the discovery link.
 
+## Khan Academy and curated course links
+
+Use `learningResources[]` on a subject record for direct external courses. Record the provider, title, URL, alignment classification and note. Use `direct-chapter-sequence` only when the course's unit sequence has been compared with the current chapter inventory. Use `supplemental-not-board-mapped` when the resource is useful practice but does not follow the board's chapter sequence. Topic-level Khan Academy search links should only be rendered for subjects with a declared Khan Academy resource; do not show generic links for subjects where the platform has no relevant course.
+
 ## YouTube and external learning videos
 
-Each topic in the grade library exposes a topic-specific YouTube search link. Grade 7 also includes direct chapter video links where a matching video was listed in the KVS eContent directory. These links are marked `source-listed; preview before use`; they are not independently endorsed or guaranteed to remain available. Preview the creator, language, age suitability and accuracy before assigning a video. See [Grade 7 video sources](../docs/grade7-video-resources.md).
+Each topic in the grade library exposes a topic-specific YouTube search link. Grade 7 includes selected topic and chapter video links where a matching video was listed in the KVS eContent directory. These remain source-listed until a human has previewed them. The main grade library also provides a topic-specific YouTube discovery link. These links are marked `source-listed; preview before use`; they are not independently endorsed or guaranteed to remain available. Preview the creator, language, age suitability and accuracy before assigning a video. See [Grade 7 video sources](../docs/grade7-video-resources.md).
 
 ## Topic videos and resource links
 
