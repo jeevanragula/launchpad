@@ -10,49 +10,57 @@
       "id": "mathematics",
       "name": "Mathematics",
       "file": "subjects/mathematics.json",
-      "topicCount": 12
+      "topicCount": 12,
+      "chapterCount": 15
     },
     {
       "id": "science",
       "name": "Science",
       "file": "subjects/science.json",
-      "topicCount": 12
+      "topicCount": 12,
+      "chapterCount": 12
     },
     {
       "id": "social-science",
       "name": "Social Science",
       "file": "subjects/social-science.json",
-      "topicCount": 12
+      "topicCount": 12,
+      "chapterCount": 12
     },
     {
       "id": "english",
       "name": "English",
       "file": "subjects/english.json",
-      "topicCount": 6
+      "topicCount": 6,
+      "chapterCount": 15
     },
     {
       "id": "hindi",
       "name": "Hindi",
       "file": "subjects/hindi.json",
-      "topicCount": 6
+      "topicCount": 6,
+      "chapterCount": 0
     },
     {
       "id": "sanskrit",
       "name": "Sanskrit",
       "file": "subjects/sanskrit.json",
-      "topicCount": 8
+      "topicCount": 8,
+      "chapterCount": 0
     },
     {
       "id": "computational-thinking-ai",
       "name": "Computational Thinking & AI",
       "file": "subjects/computational-thinking-ai.json",
-      "topicCount": 8
+      "topicCount": 8,
+      "chapterCount": 0
     },
     {
       "id": "arts-pe-vocational-education",
       "name": "Arts, PE & Vocational Education",
       "file": "subjects/arts-pe-vocational-education.json",
-      "topicCount": 9
+      "topicCount": 9,
+      "chapterCount": 0
     }
   ]
 }
