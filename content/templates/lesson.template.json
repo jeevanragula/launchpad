@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "id": "replace-with-topic-slug",
+  "title": "Replace with a child-friendly lesson title",
+  "boardId": "ncert",
+  "grade": 6,
+  "subjectId": "mathematics",
+  "chapterId": "replace-with-chapter-slug",
+  "topicId": "replace-with-curriculum-topic-id",
+  "language": "en",
+  "status": "draft",
+  "estimatedMinutes": 25,
+  "learningObjectives": [
+    "Describe what the learner should understand",
+    "Apply the idea to a new situation"
+  ],
+  "prerequisites": [],
+  "explanation": {
+    "plainLanguage": "Explain the idea as if speaking to a curious 11-year-old. Use short sentences and familiar examples.",
+    "whyItWorks": "Explain the reasoning behind the rule. Do not ask the learner to memorise a procedure without understanding it.",
+    "vocabulary": [
+      { "term": "Key word", "meaning": "A simple, accurate definition." }
+    ]
+  },
+  "workedExamples": [
+    {
+      "title": "A worked example",
+      "problem": "State a concrete problem.",
+      "steps": ["Think about what is known.", "Show each reasoning step."],
+      "answer": "Give the answer and its unit where relevant.",
+      "whyPrompt": "Ask why the method works."
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": "A common incorrect idea.",
+      "correction": "A kind explanation that addresses the source of the confusion."
+    }
+  ],
+  "practice": {
+    "foundation": [],
+    "application": [],
+    "challenge": []
+  },
+  "explainBack": [
+    "Explain the idea without looking at your notes.",
+    "Invent a new example that proves you understand it."
+  ],
+  "activities": [
+    {
+      "title": "A short hands-on activity",
+      "type": "project",
+      "materials": [],
+      "instructions": ["Describe a safe, achievable activity."]
+    }
+  ],
+  "review": {
+    "spacedIntervalsDays": [1, 3, 7, 14],
+    "masteryCriteria": [
+      "Explain the concept accurately in their own words.",
+      "Solve a fresh application problem and explain the reasoning."
+    ]
+  },
+  "sources": [],
+  "editorial": {
+    "contentOwner": "Launchpad",
+    "reviewStatus": "not-reviewed",
+    "notes": "Keep as draft until accuracy and age-fit checks are complete."
+  }
+}
