@@ -756,27 +756,6 @@
         "Architecture",
         "Traditions"
       ]
-    },
-    {
-      "id": "nso-junior",
-      "name": "National Science Olympiad pathway (NSEJS)",
-      "organiser": "IAPT / HBCSE",
-      "grades": "8–10 (age and eligibility rules apply)",
-      "category": "National Olympiad",
-      "subjects": [
-        "Physics",
-        "Chemistry",
-        "Biology"
-      ],
-      "url": "https://www.iapt.org.in/",
-      "syllabusUrl": "https://olympiads.hbcse.tifr.res.in/",
-      "status": "Annual; current age and class rules apply",
-      "topics": [
-        "Physics",
-        "Chemistry",
-        "Biology",
-        "Scientific reasoning"
-      ]
     }
   ]
 }
