@@ -50,7 +50,8 @@ type GradeSubject = { id: string; name: string; book: string; topics: string[]; 
 type GradeEntry = { grade: number; stage: string; academicYear: string; curriculumAuthority: string; status: string; subjects: GradeSubject[] };
 type GradeExam = { id: string; name: string; organiser: string; grades: string; category: string; subjects: string[]; url: string; syllabusUrl: string; status: string; topics: string[] };
 type GradeCatalogue = { grades: GradeEntry[]; officialResources: { title: string; url: string; description: string }[]; notes: string[] };
-type GradeCalendarEvent = { id: string; name: string; organiser: string; category: string; grades: string; gradeMin: number; gradeMax: number; subjects: string[]; officialUrl: string; eligibility: string; examDates: { label: string; date: string; time?: string; timezone?: string }[]; note: string; scheduleStatus: string };\ntype GradeExamCatalogue = { exams: GradeExam[]; note: string; calendarReviewedAt?: string; calendarSources?: { name: string; url: string }[]; calendarEvents?: GradeCalendarEvent[] };
+type GradeCalendarEvent = { id: string; name: string; organiser: string; category: string; grades: string; gradeMin: number; gradeMax: number; subjects: string[]; officialUrl: string; eligibility: string; examDates: { label: string; date: string; time?: string; timezone?: string }[]; note: string; scheduleStatus: string };
+type GradeExamCatalogue = { exams: GradeExam[]; note: string; calendarReviewedAt?: string; calendarSources?: { name: string; url: string }[]; calendarEvents?: GradeCalendarEvent[] };
 type GradeTopicExamMap = Record<string, { grade: number; subject: string; topic: string; connections: { examId: string; relationship: string; note: string }[] }>; 
 declare global { interface Window { LAUNCHPAD_DATA?: Curriculum } }
 
