@@ -7,8 +7,9 @@
     "build": "npm run build:content && next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "validate:content": "npm run build:content && node scripts/validate-content.mjs",
-    "build:content": "node scripts/build-content.mjs"
+    "validate:content": "npm run build:content && node scripts/validate-content.mjs && npm run validate:reasoning",
+    "build:content": "node scripts/build-content.mjs",
+    "validate:reasoning": "node scripts/validate-reasoning.mjs"
   },
   "dependencies": {
     "firebase": "^11.10.0",
