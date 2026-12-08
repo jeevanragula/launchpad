@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "equivalent-fractions",
+  "title": "Equivalent Fractions",
+  "boardId": "ncert",
+  "grade": 6,
+  "subjectId": "mathematics",
+  "chapterId": "fractions",
+  "topicId": "m7-1",
+  "language": "en",
+  "status": "draft",
+  "estimatedMinutes": 25,
+  "learningObjectives": [
+    "Recognise when two fractions describe the same amount.",
+    "Create equivalent fractions using pictures and multiplication.",
+    "Explain why multiplying the numerator and denominator by the same non-zero number keeps the value unchanged."
+  ],
+  "prerequisites": ["Understand equal parts of a whole.", "Recognise the numerator and denominator."],
+  "explanation": {
+    "plainLanguage": "Imagine cutting one pizza into 2 equal slices and eating 1 slice. You ate one-half. Now imagine cutting an identical pizza into 4 equal slices and eating 2 slices. You ate the same amount. So one-half and two-fourths are different ways to write the same amount. Fractions like these are called equivalent fractions.",
+    "whyItWorks": "A fraction tells us how many equal parts we have out of the total number of equal parts. If we split every part into 2 smaller equal parts, both the number of parts we have and the total number of parts double. The amount does not change. That is why multiplying the numerator and denominator by the same non-zero number creates an equivalent fraction.",
+    "vocabulary": [
+      { "term": "Numerator", "meaning": "The top number. It tells how many equal parts are being counted." },
+      { "term": "Denominator", "meaning": "The bottom number. It tells how many equal parts make one whole." },
+      { "term": "Equivalent fractions", "meaning": "Fractions that look different but represent the same amount." }
+    ]
+  },
+  "workedExamples": [
+    {
+      "title": "A chocolate bar",
+      "problem": "A chocolate bar is split into 3 equal rows. You eat 1 row. If each row is split into 2 equal pieces, how many small pieces have you eaten?",
+      "steps": [
+        "At first, 1 out of 3 equal rows is eaten, so the fraction is 1/3.",
+        "Splitting every row into 2 pieces makes 6 equal pieces in total.",
+        "The eaten row becomes 2 small pieces, so you have 2 out of 6 pieces."
+      ],
+      "answer": "2/6 is equivalent to 1/3.",
+      "whyPrompt": "Why did the number of eaten pieces and the total number of pieces both double?"
+    },
+    {
+      "title": "Make an equivalent fraction",
+      "problem": "Find a fraction equivalent to 3/4 by multiplying both numbers by 2.",
+      "steps": [
+        "Multiply the numerator: 3 × 2 = 6.",
+        "Multiply the denominator: 4 × 2 = 8.",
+        "The same amount is now described as 6 out of 8 equal parts."
+      ],
+      "answer": "3/4 = 6/8.",
+      "whyPrompt": "What would go wrong if you multiplied only the numerator?"
+    }
+  ],
+  "misconceptions": [
+    {
+      "misconception": "A fraction with bigger numbers must be a bigger amount.",
+      "correction": "The size of the numbers alone does not tell us the size of the amount. Compare 1/2 and 2/4 using equal-sized wholes: they cover the same amount."
+    },
+    {
+      "misconception": "To make an equivalent fraction, add the same number to the top and bottom.",
+      "correction": "Adding changes the size of the parts in a different way. Multiply or divide both numbers by the same non-zero number instead."
+    }
+  ],
+  "practice": {
+    "foundation": [
+      {
+        "id": "identify-half",
+        "type": "multiple-choice",
+        "prompt": "Which fraction is equal to one-half?",
+        "options": ["2/3", "2/4", "3/5", "3/4"],
+        "answer": "2/4",
+        "explanation": "Two-fourths covers the same amount as one-half when the whole is divided into four equal parts.",
+        "whyPrompt": "Can you explain this using a drawing?"
+      },
+      {
+        "id": "multiply-both",
+        "type": "short-answer",
+        "prompt": "Multiply the numerator and denominator of 2/5 by 3. What fraction do you get?",
+        "answer": "6/15",
+        "explanation": "2 × 3 = 6 and 5 × 3 = 15, so 2/5 = 6/15.",
+        "whyPrompt": "Why must both numbers be multiplied by 3?"
+      }
+    ],
+    "application": [
+      {
+        "id": "ribbon-equivalence",
+        "type": "reasoning",
+        "prompt": "Two ribbons are the same length. One is described as 3/4 metre. The other is divided into 8 equal parts. How many of those parts make the same length?",
+        "answer": "6/8 metre",
+        "explanation": "Each fourth becomes two eighths, so three fourths become six eighths.",
+        "whyPrompt": "Explain how the size of each part changes while the total length stays the same.",
+        "rubric": ["Identifies that each fourth is split into two eighths.", "Explains why 3/4 equals 6/8."]
+      }
+    ],
+    "challenge": [
+      {
+        "id": "spot-the-error",
+        "type": "reasoning",
+        "prompt": "Mira says 2/3 and 3/4 are equivalent because she added 1 to the top and bottom of 2/3. Is she correct? Explain the mistake and give a fraction equivalent to 2/3.",
+        "answer": "No. 2/3 is equivalent to 4/6, not 3/4.",
+        "explanation": "Adding 1 to both parts does not preserve the fraction's value. Multiplying both by 2 gives 4/6.",
+        "whyPrompt": "How could a picture or number line help convince Mira?",
+        "rubric": ["Rejects the incorrect addition rule.", "Gives 4/6 or another correct equivalent fraction.", "Explains the reasoning."]
+      }
+    ]
+  },
+  "explainBack": [
+    "Explain equivalent fractions to someone who has never learned fractions.",
+    "Draw two different pictures that show why 1/2 and 2/4 are equal.",
+    "Invent a fraction equivalent to 3/5 and explain how you know."
+  ],
+  "activities": [
+    {
+      "title": "Build a fraction wall",
+      "type": "project",
+      "materials": ["Paper", "Ruler", "Pencil", "Colour pencils"],
+      "instructions": [
+        "Draw four same-length strips, one below another.",
+        "Divide the strips into 2, 4, 6 and 8 equal parts.",
+        "Colour one-half on the first strip, two-fourths on the second and four-eighths on the fourth.",
+        "Compare the coloured lengths. Write down what you notice."
+      ]
+    }
+  ],
+  "review": {
+    "spacedIntervalsDays": [1, 3, 7, 14],
+    "masteryCriteria": [
+      "Explains equivalent fractions using a visual model without reading notes.",
+      "Solves a new fraction problem and explains why the answer is equivalent."
+    ]
+  },
+  "sources": [
+    {
+      "title": "NCERT Ganita Prakash, Grade 6, Fractions chapter entry",
+      "url": "https://ncert.nic.in/textbook.php?fegp1=0-10",
+      "kind": "official-curriculum"
+    },
+    {
+      "title": "Launchpad original lesson content",
+      "url": "https://github.com/jeevanragula/launchpad",
+      "kind": "original-content"
+    }
+  ],
+  "editorial": {
+    "contentOwner": "Launchpad",
+    "reviewStatus": "not-reviewed",
+    "notes": "Illustrative first lesson. Require teacher/parent editorial review before publication."
+  }
+}
