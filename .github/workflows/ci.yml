@@ -3,7 +3,7 @@ name: Launchpad CI
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [main, nextjs-learning-platform]
 
 jobs:
   build:
