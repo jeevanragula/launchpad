@@ -24,6 +24,12 @@ Each subject may contain:
 - Social Science, Part I: https://nvsecontent.com/social-science/class-7/video-lesson-part-1/
 - Social Science, Part II: https://nvsecontent.com/social-science/class-7/video-lesson-part-2/
 - English: https://nvsecontent.com/english/class-7/video-lesson/
+- Hindi: https://nvsecontent.com/hindi/class-7/video-lesson/
+- Sanskrit: https://nvsecontent.com/sanskrit/class-7/video-lesson/
+- CTAI: https://nvsecontent.com/ctai/class-7/
+- Art: https://nvsecontent.com/art/class-7/
+- Physical Education: https://nvsecontent.com/pe/class-7/
+- Vocational Education: https://nvsecontent.com/vocational/class-7/
 
 The directory pages link to YouTube videos and identify their chapter context. Hindi and Sanskrit now also include chapter-level video libraries. The site explicitly states that it is not affiliated with or endorsed by Kendriya Vidyalaya Sangathan (KVS). These references are therefore labelled `source-listed; preview before use`, not as NCERT/KVS endorsements or independently verified teaching quality.
 
@@ -40,9 +46,11 @@ The directory pages link to YouTube videos and identify their chapter context. H
 ## Current coverage
 
 - Mathematics: 15 chapter-level video references and 12 topic-level direct links. The references are source-listed and should be previewed.
-- Science: 8 chapter-level video references and 8 topic-level direct links. No direct video is invented for the remaining chapters.
-- Social Science: 12 chapter-level video references and 10 topic-level direct links. Verify each against the prescribed textbook edition.
+- Science: 18 chapter-level video references and 18 topic-level direct links, including multipart videos for all 12 Curiosity chapters.
+- Social Science: 24 chapter-level video references and 24 topic-level direct links across the two Exploring Society parts.
 - English: 15 chapter-level video references; the six broader language-skill topics use YouTube search links rather than an unverified direct match.
+- Hindi: 10 chapter-level video references from the Malhar video directory; no topic-level video is forced onto the six language-skill strands.
+- Sanskrit: 21 video references across Deepakam lessons and grammar appendices; no topic-level video is forced onto the eight skill strands.
 - Hindi: 10 chapter-level video references from the Malhar video directory; no topic-level video is forced onto the six language-skill strands.
 - Sanskrit: 21 video references across Deepakam lessons and grammar appendices; no topic-level video is forced onto the eight skill strands.
 
