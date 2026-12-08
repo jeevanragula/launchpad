@@ -24,7 +24,7 @@ if (fs.existsSync(destination)) throw new Error("Lesson already exists: " + path
 const titleFromSlug = (value) => value.split("-").map(part => part[0].toUpperCase() + part.slice(1)).join(" ");
 const subjectNames = { mathematics: "Mathematics", science: "Science", "social-science": "Social Science", english: "English" };
 let topicId = args["existing-topic-id"] || "";
-let resolvedChapterId = args["chapter-id"] || (args["existing-topic-id"] ? args["existing-topic-id"].replace(/-\\d+$/, "") : args.chapter);
+let resolvedChapterId = args["chapter-id"] || (args["existing-topic-id"] ? args["existing-topic-id"].replace(/-\d+$/, "") : args.chapter);
 if (!topicId && args.board === "ncert" && grade === 6) {
   const curriculumDirectory = path.join(root, "content", "curricula", "ncert", "grade-06");
   const runtimePath = path.join(curriculumDirectory, "runtime.js");
