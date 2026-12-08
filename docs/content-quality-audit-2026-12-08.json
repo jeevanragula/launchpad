@@ -1,0 +1,41 @@
+{
+  "auditDate": "2026-12-08",
+  "curriculum": {
+    "grade": "6",
+    "chapters": 41,
+    "topics": 124,
+    "scope": "NCERT Grade 6 Mathematics, Science, Social Science and English as represented in public/data.js"
+  },
+  "checks": {
+    "topicIdsUnique": true,
+    "allTopicIdsMapped": true,
+    "questionBankCoverage": "Only Equivalent Fractions currently has a checked-in scored quiz; other topics are reflection-only.",
+    "examCoverage": "All 124 current topics mapped to one or more relevant exam/skill pathways; mappings are indicative and not claims of exact question appearance.",
+    "subjectCoverage": "Added explicit exam enrichment gaps for decimals, percentages, profit/loss, ratio, calendar reasoning, magic squares, triangle area, 3D geometry, reasoning, English functional language, GK/current affairs, life skills and computational thinking."
+  },
+  "knownContentRisks": [
+    "The existing Grade 6 curriculum is a topic outline, not a verified full NCERT chapter-by-chapter transcription. Validate against current official textbooks before claiming exhaustive NCERT coverage.",
+    "Many existing DIKSHA URLs are assigned by array position and have not been opened and title-checked against the associated topic; treat them as unverified until reviewed.",
+    "Only the Equivalent Fractions quiz has a curated answer key. Do not imply all topics have validated question banks.",
+    "The existing topic detail UI still links the chapter URL instead of using the topic-specific curated NCERT link in its first learning step.",
+    "Some existing science chapter/topic wording may not exactly match the official NCERT Curiosity contents; verify all chapter headings and scope against the book.",
+    "NMTC reference available during this audit is a 2023 AMTI prospectus; current annual prospectus must supersede it.",
+    "SOF dates and school registration windows are annual; never display stale dates as upcoming."
+  ],
+  "improvements": [
+    "Created a canonical exam catalogue with source status and explicit eligibility caveats.",
+    "Created one-to-many mapping for every existing topic ID.",
+    "Created a separate gap list for topics and exam skills missing from the current Grade 6 topic outline.",
+    "Future-grade pathways are labelled future target, not current Grade 6 eligibility."
+  ],
+  "sourceLinks": [
+    "https://sofworld.org/imo/class-6/imo-syllabus/imo-syllabus-class-6",
+    "https://sofworld.org/nso/class-6/nso-syllabus/nso-syllabus-class-6",
+    "https://www.mathkangaroo.in/contest/syllabus",
+    "https://www.amtionline.com/",
+    "https://www.bebras.in/register",
+    "https://sofworld.org/ieo/about-ieo-exam/ieo-exam-syllabus.html",
+    "https://sofworld.org/igko/class-6/igko-syllabus/igko-syllabus-class-6",
+    "https://ncert.nic.in/textbook.php"
+  ]
+}
