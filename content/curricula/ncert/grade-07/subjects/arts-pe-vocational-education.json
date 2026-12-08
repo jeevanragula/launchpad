@@ -15,197 +15,179 @@
     "url": "https://ncert.nic.in/list-publication.php?ln=en",
     "reviewedAt": "2026-12-09"
   },
-  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority.",
+  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority. Topic-level learning guides editorially revised on 2026-12-09; confirm the prescribed board syllabus and textbook edition before treating this outline as official.",
   "chapterTitles": [],
   "chapterInventoryStatus": null,
   "topics": [
     {
       "id": "arts-pe-vocational-education-01",
       "title": "Visual arts",
-      "description": "Explore visual arts through practice, observation and reflection. Build skills progressively and connect the activity to everyday life.",
-      "learningObjectives": [
-        "Describe the key idea or skill in your own words.",
-        "Apply the skill in a simple, age-appropriate task.",
-        "Reflect on the result and identify one improvement."
-      ],
+      "description": "Visual arts",
+      "learningObjectives": "Explore line, shape, colour, texture, space and composition through observation and making. Reflect on artistic choices rather than treating one style as the only correct result.",
       "examples": [
-        "Create a small example or demonstration.",
-        "Explain what you noticed and what you would change next time."
+        "Use visual elements intentionally in a composition.",
+        "Observe how foreground, background and contrast guide attention.",
+        "Describe choices made during the creative process."
       ],
       "misconceptions": [
-        "There is only one correct way to create or practise a skill.",
-        "Progress depends only on the final result, not the process."
+        "Create a composition using warm and cool colours.",
+        "Sketch the same object from two viewpoints and compare the results."
       ],
       "activities": [
-        "Complete a short practical task and keep a note, sketch or reflection of the process."
+        "Realistic drawing is the only valid form of art.",
+        "A finished artwork cannot be revised."
       ]
     },
     {
       "id": "arts-pe-vocational-education-02",
       "title": "Music and rhythm",
-      "description": "Explore music and rhythm through practice, observation and reflection. Build skills progressively and connect the activity to everyday life.",
-      "learningObjectives": [
-        "Describe the key idea or skill in your own words.",
-        "Apply the skill in a simple, age-appropriate task.",
-        "Reflect on the result and identify one improvement."
-      ],
+      "description": "Music and rhythm",
+      "learningObjectives": "Explore pulse, tempo, rhythm, melody and dynamics through listening and simple performance. Notice how musical patterns can be represented and varied.",
       "examples": [
-        "Create a small example or demonstration.",
-        "Explain what you noticed and what you would change next time."
+        "Keep a steady pulse and distinguish it from rhythm.",
+        "Identify changes in tempo and dynamics.",
+        "Create and repeat a short rhythmic pattern."
       ],
       "misconceptions": [
-        "There is only one correct way to create or practise a skill.",
-        "Progress depends only on the final result, not the process."
+        "Clap a four-beat pattern and repeat it at a slower tempo.",
+        "Compare how the same rhythm feels when played softly and loudly."
       ],
       "activities": [
-        "Complete a short practical task and keep a note, sketch or reflection of the process."
+        "Tempo and volume mean the same thing.",
+        "A rhythm must always use equal-length sounds."
       ]
     },
     {
       "id": "arts-pe-vocational-education-03",
       "title": "Theatre and storytelling",
-      "description": "Explore theatre and storytelling through practice, observation and reflection. Build skills progressively and connect the activity to everyday life.",
-      "learningObjectives": [
-        "Describe the key idea or skill in your own words.",
-        "Apply the skill in a simple, age-appropriate task.",
-        "Reflect on the result and identify one improvement."
-      ],
+      "description": "Theatre and storytelling",
+      "learningObjectives": "Use voice, movement, character, setting and conflict to communicate a story. Collaborate to create and perform a short scene.",
       "examples": [
-        "Create a small example or demonstration.",
-        "Explain what you noticed and what you would change next time."
+        "Identify character, setting, objective and conflict.",
+        "Use voice and movement to communicate emotion clearly.",
+        "Build a scene with a beginning, turning point and ending."
       ],
       "misconceptions": [
-        "There is only one correct way to create or practise a skill.",
-        "Progress depends only on the final result, not the process."
+        "Act out the same line with two different intentions.",
+        "Create a short scene showing a misunderstanding and its resolution."
       ],
       "activities": [
-        "Complete a short practical task and keep a note, sketch or reflection of the process."
+        "Good acting requires exaggerated movement in every scene.",
+        "A story needs many characters to be interesting."
       ]
     },
     {
       "id": "arts-pe-vocational-education-04",
       "title": "Dance and movement",
-      "description": "Explore dance and movement through practice, observation and reflection. Build skills progressively and connect the activity to everyday life.",
-      "learningObjectives": [
-        "Describe the key idea or skill in your own words.",
-        "Apply the skill in a simple, age-appropriate task.",
-        "Reflect on the result and identify one improvement."
-      ],
+      "description": "Dance and movement",
+      "learningObjectives": "Explore rhythm, balance, coordination, space and expressive movement. Practise safely and respect different cultural forms and individual abilities.",
       "examples": [
-        "Create a small example or demonstration.",
-        "Explain what you noticed and what you would change next time."
+        "Coordinate movement with a steady beat.",
+        "Use levels, directions and pathways in a sequence.",
+        "Describe how movement communicates an idea or mood."
       ],
       "misconceptions": [
-        "There is only one correct way to create or practise a skill.",
-        "Progress depends only on the final result, not the process."
+        "Create an eight-count movement sequence using high and low levels.",
+        "Change direction while maintaining rhythm and safe spacing."
       ],
       "activities": [
-        "Complete a short practical task and keep a note, sketch or reflection of the process."
+        "Dance is only a fixed set of steps.",
+        "Everyone must perform movements in exactly the same way."
       ]
     },
     {
       "id": "arts-pe-vocational-education-05",
       "title": "Fitness and games",
-      "description": "Explore fitness and games through practice, observation and reflection. Build skills progressively and connect the activity to everyday life.",
-      "learningObjectives": [
-        "Describe the key idea or skill in your own words.",
-        "Apply the skill in a simple, age-appropriate task.",
-        "Reflect on the result and identify one improvement."
-      ],
+      "description": "Fitness and games",
+      "learningObjectives": "Understand fitness components and practise fundamental movement skills through inclusive games. Focus on safe participation, teamwork and personal progress.",
       "examples": [
-        "Create a small example or demonstration.",
-        "Explain what you noticed and what you would change next time."
+        "Identify endurance, strength, flexibility, balance and coordination.",
+        "Follow warm-up, hydration and cool-down routines.",
+        "Apply rules and fair-play principles in a team activity."
       ],
       "misconceptions": [
-        "There is only one correct way to create or practise a skill.",
-        "Progress depends only on the final result, not the process."
+        "Design a simple relay that uses balance and coordination.",
+        "Record how a warm-up changes readiness for activity."
       ],
       "activities": [
-        "Complete a short practical task and keep a note, sketch or reflection of the process."
+        "Fitness is measured only by speed or strength.",
+        "Winning is more important than safe and fair play."
       ]
     },
     {
       "id": "arts-pe-vocational-education-06",
       "title": "Yoga",
-      "description": "Explore yoga through practice, observation and reflection. Build skills progressively and connect the activity to everyday life.",
-      "learningObjectives": [
-        "Describe the key idea or skill in your own words.",
-        "Apply the skill in a simple, age-appropriate task.",
-        "Reflect on the result and identify one improvement."
-      ],
+      "description": "Yoga",
+      "learningObjectives": "Practise age-appropriate yoga postures, breathing awareness and mindful attention without forcing range of motion. Recognise personal limits and stop if there is pain or dizziness.",
       "examples": [
-        "Create a small example or demonstration.",
-        "Explain what you noticed and what you would change next time."
+        "Describe basic posture alignment and controlled breathing.",
+        "Move into and out of simple poses safely.",
+        "Notice how attention and breathing affect calmness."
       ],
       "misconceptions": [
-        "There is only one correct way to create or practise a skill.",
-        "Progress depends only on the final result, not the process."
+        "Practise a gentle mountain pose and tree pose near a support.",
+        "Observe comfortable breathing before and after a short mindful pause."
       ],
       "activities": [
-        "Complete a short practical task and keep a note, sketch or reflection of the process."
+        "A pose must look identical for every body.",
+        "Stretching should continue even when it causes pain."
       ]
     },
     {
       "id": "arts-pe-vocational-education-07",
       "title": "Design thinking",
-      "description": "Explore design thinking through practice, observation and reflection. Build skills progressively and connect the activity to everyday life.",
-      "learningObjectives": [
-        "Describe the key idea or skill in your own words.",
-        "Apply the skill in a simple, age-appropriate task.",
-        "Reflect on the result and identify one improvement."
-      ],
+      "description": "Design thinking",
+      "learningObjectives": "Use empathy, problem definition, idea generation, prototyping and testing to solve a real user problem. Improve ideas using feedback.",
       "examples": [
-        "Create a small example or demonstration.",
-        "Explain what you noticed and what you would change next time."
+        "Describe a user's need without jumping immediately to a solution.",
+        "Generate several possible ideas before selecting one.",
+        "Test a simple prototype and use feedback to improve it."
       ],
       "misconceptions": [
-        "There is only one correct way to create or practise a skill.",
-        "Progress depends only on the final result, not the process."
+        "Design a desk organiser for a learner with limited desk space.",
+        "Interview a classmate about a daily inconvenience and restate the need."
       ],
       "activities": [
-        "Complete a short practical task and keep a note, sketch or reflection of the process."
+        "The first idea is usually the best.",
+        "A prototype must be polished before testing."
       ]
     },
     {
       "id": "arts-pe-vocational-education-08",
       "title": "Making and prototyping",
-      "description": "Explore making and prototyping through practice, observation and reflection. Build skills progressively and connect the activity to everyday life.",
-      "learningObjectives": [
-        "Describe the key idea or skill in your own words.",
-        "Apply the skill in a simple, age-appropriate task.",
-        "Reflect on the result and identify one improvement."
-      ],
+      "description": "Making and prototyping",
+      "learningObjectives": "Turn an idea into a simple model using safe, accessible materials. Measure, join, test and improve the prototype while considering waste and reuse.",
       "examples": [
-        "Create a small example or demonstration.",
-        "Explain what you noticed and what you would change next time."
+        "Choose materials based on strength, flexibility and availability.",
+        "Measure and assemble parts accurately.",
+        "Test a model against stated criteria and improve it."
       ],
       "misconceptions": [
-        "There is only one correct way to create or practise a skill.",
-        "Progress depends only on the final result, not the process."
+        "Build a paper bridge and test how many coins it supports.",
+        "Create a reusable packaging prototype for a small object."
       ],
       "activities": [
-        "Complete a short practical task and keep a note, sketch or reflection of the process."
+        "A prototype must look like the final product.",
+        "More material always makes a design stronger."
       ]
     },
     {
       "id": "arts-pe-vocational-education-09",
       "title": "Community projects",
-      "description": "Explore community projects through practice, observation and reflection. Build skills progressively and connect the activity to everyday life.",
-      "learningObjectives": [
-        "Describe the key idea or skill in your own words.",
-        "Apply the skill in a simple, age-appropriate task.",
-        "Reflect on the result and identify one improvement."
-      ],
+      "description": "Community projects",
+      "learningObjectives": "Identify a local need, plan a small collaborative response and evaluate its effect. Consider consent, inclusion, safety and realistic resources.",
       "examples": [
-        "Create a small example or demonstration.",
-        "Explain what you noticed and what you would change next time."
+        "Gather information about a community need respectfully.",
+        "Set a clear, achievable project goal and assign roles.",
+        "Evaluate outcomes using observations or simple counts."
       ],
       "misconceptions": [
-        "There is only one correct way to create or practise a skill.",
-        "Progress depends only on the final result, not the process."
+        "Plan a classroom book-sharing corner with permission.",
+        "Map a safe walking route to identify litter hotspots without collecting personal data."
       ],
       "activities": [
-        "Complete a short practical task and keep a note, sketch or reflection of the process."
+        "A project is successful only if it is large or expensive.",
+        "Helping a community means deciding what people need without asking them."
       ]
     }
   ]
