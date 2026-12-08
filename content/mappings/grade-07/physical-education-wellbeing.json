@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "grade": 7,
+  "subject": "physical-education-wellbeing",
+  "topics": {
+    "g7-g7-physical-education-wellbeing-1": {
+      "grade": 7,
+      "subject": "Physical Education & Well-being",
+      "topic": "Foundational Basis of Physical Education and Well-being",
+      "connections": []
+    },
+    "g7-g7-physical-education-wellbeing-2": {
+      "grade": 7,
+      "subject": "Physical Education & Well-being",
+      "topic": "Physical Motor Fitness",
+      "connections": []
+    },
+    "g7-g7-physical-education-wellbeing-3": {
+      "grade": 7,
+      "subject": "Physical Education & Well-being",
+      "topic": "Fundamental Skills of Badminton",
+      "connections": []
+    },
+    "g7-g7-physical-education-wellbeing-4": {
+      "grade": 7,
+      "subject": "Physical Education & Well-being",
+      "topic": "Fundamental Skills of Football",
+      "connections": []
+    },
+    "g7-g7-physical-education-wellbeing-5": {
+      "grade": 7,
+      "subject": "Physical Education & Well-being",
+      "topic": "Fundamental Skills of Kabaddi",
+      "connections": []
+    },
+    "g7-g7-physical-education-wellbeing-6": {
+      "grade": 7,
+      "subject": "Physical Education & Well-being",
+      "topic": "Yoga",
+      "connections": []
+    }
+  }
+}
