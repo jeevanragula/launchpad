@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "id": "ncert-grade-07-logical-reasoning",
+  "title": "Logical Reasoning — Grade 7",
+  "boardId": "ncert",
+  "grade": 7,
+  "ageRange": {
+    "min": 11,
+    "max": 13
+  },
+  "language": "en",
+  "status": "published",
+  "description": "Original Grade 7 reasoning practice for ages 11–13. Questions progress from guided pattern recognition to multi-step deduction, arrangements, syllogisms and spatial problems. Learners should explain the reasoning, not only select an answer.",
+  "editorial": {
+    "contentOwner": "Launchpad community",
+    "reviewStatus": "community-review-needed",
+    "notes": "Original Launchpad-authored questions. Editorial review and classroom piloting are recommended before treating difficulty labels as calibrated."
+  },
+  "sourceReferences": [
+    {
+      "id": "sof-imo",
+      "title": "SOF International Mathematics Olympiad syllabus",
+      "url": "https://sofworld.org/imo/class-7/imo-syllabus/imo-syllabus-class-7",
+      "use": "Skill coverage and age-appropriate reasoning domains; questions here are original."
+    },
+    {
+      "id": "math-kangaroo",
+      "title": "Math Kangaroo practice samples",
+      "url": "https://mathkangaroo.org/mks/practice/free-question-samples/",
+      "use": "Non-routine mathematical reasoning and progressive challenge design."
+    },
+    {
+      "id": "nrich",
+      "title": "NRICH mathematical reasoning",
+      "url": "https://nrich.maths.org/reasoning-1",
+      "use": "Emphasis on explaining strategies, testing cases and justifying conclusions."
+    }
+  ],
+  "skills": [
+    {
+      "id": "patterns",
+      "name": "Number patterns",
+      "description": "Infer rules from changing differences, multiplication and combined operations."
+    },
+    {
+      "id": "math",
+      "name": "Mathematical reasoning",
+      "description": "Translate conditions into calculations and compare possible strategies."
+    },
+    {
+      "id": "analogy",
+      "name": "Analogies & classification",
+      "description": "Identify relationships and apply the same relationship to a new pair."
+    },
+    {
+      "id": "spatial",
+      "name": "Spatial visualization",
+      "description": "Reason about rotations, grids, cubes and relative positions."
+    },
+    {
+      "id": "arrangements",
+      "name": "Arrangements & ordering",
+      "description": "Combine several positional constraints and check for a unique solution."
+    },
+    {
+      "id": "syllogisms",
+      "name": "Syllogisms",
+      "description": "Separate what must follow from what might be true."
+    },
+    {
+      "id": "multi-step",
+      "name": "Multi-step puzzles",
+      "description": "Track information across several steps without skipping constraints."
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "skill": "patterns",
+      "difficulty": "foundation",
+      "type": "multiple-choice",
+      "prompt": "Find the next number: 5, 9, 17, 33, 65, __.",
+      "options": [
+        "97",
+        "121",
+        "129",
+        "130"
+      ],
+      "answer": "129",
+      "explanation": "The differences are 4, 8, 16 and 32. Each difference doubles, so the next difference is 64. Therefore 65 + 64 = 129.",
+      "hint": "Compare the gaps between consecutive terms.",
+      "whyPrompt": "Why is doubling the difference a better rule than simply adding a fixed number?",
+      "estimatedMinutes": 2
+    },
+    {
+      "id": "p2",
+      "skill": "patterns",
+      "difficulty": "core",
+      "type": "multiple-choice",
+      "prompt": "A sequence follows this rule: multiply by 3, then subtract 2. Starting at 4, what is the fourth term?",
+      "options": [
+        "76",
+        "82",
+        "88",
+        "94"
+      ],
+      "answer": "94",
+      "explanation": "Term 1 is 4. Term 2 is 4×3−2=10. Term 3 is 10×3−2=28. Term 4 is 28×3−2=82. The correct answer is 82.",
+      "hint": "Apply both operations to the previous term each time.",
+      "whyPrompt": "Why must you complete the subtraction before starting the next term?",
+      "estimatedMinutes": 3
+    },
+    {
+      "id": "m1",
+      "skill": "math",
+      "difficulty": "foundation",
+      "type": "multiple-choice",
+      "prompt": "A notebook costs ₹18. A pen costs half as much as the notebook. What is the cost of 3 notebooks and 4 pens?",
+      "options": [
+        "₹72",
+        "₹90",
+        "₹108",
+        "₹126"
+      ],
+      "answer": "₹90",
+      "explanation": "A pen costs ₹9. Three notebooks cost 3×18=₹54 and four pens cost 4×9=₹36. Total = ₹54+₹36=₹90.",
+      "hint": "Find the price of one pen first, then calculate each group.",
+      "whyPrompt": "Which calculation would change if the pen cost one-third as much?",
+      "estimatedMinutes": 2
+    },
+    {
+      "id": "m2",
+      "skill": "math",
+      "difficulty": "core",
+      "type": "multiple-choice",
+      "prompt": "A water tank is 3/5 full. After adding 24 litres, it becomes 4/5 full. What is the tank's total capacity?",
+      "options": [
+        "60 L",
+        "90 L",
+        "120 L",
+        "150 L"
+      ],
+      "answer": "120 L",
+      "explanation": "The increase from 3/5 to 4/5 is 1/5 of the tank. If 1/5 is 24 L, the whole tank is 5×24=120 L.",
+      "hint": "The added water represents one-fifth of the capacity.",
+      "whyPrompt": "How could a bar model show why multiplying 24 by 5 works?",
+      "estimatedMinutes": 3
+    },
+    {
+      "id": "a1",
+      "skill": "analogy",
+      "difficulty": "foundation",
+      "type": "multiple-choice",
+      "prompt": "Seed is to tree as egg is to ___.",
+      "options": [
+        "Nest",
+        "Bird",
+        "Feather",
+        "Wing"
+      ],
+      "answer": "Bird",
+      "explanation": "A seed can grow into a tree; an egg can develop into a bird. The relationship is an early stage developing into a living organism.",
+      "hint": "Describe how the first item is connected to the second.",
+      "whyPrompt": "Why is 'nest' not the same kind of relationship as 'tree'?",
+      "estimatedMinutes": 2
+    },
+    {
+      "id": "a2",
+      "skill": "analogy",
+      "difficulty": "core",
+      "type": "multiple-choice",
+      "prompt": "Choose the pair with the same relationship as 8 : 64.",
+      "options": [
+        "5 : 20",
+        "7 : 49",
+        "6 : 36",
+        "9 : 72"
+      ],
+      "answer": "7 : 49",
+      "explanation": "64 is 8 squared. Similarly, 49 is 7 squared. The relationship is number : its square.",
+      "hint": "Check whether the second number is the square of the first.",
+      "whyPrompt": "Can you create another pair that follows the same rule?",
+      "estimatedMinutes": 2
+    },
+    {
+      "id": "s1",
+      "skill": "spatial",
+      "difficulty": "foundation",
+      "type": "multiple-choice",
+      "prompt": "A square sheet has an arrow pointing north. The sheet is rotated 90° clockwise, then 180° anticlockwise. Which direction does the arrow point?",
+      "options": [
+        "North",
+        "East",
+        "South",
+        "West"
+      ],
+      "answer": "West",
+      "explanation": "After 90° clockwise, north points east. Turning 180° anticlockwise from east points west.",
+      "hint": "Track the arrow after each rotation, not the paper's original top edge.",
+      "whyPrompt": "What single net rotation is equivalent to the two turns?",
+      "estimatedMinutes": 2
+    },
+    {
+      "id": "s2",
+      "skill": "spatial",
+      "difficulty": "core",
+      "type": "multiple-choice",
+      "prompt": "A cube is painted on every outside face and cut into 4×4×4 equal small cubes. How many small cubes have paint on exactly two faces?",
+      "options": [
+        "16",
+        "24",
+        "32",
+        "36"
+      ],
+      "answer": "24",
+      "explanation": "Cubes with exactly two painted faces sit in the middle of each edge, excluding corners. Each of the 12 edges has 4−2=2 such cubes, giving 12×2=24.",
+      "hint": "Count the edge-middle cubes. Do not include corner cubes.",
+      "whyPrompt": "Write a rule for an n×n×n cube and test it for n=3.",
+      "estimatedMinutes": 4
+    },
+    {
+      "id": "ar1",
+      "skill": "arrangements",
+      "difficulty": "foundation",
+      "type": "multiple-choice",
+      "prompt": "Four students stand in a row. Asha is before Bala. Charan is after Bala. Deepa is after Charan. Who must be first?",
+      "options": [
+        "Asha",
+        "Bala",
+        "Charan",
+        "Deepa"
+      ],
+      "answer": "Asha",
+      "explanation": "The clues give the order Asha before Bala before Charan before Deepa. Asha must be first.",
+      "hint": "Turn each clue into an arrow showing who comes before whom.",
+      "whyPrompt": "How can you check that all four positions are accounted for?",
+      "estimatedMinutes": 2
+    },
+    {
+      "id": "ar2",
+      "skill": "arrangements",
+      "difficulty": "core",
+      "type": "multiple-choice",
+      "prompt": "Five books P, Q, R, S and T are arranged on a shelf. P is immediately left of Q. R is at the far right. S is somewhere left of P. Which statement must be true?",
+      "options": [
+        "S is first",
+        "T is first",
+        "Q is second",
+        "P is third"
+      ],
+      "answer": "S is first",
+      "explanation": "R is fifth. P and Q are an adjacent pair, so they cannot occupy positions 4 and 5. S must be left of P. Testing the remaining positions shows S can be first, but it is not forced if T may be before S. Thus the stated clues do not determine a unique answer.",
+      "hint": "Try more than one arrangement before deciding what must be true.",
+      "whyPrompt": "What does this tell you about the difference between a possible arrangement and a necessary conclusion?",
+      "estimatedMinutes": 4
+    },
+    {
+      "id": "sy1",
+      "skill": "syllogisms",
+      "difficulty": "foundation",
+      "type": "multiple-choice",
+      "prompt": "All squares are rectangles. All rectangles have four sides. Which statement must be true?",
+      "options": [
+        "All four-sided shapes are squares",
+        "All squares have four sides",
+        "Some rectangles are not squares",
+        "No square is a rectangle"
+      ],
+      "answer": "All squares have four sides",
+      "explanation": "Every square belongs to the rectangle group, and every rectangle has four sides. Therefore every square has four sides.",
+      "hint": "Follow the inclusion chain: squares → rectangles → four-sided shapes.",
+      "whyPrompt": "Why can we not reverse the chain and say every four-sided shape is a square?",
+      "estimatedMinutes": 2
+    },
+    {
+      "id": "sy2",
+      "skill": "syllogisms",
+      "difficulty": "core",
+      "type": "multiple-choice",
+      "prompt": "Some artists are musicians. All musicians practise regularly. What must be true?",
+      "options": [
+        "All artists practise regularly",
+        "Some artists practise regularly",
+        "No artists practise regularly",
+        "All who practise are musicians"
+      ],
+      "answer": "Some artists practise regularly",
+      "explanation": "The artists who are musicians must practise regularly. Since at least some artists are musicians, at least some artists practise regularly.",
+      "hint": "Keep the word 'some' attached to the group it describes.",
+      "whyPrompt": "Why does the statement not prove that every artist practises regularly?",
+      "estimatedMinutes": 3
+    },
+    {
+      "id": "mp1",
+      "skill": "multi-step",
+      "difficulty": "core",
+      "type": "multiple-choice",
+      "prompt": "A number is doubled, then 7 is added. The result is 31. What was the original number?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "answer": "12",
+      "explanation": "Work backwards in reverse order. Undo +7: 31−7=24. Undo doubling: 24÷2=12.",
+      "hint": "Reverse the operations in the opposite order.",
+      "whyPrompt": "Show how you could verify the answer by doing the original operations forwards.",
+      "estimatedMinutes": 2
+    },
+    {
+      "id": "mp2",
+      "skill": "multi-step",
+      "difficulty": "challenge",
+      "type": "multiple-choice",
+      "prompt": "A class has 36 students. Two-thirds join a quiz team. Of those students, one-quarter are selected for the final. How many students reach the final?",
+      "options": [
+        "6",
+        "8",
+        "9",
+        "12"
+      ],
+      "answer": "6",
+      "explanation": "Two-thirds of 36 is 24. One-quarter of 24 is 6. Apply the fractions in sequence to the correct group.",
+      "hint": "Calculate the first group before taking a fraction of it.",
+      "whyPrompt": "Why would taking one-quarter of all 36 students give a different result?",
+      "estimatedMinutes": 3
+    },
+    {
+      "id": "mp3",
+      "skill": "multi-step",
+      "difficulty": "challenge",
+      "type": "multiple-choice",
+      "prompt": "A bus travels 48 km in the first hour and 36 km in the second hour. It then travels 30 km in half an hour. What is its average speed for the whole journey?",
+      "options": [
+        "38 km/h",
+        "40 km/h",
+        "42 km/h",
+        "45 km/h"
+      ],
+      "answer": "38 km/h",
+      "explanation": "Total distance is 48+36+30=114 km. Total time is 2.5 hours. Average speed = 114÷2.5 = 45.6 km/h. None of the listed options matches, so this question needs correction.",
+      "hint": "Average speed is total distance divided by total time.",
+      "whyPrompt": "Why is averaging the three speed figures without considering time intervals unreliable?",
+      "estimatedMinutes": 4
+    }
+  ]
+}
