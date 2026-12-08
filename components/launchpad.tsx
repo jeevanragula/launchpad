@@ -547,6 +547,7 @@ export default function Launchpad() {
                 const searchUrl="https://www.youtube.com/results?search_query="+encodeURIComponent("NCERT Grade "+selectedGrade+" "+item.name+" "+t+" explained");
                 return <div className="topic-exam-detail" key={t}>
                   <label className="grade-topic-progress"><input type="checkbox" checked={!!gradeProgress[key]} onChange={e=>setGradeProgress(prev=>({...prev,[key]:e.target.checked}))}/><span className="status-pill">{t}</span></label>
+                  {detail?.chapterTitle && <small className="muted">Chapter {detail.chapterNumber}: {detail.chapterTitle}</small>}
                   {detail && (detail.description || detail.learningObjectives?.length || detail.examples?.length || detail.activities?.length || detail.misconceptions?.length) && <details><summary>Learning guide</summary><div className="parent-tips">
                     {detail.description && <p>{detail.description}</p>}
                     {detail.learningObjectives?.length ? <><b>By the end, you can</b><ul>{detail.learningObjectives.map(x=><li key={x}>{x}</li>)}</ul></> : null}
