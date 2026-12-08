@@ -19,7 +19,7 @@ import {
   doc, getDoc, getFirestore, setDoc, serverTimestamp, collection, getDocs, type Firestore
 } from "firebase/firestore";
 
-type TopicRecord = { status?: string; steps?: boolean[]; notes?: string; _updatedAt?: number; confidence?: number; reviewAt?: number; lastReviewed?: number; dailyDone?: string };
+type TopicRecord = { status?: string; steps?: boolean[]; notes?: string; _updatedAt?: number; confidence?: number; reviewAt?: number; lastReviewed?: number; dailyDone?: string; lastQuizScore?: number; lastQuizAt?: number };
 type Store = { topics: Record<string, TopicRecord> };
 type FamilyProfile = { id: string; email?: string; displayName?: string; topics: Record<string, TopicRecord> };
 type CuratedTopicResources = {
@@ -27,7 +27,7 @@ type CuratedTopicResources = {
   khanAcademy?: { courseTitle?: string; unitTitle?: string; lessonTitle?: string; courseUrl?: string; lessonUrl?: string; status?: string; verifiedOn?: string };
   videos?: { title: string; provider: string; url: string; duration?: string; language?: string; status?: string; note?: string }[];
   articles?: { title: string; publisher: string; url: string; readingMinutes?: number; status?: string; note?: string }[];
-  practice?: { title?: string; url?: string; status?: string };
+  practice?: { title?: string; url?: string; status?: string };\n  assessment?: { title?: string; instruction?: string; questions: { id: string; prompt: string; options: string[]; answer: string; explanation: string }[] };
 };
 type TopicTuple = [string, string[], string | null];
 type Chapter = { id: string; subject: string; number: number; title: string; book: string; course?: string | null; summary: string; topics: TopicTuple[] };
@@ -72,7 +72,7 @@ export default function Launchpad() {
   const [syncing, setSyncing] = useState(false);
   const [mobileNav, setMobileNav] = useState(false);
   const [notice, setNotice] = useState("");
-  const [answerDraft, setAnswerDraft] = useState("");
+  const [answerDraft, setAnswerDraft] = useState("");\n  const [quizAnswers, setQuizAnswers] = useState<Record<string, string>>({});\n  const [showQuizResults, setShowQuizResults] = useState(false);
   const [scheduleMinutes, setScheduleMinutes] = useState(90);
   const [dateLabel, setDateLabel] = useState("Today");
   const [resourceCatalog, setResourceCatalog] = useState<Record<string, CuratedTopicResources>>({});
@@ -222,7 +222,7 @@ export default function Launchpad() {
     catch (e) { console.error(e); setNotice("Google sign-in did not complete. Check Firebase Authentication and authorized domains."); }
   };
   const signOutNow = async () => { await signOut(getAuth()); setCloudReady(false); setIsParent(false); setFamilyProfiles([]); setViewingLearnerId(null); };\n  const selectLearner = (id: string) => { const profile = familyProfiles.find(p => p.id === id); if (!profile) return; setViewingLearnerId(id); setStore({ topics: profile.topics || {} }); };
-  const openTopic = (id: string) => { setTopicId(id); setActive("learn"); setAnswerDraft(""); window.scrollTo({ top: 0, behavior: "smooth" }); };
+  const openTopic = (id: string) => { setTopicId(id); setActive("learn"); setAnswerDraft(""); setQuizAnswers({}); setShowQuizResults(false); window.scrollTo({ top: 0, behavior: "smooth" }); };
   const markDailyDone = (id: string) => {
     const old = getState(id);
     updateTopic(id, { dailyDone: TODAY(), status: old.status === "Not started" ? "Learning" : old.status });
@@ -264,7 +264,7 @@ export default function Launchpad() {
     return links;
   };
 
-  const statusLabel = (state: TopicRecord) => state.status || "Not started";
+  const statusLabel = (state: TopicRecord) => state.status || "Not started";\n  const currentAssessment = currentTopic ? resourceCatalog[currentTopic.id]?.assessment : undefined;\n  const currentQuizScore = currentAssessment ? currentAssessment.questions.filter(q => quizAnswers[q.id] === q.answer).length : 0;
   const topicDetail = currentTopic ? (
     <div className="topic-detail">
       <button className="back-link" onClick={() => setTopicId(null)}><ArrowLeft size={16}/> Back to chapter</button>
@@ -290,6 +290,14 @@ export default function Launchpad() {
           <section className="panel">
             <div className="panel-title"><div><span className="section-kicker">THINK ABOUT IT</span><h2>Check your understanding</h2></div><Brain size={20}/></div>
             <div className="reflection-card"><b>Can you explain this idea without reading your notes?</b><p>Describe the most important idea in your own words. Give one example from everyday life.</p><textarea value={answerDraft || getState(currentTopic.id).notes || ""} onChange={e => setAnswerDraft(e.target.value)} placeholder="Write or dictate your explanation here…"/><button className="button button-soft" onClick={() => updateTopic(currentTopic.id, { notes: answerDraft })}>Save my explanation</button></div>
+            <div className="quiz-block">
+              <div className="quiz-heading"><div><span className="section-kicker">QUICK KNOWLEDGE CHECK</span><h3>{currentAssessment?.title || "Practice questions"}</h3></div><CircleHelp size={19}/></div>
+              {currentAssessment ? <>
+                <p className="muted">{currentAssessment.instruction || "Take your time and think through each answer."}</p>
+                {currentAssessment.questions.map((q, qi) => <div className="quiz-question" key={q.id}><b>{qi + 1}. {q.prompt}</b><div className="quiz-options">{q.options.map(option => <button key={option} className={cx("quiz-option", quizAnswers[q.id] === option && "chosen", showQuizResults && option === q.answer && "correct", showQuizResults && quizAnswers[q.id] === option && option !== q.answer && "incorrect")} disabled={showQuizResults} onClick={() => setQuizAnswers(prev => ({ ...prev, [q.id]: option }))}>{option}{showQuizResults && option === q.answer && <Check size={14}/>}</button>)}</div>{showQuizResults && <p className="quiz-explanation">{q.explanation}</p>}</div>)}
+                {showQuizResults ? <div className="quiz-result"><b>You got {currentQuizScore} out of {currentAssessment.questions.length} correct.</b><span>{currentQuizScore === currentAssessment.questions.length ? "Excellent reasoning. Can you explain why each answer is correct?" : "Review the explanations, revisit the lesson, and try again when ready."}</span><button className="button button-soft" onClick={() => { setQuizAnswers({}); setShowQuizResults(false); }}>Try again</button></div> : <button className="button button-primary" disabled={Object.keys(quizAnswers).filter(k => currentAssessment.questions.some(q => q.id === k)).length !== currentAssessment.questions.length} onClick={() => { updateTopic(currentTopic.id, { lastQuizScore: currentQuizScore, lastQuizAt: Date.now() }); setShowQuizResults(true); }}>Check my answers</button>}
+              </> : <p className="muted">A reviewed question set is being prepared for this topic. For now, use the learning goals and explain the idea in your own words.</p>}
+            </div>
             <div className="confidence"><b>How confident do you feel?</b><p className="muted">Be honest. This helps choose when to revise, not to give you a grade.</p><div className="confidence-options">{["Need help","A little","Getting there","Confident","Can teach it"].map((v, i) => <button key={v} className={getState(currentTopic.id).confidence === i + 1 ? "selected" : ""} onClick={() => reviewTopic(currentTopic.id, i + 1)}><strong>{i + 1}</strong><span>{v}</span></button>)}</div><small className="muted">Next review: {dueLabel(getState(currentTopic.id).reviewAt)}</small></div>
           </section>
         </div>
