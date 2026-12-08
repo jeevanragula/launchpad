@@ -37,9 +37,9 @@ The directory pages link to YouTube videos and identify their chapter context. T
 
 ## Current coverage
 
-- Mathematics: direct chapter videos for all 15 listed chapters (Part I and Part II); 10 topic-level direct links.
-- Science: direct chapter videos for all 12 listed chapters; 9 topic-level direct links.
-- Social Science: 12 linked chapter entries, including a Part II entry; 10 topic-level direct links. The chapter list is explicitly partial, not a complete textbook contents list.
-- English: direct chapter videos for all 15 listed Poorvi pieces; broader language-skill topics use YouTube search links.
+- Mathematics: 15 chapter-level video references and 12 topic-level direct links. The references are source-listed and should be previewed.
+- Science: 8 chapter-level video references and 8 topic-level direct links. No direct video is invented for the remaining chapters.
+- Social Science: 12 chapter-level video references and 10 topic-level direct links. Verify each against the prescribed textbook edition.
+- English: 15 chapter-level video references; the six broader language-skill topics use YouTube search links rather than an unverified direct match.
 
 The remaining Grade 7 subjects and Grades 6 and 8–12 receive topic-specific YouTube search links in the interface until direct resources are reviewed and added. A search result is not treated as a vetted learning resource.
