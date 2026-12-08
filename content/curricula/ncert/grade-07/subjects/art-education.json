@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 7,
+  "academicYear": "2026–27",
+  "language": "English",
+  "verificationStatus": "editorial-outline",
+  "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+  "subjectId": "art-education",
+  "subjectName": "Art Education",
+  "textbookTitle": "Art Education",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "source": {
+    "authority": "NCERT",
+    "url": "https://ncert.nic.in/list-publication.php?ln=en",
+    "reviewedAt": "2026-12-09"
+  },
+  "sourceStatus": "Grade 7 subject-specific learning outline. Topic explanations, examples, misconceptions and activities are original Launchpad material; confirm the school's prescribed subject plan and textbook edition.",
+  "chapterTitles": [],
+  "chapters": [],
+  "chapterInventoryStatus": "No official chapter inventory asserted; content is organised as curricular skill strands.",
+  "topics": [
+    {
+      "id": "art-visual-arts",
+      "title": "Visual Arts",
+      "description": "Explore visual elements such as line, shape, colour, texture, space and composition through observation, experimentation and making. Reflect on artistic choices rather than treating one style as the only correct result.",
+      "learningObjectives": [
+        "Use line, shape, colour and texture intentionally in a composition.",
+        "Observe how foreground, background and contrast guide attention.",
+        "Describe choices made during the creative process."
+      ],
+      "examples": [
+        "Create a composition using warm and cool colours.",
+        "Sketch the same object from two viewpoints and compare the results."
+      ],
+      "misconceptions": [
+        "Realistic drawing is the only valid form of art.",
+        "A finished artwork cannot be revised."
+      ],
+      "activities": [
+        "Create a small artwork, annotate three design choices and identify one change after feedback."
+      ]
+    },
+    {
+      "id": "art-music-rhythm",
+      "title": "Music and Rhythm",
+      "description": "Explore pulse, tempo, rhythm, melody and dynamics through listening and simple performance. Notice how musical patterns can be represented and varied.",
+      "learningObjectives": [
+        "Keep a steady pulse and distinguish it from rhythm.",
+        "Identify changes in tempo and dynamics.",
+        "Create and repeat a short rhythmic pattern."
+      ],
+      "examples": [
+        "Clap a four-beat pattern and repeat it at a slower tempo.",
+        "Compare how the same rhythm feels when played softly and loudly."
+      ],
+      "misconceptions": [
+        "Tempo and volume mean the same thing.",
+        "A rhythm must always use equal-length sounds."
+      ],
+      "activities": [
+        "Compose a four-beat pattern using claps and pauses, then write a simple symbol key."
+      ]
+    },
+    {
+      "id": "art-theatre-storytelling",
+      "title": "Theatre and Storytelling",
+      "description": "Use voice, movement, character, setting and conflict to communicate a story. Collaborate to create and perform a short scene.",
+      "learningObjectives": [
+        "Identify character, setting, objective and conflict.",
+        "Use voice and movement to communicate emotion clearly.",
+        "Build a scene with a beginning, turning point and ending."
+      ],
+      "examples": [
+        "Act out the same line with two different intentions.",
+        "Create a short scene showing a misunderstanding and its resolution."
+      ],
+      "misconceptions": [
+        "Good acting requires exaggerated movement in every scene.",
+        "A story needs many characters to be interesting."
+      ],
+      "activities": [
+        "Perform a two-minute scene and ask the audience to identify the character's goal and obstacle."
+      ]
+    },
+    {
+      "id": "art-dance-movement",
+      "title": "Dance and Movement",
+      "description": "Explore rhythm, balance, coordination, space and expressive movement. Practise safely and respect different cultural forms and individual abilities.",
+      "learningObjectives": [
+        "Coordinate movement with a steady beat.",
+        "Use levels, directions and pathways in a sequence.",
+        "Describe how movement communicates an idea or mood."
+      ],
+      "examples": [
+        "Create an eight-count movement sequence using high and low levels.",
+        "Change direction while maintaining rhythm and safe spacing."
+      ],
+      "misconceptions": [
+        "Dance is only a fixed set of steps.",
+        "Everyone must perform movements in exactly the same way."
+      ],
+      "activities": [
+        "Create a short movement phrase and adapt it for a smaller space or different ability."
+      ]
+    }
+  ],
+  "learningResources": [
+    {
+      "provider": "KVS eContent directory",
+      "title": "Grade 7 Art resource page",
+      "url": "https://nvsecontent.com/art/class-7/",
+      "alignment": "supplemental-resource-directory",
+      "note": "Lists the available Grade 7 art syllabus/audio resources; it does not currently list a chapter-wise video course."
+    },
+    {
+      "provider": "DIKSHA",
+      "title": "National digital learning resource platform",
+      "url": "https://diksha.gov.in/",
+      "alignment": "official-open-learning-platform",
+      "note": "Search for NCERT/CBSE art education resources by grade; verify publisher and curriculum before assigning."
+    }
+  ]
+}
