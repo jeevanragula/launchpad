@@ -28,7 +28,7 @@ The grade catalogue covers Mathematics, Science, Social Science, English, Hindi,
 - Grade 7 Social Science, *Exploring Society: India and Beyond* (Part 2 evidence): https://ncert.nic.in/textbook/pdf/gees208.pdf
 - NCERT textbooks portal: https://ncert.nic.in/textbook.php
 
-The topic outlines in `public/grade-curricula-7-12.json` are learning-planning themes. They are not asserted to be exact chapter headings unless explicitly sourced from a textbook.
+Grade 7 Mathematics, Science and Social Science topic guides now follow their 15/12/12 listed chapter inventories with explicit chapter IDs. English remains a skill-strand guide alongside its literature chapter list; Hindi and Sanskrit chapter inventories remain unfilled pending confirmation of the prescribed edition. Other Grade 7 subjects are editorial skill strands, not asserted textbook chapter lists.
 
 ## Grade 9
 
@@ -87,7 +87,7 @@ The exam catalogue is not exhaustive of every regional, private, school-specific
 
 ## Topic-to-exam mapping
 
-`public/topic-exam-map-7-12.json` maps 468 topic entries to related exam pathways. The relationship is intentionally labelled `broad-theme-connection`: it indicates a related subject or skill, not proof that an exact topic appears in every exam paper. Official organiser syllabi take precedence.
+`public/topic-exam-map-7-12.json` maps 76 Grade 7–12 topic records to related exam pathways. Grade 7 map keys match the UI's subject/topic IDs; relationships remain broad-theme connections, not proof of exact exam-paper coverage. The relationship is intentionally labelled `broad-theme-connection`: it indicates a related subject or skill, not proof that an exact topic appears in every exam paper. Official organiser syllabi take precedence.
 
 ## Copyright and accuracy policy
 
