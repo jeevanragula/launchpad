@@ -39,6 +39,11 @@ type CurriculumGap = { subject: string; topic: string; why: string; sourceExamId
 type TextbookRecord = { id: string; subject: string; title: string; language: string; chapters: number | null; chapterTitles?: string[]; officialUrl: string; linkType: string; coverage: string };
 type PopularTopicGroup = { id: string; name: string; topics: string[]; exams: string[] };
 type Curriculum = { subjects: { name: string; book: string; chapters: number; course?: string | null }[]; chapters: Chapter[]; resources: { mathCourse: string; ciet: string } };
+type GradeSubject = { id: string; name: string; book: string; topics: string[]; textbookUrl: string; syllabusUrl: string; sourceStatus: string };
+type GradeEntry = { grade: number; stage: string; academicYear: string; curriculumAuthority: string; status: string; subjects: GradeSubject[] };
+type GradeExam = { id: string; name: string; organiser: string; grades: string; category: string; subjects: string[]; url: string; syllabusUrl: string; status: string; topics: string[] };
+type GradeCatalogue = { grades: GradeEntry[]; officialResources: { title: string; url: string; description: string }[]; notes: string[] };
+type GradeExamCatalogue = { exams: GradeExam[]; note: string };
 declare global { interface Window { LAUNCHPAD_DATA?: Curriculum } }
 
 const LOCAL_KEY = "launchpad-learning-v3";
@@ -67,7 +72,11 @@ const subjectTone = (subject: string) => subject === "Mathematics" ? "math" : su
 export default function Launchpad() {
   const [curriculum, setCurriculum] = useState<Curriculum | null>(null);
   const [store, setStore] = useState<Store>(emptyStore);
-  const [active, setActive] = useState<"today" | "learn" | "revision" | "exams" | "parent">("today");
+  const [active, setActive] = useState<"today" | "learn" | "revision" | "exams" | "grades" | "parent">("today");
+  const [gradeCatalogue, setGradeCatalogue] = useState<GradeCatalogue | null>(null);
+  const [gradeExamCatalogue, setGradeExamCatalogue] = useState<GradeExamCatalogue | null>(null);
+  const [selectedGrade, setSelectedGrade] = useState(7);
+  const [gradeSearch, setGradeSearch] = useState("");
   const [subject, setSubject] = useState("Mathematics");
   const [chapterId, setChapterId] = useState("m1");
   const [topicId, setTopicId] = useState<string | null>(null);
@@ -110,6 +119,8 @@ export default function Launchpad() {
       script.onerror = () => setNotice("Curriculum data could not be loaded. Please refresh.");
       document.head.appendChild(script);
     }
+    fetch("/grade-curricula-7-12.json").then(r => r.ok ? r.json() : null).then(data => { if (data?.grades) setGradeCatalogue(data as GradeCatalogue); }).catch(() => setGradeCatalogue(null));
+    fetch("/grade-exams-7-12.json").then(r => r.ok ? r.json() : null).then(data => { if (data?.exams) setGradeExamCatalogue(data as GradeExamCatalogue); }).catch(() => setGradeExamCatalogue(null));
     fetch("/resources.json").then(r => r.ok ? r.json() : null).then(data => {
       if (data?.topics) setResourceCatalog(data.topics as Record<string, CuratedTopicResources>);
     }).catch(() => setResourceCatalog({}));
@@ -408,6 +419,37 @@ export default function Launchpad() {
     </div>;
   };
 
+
+  const renderGradeLibrary = () => {
+    const grade = gradeCatalogue?.grades.find(g => g.grade === selectedGrade);
+    const query = gradeSearch.trim().toLowerCase();
+    const subjects = (grade?.subjects || []).filter(item => !query || (item.name + " " + item.book + " " + item.topics.join(" ")).toLowerCase().includes(query));
+    const exams = (gradeExamCatalogue?.exams || []).filter(e => {
+      const match = e.grades.match(/\d+/g)?.map(Number) || [];
+      const gradeMatch = e.grades.includes("1–12") || e.grades.includes("1-12") || e.grades.includes("School students") || (match.length === 1 && selectedGrade === match[0]) || (match.length >= 2 && selectedGrade >= match[0] && selectedGrade <= match[match.length - 1]);
+      return gradeMatch && (!query || (e.name + " " + e.organiser + " " + e.subjects.join(" ") + " " + e.topics.join(" ")).toLowerCase().includes(query));
+    });
+    return <div className="page-content">
+      <div className="page-heading"><div><div className="eyebrow">NCERT · CBSE · MIDDLE TO SENIOR SECONDARY</div><h1>Explore Grades 7–12</h1><p>Choose a grade to browse its subject pathways, learning topics, official textbooks and exam opportunities.</p></div></div>
+      <section className="panel">
+        <div className="subject-tabs">{[7,8,9,10,11,12].map(g=><button key={g} className={cx("subject-tab",selectedGrade===g&&"active")} onClick={()=>{setSelectedGrade(g);setGradeSearch("");}}>{"Grade " + g}</button>)}</div>
+        {grade && <><div className="panel-title"><div><span className="section-kicker">{grade.stage.toUpperCase()} · {grade.academicYear}</span><h2>{"Grade " + grade.grade + " curriculum"}</h2></div><GraduationCap size={20}/></div>
+          <p className="muted">{grade.status}</p><p className="muted tiny">{grade.curriculumAuthority}</p>
+          <div className="search-box"><Search size={16}/><input value={gradeSearch} onChange={e=>setGradeSearch(e.target.value)} placeholder="Search subjects, books or topics…"/>{gradeSearch&&<button onClick={()=>setGradeSearch("")}><X size={14}/></button>}</div>
+          <div className="revision-list">{subjects.map(item=><article className="revision-card" key={item.id}><div><span className="daily-subject">{item.name}</span><h3>{item.book}</h3><div className="goal-list">{item.topics.map(t=><span className="status-pill" key={t}>{t}</span>)}</div><small className="muted">{item.sourceStatus}</small></div><div className="revision-actions"><a className="button button-primary" href={item.textbookUrl} target="_blank" rel="noreferrer">NCERT textbook PDFs <ExternalLink size={13}/></a><a className="button button-soft" href={item.syllabusUrl} target="_blank" rel="noreferrer">Official syllabus <ExternalLink size={13}/></a></div></article>)}</div>
+        </>}
+      </section>
+      <section className="panel"><div className="panel-title"><div><span className="section-kicker">COMPETITIONS & CAREER PATHWAYS</span><h2>{"Exams relevant to Grade " + selectedGrade}</h2></div><Target size={20}/></div>
+        <p className="muted">{gradeExamCatalogue?.note}</p>
+        <div className="revision-list">{exams.map(e=><article className="revision-card" key={e.id}><div><span className="daily-subject">{e.organiser} · {e.category} · Grades {e.grades}</span><h3>{e.name}</h3><p>{e.status}</p><div className="goal-list">{e.topics.map(t=><span className="status-pill" key={t}>{t}</span>)}</div></div><div className="revision-actions"><a className="button button-primary" href={e.url} target="_blank" rel="noreferrer">Official website <ExternalLink size={13}/></a><a className="button button-soft" href={e.syllabusUrl} target="_blank" rel="noreferrer">Syllabus / rules <ExternalLink size={13}/></a></div></article>)}</div>
+      </section>
+      <section className="panel"><div className="panel-title"><div><span className="section-kicker">OFFICIAL SOURCES</span><h2>Textbooks and curriculum</h2></div><BookOpen size={20}/></div>
+        <div className="revision-list">{(gradeCatalogue?.officialResources||[]).map(r=><div className="support-row" key={r.title}><div><b>{r.title}</b><small>{r.description}</small></div><a href={r.url} target="_blank" rel="noreferrer">Open <ExternalLink size={13}/></a></div>)}</div>
+        <ul className="parent-tips">{(gradeCatalogue?.notes||[]).map(n=><li key={n}>{n}</li>)}</ul>
+      </section>
+    </div>;
+  };
+
   const renderParent = () => <div className="page-content"><div className="page-heading"><div><div className="eyebrow">PARENT COMPANION</div><h1>A helpful view of learning</h1><p>See what has been explored, what feels difficult and where a little support might help.</p></div><span className="privacy-chip"><ShieldCheck size={15}/> Learning progress only</span></div>
     {isParent && <section className="panel learner-picker"><div className="panel-title"><div><span className="section-kicker">FAMILY ACCOUNTS</span><h3>Choose a learner</h3></div><GraduationCap size={18}/></div>{familyProfiles.length ? <select value={viewingLearnerId || ""} onChange={e => selectLearner(e.target.value)}>{familyProfiles.map(p => <option key={p.id} value={p.id}>{p.displayName || p.email || "Learner"}</option>)}</select> : <p className="muted">No learner profile yet. Ask your child to sign in once using their Google account to create their learning profile.</p>}</section>}
     <div className="parent-hero"><div><span className="section-kicker">GRADE 6 · LEARNING SNAPSHOT</span><h2>{counts.percent}% of topics mastered</h2><p>{counts.mastered} of {counts.total} topics marked mastered. {weeklyTouched} topics have been updated in the last seven days.</p></div><div className="parent-ring"><b>{counts.percent}%</b><span>mastery</span></div></div>
@@ -421,18 +463,19 @@ export default function Launchpad() {
     {mobileNav && <button className="mobile-scrim" onClick={() => setMobileNav(false)} aria-label="Close navigation"/>}
     <aside className={cx("app-sidebar", mobileNav && "open")}><div className="brand"><span className="brand-logo">L</span><span><b>launchpad</b><small>LEARN WITH CURIOSITY</small></span><button className="close-mobile" onClick={() => setMobileNav(false)}><X size={18}/></button></div>
       <div className="nav-caption">YOUR SPACE</div><button className={cx("nav-item", active === "today" && "active")} onClick={() => { setActive("today"); setTopicId(null); setMobileNav(false); }}><Home size={18}/>Today</button><button className={cx("nav-item", active === "learn" && "active")} onClick={() => { setActive("learn"); setTopicId(null); setMobileNav(false); }}><Compass size={18}/>Explore learning</button><button className={cx("nav-item", active === "revision" && "active")} onClick={() => { setActive("revision"); setTopicId(null); setMobileNav(false); }}><RefreshCw size={18}/>Revision corner{dueTopics.length > 0 && <span className="nav-count">{dueTopics.length}</span>}</button><button className={cx("nav-item", active === "exams" && "active")} onClick={() => { setActive("exams"); setTopicId(null); setMobileNav(false); }}><GraduationCap size={18}/>Exams & Olympiads</button>
-      <div className="nav-divider"/><div className="nav-caption">FOR PARENTS</div><button className={cx("nav-item", active === "parent" && "active")} onClick={() => { setActive("parent"); setTopicId(null); setMobileNav(false); }}><Activity size={18}/>Learning snapshot</button>
+      <button className={cx("nav-item", active === "grades" && "active")} onClick={() => { setActive("grades"); setTopicId(null); setMobileNav(false); }}><Library size={18}/>Grades 7–12</button><div className="nav-divider"/><div className="nav-caption">FOR PARENTS</div><button className={cx("nav-item", active === "parent" && "active")} onClick={() => { setActive("parent"); setTopicId(null); setMobileNav(false); }}><Activity size={18}/>Learning snapshot</button>
       <div className="sidebar-grade"><GraduationCap size={18}/><div><b>Grade 6</b><small>NCERT · 2026–27</small></div><span>ACTIVE</span></div>
       <div className="sidebar-bottom"><div className="sync-line"><span className={cx("sync-dot", !!user && cloudReady && "online")}/><span>{syncing ? "Syncing progress…" : authMessage}</span></div>{user ? <div className="user-row"><span className="user-avatar">{(user.displayName || user.email || "S").charAt(0).toUpperCase()}</span><span className="user-meta"><b>{user.displayName || "Family account"}</b><small>{user.email}</small></span><button className="icon-button" onClick={signOutNow} title="Sign out"><LogOut size={16}/></button></div> : <button className="google-signin" onClick={signIn}><LogIn size={16}/> Sign in with Google</button>}<small className="sidebar-version">A calm place to learn, one idea at a time.</small></div>
     </aside>
-    <main className="main-area"><header className="top-header"><button className="menu-button" onClick={() => setMobileNav(true)}><Menu size={20}/></button><div className="breadcrumb">LAUNCHPAD <ChevronRight size={13}/> <span>{active === "today" ? "TODAY" : active === "learn" ? "EXPLORE" : active === "revision" ? "REVISION" : active === "exams" ? "EXAMS & OLYMPIADS" : "PARENT VIEW"}</span></div><div className="header-actions"><span className={cx("cloud-status", !!user && cloudReady && "saved")}><Cloud size={15}/>{syncing ? "Saving…" : user && cloudReady ? "Cloud saved" : "Saved on device"}</span><span className="grade-chip">GRADE 6</span></div></header>
+    <main className="main-area"><header className="top-header"><button className="menu-button" onClick={() => setMobileNav(true)}><Menu size={20}/></button><div className="breadcrumb">LAUNCHPAD <ChevronRight size={13}/> <span>{active === "today" ? "TODAY" : active === "learn" ? "EXPLORE" : active === "revision" ? "REVISION" : active === "exams" ? "EXAMS & OLYMPIADS" : active === "grades" ? "GRADES 7–12" : "PARENT VIEW"}</span></div><div className="header-actions"><span className={cx("cloud-status", !!user && cloudReady && "saved")}><Cloud size={15}/>{syncing ? "Saving…" : user && cloudReady ? "Cloud saved" : "Saved on device"}</span><span className="grade-chip">{active === "grades" ? "GRADE " + selectedGrade : "GRADE 6"}</span></div></header>
       {notice && <div className="notice"><span>{notice}</span><button onClick={() => setNotice("")}><X size={15}/></button></div>}
       {active === "today" && renderToday()}
       {active === "learn" && renderLearn()}
       {active === "revision" && renderRevision()}
       {active === "exams" && renderExams()}
+      {active === "grades" && renderGradeLibrary()}
       {active === "parent" && renderParent()}
-      <footer className="app-footer"><span>Made for curious minds.</span><span>NCERT · CBSE · Grade 6 · 2026–27</span></footer>
+      <footer className="app-footer"><span>Made for curious minds.</span><span>NCERT · CBSE · Grades 6–12 · 2026–27</span></footer>
     </main>
   </div>;
 }
