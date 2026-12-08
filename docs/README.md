@@ -9,6 +9,7 @@ Start here, depending on what you are changing.
 | [Grade 6 exam research](grade6-exam-research.md) | Competition syllabus references and Grade 6 topic synthesis |
 | [Grades 7–12 research](grade7-12-research.md) | NCERT/CBSE transition notes, subject catalogues and exam pathways |
 | [Grade 7 video resources](grade7-video-resources.md) | Source pages and editorial policy for linked Grade 7 YouTube videos |
+| [Grade 6–7 alignment audit](grade-6-7-alignment-audit.md) | Structural comparison, resource coverage and remaining Grade 7 content-quality gaps |
 | [Content quality audit](content-quality-audit-2026-12-08.json) | Snapshot of Grade 6 topic coverage, automated integrity checks and editorial risks |
 
 ## Source-of-truth rules
@@ -17,14 +18,15 @@ Start here, depending on what you are changing.
 - Canonical learning content lives in `content/`.
 - `public/` contains generated runtime catalogues and static assets. Regenerate it with `npm run build:content`; do not hand-edit generated catalogues.
 - The generator and validators in `scripts/` define the executable content pipeline.
+- The old root-level `olympiads.html` was a standalone prototype, not a Next.js route; it is retained under `docs/archive/` for reference. Grade 7–12 pathways are surfaced in the in-app Exams & Olympiads view. The full dated calendar still needs a structured migration before it can be considered part of the product.
 - Research documents explain the sources and limitations behind catalogue entries. They do not override the canonical data or current official organiser/board notices.
 
 ## Current scope at a glance
 
-- Grades 6 and 7 use the same board → grade → subject → topic source structure. Grade 6 remains the primary full learning experience; Grade 7 now has original topic learning guides and chapter video links for core subjects.
+- Grades 6 and 7 use the same board → grade → subject → topic source structure. Grade 6 remains the more mature learning experience; Grade 7 has subject manifests, topic guides, selected chapter videos, Khan Academy/YouTube discovery and its own reasoning bank. Grade 7 still has uneven subject depth and resource coverage.
 - Grades 8–12 have curriculum discovery and exam-pathway catalogues, not complete lesson libraries.
 - NCERT/CBSE is the first populated board; Telangana State Board, ICSE/ISC and Cambridge IGCSE remain expansion targets until verified content is added.
-- The published logical reasoning bank currently targets Grade 6 (approximately ages 10–12).
+- Published logical reasoning banks cover NCERT Grades 6 and 7. Grade 7 is a new original question set and still needs classroom/editorial review.
 
 ## Local review workflow
 
