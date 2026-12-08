@@ -34,17 +34,12 @@ for (const exam of exams) {
   if (!exam.registrationUrl?.startsWith("https://")) errors.push("Exam " + exam.id + " has no HTTPS registration information URL");
   if (!exam.sourceStatus || !exam.eligibility || !exam.status) errors.push("Exam " + exam.id + " is missing source/eligibility/status metadata");
 }
-const chapterPattern = new RegExp("\\{ id:'([^']+)',subject:'([^']+)',number:(\\d+),title:'([^']+)'", "g");
-const chapterMatches = [...curriculumSource.matchAll(chapterPattern)];
-const expectedIds = [];
-for (const match of chapterMatches) {
-  const next = chapterMatches.find((candidate) => candidate.index > match.index);
-  const end = next ? next.index : curriculumSource.indexOf("window.LAUNCHPAD_DATA");
-  const block = curriculumSource.slice(match.index, end < 0 ? undefined : end);
-  const topics = [...block.matchAll(/\['([^']+)',\[/g)].map((m) => m[1]);
-  topics.forEach((topic, index) => expectedIds.push(match[1] + "-" + index));
-}
-if (!chapterMatches.length) errors.push("No curriculum chapters were parsed from public/data.js");
+const dataMatch = curriculumSource.match(/window\\.LAUNCHPAD_DATA=(\\{[\\s\\S]*\\});/);
+let curriculumData = null;
+try { curriculumData = dataMatch ? JSON.parse(dataMatch[1]) : null; } catch { errors.push("Generated Grade 6 runtime data is not valid JSON"); }
+const chapters = curriculumData?.chapters || [];
+const expectedIds = chapters.flatMap(chapter => (chapter.topics || []).map((_, index) => chapter.id + "-" + index));
+if (!chapters.length) errors.push("No curriculum chapters were parsed from generated public/data.js");
 if (new Set(expectedIds).size !== expectedIds.length) errors.push("Duplicate curriculum topic IDs");
 for (const id of expectedIds) if (!mapping[id]) errors.push("Curriculum topic " + id + " has no exam mapping");
 for (const id of expectedIds) if (!resources[id]) errors.push("Curriculum topic " + id + " has no resource record");
@@ -117,4 +112,4 @@ for (const [key, item] of Object.entries(gradeTopicMap)) {
   for (const connection of item.connections || []) if (!gradeExamIdSet.has(connection.examId)) errors.push("Grade topic map " + key + " references unknown exam " + connection.examId);
 }
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
-console.log("Content validation passed: " + chapterMatches.length + " Grade 6 chapters, " + expectedIds.length + " Grade 6 topics, " + exams.length + " Grade 6 exams, " + gradeIds.length + " additional grades, " + gradeExams.length + " Grade 7–12 exam pathways, " + Object.keys(gradeTopicMap).length + " mapped Grade 7–12 topics, " + enrichment.length + " enrichment modules.");
+console.log("Content validation passed: " + chapters.length + " Grade 6 chapters, " + expectedIds.length + " Grade 6 topics, " + exams.length + " Grade 6 exams, " + gradeIds.length + " additional grades, " + gradeExams.length + " Grade 7–12 exam pathways, " + Object.keys(gradeTopicMap).length + " mapped Grade 7–12 topics, " + enrichment.length + " enrichment modules.");
