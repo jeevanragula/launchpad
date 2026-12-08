@@ -1,43 +1,86 @@
-# Launchpad — NCERT Learning Workspace
+# Launchpad — child-first NCERT learning companion
 
-Launchpad is a mobile-friendly, static learning workspace. The first content release focuses on four NCERT Grade 6 subject areas: **Ganita Prakash (Mathematics)**, **Curiosity (Science)**, **Exploring Society: India and Beyond (Social Science)** and **Poorvi (English)**.
+Launchpad is evolving from a topic tracker into a guided learning space for children and a calm progress companion for parents.
+
+## Product principles
+
+- Understanding matters more than ticking a box.
+- Every topic should have a clear path: read, watch, explore, practise, explain and review.
+- Curriculum references and external resources must be verified; never invent textbook page numbers, video IDs or lesson links.
+- Children control their learning pace. Parent visibility is limited to learning progress, not surveillance.
+- Local progress works without an account. Family cloud sync is optional.
+
+## Stack
+
+- Next.js 15, React 19 and TypeScript
+- Responsive CSS design system and Lucide icons
+- Firebase Authentication (Google provider)
+- Cloud Firestore for per-learner progress
+- Netlify static export (out/)
 
 ## Run locally
-Open `index.html` or run `python3 -m http.server 8000` in this directory. No npm install, framework, bundler or build step is required.
 
-## Deploy on Netlify
-- Build command: leave empty
-- Publish directory: `.`
+~~~bash
+npm install
+cp .env.example .env.local
+npm run dev
+~~~
 
-## Current Grade 6 scope
-- Mathematics: 10 chapters, with topic and subtopic breakdowns
-- Science: 12 chapters, with topic and subtopic breakdowns
-- Social Science: 14 chapters, with topic and subtopic breakdowns
-- English: 5 thematic units, with lesson-level topics and subtopics
-- Per-topic resources: official NCERT textbook, Khan Academy course/topic search for mathematics, NCERT CIET/DIKSHA activities where mapped, topic-specific YouTube search, and relevant interactive science resources
-- Topic progress: Not started, Learning, Practising, Mastered
-- Four-step learning checklist and personal notes
-- Local browser persistence and JSON export/import
+Open http://localhost:3000.
 
-## Resource quality notes
-- NCERT textbook and CIET/DIKSHA URLs point to official NCERT ecosystem resources.
-- Khan Academy Class 6 Maths is the NCERT-aligned course. Topic search links are labelled as searches, not individual lessons.
-- YouTube links open a topic-specific search, not a pre-approved individual video. Preview the creator and lesson before use.
-- Some topics do not yet have a dedicated DIKSHA activity. Those topics still link to the official textbook and other topic discovery resources.
+## Firebase configuration
 
-## Google sign-in and Firebase sync
-The app includes Firebase Authentication (Google provider) and Cloud Firestore sync. To activate it:
-1. Create a Firebase project and register a Web App.
-2. In Firebase Authentication, enable **Google** as a sign-in provider.
-3. Add your Netlify hostname (for example, `launchpad-roadmap.netlify.app`) under Authentication → Settings → Authorized domains. Add `localhost` for local development.
-4. Create a Cloud Firestore database.
-5. Copy the Firebase Web App config into `firebase-config.js` (replace the placeholder values).
-6. Publish the included `firestore.rules` to the Firestore Rules tab.
-7. Redeploy the static site and sign in with Google.
+The browser uses the Firebase Web App configuration only. No service-account private key or Admin SDK credential belongs in this repository or in client-side code.
 
-Progress is stored locally first, then synced to `users/{uid}/launchpad/grade6` in Firestore. When a user signs in, local and cloud topic records are merged using each topic's latest update timestamp. Firestore rules restrict reads and writes to the authenticated owner. Firebase web config values identify the project; access control is enforced by Authentication and Firestore Rules.
+Set these variables in .env.local and in Netlify Site configuration → Environment variables:
 
-If Firebase has not been configured yet, Launchpad continues in local-only mode. Export a JSON backup before changing devices or clearing browser storage.
+- NEXT_PUBLIC_FIREBASE_API_KEY
+- NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN
+- NEXT_PUBLIC_FIREBASE_PROJECT_ID
+- NEXT_PUBLIC_FIREBASE_APP_ID
+- NEXT_PUBLIC_ALLOWED_EMAILS — comma-separated family Google account emails
+- NEXT_PUBLIC_PARENT_EMAILS — comma-separated parent account emails
 
-## Roadmap
-Grade 6 is the active content release. The same chapter/topic/resource data model is designed to add Grades 7–12 in later iterations.
+In Firebase Console:
+1. Enable Google under Authentication → Sign-in providers.
+2. Add the Netlify hostname and localhost under Authentication → Settings → Authorized domains.
+3. Create Firestore.
+4. Replace the email placeholders in firestore.rules with the exact parent and child Google account addresses.
+5. Publish those rules in Firestore → Rules.
+6. Set the matching Netlify environment variables and redeploy.
+
+The Firestore data model is families/launchpad/learners/{uid}. Learners can read and write only their own progress. Approved parent accounts can read learner progress for the parent view. The parent view is read-only. The rules intentionally deny access until the placeholder emails are replaced.
+
+## Current learning experience
+
+- Daily learning plan with adjustable study-time target
+- Grade 6 subject and chapter explorer
+- Topic-level learning goals, notes and self-reflection
+- Resource shelf for NCERT, Khan Academy, DIKSHA, video discovery and interactive science resources
+- Self-reported confidence and spaced revision reminders
+- Parent learning snapshot with subject-level progress and topics that may need support
+- Local-first persistence and optional family cloud sync
+
+## Content quality and honest limitations
+
+The Grade 6 curriculum currently contains four subjects, 41 chapters/units and 124 topics. Existing curriculum data is preserved in public/data.js. Curated topic-level resource overrides live in public/resources.json and are loaded by the app.
+
+The first curated resource pilot is Equivalent Fractions (m7-1): it has a direct Khan Academy Grade 6 video lesson, a supplementary Khan Academy article, a direct Fractions course mapping and a five-question formative check with explanations. The NCERT chapter entry point is mapped, but the exact printed page and topic-page range are still pending verification. Not every other topic yet has a verified individual video, article, Khan Academy lesson, NCERT printed-page range or exercise mapping. The interface labels discovery searches and chapter-level links honestly rather than presenting them as vetted resources. These mappings require editorial verification against the official 2026–27 textbooks and the live resource pages.
+
+Khan Academy progress is not scraped. Scraping or automated extraction is not an appropriate integration. Launchpad links to learning resources and tracks its own topic progress and reflections. Any future progress import must use an officially supported export or integration.
+
+## Important product limitations
+
+- Grade 6 is the only active curriculum at this stage. Grades 7–12 are not represented as complete.
+- The parent dashboard reads profiles in the configured Launchpad family. A child must sign in once to create their profile.
+- The daily plan is a starter recommendation, not yet a school timetable-aware planner.
+- Self-assessment is child-reported and should not be interpreted as an objective grade.
+- Firestore rules and environment variables must be configured before cloud sync is available.
+
+## Next content milestones
+
+1. Verify Grade 6 Mathematics NCERT page and exercise mappings.
+2. Curate one individual video and one age-appropriate reading resource per topic, with creator/publisher, duration and verification date.
+3. Map exact Khan Academy units, lessons and exercises where an accurate match exists.
+4. Add reviewed question banks, worked solutions and topic-level mastery checks.
+5. Expand the same quality standard across Science, Social Science and English before adding Grades 7–12.

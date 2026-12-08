@@ -1,0 +1,49 @@
+{
+  "auditDate": "2026-12-08",
+  "curriculum": {
+    "grade": "6",
+    "chapters": 41,
+    "topics": 124,
+    "scope": "NCERT Grade 6 Mathematics, Science, Social Science and English as represented in public/data.js"
+  },
+  "checks": {
+    "topicIdsUnique": true,
+    "allTopicIdsMapped": true,
+    "questionBankCoverage": "One existing five-question Equivalent Fractions quiz plus 13 enrichment modules containing 16 original MCQs. Answer keys are checked for option membership, duplicate options and explanation presence; independent educator review is still required.",
+    "examCoverage": "All 124 current topic IDs map to at least one of 8 catalogue pathways. Relationships are labelled direct syllabus, reasoning enrichment, computational-thinking skill, broad theme, language skill or future foundation.",
+    "subjectCoverage": "Added explicit exam enrichment gaps for decimals, percentages, profit/loss, ratio, calendar reasoning, magic squares, triangle area, 3D geometry, reasoning, English functional language, GK/current affairs, life skills and computational thinking.",
+    "automatedIntegrity": "scripts/validate-content.mjs checks unique exam/topic/module IDs, complete topic mapping, complete resource records, official textbook HTTPS links, valid exam references, enrichment references and answer-key integrity; wired into CI.",
+    "resourceCoverage": "Structured chapter-level resource records exist for all 124 topics. Every record links to the corresponding official NCERT chapter entry point; mathematics records include the NCERT-aligned Khan Academy course. Only one direct lesson and topic-specific curated video/article set are verified so far. Printed page ranges remain intentionally null pending textbook inspection."
+  },
+  "knownContentRisks": [
+    "The existing Grade 6 curriculum is a topic outline, not a verified full NCERT chapter-by-chapter transcription. Validate against current official textbooks before claiming exhaustive NCERT coverage.",
+    "Many existing DIKSHA URLs are assigned by array position and have not been opened and title-checked against the associated topic; treat them as unverified until reviewed.",
+    "Some existing science chapter/topic wording may not exactly match the official NCERT Curiosity contents; verify all chapter headings and scope against the book.",
+    "NMTC reference available during this audit is a 2023 AMTI prospectus; current annual prospectus must supersede it.",
+    "SOF dates and school registration windows are annual; never display stale dates as upcoming.",
+    "A prior CI run passed content validation but failed TypeScript on nullable auth-state class expressions. Those expressions have been fixed; a fresh current-head run is required to confirm typecheck and build.",
+    "Structured resource records are not the same as verified topic resources: exact printed pages, direct Khan Academy lessons, topic-specific videos/articles and DIKSHA title matches still need editorial verification."
+  ],
+  "improvements": [
+    "Created a canonical exam catalogue with source status and explicit eligibility caveats.",
+    "Created one-to-many mapping for every existing topic ID.",
+    "Created a separate gap list for topics and exam skills missing from the current Grade 6 topic outline.",
+    "Future-grade pathways are labelled future target, not current Grade 6 eligibility.",
+    "Added an Exams & Olympiads interface with official syllabus and registration-information links.",
+    "Added 13 original enrichment modules with 16 checked MCQs and explanations.",
+    "Added automated content integrity validation to CI.",
+    "Added structured NCERT chapter-level resource records for every Grade 6 topic, with explicit verification status and no invented printed-page numbers.",
+    "Fixed catalogue loading so resource/exam data is loaded even when curriculum data is already present.",
+    "Improved topic-to-exam relationship labels to preserve the difference between direct syllabus matches and broader enrichment connections."
+  ],
+  "sourceLinks": [
+    "https://sofworld.org/imo/class-6/imo-syllabus/imo-syllabus-class-6",
+    "https://sofworld.org/nso/class-6/nso-syllabus/nso-syllabus-class-6",
+    "https://www.mathkangaroo.in/contest/syllabus",
+    "https://www.amtionline.com/",
+    "https://www.bebras.in/register",
+    "https://sofworld.org/ieo/about-ieo-exam/ieo-exam-syllabus.html",
+    "https://sofworld.org/igko/class-6/igko-syllabus/igko-syllabus-class-6",
+    "https://ncert.nic.in/textbook.php"
+  ]
+}

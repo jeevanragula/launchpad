@@ -1,10 +1,33 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    match /users/{userId}/launchpad/{documentId} {
-      allow read, write: if request.auth != null && request.auth.uid == userId;
+    function signedIn() {
+      return request.auth != null
+        && request.auth.token.email_verified == true;
     }
-    // No public access to any other documents.
+
+    // Replace these placeholders with exact Google account emails before publishing.
+    // Keep the same addresses in Netlify environment variables.
+    function isFamilyMember() {
+      return signedIn() && request.auth.token.email in [
+        "PARENT_EMAIL_HERE",
+        "CHILD_1_EMAIL_HERE",
+        "CHILD_2_EMAIL_HERE"
+      ];
+    }
+
+    function isParent() {
+      return signedIn() && request.auth.token.email in ["PARENT_EMAIL_HERE"];
+    }
+
+    match /families/{familyId}/learners/{learnerId} {
+      allow read: if isFamilyMember()
+        && (isParent() || request.auth.uid == learnerId);
+      allow create, update: if isFamilyMember()
+        && request.auth.uid == learnerId;
+      allow delete: if false;
+    }
+
     match /{document=**} {
       allow read, write: if false;
     }
