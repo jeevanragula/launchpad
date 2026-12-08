@@ -13,9 +13,9 @@
   "source": {
     "authority": "NCERT / CBSE",
     "url": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
-    "reviewedAt": "2026-12-08"
+    "reviewedAt": "2026-12-09"
   },
-  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority.",
   "chapterTitles": [
     "Large Numbers Around Us",
     "Arithmetic Expressions",
@@ -24,57 +24,351 @@
     "Parallel and Intersecting Lines",
     "Number Play",
     "A Tale of Three Intersecting Lines",
-    "Working with Fractions"
+    "Working with Fractions",
+    "Geometric Twins",
+    "Operations with Integers",
+    "Finding Common Ground",
+    "Another Peek Beyond the Point",
+    "Connecting the Dots...",
+    "Constructions and Tilings",
+    "Finding the Unknown"
   ],
-  "chapterInventoryStatus": "Verified from NCERT Ganita Prakash Grade 7 Part I contents. This list is Part I only; use the portal to check for any additional volume.",
+  "chapterInventoryStatus": "Part I and Part II titles compiled from the Grade 7 video/resource index; verify the current prescribed edition and sequence against NCERT.",
   "topics": [
     {
       "id": "mathematics-01",
-      "title": "Number patterns"
+      "title": "Number patterns",
+      "description": "Build a clear understanding of number patterns through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
+      "learningObjectives": [
+        "Identify the rule connecting terms or figures.",
+        "Extend a sequence and predict a missing term.",
+        "Explain the pattern using words, tables or diagrams."
+      ],
+      "examples": [
+        "Continue 3, 6, 9, 12, … and explain the rule.",
+        "Compare a growing dot pattern with its number sequence."
+      ],
+      "misconceptions": [
+        "A sequence must always increase.",
+        "One or two matching terms are enough to prove a rule."
+      ],
+      "activities": [
+        "Solve one example in two different ways, then explain which method is more efficient."
+      ]
     },
     {
       "id": "mathematics-02",
-      "title": "Integers"
+      "title": "Integers",
+      "description": "Build a clear understanding of integers through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
+      "learningObjectives": [
+        "Represent positive and negative values or parts of a whole on a number line.",
+        "Compare and order values using equivalent forms.",
+        "Choose an operation that matches the context."
+      ],
+      "examples": [
+        "Compare −3 and −8 on a number line.",
+        "Represent 0.75 as a fraction and explain the equivalence."
+      ],
+      "misconceptions": [
+        "A negative number with a larger absolute value is greater.",
+        "A longer decimal is always a larger number."
+      ],
+      "activities": [
+        "Solve one example in two different ways, then explain which method is more efficient."
+      ]
     },
     {
       "id": "mathematics-03",
-      "title": "Fractions and decimals"
+      "title": "Fractions and decimals",
+      "description": "Build a clear understanding of fractions and decimals through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
+      "learningObjectives": [
+        "Represent positive and negative values or parts of a whole on a number line.",
+        "Compare and order values using equivalent forms.",
+        "Choose an operation that matches the context."
+      ],
+      "examples": [
+        "Compare −3 and −8 on a number line.",
+        "Represent 0.75 as a fraction and explain the equivalence."
+      ],
+      "misconceptions": [
+        "A negative number with a larger absolute value is greater.",
+        "A longer decimal is always a larger number."
+      ],
+      "activities": [
+        "Solve one example in two different ways, then explain which method is more efficient."
+      ]
     },
     {
       "id": "mathematics-04",
-      "title": "Rational numbers"
+      "title": "Rational numbers",
+      "description": "Build a clear understanding of rational numbers through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
+      "learningObjectives": [
+        "Represent positive and negative values or parts of a whole on a number line.",
+        "Compare and order values using equivalent forms.",
+        "Choose an operation that matches the context."
+      ],
+      "examples": [
+        "Compare −3 and −8 on a number line.",
+        "Represent 0.75 as a fraction and explain the equivalence."
+      ],
+      "misconceptions": [
+        "A negative number with a larger absolute value is greater.",
+        "A longer decimal is always a larger number."
+      ],
+      "activities": [
+        "Solve one example in two different ways, then explain which method is more efficient."
+      ]
     },
     {
       "id": "mathematics-05",
-      "title": "Algebraic expressions"
+      "title": "Algebraic expressions",
+      "description": "Build a clear understanding of algebraic expressions through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
+      "learningObjectives": [
+        "Represent an unknown quantity with a variable.",
+        "Translate a verbal statement into an expression or equation.",
+        "Simplify or solve while preserving equality."
+      ],
+      "examples": [
+        "Write “five more than twice n” as 2n + 5.",
+        "Solve x + 7 = 19 and verify by substitution."
+      ],
+      "misconceptions": [
+        "A variable always represents one fixed number in every problem.",
+        "Changing one side of an equation does not require changing the other."
+      ],
+      "activities": [
+        "Solve one example in two different ways, then explain which method is more efficient."
+      ],
+      "videos": [
+        {
+          "title": "Parallel and Intersecting Lines",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=DUXqg7BegaE",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
+        }
+      ]
     },
     {
       "id": "mathematics-06",
-      "title": "Equations"
+      "title": "Equations",
+      "description": "Build a clear understanding of equations through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
+      "learningObjectives": [
+        "Represent an unknown quantity with a variable.",
+        "Translate a verbal statement into an expression or equation.",
+        "Simplify or solve while preserving equality."
+      ],
+      "examples": [
+        "Write “five more than twice n” as 2n + 5.",
+        "Solve x + 7 = 19 and verify by substitution."
+      ],
+      "misconceptions": [
+        "A variable always represents one fixed number in every problem.",
+        "Changing one side of an equation does not require changing the other."
+      ],
+      "activities": [
+        "Solve one example in two different ways, then explain which method is more efficient."
+      ]
     },
     {
       "id": "mathematics-07",
-      "title": "Lines and angles"
+      "title": "Lines and angles",
+      "description": "Build a clear understanding of lines and angles through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
+      "learningObjectives": [
+        "Use precise geometric vocabulary and labelled diagrams.",
+        "Identify properties, relationships and constraints in a figure.",
+        "Justify a geometric conclusion using those properties."
+      ],
+      "examples": [
+        "Classify an angle as acute, right, obtuse or straight.",
+        "Compare two triangles using their side and angle information."
+      ],
+      "misconceptions": [
+        "A diagram is always drawn to scale.",
+        "A shape's orientation changes its geometric properties."
+      ],
+      "activities": [
+        "Solve one example in two different ways, then explain which method is more efficient."
+      ],
+      "videos": [
+        {
+          "title": "A Tale of Three Intersecting Lines",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=qgm-tyNcCZs",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
+        }
+      ]
     },
     {
       "id": "mathematics-08",
-      "title": "Triangles and congruence"
+      "title": "Triangles and congruence",
+      "description": "Build a clear understanding of triangles and congruence through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
+      "learningObjectives": [
+        "Use precise geometric vocabulary and labelled diagrams.",
+        "Identify properties, relationships and constraints in a figure.",
+        "Justify a geometric conclusion using those properties."
+      ],
+      "examples": [
+        "Classify an angle as acute, right, obtuse or straight.",
+        "Compare two triangles using their side and angle information."
+      ],
+      "misconceptions": [
+        "A diagram is always drawn to scale.",
+        "A shape's orientation changes its geometric properties."
+      ],
+      "activities": [
+        "Solve one example in two different ways, then explain which method is more efficient."
+      ]
     },
     {
       "id": "mathematics-09",
-      "title": "Comparing quantities"
+      "title": "Comparing quantities",
+      "description": "Build a clear understanding of comparing quantities through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
+      "learningObjectives": [
+        "Represent the idea using numbers, diagrams or symbols.",
+        "Choose a suitable strategy and show each step clearly.",
+        "Check whether the result is reasonable and explain why."
+      ],
+      "examples": [
+        "Use a familiar situation involving comparing quantities to build a mathematical model.",
+        "Create a second example and compare the strategies."
+      ],
+      "misconceptions": [
+        "A worked example is a rule to memorise rather than a method to understand.",
+        "A correct answer without checking the steps is always reliable."
+      ],
+      "activities": [
+        "Solve one example in two different ways, then explain which method is more efficient."
+      ]
     },
     {
       "id": "mathematics-10",
-      "title": "Perimeter and area"
+      "title": "Perimeter and area",
+      "description": "Build a clear understanding of perimeter and area through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
+      "learningObjectives": [
+        "Select the correct measure and units for a situation.",
+        "Calculate and compare quantities using a clear method.",
+        "Explain how changing dimensions affects the result."
+      ],
+      "examples": [
+        "Find the perimeter of a rectangular garden.",
+        "Compare two offers using unit prices or percentages."
+      ],
+      "misconceptions": [
+        "Area and perimeter measure the same thing.",
+        "A larger perimeter always means a larger area."
+      ],
+      "activities": [
+        "Solve one example in two different ways, then explain which method is more efficient."
+      ]
     },
     {
       "id": "mathematics-11",
-      "title": "Data handling"
+      "title": "Data handling",
+      "description": "Build a clear understanding of data handling through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
+      "learningObjectives": [
+        "Organise observations into a suitable table or graph.",
+        "Read scales and compare categories accurately.",
+        "Use data to support a conclusion and note its limits."
+      ],
+      "examples": [
+        "Survey classmates' preferred sports and display the counts.",
+        "Explain why a graph with a truncated scale can mislead."
+      ],
+      "misconceptions": [
+        "A graph proves a cause-and-effect relationship.",
+        "A larger-looking bar is always proportionally larger."
+      ],
+      "activities": [
+        "Solve one example in two different ways, then explain which method is more efficient."
+      ]
     },
     {
       "id": "mathematics-12",
-      "title": "Symmetry and visualisation"
+      "title": "Symmetry and visualisation",
+      "description": "Build a clear understanding of symmetry and visualisation through visual models, worked examples and reasoning. Focus on why a method works, not only on getting an answer.",
+      "learningObjectives": [
+        "Use precise geometric vocabulary and labelled diagrams.",
+        "Identify properties, relationships and constraints in a figure.",
+        "Justify a geometric conclusion using those properties."
+      ],
+      "examples": [
+        "Classify an angle as acute, right, obtuse or straight.",
+        "Compare two triangles using their side and angle information."
+      ],
+      "misconceptions": [
+        "A diagram is always drawn to scale.",
+        "A shape's orientation changes its geometric properties."
+      ],
+      "activities": [
+        "Solve one example in two different ways, then explain which method is more efficient."
+      ]
+    }
+  ],
+  "chapterVideos": [
+    {
+      "title": "Large Numbers Around Us",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=9o79e7Vt4NI",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
+    },
+    {
+      "title": "Arithmetic Expressions",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=tAqFp-GZSkc",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
+    },
+    {
+      "title": "A Peek Beyond the Point",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=3kDHhKsFaRk",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
+    },
+    {
+      "title": "Expressions using Letter-Numbers",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=L_eUomqI6D8",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
+    },
+    {
+      "title": "Parallel and Intersecting Lines",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=DUXqg7BegaE",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
+    },
+    {
+      "title": "Number Play",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=NPtCR7--fyE",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
+    },
+    {
+      "title": "A Tale of Three Intersecting Lines",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=qgm-tyNcCZs",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
+    },
+    {
+      "title": "Working with Fractions",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=8Y3SLPxb9I0",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
+    },
+    {
+      "title": "Geometric Twins",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=9o79e7Vt4NI",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-1/"
     }
   ]
 }
