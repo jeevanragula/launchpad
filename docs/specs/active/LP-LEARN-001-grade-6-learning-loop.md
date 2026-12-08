@@ -92,7 +92,7 @@ The pilot must include objectives, prerequisites, concept explanation, worked ex
 - [x] **AC-05:** Practice includes guided, independent and application-level items with verified answers and explanations.
 - [x] **AC-06:** Incorrect answers trigger useful feedback and a retry or remediation path.
 - [x] **AC-07:** Mastery is based on documented criteria across the objectives and is not inferred from lesson completion alone.
-- [x] **AC-08:** Progress survives refresh and behaves correctly in the supported local/cloud configuration.
+- [ ] **AC-08:** Progress survives refresh and behaves correctly in the supported local/cloud configuration.
 - [ ] **AC-09:** A learner usability walkthrough is completed and findings are recorded.
 - [ ] **AC-10:** Existing Grade 6/7 content validation, typecheck and production build pass, or failures are documented with reasons.
 
