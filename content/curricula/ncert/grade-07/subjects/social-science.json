@@ -30,7 +30,7 @@
     "From Barter to Money",
     "The Story of Indian Farming"
   ],
-  "chapterInventoryStatus": "Partial chapter/video index only; do not treat this list as exhaustive or as an official NCERT contents transcription.",
+  "chapterInventoryStatus": "Partial video/resource index only (11 Part I entries and one Part II entry); not a complete NCERT contents list.",
   "topics": [
     {
       "id": "social-science-01",
@@ -459,6 +459,80 @@
       "url": "https://www.youtube.com/watch?v=HefLydhAyQE",
       "status": "source-listed; preview before use",
       "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-2/"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "social-science-chapter-01",
+      "number": 1,
+      "title": "Geographical Diversity of India",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "social-science-chapter-02",
+      "number": 2,
+      "title": "Understanding the Weather",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "social-science-chapter-03",
+      "number": 3,
+      "title": "Climates of India",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "social-science-chapter-04",
+      "number": 4,
+      "title": "New Beginnings: Cities and States",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "social-science-chapter-05",
+      "number": 5,
+      "title": "The Rise of Empires",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "social-science-chapter-06",
+      "number": 6,
+      "title": "The Age of Reorganisation",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "social-science-chapter-07",
+      "number": 7,
+      "title": "The Gupta Era",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "social-science-chapter-08",
+      "number": 8,
+      "title": "How the Land Becomes Sacred",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "social-science-chapter-09",
+      "number": 9,
+      "title": "Types of Governments",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "social-science-chapter-10",
+      "number": 10,
+      "title": "The Constitution of India",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "social-science-chapter-11",
+      "number": 11,
+      "title": "From Barter to Money",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "social-science-chapter-12",
+      "number": 12,
+      "title": "The Story of Indian Farming",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
     }
   ]
 }
