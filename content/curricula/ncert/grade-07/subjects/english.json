@@ -243,19 +243,26 @@
     {
       "title": "Conquering the Summit",
       "provider": "KVS eContent video directory",
-      "url": "https://www.youtube.com/watch?v=ZyI7eZYVQdk",
+      "url": "https://www.youtube.com/watch?v=ZXfXJLp6yxc",
       "status": "source-listed; preview before use",
       "sourceUrl": "https://nvsecontent.com/english/class-7/video-lesson/"
     },
     {
       "title": "A Homage to Our Brave Soldiers",
       "provider": "KVS eContent video directory",
-      "url": "https://www.youtube.com/watch?v=Ko_bCF61Rjw",
+      "url": "https://www.youtube.com/watch?v=ZyI7eZYVQdk",
       "status": "source-listed; preview before use",
       "sourceUrl": "https://nvsecontent.com/english/class-7/video-lesson/"
     },
     {
       "title": "My Dear Soldiers",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=Ko_bCF61Rjw",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/english/class-7/video-lesson/"
+    },
+    {
+      "title": "Rani Abbakka",
       "provider": "KVS eContent video directory",
       "url": "https://www.youtube.com/watch?v=ok5x5OT5AIg",
       "status": "source-listed; preview before use",
