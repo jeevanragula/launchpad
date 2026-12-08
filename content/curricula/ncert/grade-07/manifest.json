@@ -56,10 +56,24 @@
       "chapterCount": 0
     },
     {
-      "id": "arts-pe-vocational-education",
-      "name": "Arts, PE & Vocational Education",
-      "file": "subjects/arts-pe-vocational-education.json",
-      "topicCount": 9,
+      "id": "art-education",
+      "name": "Art Education",
+      "file": "subjects/art-education.json",
+      "topicCount": 4,
+      "chapterCount": 0
+    },
+    {
+      "id": "physical-education-wellbeing",
+      "name": "Physical Education & Well-being",
+      "file": "subjects/physical-education-wellbeing.json",
+      "topicCount": 6,
+      "chapterCount": 6
+    },
+    {
+      "id": "vocational-education",
+      "name": "Vocational Education",
+      "file": "subjects/vocational-education.json",
+      "topicCount": 3,
       "chapterCount": 0
     }
   ]
