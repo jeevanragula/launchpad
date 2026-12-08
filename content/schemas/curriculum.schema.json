@@ -130,7 +130,114 @@
             "items": {
               "type": "string"
             }
+          },
+          "chapterId": {
+            "type": "string"
+          },
+          "chapterNumber": {
+            "type": "integer"
+          },
+          "chapterTitle": {
+            "type": "string"
+          },
+          "activityUrl": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "uri"
+          },
+          "videos": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/video"
+            }
           }
+        }
+      }
+    },
+    "sourceStatus": {
+      "type": "string"
+    },
+    "chapterTitles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "chapterInventoryStatus": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "chapters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "number",
+          "title"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "number": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "title": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "chapterVideos": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/video"
+      }
+    }
+  },
+  "$defs": {
+    "video": {
+      "type": "object",
+      "required": [
+        "title",
+        "provider",
+        "url"
+      ],
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "provider": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "duration": {
+          "type": "string"
+        },
+        "language": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "sourceUrl": {
+          "type": "string",
+          "format": "uri"
         }
       }
     }
