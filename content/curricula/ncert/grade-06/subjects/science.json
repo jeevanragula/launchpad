@@ -1,0 +1,628 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 6,
+  "subjectId": "science",
+  "subjectName": "Science",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "https://ncert.nic.in/textbook.php?fecu1=0-12",
+  "textbookUrl": "https://ncert.nic.in/textbook.php?fecu1=0-12",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://ncert.nic.in/textbook.php",
+    "reviewedAt": "2026-12-09"
+  },
+  "sourceStatus": "Migrated from the former Grade 6 runtime catalogue into the shared subject schema. Verify exact chapter wording and edition against the current official textbook.",
+  "chapterTitles": [
+    "The Wonderful World of Science",
+    "Diversity in the Living World",
+    "Mindful Eating: A Path to a Healthy Body",
+    "Exploring Magnets",
+    "Measurement of Length and Motion",
+    "Materials Around Us",
+    "Temperature and its Measurement",
+    "A Journey through States of Water",
+    "Methods of Separation in Everyday Life",
+    "Living Creatures: Exploring their Characteristics",
+    "Nature’s Treasures",
+    "Beyond Earth"
+  ],
+  "chapterInventoryStatus": "Chapter titles migrated from the former Grade 6 runtime catalogue; independent edition-level editorial verification remains pending.",
+  "chapters": [
+    {
+      "id": "s1",
+      "number": 1,
+      "title": "The Wonderful World of Science",
+      "summary": "Learn how science begins with curiosity, careful observation, questions, fair tests and evidence."
+    },
+    {
+      "id": "s2",
+      "number": 2,
+      "title": "Diversity in the Living World",
+      "summary": "Explore the variety of plants and animals, their features, habitats and ways of grouping living things."
+    },
+    {
+      "id": "s3",
+      "number": 3,
+      "title": "Mindful Eating: A Path to a Healthy Body",
+      "summary": "Understand food groups, nutrients, balanced diets, food labels and healthy everyday choices."
+    },
+    {
+      "id": "s4",
+      "number": 4,
+      "title": "Exploring Magnets",
+      "summary": "Investigate magnetic and non-magnetic materials, poles, attraction, repulsion and compasses."
+    },
+    {
+      "id": "s5",
+      "number": 5,
+      "title": "Measurement of Length and Motion",
+      "summary": "Measure length with standard units and describe different kinds of motion."
+    },
+    {
+      "id": "s6",
+      "number": 6,
+      "title": "Materials Around Us",
+      "summary": "Classify materials by observable properties and connect those properties to their uses."
+    },
+    {
+      "id": "s7",
+      "number": 7,
+      "title": "Temperature and its Measurement",
+      "summary": "Distinguish heat from temperature and measure temperature with suitable thermometers."
+    },
+    {
+      "id": "s8",
+      "number": 8,
+      "title": "A Journey through States of Water",
+      "summary": "Investigate solid, liquid and gaseous states of water and the changes between them."
+    },
+    {
+      "id": "s9",
+      "number": 9,
+      "title": "Methods of Separation in Everyday Life",
+      "summary": "Choose appropriate techniques to separate mixtures based on their physical properties."
+    },
+    {
+      "id": "s10",
+      "number": 10,
+      "title": "Living Creatures: Exploring their Characteristics",
+      "summary": "Identify characteristics of living organisms, life processes, growth and responses to surroundings."
+    },
+    {
+      "id": "s11",
+      "number": 11,
+      "title": "Nature’s Treasures",
+      "summary": "Understand natural resources, ecosystems, conservation and responsible use of materials."
+    },
+    {
+      "id": "s12",
+      "number": 12,
+      "title": "Beyond Earth",
+      "summary": "Explore the Sun, Moon, planets, stars and patterns in the night sky."
+    }
+  ],
+  "topics": [
+    {
+      "id": "s1-0",
+      "chapterId": "s1",
+      "chapterNumber": 1,
+      "chapterTitle": "The Wonderful World of Science",
+      "title": "Science all around us",
+      "description": "Learn how science begins with curiosity, careful observation, questions, fair tests and evidence.",
+      "learningObjectives": [
+        "Observe everyday phenomena",
+        "Ask testable questions",
+        "Distinguish observation from inference"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "s1-1",
+      "chapterId": "s1",
+      "chapterNumber": 1,
+      "chapterTitle": "The Wonderful World of Science",
+      "title": "Exploring and investigating",
+      "description": "Learn how science begins with curiosity, careful observation, questions, fair tests and evidence.",
+      "learningObjectives": [
+        "Plan a simple investigation",
+        "Identify what to change and measure",
+        "Record observations clearly"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "s1-2",
+      "chapterId": "s1",
+      "chapterNumber": 1,
+      "chapterTitle": "The Wonderful World of Science",
+      "title": "Evidence and explanations",
+      "description": "Learn how science begins with curiosity, careful observation, questions, fair tests and evidence.",
+      "learningObjectives": [
+        "Use evidence to support a claim",
+        "Compare explanations",
+        "Communicate findings"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "s2-0",
+      "chapterId": "s2",
+      "chapterNumber": 2,
+      "chapterTitle": "Diversity in the Living World",
+      "title": "Exploring biodiversity",
+      "description": "Explore the variety of plants and animals, their features, habitats and ways of grouping living things.",
+      "learningObjectives": [
+        "Observe local plants and animals",
+        "Describe similarities and differences",
+        "Why biodiversity matters"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31394411995405516816050"
+    },
+    {
+      "id": "s2-1",
+      "chapterId": "s2",
+      "chapterNumber": 2,
+      "chapterTitle": "Diversity in the Living World",
+      "title": "Grouping plants",
+      "description": "Explore the variety of plants and animals, their features, habitats and ways of grouping living things.",
+      "learningObjectives": [
+        "Herbs, shrubs and trees",
+        "Roots, stems and leaves",
+        "Leaf venation and seed patterns"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31394412456982118416051"
+    },
+    {
+      "id": "s2-2",
+      "chapterId": "s2",
+      "chapterNumber": 2,
+      "chapterTitle": "Diversity in the Living World",
+      "title": "Grouping animals",
+      "description": "Explore the variety of plants and animals, their features, habitats and ways of grouping living things.",
+      "learningObjectives": [
+        "Body features and movement",
+        "Habitats and adaptations",
+        "Vertebrates and invertebrates"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/content/do_3146402028646400001348"
+    },
+    {
+      "id": "s2-3",
+      "chapterId": "s2",
+      "chapterNumber": 2,
+      "chapterTitle": "Diversity in the Living World",
+      "title": "Life cycles and conservation",
+      "description": "Explore the variety of plants and animals, their features, habitats and ways of grouping living things.",
+      "learningObjectives": [
+        "Seed germination",
+        "Life cycles and growth",
+        "Endangered species and protection"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/content/do_3146394745987153921578"
+    },
+    {
+      "id": "s3-0",
+      "chapterId": "s3",
+      "chapterNumber": 3,
+      "chapterTitle": "Mindful Eating: A Path to a Healthy Body",
+      "title": "Food and nutrients",
+      "description": "Understand food groups, nutrients, balanced diets, food labels and healthy everyday choices.",
+      "learningObjectives": [
+        "Carbohydrates, proteins and fats",
+        "Vitamins and minerals",
+        "Water and dietary fibre"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31394300795714764814667"
+    },
+    {
+      "id": "s3-1",
+      "chapterId": "s3",
+      "chapterNumber": 3,
+      "chapterTitle": "Mindful Eating: A Path to a Healthy Body",
+      "title": "Testing food components",
+      "description": "Understand food groups, nutrients, balanced diets, food labels and healthy everyday choices.",
+      "learningObjectives": [
+        "Test for starch",
+        "Test for fats and proteins",
+        "Record observations safely"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31464091506271027216"
+    },
+    {
+      "id": "s3-2",
+      "chapterId": "s3",
+      "chapterNumber": 3,
+      "chapterTitle": "Mindful Eating: A Path to a Healthy Body",
+      "title": "Balanced diet and health",
+      "description": "Understand food groups, nutrients, balanced diets, food labels and healthy everyday choices.",
+      "learningObjectives": [
+        "Plan a balanced meal",
+        "Deficiency diseases",
+        "Food choices and food miles"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31467065594718617611"
+    },
+    {
+      "id": "s4-0",
+      "chapterId": "s4",
+      "chapterNumber": 4,
+      "chapterTitle": "Exploring Magnets",
+      "title": "Magnetic and non-magnetic materials",
+      "description": "Investigate magnetic and non-magnetic materials, poles, attraction, repulsion and compasses.",
+      "learningObjectives": [
+        "Test common materials",
+        "Sort magnetic and non-magnetic objects",
+        "Use magnets safely"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_3146599215784345601171"
+    },
+    {
+      "id": "s4-1",
+      "chapterId": "s4",
+      "chapterNumber": 4,
+      "chapterTitle": "Exploring Magnets",
+      "title": "Poles of a magnet",
+      "description": "Investigate magnetic and non-magnetic materials, poles, attraction, repulsion and compasses.",
+      "learningObjectives": [
+        "North and south poles",
+        "Like and unlike poles",
+        "Where magnetic force is strongest"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31394412947681280016052"
+    },
+    {
+      "id": "s4-2",
+      "chapterId": "s4",
+      "chapterNumber": 4,
+      "chapterTitle": "Exploring Magnets",
+      "title": "Magnets in daily life",
+      "description": "Investigate magnetic and non-magnetic materials, poles, attraction, repulsion and compasses.",
+      "learningObjectives": [
+        "Compass and direction",
+        "Magnetic separation",
+        "Make a simple magnetic toy"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/content/do_3146747863353098241159"
+    },
+    {
+      "id": "s5-0",
+      "chapterId": "s5",
+      "chapterNumber": 5,
+      "chapterTitle": "Measurement of Length and Motion",
+      "title": "Measuring length",
+      "description": "Measure length with standard units and describe different kinds of motion.",
+      "learningObjectives": [
+        "SI unit of length",
+        "Choose suitable measuring tools",
+        "Measure curved lines"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/content/do_3146952484348067841169"
+    },
+    {
+      "id": "s5-1",
+      "chapterId": "s5",
+      "chapterNumber": 5,
+      "chapterTitle": "Measurement of Length and Motion",
+      "title": "Accuracy in measurement",
+      "description": "Measure length with standard units and describe different kinds of motion.",
+      "learningObjectives": [
+        "Avoid parallax error",
+        "Use a broken scale",
+        "Estimate and record measurements"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "s5-2",
+      "chapterId": "s5",
+      "chapterNumber": 5,
+      "chapterTitle": "Measurement of Length and Motion",
+      "title": "Describing motion",
+      "description": "Measure length with standard units and describe different kinds of motion.",
+      "learningObjectives": [
+        "Rectilinear motion",
+        "Circular motion",
+        "Periodic and oscillatory motion"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "s6-0",
+      "chapterId": "s6",
+      "chapterNumber": 6,
+      "chapterTitle": "Materials Around Us",
+      "title": "Grouping materials",
+      "description": "Classify materials by observable properties and connect those properties to their uses.",
+      "learningObjectives": [
+        "Appearance and lustre",
+        "Hardness and texture",
+        "Transparent, translucent and opaque"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31394301169323212814666"
+    },
+    {
+      "id": "s6-1",
+      "chapterId": "s6",
+      "chapterNumber": 6,
+      "chapterTitle": "Materials Around Us",
+      "title": "Solubility and floating",
+      "description": "Classify materials by observable properties and connect those properties to their uses.",
+      "learningObjectives": [
+        "Soluble and insoluble materials",
+        "Float or sink",
+        "Choose materials for a purpose"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "s6-2",
+      "chapterId": "s6",
+      "chapterNumber": 6,
+      "chapterTitle": "Materials Around Us",
+      "title": "Materials and their sources",
+      "description": "Classify materials by observable properties and connect those properties to their uses.",
+      "learningObjectives": [
+        "Natural and human-made materials",
+        "Fibres and fabrics",
+        "Reuse and responsible choices"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31394301701788467214669"
+    },
+    {
+      "id": "s7-0",
+      "chapterId": "s7",
+      "chapterNumber": 7,
+      "chapterTitle": "Temperature and its Measurement",
+      "title": "Understanding temperature",
+      "description": "Distinguish heat from temperature and measure temperature with suitable thermometers.",
+      "learningObjectives": [
+        "Hot and cold are relative",
+        "Temperature as a measurable quantity",
+        "Celsius scale"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/content/do_3146015823651307521607"
+    },
+    {
+      "id": "s7-1",
+      "chapterId": "s7",
+      "chapterNumber": 7,
+      "chapterTitle": "Temperature and its Measurement",
+      "title": "Using a thermometer",
+      "description": "Distinguish heat from temperature and measure temperature with suitable thermometers.",
+      "learningObjectives": [
+        "Read a thermometer correctly",
+        "Measure water temperature",
+        "Safety and precautions"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/content/do_3146015823651307521607"
+    },
+    {
+      "id": "s7-2",
+      "chapterId": "s7",
+      "chapterNumber": 7,
+      "chapterTitle": "Temperature and its Measurement",
+      "title": "Temperature around us",
+      "description": "Distinguish heat from temperature and measure temperature with suitable thermometers.",
+      "learningObjectives": [
+        "Daily temperature records",
+        "Compare materials and conditions",
+        "Interpret simple temperature data"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "s8-0",
+      "chapterId": "s8",
+      "chapterNumber": 8,
+      "chapterTitle": "A Journey through States of Water",
+      "title": "States of water",
+      "description": "Investigate solid, liquid and gaseous states of water and the changes between them.",
+      "learningObjectives": [
+        "Ice, liquid water and water vapour",
+        "Particle model introduction",
+        "Changes of state"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/content/do_3146742223328133121125"
+    },
+    {
+      "id": "s8-1",
+      "chapterId": "s8",
+      "chapterNumber": 8,
+      "chapterTitle": "A Journey through States of Water",
+      "title": "Evaporation and condensation",
+      "description": "Investigate solid, liquid and gaseous states of water and the changes between them.",
+      "learningObjectives": [
+        "Evaporation in daily life",
+        "Condensation on cool surfaces",
+        "Factors affecting evaporation"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/content/do_3146742223328133121125"
+    },
+    {
+      "id": "s8-2",
+      "chapterId": "s8",
+      "chapterNumber": 8,
+      "chapterTitle": "A Journey through States of Water",
+      "title": "Water cycle",
+      "description": "Investigate solid, liquid and gaseous states of water and the changes between them.",
+      "learningObjectives": [
+        "Evaporation, condensation and precipitation",
+        "Cloud formation and rainfall",
+        "Water conservation"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "s9-0",
+      "chapterId": "s9",
+      "chapterNumber": 9,
+      "chapterTitle": "Methods of Separation in Everyday Life",
+      "title": "Why mixtures are separated",
+      "description": "Choose appropriate techniques to separate mixtures based on their physical properties.",
+      "learningObjectives": [
+        "Useful and unwanted components",
+        "Properties used for separation",
+        "Choose a suitable method"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31394301372061286414668"
+    },
+    {
+      "id": "s9-1",
+      "chapterId": "s9",
+      "chapterNumber": 9,
+      "chapterTitle": "Methods of Separation in Everyday Life",
+      "title": "Common separation methods",
+      "description": "Choose appropriate techniques to separate mixtures based on their physical properties.",
+      "learningObjectives": [
+        "Handpicking and threshing",
+        "Sieving and winnowing",
+        "Sedimentation, decantation and filtration"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31394301372061286414668"
+    },
+    {
+      "id": "s9-2",
+      "chapterId": "s9",
+      "chapterNumber": 9,
+      "chapterTitle": "Methods of Separation in Everyday Life",
+      "title": "Evaporation and multiple steps",
+      "description": "Choose appropriate techniques to separate mixtures based on their physical properties.",
+      "learningObjectives": [
+        "Evaporation to recover dissolved solids",
+        "Separate a mixture of sand, salt and iron",
+        "Plan a sequence of methods"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31394301372061286414668"
+    },
+    {
+      "id": "s10-0",
+      "chapterId": "s10",
+      "chapterNumber": 10,
+      "chapterTitle": "Living Creatures: Exploring their Characteristics",
+      "title": "Living and non-living",
+      "description": "Identify characteristics of living organisms, life processes, growth and responses to surroundings.",
+      "learningObjectives": [
+        "Characteristics of living things",
+        "Growth and reproduction",
+        "Responding to stimuli"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31457157937331404813692"
+    },
+    {
+      "id": "s10-1",
+      "chapterId": "s10",
+      "chapterNumber": 10,
+      "chapterTitle": "Living Creatures: Exploring their Characteristics",
+      "title": "Movement and response",
+      "description": "Identify characteristics of living organisms, life processes, growth and responses to surroundings.",
+      "learningObjectives": [
+        "Movement in plants and animals",
+        "Response to light and touch",
+        "Observe and record evidence"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "s10-2",
+      "chapterId": "s10",
+      "chapterNumber": 10,
+      "chapterTitle": "Living Creatures: Exploring their Characteristics",
+      "title": "Life cycles",
+      "description": "Identify characteristics of living organisms, life processes, growth and responses to surroundings.",
+      "learningObjectives": [
+        "Stages in an animal life cycle",
+        "Metamorphosis",
+        "Compare different life cycles"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_3145912240903045121202"
+    },
+    {
+      "id": "s11-0",
+      "chapterId": "s11",
+      "chapterNumber": 11,
+      "chapterTitle": "Nature’s Treasures",
+      "title": "Natural resources",
+      "description": "Understand natural resources, ecosystems, conservation and responsible use of materials.",
+      "learningObjectives": [
+        "Air, water, soil and forests",
+        "Renewable and non-renewable resources",
+        "Interdependence in ecosystems"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_3139719489541898241123"
+    },
+    {
+      "id": "s11-1",
+      "chapterId": "s11",
+      "chapterNumber": 11,
+      "chapterTitle": "Nature’s Treasures",
+      "title": "Reduce, reuse and recycle",
+      "description": "Understand natural resources, ecosystems, conservation and responsible use of materials.",
+      "learningObjectives": [
+        "Waste segregation",
+        "Recycling paper",
+        "Composting and reducing waste"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_3139571928871157761542"
+    },
+    {
+      "id": "s11-2",
+      "chapterId": "s11",
+      "chapterNumber": 11,
+      "chapterTitle": "Nature’s Treasures",
+      "title": "Protecting the environment",
+      "description": "Understand natural resources, ecosystems, conservation and responsible use of materials.",
+      "learningObjectives": [
+        "Local biodiversity",
+        "Human impact on ecosystems",
+        "Small conservation actions"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_3139648602862714881565"
+    },
+    {
+      "id": "s12-0",
+      "chapterId": "s12",
+      "chapterNumber": 12,
+      "chapterTitle": "Beyond Earth",
+      "title": "The night sky",
+      "description": "Explore the Sun, Moon, planets, stars and patterns in the night sky.",
+      "learningObjectives": [
+        "Stars and constellations",
+        "Apparent movement of the sky",
+        "Observe the Moon over time"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "s12-1",
+      "chapterId": "s12",
+      "chapterNumber": 12,
+      "chapterTitle": "Beyond Earth",
+      "title": "The Solar System",
+      "description": "Explore the Sun, Moon, planets, stars and patterns in the night sky.",
+      "learningObjectives": [
+        "Sun, planets and dwarf planets",
+        "Order and scale of planets",
+        "Moons, asteroids and comets"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "s12-2",
+      "chapterId": "s12",
+      "chapterNumber": 12,
+      "chapterTitle": "Beyond Earth",
+      "title": "Earth in space",
+      "description": "Explore the Sun, Moon, planets, stars and patterns in the night sky.",
+      "learningObjectives": [
+        "Rotation and day/night",
+        "Revolution and seasons",
+        "Why we see phases of the Moon"
+      ],
+      "activityUrl": null
+    }
+  ]
+}
