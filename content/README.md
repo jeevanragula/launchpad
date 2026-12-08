@@ -13,3 +13,30 @@ Canonical, board-agnostic content. Keep files small and independently reviewable
 Register the board, add a grade manifest and subject file, record academic year/source/review date, and write original explanations, objectives, examples, misconceptions, activities and practice. Add mappings separately. Run `npm run validate:content`, `npm run typecheck` and `npm run build`.
 
 Learning is not limited to textbook chapter lists. Board syllabi are alignment metadata, not the boundary of learning. Do not copy or re-host copyrighted textbooks; link to official sources and create original teaching material.
+
+## Logical reasoning banks
+
+Logical reasoning is a cross-curricular learning strand, not a chapter hidden inside Mathematics. Its canonical source is `reasoning/<board>/grade-XX.json`. A bank contains its target grade and age range, skill taxonomy, question set, difficulty, answer, explanation, hint, explain-your-thinking prompt and source references.
+
+### Add a new grade or age band
+
+1. Copy the structure of `reasoning/ncert/grade-06.json` into a new file such as `reasoning/ncert/grade-03.json`.
+2. Set the correct grade and realistic age range. Do not assume all children in one grade have identical ability; include foundation, core and challenge levels.
+3. Use stable, unique question IDs within the bank and known skill IDs.
+4. Write original prompts and distractors. Never scrape, copy or republish proprietary LogIQids worksheets, Olympiad papers, paid workbooks or third-party question banks.
+5. Add source references to explain which public syllabus or pedagogy informed the skill selection. References are not claims of endorsement or affiliation.
+6. Run `npm run validate:reasoning` and `npm run validate:content`.
+
+### Question quality checklist
+
+- The question has one defensible answer, unless explicitly labelled as open-ended.
+- The explanation proves the answer; it does not merely repeat it.
+- Distractors reflect plausible misconceptions without being ambiguous.
+- The question tests the intended reasoning skill, not obscure vocabulary or cultural knowledge.
+- Difficulty is based on the number of reasoning steps and constraints, not just larger numbers.
+- A learner can request a hint and is invited to explain their thinking.
+- Visual/spatial questions should eventually use accessible diagrams with alt text, not emoji or colour alone.
+
+### Current coverage
+
+The first bank is NCERT Grade 6, approximately ages 10–12. Other grade bands are not yet populated. Do not display an empty bank as a complete curriculum.
