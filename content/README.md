@@ -67,7 +67,7 @@ content/
 7. Record source URLs, academic year, review date and verification status where the schema supports them.
 8. Update the grade index, research notes and audit when public coverage or source claims change.
 
-## Logical reasoning banks
+## Structured lessons\n\nStructured, multi-stage learning journeys live under `lessons/<board>/grade-XX/<subject>/`. Each lesson is separate from React presentation code and maps to an existing stable topic ID. The content generator publishes these lesson files under `public/lessons/`; edit the canonical JSON only. Add schema and validator coverage whenever a new lesson contract is introduced. The first pilot is Grade 6 Mathematics, Equivalent fractions (`m7-1`).\n\n## Logical reasoning banks
 
 Logical reasoning is a cross-curricular learning strand, not a chapter hidden inside Mathematics. Canonical banks live at `reasoning/<board>/grade-XX.json`.
 

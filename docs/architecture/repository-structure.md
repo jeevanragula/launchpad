@@ -56,7 +56,7 @@ scripts/build-content.mjs
       └── public/reasoning/**
 ```
 
-The generator is the authoritative description of generated filenames. Do not create or edit generated files manually. `npm run dev`, `npm run build` and `npm run validate:content` run the content generator first.
+The generator is the authoritative description of generated filenames. Structured lessons are copied from `content/lessons/` to `public/lessons/` as part of the same deterministic build. Do not create or edit generated files manually. `npm run dev`, `npm run build` and `npm run validate:content` run the content generator first.
 
 ## Content layout
 

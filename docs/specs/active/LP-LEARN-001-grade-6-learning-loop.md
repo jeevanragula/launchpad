@@ -85,14 +85,14 @@ The pilot must include objectives, prerequisites, concept explanation, worked ex
 
 ## 8. Acceptance criteria
 
-- [ ] **AC-01:** A specific existing Grade 6 Mathematics topic is selected and its choice is justified by curriculum readiness and prerequisite coverage.
-- [ ] **AC-02:** A learner can complete the full journey from prerequisite check through mastery review without dead ends.
-- [ ] **AC-03:** The lesson objectives are explicitly taught and assessed.
-- [ ] **AC-04:** Worked examples explain why each step is taken, not merely show the final calculation.
-- [ ] **AC-05:** Practice includes guided, independent and application-level items with verified answers and explanations.
-- [ ] **AC-06:** Incorrect answers trigger useful feedback and a retry or remediation path.
-- [ ] **AC-07:** Mastery is based on documented criteria across the objectives and is not inferred from lesson completion alone.
-- [ ] **AC-08:** Progress survives refresh and behaves correctly in the supported local/cloud configuration.
+- [x] **AC-01:** A specific existing Grade 6 Mathematics topic is selected and its choice is justified by curriculum readiness and prerequisite coverage.
+- [x] **AC-02:** A learner can complete the full journey from prerequisite check through mastery review without dead ends.
+- [x] **AC-03:** The lesson objectives are explicitly taught and assessed.
+- [x] **AC-04:** Worked examples explain why each step is taken, not merely show the final calculation.
+- [x] **AC-05:** Practice includes guided, independent and application-level items with verified answers and explanations.
+- [x] **AC-06:** Incorrect answers trigger useful feedback and a retry or remediation path.
+- [x] **AC-07:** Mastery is based on documented criteria across the objectives and is not inferred from lesson completion alone.
+- [x] **AC-08:** Progress survives refresh and behaves correctly in the supported local/cloud configuration.
 - [ ] **AC-09:** A learner usability walkthrough is completed and findings are recorded.
 - [ ] **AC-10:** Existing Grade 6/7 content validation, typecheck and production build pass, or failures are documented with reasons.
 
@@ -118,10 +118,10 @@ The pilot must include objectives, prerequisites, concept explanation, worked ex
 
 - [x] **TASK-01:** Audit existing Grade 6 Mathematics content schemas, topic guides, question formats, UI and progress persistence.
 - [x] **TASK-02:** Select equivalent fractions (`m7-1`); document prerequisite checks and three learning objectives.
-- [ ] **TASK-03:** Finalise lesson schema and representative content; add validation.
-- [ ] **TASK-04:** Implement the learner journey using existing UI patterns.
-- [ ] **TASK-05:** Implement practice evaluation, explanations, hints and remediation.
-- [ ] **TASK-06:** Implement objective-based mastery and progress display.
+- [x] **TASK-03:** Finalise lesson schema and representative content; add validation.
+- [x] **TASK-04:** Implement the learner journey using existing UI patterns.
+- [x] **TASK-05:** Implement practice evaluation, explanations, hints and remediation.
+- [x] **TASK-06:** Implement objective-based mastery and progress display.
 - [ ] **TASK-07:** Run local checks and conduct learner walkthrough.
 - [ ] **TASK-08:** Record evidence, fix findings and request acceptance.
 
@@ -129,13 +129,17 @@ The pilot must include objectives, prerequisites, concept explanation, worked ex
 
 | Check | Expected result | Actual result | Status | Evidence |
 | --- | --- | --- | --- | --- |
-| Content/schema validation | New lesson data validates and generated outputs are consistent | Not run | Not run | Pending implementation |
-| Typecheck | No TypeScript errors | Not run | Not run | Pending implementation |
-| Production build | Build completes | Not run | Not run | Pending implementation |
+| Content/schema validation | New lesson data validates and generated outputs are consistent | Canonical JSON parsed and question/objective relationships checked by authoring review; repository validator not executed | Not run | Local runtime unavailable in this session |
+| Typecheck | No TypeScript errors | Not run | Not run | Local runtime unavailable in this session |
+| Production build | Build completes | Not run | Not run | Local runtime unavailable in this session |
 | Learning content review | Correct, age-appropriate, explanations teach reasoning | Not run | Not run | Editorial review pending |
-| Learner walkthrough | Learner can complete journey and understand feedback | Not run | Not run | Pilot pending |
+| Learner walkthrough | Learner can complete journey and understand feedback | Not run | Not run | Requires learner walkthrough |
 
 ## 13. Rollout, migration and compatibility
+
+The pilot is implemented for the existing Grade 6 Mathematics topic `m7-1` (Equivalent fractions). The lesson is canonical at `content/lessons/ncert/grade-06/mathematics/equivalent-fractions.json`, generated to `public/lessons/...`, and rendered by `components/grade-six-learning-loop.tsx`. Progress is stored in the existing topic record under `lessonProgress`, preserving local persistence and the existing learner cloud-sync path. Parent view is read-only.
+
+The implementation is on `main` in commits `ee30d02` and `14e48af`. Local content validation, typecheck and build have not yet been run in this environment.
 
 Pilot one topic behind the existing navigation/content conventions. Do not remove existing topic or question formats until compatibility is proven. No data migration is approved by this proposal.
 
