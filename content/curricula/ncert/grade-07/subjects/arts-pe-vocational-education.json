@@ -15,7 +15,7 @@
     "url": "https://ncert.nic.in/list-publication.php?ln=en",
     "reviewedAt": "2026-12-09"
   },
-  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority. Topic-level learning guides editorially revised on 2026-12-09; confirm the prescribed board syllabus and textbook edition before treating this outline as official.",
+  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority. Topic-level learning guides editorially revised on 2026-12-09; confirm the prescribed board syllabus and textbook edition before treating this outline as official. Added official textbook/curriculum links and source-listed learning resources on 2026-12-09; preview third-party directory videos before assigning.",
   "chapterTitles": [],
   "chapterInventoryStatus": null,
   "topics": [
@@ -189,6 +189,43 @@
         "A project is successful only if it is large or expensive.",
         "Helping a community means deciding what people need without asking them."
       ]
+    }
+  ],
+  "learningResources": [
+    {
+      "provider": "NCERT",
+      "title": "Khel Yatra — Grade 7 Physical Education and Well-being",
+      "url": "https://ncert.nic.in/textbook/pdf/geky1ps.pdf",
+      "alignment": "official-grade-textbook",
+      "note": "Official Grade 7 textbook for physical education, fitness, badminton, football, kabaddi and yoga."
+    },
+    {
+      "provider": "KVS eContent directory",
+      "title": "Grade 7 Art resource page",
+      "url": "https://nvsecontent.com/art/class-7/",
+      "alignment": "supplemental-resource-directory",
+      "note": "Lists the available Grade 7 art syllabus/audio resources; it does not currently list a chapter-wise video course."
+    },
+    {
+      "provider": "KVS eContent directory",
+      "title": "Grade 7 Physical Education resource page",
+      "url": "https://nvsecontent.com/pe/class-7/",
+      "alignment": "supplemental-resource-directory",
+      "note": "Lists available Grade 7 PE resources; use the NCERT Khel Yatra textbook as the primary source."
+    },
+    {
+      "provider": "KVS eContent directory",
+      "title": "Grade 7 Vocational Education resource page",
+      "url": "https://nvsecontent.com/vocational/class-7/",
+      "alignment": "supplemental-resource-directory",
+      "note": "Lists current Grade 7 vocational resources and audio materials; no direct video course is claimed."
+    },
+    {
+      "provider": "DIKSHA",
+      "title": "National digital learning resource platform",
+      "url": "https://diksha.gov.in/",
+      "alignment": "official-open-learning-platform",
+      "note": "Search for NCERT/CBSE and state-board resources by grade and subject; confirm the publisher and curriculum before assigning."
     }
   ]
 }
