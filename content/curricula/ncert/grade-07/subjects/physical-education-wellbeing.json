@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 7,
+  "academicYear": "2026–27",
+  "language": "English",
+  "verificationStatus": "editorial-outline",
+  "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+  "subjectId": "physical-education-wellbeing",
+  "subjectName": "Physical Education & Well-being",
+  "textbookTitle": "Khel Yatra",
+  "textbookUrl": "https://ncert.nic.in/textbook/pdf/geky1ps.pdf",
+  "source": {
+    "authority": "NCERT",
+    "url": "https://ncert.nic.in/list-publication.php?ln=en",
+    "reviewedAt": "2026-12-09"
+  },
+  "sourceStatus": "Grade 7 subject-specific learning outline. Topic explanations, examples, misconceptions and activities are original Launchpad material; confirm the school's prescribed subject plan and textbook edition.",
+  "chapterTitles": [
+    "Foundational Basis of Physical Education and Well-being",
+    "Physical Motor Fitness",
+    "Fundamental Skills of Badminton",
+    "Fundamental Skills of Football",
+    "Fundamental Skills of Kabaddi",
+    "Yoga"
+  ],
+  "chapters": [
+    {
+      "id": "pe-chapter-01",
+      "number": 1,
+      "title": "Foundational Basis of Physical Education and Well-being",
+      "summary": "Foundations of physical education, health, well-being and safe participation."
+    },
+    {
+      "id": "pe-chapter-02",
+      "number": 2,
+      "title": "Physical Motor Fitness",
+      "summary": "Motor fitness components and age-appropriate activities."
+    },
+    {
+      "id": "pe-chapter-03",
+      "number": 3,
+      "title": "Fundamental Skills of Badminton",
+      "summary": "Basic racket handling, serving, movement and rally skills."
+    },
+    {
+      "id": "pe-chapter-04",
+      "number": 4,
+      "title": "Fundamental Skills of Football",
+      "summary": "Ball control, passing, receiving, dribbling and teamwork."
+    },
+    {
+      "id": "pe-chapter-05",
+      "number": 5,
+      "title": "Fundamental Skills of Kabaddi",
+      "summary": "Footwork, balance, evasion, team strategy and safe play."
+    },
+    {
+      "id": "pe-chapter-06",
+      "number": 6,
+      "title": "Yoga",
+      "summary": "Age-appropriate postures, breathing and mindful attention."
+    }
+  ],
+  "chapterInventoryStatus": "Chapter inventory checked against the linked official textbook.",
+  "topics": [
+    {
+      "id": "pe-foundations",
+      "title": "Foundational Basis of Physical Education and Well-being",
+      "description": "Understand how physical activity supports health, learning, social connection and well-being. Practise safe participation, goal-setting, teamwork and respect for different abilities.",
+      "learningObjectives": [
+        "Explain links between regular physical activity and physical, mental and social well-being.",
+        "Describe warm-up, cool-down, hydration and safe participation.",
+        "Set a realistic personal activity goal and reflect on progress."
+      ],
+      "examples": [
+        "Plan a balanced 30-minute activity session with warm-up, main activity and cool-down.",
+        "Identify safe and inclusive ways to adapt a game for different abilities."
+      ],
+      "misconceptions": [
+        "Physical education is only about winning sports competitions.",
+        "Rest, hydration and warm-up are optional extras."
+      ],
+      "activities": [
+        "Create a personal activity plan with one achievable goal, safety checks and a reflection prompt."
+      ],
+      "chapterId": "pe-chapter-01",
+      "chapterNumber": 1,
+      "chapterTitle": "Foundational Basis of Physical Education and Well-being"
+    },
+    {
+      "id": "pe-motor-fitness",
+      "title": "Physical Motor Fitness",
+      "description": "Develop motor fitness through activities that build endurance, strength, flexibility, balance, coordination and agility. Track effort and improvement safely rather than comparing bodies.",
+      "learningObjectives": [
+        "Identify key components of motor fitness.",
+        "Choose age-appropriate activities for different fitness components.",
+        "Use simple observations to reflect on progress without unsafe competition."
+      ],
+      "examples": [
+        "Design a short circuit with balance, coordination and endurance stations.",
+        "Compare how a safe warm-up changes readiness for activity."
+      ],
+      "misconceptions": [
+        "Fitness is measured only by speed, strength or body shape.",
+        "Every learner should perform the same number of repetitions."
+      ],
+      "activities": [
+        "Create a circuit with three difficulty options and explain how each station supports a different fitness component."
+      ],
+      "chapterId": "pe-chapter-02",
+      "chapterNumber": 2,
+      "chapterTitle": "Physical Motor Fitness"
+    },
+    {
+      "id": "pe-badminton",
+      "title": "Fundamental Skills of Badminton",
+      "description": "Learn basic badminton movement, grip, ready position, serving and rally skills. Emphasise court awareness, control, safety and fair play.",
+      "learningObjectives": [
+        "Demonstrate a safe racket grip and ready position.",
+        "Practise a basic serve and controlled return.",
+        "Apply simple court-positioning and fair-play rules."
+      ],
+      "examples": [
+        "Practise short underarm serves towards a marked target area.",
+        "Use a cooperative rally challenge where the goal is to keep the shuttle in play."
+      ],
+      "misconceptions": [
+        "Power is more important than control for beginners.",
+        "A player may cross into another court during a rally without checking safety."
+      ],
+      "activities": [
+        "Set up a safe target-serving activity and record accuracy over a small number of attempts."
+      ],
+      "chapterId": "pe-chapter-03",
+      "chapterNumber": 3,
+      "chapterTitle": "Fundamental Skills of Badminton"
+    },
+    {
+      "id": "pe-football",
+      "title": "Fundamental Skills of Football",
+      "description": "Develop basic ball control, passing, receiving, dribbling and spatial awareness through small-sided activities. Practise teamwork and safe play.",
+      "learningObjectives": [
+        "Use the inside of the foot for a controlled short pass.",
+        "Receive and cushion a moving ball safely.",
+        "Move into space and communicate with teammates."
+      ],
+      "examples": [
+        "Practise passing in pairs through a gate made from cones.",
+        "Play a small-sided possession game with limited contact."
+      ],
+      "misconceptions": [
+        "Kicking as hard as possible is the best way to pass.",
+        "A player should chase the ball without considering teammates or space."
+      ],
+      "activities": [
+        "Design a passing circuit with three stations and a teamwork reflection."
+      ],
+      "chapterId": "pe-chapter-04",
+      "chapterNumber": 4,
+      "chapterTitle": "Fundamental Skills of Football"
+    },
+    {
+      "id": "pe-kabaddi",
+      "title": "Fundamental Skills of Kabaddi",
+      "description": "Explore basic kabaddi movement, balance, agility, tagging, evasion and team coordination. Follow safe-contact rules and adapt play to the available space.",
+      "learningObjectives": [
+        "Describe the basic objective and team roles in kabaddi.",
+        "Practise safe footwork, balance and evasive movement.",
+        "Explain why boundaries, consent and safe contact rules matter."
+      ],
+      "examples": [
+        "Practise shadow-tagging without physical contact before progressing to supervised drills.",
+        "Draw a simple court and mark safe playing boundaries."
+      ],
+      "misconceptions": [
+        "Kabaddi requires uncontrolled tackling or rough contact.",
+        "Only the raider contributes to team strategy."
+      ],
+      "activities": [
+        "Create a no-contact practice game that develops footwork and awareness before introducing formal rules under teacher supervision."
+      ],
+      "chapterId": "pe-chapter-05",
+      "chapterNumber": 5,
+      "chapterTitle": "Fundamental Skills of Kabaddi"
+    },
+    {
+      "id": "pe-yoga",
+      "title": "Yoga",
+      "description": "Practise age-appropriate yoga postures, breathing awareness and mindful attention without forcing range of motion. Recognise personal limits and stop if there is pain or dizziness.",
+      "learningObjectives": [
+        "Describe basic posture alignment and controlled breathing.",
+        "Move into and out of simple poses safely.",
+        "Notice how attention and breathing affect calmness."
+      ],
+      "examples": [
+        "Practise a gentle mountain pose and tree pose near a support.",
+        "Observe comfortable breathing before and after a short mindful pause."
+      ],
+      "misconceptions": [
+        "A pose must look identical for every body.",
+        "Stretching should continue even when it causes pain."
+      ],
+      "activities": [
+        "Create a short, gentle sequence with rest between poses and reflect on comfort, not flexibility scores."
+      ],
+      "chapterId": "pe-chapter-06",
+      "chapterNumber": 6,
+      "chapterTitle": "Yoga"
+    }
+  ],
+  "learningResources": [
+    {
+      "provider": "NCERT",
+      "title": "Khel Yatra — Grade 7 textbook",
+      "url": "https://ncert.nic.in/textbook/pdf/geky1ps.pdf",
+      "alignment": "official-grade-textbook",
+      "note": "Official Grade 7 textbook for physical education, fitness, badminton, football, kabaddi and yoga."
+    },
+    {
+      "provider": "KVS eContent directory",
+      "title": "Grade 7 Physical Education resource page",
+      "url": "https://nvsecontent.com/pe/class-7/",
+      "alignment": "supplemental-resource-directory",
+      "note": "Lists available Grade 7 PE resources; use Khel Yatra as the primary source."
+    }
+  ]
+}
