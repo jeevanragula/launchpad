@@ -76,7 +76,7 @@ Launchpad includes a dedicated reasoning practice area for Grade 6 learners (app
 
 Questions are tagged by skill and difficulty (Foundation, Core, Challenge), with hints, worked explanations and explain-your-thinking prompts. The canonical question bank is `content/reasoning/`; the build copies it into `public/reasoning/`. Add new grade/age banks as separate JSON files and validate them with `npm run validate:reasoning`.
 
-The skill taxonomy and age progression are informed by public curriculum/pedagogy references such as [SOF Olympiad syllabi](https://sofworld.org/imo/class-6/imo-syllabus/imo-syllabus-class-6), [LogIQids](https://www.logiqids.com/test-rules-2026-27), [Math Kangaroo](https://mathkangaroo.org/mks/practice/free-question-samples/) and [NRICH reasoning activities](https://nrich.maths.org/reasoning-1). Launchpad questions are independently authored; do not copy proprietary worksheets or past papers.
+The first published reasoning bank is Grade 6 (ages 10–12); other grade bands can be added as separate files and are discovered through the generated index. Practice selections currently persist in the learner's browser on that device; family-cloud and parent-dashboard reporting for reasoning are future work.\n\nThe skill taxonomy and age progression are informed by public curriculum/pedagogy references such as [SOF Olympiad syllabi](https://sofworld.org/imo/class-6/imo-syllabus/imo-syllabus-class-6), [LogIQids](https://www.logiqids.com/test-rules-2026-27), [Math Kangaroo](https://mathkangaroo.org/mks/practice/free-question-samples/) and [NRICH reasoning activities](https://nrich.maths.org/reasoning-1). Launchpad questions are independently authored; do not copy proprietary worksheets or past papers.
 
 ## Current learning experience
 
