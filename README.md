@@ -12,7 +12,7 @@ An open-source, child-first learning platform for families. Launchpad combines c
 - The former root-level Olympiad HTML prototype has been archived; Grade 7–12 exam pathways are now shown in the in-app Exams & Olympiads view.
 - Learning questions and explanations should be original. Public syllabi may inform skill selection, but proprietary worksheets and past papers must not be copied.
 
-See [the documentation index](docs/README.md) for project docs. **All substantial work follows the [spec-driven development process](docs/spec-driven-development.md)**; specs, backlog and accepted decisions are stored in the repository so requirements are not lost in chat.
+See [the documentation index](docs/README.md) and follow the repository rules in [AGENTS.md](AGENTS.md) for project docs. **All substantial work follows the [spec-driven development process](docs/development/spec-driven-development.md)**; specs, backlog and accepted decisions are stored in the repository so requirements are not lost in chat.
 
 ## Quick start
 

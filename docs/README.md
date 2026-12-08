@@ -2,6 +2,10 @@
 
 This is the maintainer documentation hub. Start here, then follow the category that matches your work. Keep this page short; detailed rules belong in the relevant guide.
 
+## Repository-wide agent guidance
+
+[AGENTS.md](../AGENTS.md) defines the mandatory project guardrails. Reusable task playbooks live in [`.agents/skills/`](../.agents/skills/); load the relevant skill before starting that kind of work.
+
 ## Structure
 
 ```text

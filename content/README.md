@@ -1,6 +1,6 @@
 # Content authoring guide
 
-This directory is the canonical source for Launchpad's structured learning content. Files generated under `public/` are build output; edit canonical files under `content/`, never generated catalogues.
+This directory is the canonical source for Launchpad's structured learning content. Follow the repository-wide rules in [AGENTS.md](../AGENTS.md) and the [curriculum authoring skill](../.agents/skills/curriculum-content-authoring/SKILL.md) when changing canonical data. Files generated under `public/` are build output; edit canonical files under `content/`, never generated catalogues.
 
 ## Content layout
 
@@ -95,7 +95,7 @@ For Grade 7, Mathematics links to the 15-unit New NCF course. Science is explici
 - Preview creator, language, age suitability, accuracy and current textbook alignment before recommending a video.
 - Do not invent YouTube IDs, creators, durations or verification dates.
 
-See [Grade 7 video resources](../docs/grade7-video-resources.md).
+See [Grade 7 video resources](../docs/content/grade7-video-resources.md).
 
 ## Validation and generated output
 
