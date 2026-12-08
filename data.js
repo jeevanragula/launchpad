@@ -1,79 +1,174 @@
 (function(){
-const grades = [
-{grade:6,year:'2026–27',theme:'Foundation, Number Sense & Curiosity',rhythm:'45–60 mins/day after school: 30 mins maths puzzles/practice + 20 mins science reading/experiments + 10 mins reading.',habits:['Never memorize a math formula without drawing or testing it with small numbers first.','Read 10–15 pages of non-fiction, science stories, or biographies daily to build reading speed.','Keep a “Why & How” notebook for science observations around the house.'],contests:'Kangaroo Math · Bebras Computational Thinking Challenge · SOF IMO & NSO',books:'NCERT Ganita Prakash (Class 6) · NCERT Curiosity (Class 6 Science) · The Number Devil — Hans Magnus Enzensberger',concepts:[
-['Factors, Multiples, Primes & Divisibility','Mathematics','Foundation for Number Theory in ISI/CMI, IOQM, and quantitative aptitude in IPMAT/BITSAT.','Khan Academy India — Class 6 Playing with Numbers · Mathigon Polypad — Prime Factor Circles · NCERT Ganita Prakash, Chapter 5'],
-['Fractions, Decimals & Ratios','Mathematics','Backbone of percentages, profit and loss, data interpretation, and stoichiometry in Chemistry.','Khan Academy — Fractions & Ratios · PhET — Fraction Matcher and Ratio & Proportion · AoPS Prealgebra'],
-['Basic Geometry, Angles & Symmetry','Mathematics','Builds spatial visualisation for coordinate geometry, 3D vectors, and UCEED/NID design.','GeoGebra Geometry · Mathigon Polypad — Polygons & Symmetry · NCERT Ganita Prakash — Lines, Angles & Symmetry'],
-['Integers & Introduction to Algebra','Mathematics','Moves arithmetic thinking into symbolic algebra, the language of higher physics and mathematics.','Khan Academy — Negative Numbers & Variables · PhET — Number Line: Integers and Equality Explorer'],
-['Measurement, Motion & Magnets','Physics & Science','Introduces physical units, reference frames, and invisible force fields that lead to electricity and magnetism.','PhET — Magnets and Electromagnets · Veritasium everyday physics · NCERT Curiosity — Measurement & Motion'],
-['Materials, Separation & States of Matter','Chemistry','Introduces particle-level thinking that grows into atomic structure, thermodynamics, and laboratory techniques.','PhET — States of Matter: Basics · Crash Course Kids Chemistry playlist'],
-['Algorithmic Thinking & Pattern Puzzles','Logic & Aptitude','Trains structured deduction for IIIT-H UGEE REAP, BITSAT logical reasoning, and UCEED.','Bebras India practice tasks · CS Unplugged']
-]},
-{grade:7,year:'2027–28',theme:'Algebraic Fluency & Experimental Thinking',rhythm:'60–75 mins/day: 40 mins maths + 25 mins science + 10 mins vocabulary/reading.',habits:['Solve linear equations cleanly, step by step, without skipping lines.','Draw neat, labelled diagrams for every geometry and physics problem.','Start an Error Log to distinguish careless mistakes from concept gaps.'],contests:'Kangaroo Math · Bebras Challenge · SOF IMO/NSO · ASSET Talent Search',books:'NCERT Class 7 Mathematics & Science · AoPS Prealgebra — Richard Rusczyk',concepts:[
-['Linear Equations in One Variable','Mathematics','Translating word problems into equations is a core skill across JEE, IPMAT, and Olympiad mathematics.','Khan Academy India — Class 7 Simple Equations · PhET Equality Explorer'],
-['Triangles, Congruence & Pythagoras Theorem','Mathematics','Essential for trigonometry, vectors, optics ray diagrams, and ISI/CMI Euclidean geometry.','GeoGebra — Triangle Congruence & Pythagoras visual proofs · 3Blue1Brown / Numberphile geometry clips'],
-['Exponents, Powers & Algebraic Expressions','Mathematics','Prepares for logarithms, binomial theorem, polynomials, and scientific notation.','Khan Academy — Exponents & Algebraic Expressions · AoPS Alcumus Prealgebra Exponents'],
-['Percentage, Profit-Loss & Simple Interest','Mathematics','Commercial arithmetic used in IPMAT, CUET General Test, CLAT quantitative techniques, and economics.','Khan Academy — Comparing Quantities · Mathigon — Percentages & Ratios'],
-['Heat, Temperature & Light Reflection','Physics & Science','Builds intuition for thermodynamics and ray optics.','PhET — Energy Forms and Changes; Bending Light · NCERT Class 7 Science — Heat & Light'],
-['Acids, Bases, Salts & Physical/Chemical Changes','Chemistry','Foundation for ionic equilibrium, electrochemistry, and inorganic reactions.','PhET — pH Scale: Basics · TED-Ed chemistry animations']
-]},
-{grade:8,year:'2028–29',theme:'Pre-Olympiad & Proof Mindset',rhythm:'1.5 hours/day: 45 mins maths + 30 mins science + 15 mins English/logic.',habits:['After solving, ask whether there is a faster or more elegant method.','Learn to write a three-line geometric proof instead of guessing.','Build mental calculation speed: squares to 30, cubes to 15, and fraction-to-percent equivalents.'],contests:'NMTC (Sub-Junior) · early IOQM exposure · Hindustan Times / Unified Olympiads',books:'NCERT Class 8 Mathematics & Science with Exemplar · AoPS Introduction to Algebra · Challenge and Thrill of Pre-College Mathematics (selected chapters)',concepts:[
-['Algebraic Identities & Factorization','Mathematics','Used in calculus limits, quadratic equations, and algebraic manipulation in JEE/ISI.','Khan Academy India — Class 8 Algebraic Identities · AoPS Alcumus Algebra'],
-['Quadrilaterals, Mensuration & 3D Visualization','Mathematics','Prepares for UCEED spatial rotation, NATA mensuration, and 3D coordinate geometry.','GeoGebra 3D Calculator · Mathigon Polypad — 3D Nets & Solids'],
-['Data Handling & Introduction to Probability','Mathematics','Gateway to combinatorics, statistics, and ISI/CMI probability problems.','Khan Academy — Data Handling & Probability · PhET Plinko Probability'],
-['Force, Pressure, Friction & Sound','Physics & Science','Prepares for Newton’s laws, fluid mechanics, and wave motion.','PhET — Forces and Motion: Basics; Sound Waves · Physics Galaxy concept videos'],
-['Chemical Effects of Electric Current & Combustion','Chemistry','Introduces electrolysis, redox reactions, and energy conservation.','PhET — Circuit Construction Kit: DC · NCERT Class 8 Science'],
-['Critical Reading & Logical Deduction','Verbal & Reading','Builds argument analysis for CLAT/AILET, IPMAT verbal, and IIIT-H UGEE REAP.','Khan Academy — Reading & Vocabulary · Word Power Made Easy — Norman Lewis']
-]},
-{grade:9,year:'2029–30',theme:'Rigorous STEM Bridge',rhythm:'2–2.5 hours/day: 1 hour maths + 1 hour physics/chemistry + 30 mins Olympiad/reading.',habits:['Treat Grade 9 Physics and Mathematics seriously; they underpin many Grade 11 ideas at greater depth.','Derive equations of motion from graphs rather than memorising them.','Attempt 10–15 non-routine Olympiad problems every weekend.'],contests:'IOQM · NSEJS · NMTC (Junior) · MVPP / State Talent Exams',books:'NCERT Class 9 Mathematics & Science with Exemplar · Pearson IIT Foundation (selective) · SL Loney Plane Trigonometry (basics)',concepts:[
-['Number Systems, Surds & Polynomials','Mathematics','Prepares for remainder and factor theorems and irrational-number reasoning in JEE/ISI/CMI.','Khan Academy India — Class 9 Polynomials · Mohit Tyagi foundation algebra'],
-['Coordinate Geometry & Linear Equations in Two Variables','Mathematics','First step toward straight lines, circles, and conic sections.','Desmos Graphing Calculator · Khan Academy Coordinate Geometry'],
-['Euclidean Geometry: Circles, Triangles & Heron’s Formula','Mathematics','Cyclic quadrilaterals and circle theorems recur in IOQM, ISI/CMI, and JEE geometry.','GeoGebra Geometry · AoPS Wiki — Euclidean Geometry'],
-['Kinematics, Laws of Motion & Gravitation','Physics & Science','Builds the mechanics foundation developed further in Grade 11.','PhET — The Moving Man; Forces and Motion; Gravity Force Lab · Physics Galaxy Mechanics'],
-['Work, Energy & Power','Physics & Science','Conservation of mechanical energy is central to advanced physics problem solving.','PhET Energy Skate Park · Walter Lewin MIT 8.01 selected demonstrations'],
-['Atoms, Molecules, Mole Concept & Atomic Structure','Chemistry','Mole concept is a gateway to physical chemistry in Grades 11–12.','PhET — Build an Atom; Reactants, Products and Leftovers · Chemguide']
-]},
-{grade:10,year:'2030–31',theme:'Board Mastery & Early Entrance Edge',rhythm:'2.5–3 hours/day: 1 hour maths + 1 hour physics/chemistry + 30–45 mins board writing/aptitude.',habits:['Master NCERT carefully, especially for JEE Main Chemistry, IAT, and CUET.','Practise timed 60-minute problem sets after concept clarity.','By December, take a career-interest diagnostic: engineering, research, design, finance, or law; select 2–3 add-on exams.'],contests:'IOQM · early NSEP/NSEC exposure where eligible · NMTC (Intermediate) · Class 10 Boards',books:'NCERT Class 10 Mathematics & Science with Exemplar · RD Sharma (selected) · HC Verma Vol. 1 (start selected topics after Boards)',concepts:[
-['Quadratic Equations & Arithmetic Progressions','Mathematics','Expands into roots, sequences and series, and inequalities in JEE/IPMAT/ISI.','Desmos — Parabola roots · Khan Academy India — Class 10 Quadratics & AP'],
-['Introduction to Trigonometry & Heights/Distances','Mathematics','Trigonometric identities recur throughout calculus, vectors, and physics.','Khan Academy Trigonometry · visualise ratios and identities with diagrams'],
-['Circles, Tangents, Surface Areas & Probability','Mathematics','Bridges pure geometry with coordinate geometry and combinatorial probability.','GeoGebra — Circle Tangents · 3Blue1Brown — Visualising Probability'],
-['Light (Reflection/Refraction) & Human Eye','Physics & Science','Direct precursor to ray optics and optical instruments.','PhET Geometric Optics · Physics Galaxy Ray Optics basics'],
-['Electricity & Magnetic Effects of Electric Current','Physics & Science','Precursor to current electricity, electrostatics, and electromagnetism.','PhET — Ohm’s Law; Circuit Construction Kit; Faraday’s Law'],
-['Chemical Reactions, Metals/Non-Metals & Carbon Compounds','Chemistry','Carbon compounds introduce the foundations of organic chemistry.','PhET Build a Molecule · Chemguide Organic Chemistry introduction']
-]},
-{grade:11,year:'2031–32',theme:'Entrance Core & Conceptual Depth',rhythm:'4–5 hours/day self-study outside school/coaching, balanced across Mathematics, Physics, Chemistry, and weekend mock tests.',habits:['Prevent Grade 11 backlogs; these concepts are a substantial part of major entrance syllabi.','Maintain a Formula & Mistake Diary after every bi-weekly mock.','Solve chapter-wise previous-year questions immediately after completing each chapter.'],contests:'IOQM / RMO · NSEP / NSEC / NSEA (subject to eligibility and current rules)',books:'NCERT Class 11 PCM · HC Verma Vol. 1 · Cengage/Arihant Mathematics · M.S. Chouhan Organic · N. Awasthi Physical Chemistry',concepts:[
-['Sets, Relations, Functions & Trigonometric Functions','Mathematics','Functions are the gateway to differential and integral calculus.','Mohit Tyagi — Functions & Trigonometry · Desmos Graphing Calculator'],
-['Complex Numbers, Permutations & Combinations, Binomial Theorem','Mathematics','Core discrete mathematics for JEE Advanced, ISI/CMI, BITSAT, and IPMAT.','3Blue1Brown — Essence of Linear Algebra and complex-number visuals · AoPS Wiki Combinatorics'],
-['Straight Lines & Conic Sections — Circle, Parabola, Ellipse, Hyperbola','Mathematics','Visual geometry unit across JEE, BITSAT, COMEDK, and EAPCET.','Desmos Conic Sections Explorer · GeoGebra Conics'],
-['Mechanics: Kinematics, NLM, Work-Power-Energy, Rotation & Gravitation','Physics & Science','The central mechanics sequence; rotational motion integrates several concepts.','Physics Galaxy — Mechanics · PhET Torque & Rotational Motion · Feynman Lectures Vol. 1'],
-['Thermodynamics, Kinetic Theory, SHM & Waves','Physics & Science','Connects physics and physical chemistry; relevant to IAT, NEST, and BITSAT.','PhET — Gas Properties; Wave on a String · Physics Galaxy'],
-['Physical Chemistry: Mole Concept, Atomic Structure, Thermodynamics & Equilibrium','Chemistry','Numerical backbone of chemistry in JEE, BITSAT, and IAT.','Chemguide · NCERT Class 11 Chemistry Part 1'],
-['Inorganic & General Organic Chemistry (GOC & Hydrocarbons)','Chemistry','Chemical bonding and GOC govern reaction mechanisms in Grade 12.','NCERT Class 11 Chemistry Part 2 · PhET Molecule Shapes'],
-['Optional Add-on Track: Design / Management / Law / Biology','Logic & Aptitude','Keep a focused secondary pathway without diluting PCM foundations.','UCEED/NID: perspective sketching and spatial rotation · IPMAT/CLAT: editorial reading and logical reasoning · IAT/NEST: introductory cell biology and genetics']
-]},
-{grade:12,year:'2032–33',theme:'Synthesis, Mock Mastery & Exam Execution',rhythm:'5–6 hours/day self-study; from October, two full-length CBT mock tests per week, balanced with school and recovery.',habits:['Complete Grade 12 syllabus by September 2032 so October–January can focus on revision and full mocks.','Protect board eligibility requirements; verify each exam’s official criteria for the admission year.','Analyse every three-hour mock for about two hours and use the review to reduce repeat errors and negative marking.'],contests:'Entrance application and examination season; check official 2032–33 notices for dates and eligibility.',books:'NCERT Class 12 PCM · HC Verma / selected advanced practice · past papers · personal formula and error notebooks',concepts:[
-['Differential & Integral Calculus + Differential Equations','Mathematics','Major foundation for JEE, BITSAT, ISI/CMI, and IAT mathematics.','3Blue1Brown — Essence of Calculus · Paul’s Online Math Notes · Mohit Tyagi Calculus'],
-['Vectors, 3D Geometry, Matrices, Determinants & Probability','Mathematics','Important, broadly applicable units for JEE Main, BITSAT, EAPCET, COMEDK, and CUET.','3Blue1Brown — Essence of Linear Algebra · GeoGebra 3D · Khan Academy Vectors & Probability'],
-['Electrodynamics: Electrostatics, Current Electricity, Magnetism, EMI & AC','Physics & Science','A major Grade 12 physics sequence across engineering and research entrance exams.','Physics Galaxy Electrodynamics · PhET Charges and Fields; Faraday’s Electromagnetic Lab · Feynman Lectures Vol. 2'],
-['Optics (Ray & Wave) & Modern Physics','Physics & Science','Includes atoms, nuclei, dual nature, and semiconductors; important across JEE/BITSAT/IAT.','PhET Wave Interference and Photoelectric Effect · Physics Galaxy Modern Physics'],
-['Physical Chemistry: Solutions, Electrochemistry & Chemical Kinetics','Chemistry','Conceptual and numerical topics used across JEE, BITSAT, and EAPCET.','NCERT Class 12 Chemistry Part 1 · Chemguide Kinetics & Electrochemistry'],
-['Organic Chemistry: Haloalkanes, Oxygen/Nitrogen Compounds & Biomolecules','Chemistry','Reaction pathways, reagents, and biomolecules are important for advanced chemistry.','NCERT Class 12 Chemistry Part 2 · Master Organic Chemistry'],
-['Inorganic Chemistry: d- & f-Block Elements and Coordination Compounds','Chemistry','Includes coordination chemistry, isomerism, colour, and magnetic properties.','NCERT Class 12 Chemistry · Chemguide Transition Metals & Complex Ions'],
-['Exam-Specific Finishing Modules','Logic & Aptitude','Short targeted revision for verbal, REAP-style reasoning, and biology portions where relevant.','BITSAT/VITEEE/MET: English and reasoning · IIIT-H UGEE: linguistic decoding, cryptography and data sufficiency · IAT/NEST: biotechnology and ecology revision']
-]}
+const mathBook='https://ncert.nic.in/textbook.php?gegp1=0-11';
+const scienceBook='https://ncert.nic.in/textbook.php?fecu1=0-12';
+const ciet='https://ciet.ncert.gov.in/activity/grade6';
+const mathCourse='https://www.khanacademy.org/math/class-6-ncf';
+const mathFoundation='https://www.khanacademy.org/math/in-in-math-foundations/in-class-6-math-foundation';
+const scienceBookAlt='https://ncert.philoid.app/book/fecu1';
+const dikshaMath=[
+'https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3145800137516154881586',
+'https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3145800299033722881610',
+'https://diksha.gov.in/play/content/do_314629495641702400179',
+'https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3146295643653734401207',
+'https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_31464855997666099211',
+'https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_314648581181145088126',
+'https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3146812620247695361203',
+'https://diksha.gov.in/play/content/do_314695305782730752184',
+'https://diksha.gov.in/play/content/do_3146953752544870401107',
+'https://diksha.gov.in/play/content/do_314629563433959424120',
+'https://diksha.gov.in/play/content/do_3146394923390402561183',
+'https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_31441073693204480017',
+'https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3143861370471219201545',
+'https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3145998152983019521428',
+'https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3146004686335508481478',
+'https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3146004383738757121466',
+'https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3146006059690885121530',
+'https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_314601232584671232126',
+'https://diksha.gov.in/play/content/do_31460406701010944015530',
+'https://diksha.gov.in/play/content/do_3146288989258301441591',
+'https://diksha.gov.in/play/content/do_314629612638617600123',
+'https://diksha.gov.in/play/content/do_31458709860992614411789',
+'https://diksha.gov.in/play/content/do_3146287924356055041489',
+'https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_31458709860992614411789',
+'https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_314405879175143424177',
+'https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_31459405499278131211128',
+'https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3146288720786063361496',
+'https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3146288614036520961331',
+'https://diksha.gov.in/play/content/do_3146288940389580801497',
+'https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_314648590956740608125',
+'https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_31464865968455680013'
 ];
-const examTimeline = [
-['Dec 2032','CLAT · AILET · NID DAT Prelims'],
-['Jan 2033','UCEED · JEE Main Session 1'],
-['Feb–Mar 2033','Class 12 Board examinations'],
-['Apr–Jun 2033','JEE Main Session 2 · BITSAT · IPMAT/JIPMAT · ISI/CMI · IIIT-H UGEE · JEE Advanced · IAT · NEST · CUET UG · TG EAPCET · COMEDK · VITEEE · MET']
+const dikshaScience=[
+'https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31394411995405516816050',
+'https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31394412456982118416051',
+'https://diksha.gov.in/play/content/do_3146402028646400001348',
+'https://diksha.gov.in/play/content/do_3146536471439441921408',
+'https://diksha.gov.in/play/content/do_3146394745987153921578',
+'https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31394300795714764814667',
+'https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31464091506271027216',
+'https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31467065594718617611',
+'https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31394412947681280016052',
+'https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_3146599215784345601171',
+'https://diksha.gov.in/play/content/do_3146747863353098241159',
+'https://diksha.gov.in/play/content/do_3146952484348067841169',
+'https://diksha.gov.in/play/content/do_3146952484348067841169',
+'https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31394301169323212814666',
+'https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31394301701788467214669',
+'https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31394510855682457616096',
+'https://diksha.gov.in/play/content/do_3146015823651307521607',
+'https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31394511482525286416098',
+'https://diksha.gov.in/play/content/do_3146742223328133121125',
+'https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31394301372061286414668',
+'https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_3145912240903045121202',
+'https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_31457157937331404813692',
+'https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_3139719489541898241123',
+'https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_3139571928871157761542',
+'https://diksha.gov.in/play/collection/do_3135905411962470401499?contentId=do_3139648602862714881565'
 ];
-const hub = [
-['Video channels',[['Khan Academy India','https://www.khanacademy.org/'],['3Blue1Brown','https://www.youtube.com/@3blue1brown'],['Physics Galaxy','https://www.youtube.com/@physicsgalaxyworld'],['Mohit Tyagi','https://www.youtube.com/@MohitTyagi'],['Numberphile','https://www.youtube.com/@numberphile'],['Veritasium','https://www.youtube.com/@veritasium']]],
-['Interactive labs',[['PhET Interactive Simulations','https://phet.colorado.edu/'],['Mathigon Polypad','https://mathigon.org/polypad'],['Desmos','https://www.desmos.com/'],['GeoGebra','https://www.geogebra.org/']]],
-['Concept notes & books',[['NCERT Official Textbooks','https://ncert.nic.in/textbook.php'],['Paul’s Online Math Notes','https://tutorial.math.lamar.edu/'],['Chemguide','https://www.chemguide.co.uk/'],['Feynman Lectures on Physics','https://www.feynmanlectures.caltech.edu/'],['AoPS Wiki','https://artofproblemsolving.com/wiki']]],
-['Practice & past archives',[['AoPS Alcumus','https://artofproblemsolving.com/alcumus'],['Bebras India','https://www.bebras.in/'],['NTA','https://nta.ac.in/'],['UCEED Past Papers','https://uceed.iitb.ac.in/']]]
+const chapters=[
+{ id:'m1',subject:'Mathematics',number:1,title:'Patterns in Mathematics',book:mathBook,course:mathCourse,summary:'Discover how numbers and shapes follow rules, and learn to describe, extend and explain patterns.',topics:[
+['Number sequences',['Recognise a sequence','Find the rule between terms','Extend and create number patterns'],dikshaMath[0]],
+['Visualising number patterns',['Triangular numbers','Square numbers','Cube numbers','Hexagonal numbers'],dikshaMath[2]],
+['Patterns in shapes',['Repeat and grow patterns','Describe a shape sequence','Predict a missing figure'],dikshaMath[7]],
+['Relations between sequences',['Compare two sequences','Connect visual and numerical patterns','Explain why a pattern works'],dikshaMath[8]],
+['Patterns in everyday life',['Calendar and clock patterns','Repeating designs','Create a pattern puzzle'],null]]},
+{ id:'m2',subject:'Mathematics',number:2,title:'Lines and Angles',book:mathBook,course:mathCourse,summary:'Build geometric language and use instruments and paper-folding to explore angles.',topics:[
+['Geometrical building blocks',['Point, line, line segment and ray','Parallel and intersecting lines','Name and draw geometric objects'],dikshaMath[9]],
+['Understanding angles',['Vertex and arms','Acute, right, obtuse, straight and reflex angles','Identify angles in objects'],dikshaMath[10]],
+['Measuring and comparing angles',['Estimate angle size','Use a protractor','Compare and classify angles'],dikshaMath[13]],
+['Constructing angles',['Draw a given angle','Bisect an angle by folding','Make a simple paper protractor'],dikshaMath[11]]]},
+{ id:'m3',subject:'Mathematics',number:3,title:'Number Play',book:mathBook,course:mathCourse,summary:'Use place value, mental strategies, estimation and playful number puzzles to reason with whole numbers.',topics:[
+['Large numbers and place value',['Read and write large numbers','Compare and order numbers','Place value and expanded form'],null],
+['Playing with digits',['Digit sums','Palindromic numbers','Kaprekar constant exploration'],dikshaMath[15]],
+['Mental mathematics',['Estimation before calculation','Flexible addition and subtraction','Multiplication strategies'],dikshaMath[20]],
+['Number puzzles and reasoning',['Supercells','Patterns in clocks and calendars','Collatz sequence exploration'],dikshaMath[14]],
+['Operations and properties',['Commutative and associative ideas','Distributive property','Use properties to calculate efficiently'],dikshaMath[18]]]},
+{ id:'m4',subject:'Mathematics',number:4,title:'Data Handling and Presentation',book:mathBook,course:mathCourse,summary:'Collect, organise, represent and interpret data using tables, pictographs and bar graphs.',topics:[
+['Collecting and organising data',['Ask a statistical question','Tally marks and frequency tables','Sort and classify observations'],dikshaMath[21]],
+['Pictographs',['Choose a symbol key','Read a pictograph','Create a pictograph and interpret it'],dikshaMath[22]],
+['Bar graphs',['Choose a suitable scale','Read and compare bars','Draw a bar graph from data'],dikshaMath[23]],
+['Interpreting data',['Compare categories','Answer multi-step questions','Identify what a graph does not tell us'],dikshaMath[24]]]},
+{ id:'m5',subject:'Mathematics',number:5,title:'Prime Time',book:mathBook,course:mathCourse,summary:'Explore factors, multiples, divisibility, prime numbers and prime factorisation.',topics:[
+['Factors and multiples',['Factor pairs','Common factors and common multiples','Odd and even numbers'],dikshaMath[25]],
+['Divisibility tests',['Tests for 2, 3, 5, 9 and 10','Use divisibility to check a number','Explain why a test works'],dikshaMath[26]],
+['Prime and composite numbers',['Prime versus composite','Sieve of Eratosthenes','Prime puzzles'],dikshaMath[28]],
+['Prime factorisation',['Write a number as a product of primes','Factor trees','Use prime factors to find HCF and LCM'],dikshaMath[30]]]},
+{ id:'m6',subject:'Mathematics',number:6,title:'Perimeter and Area',book:mathBook,course:mathCourse,summary:'Measure boundaries and surfaces, then use patterns to understand formulas for familiar shapes.',topics:[
+['Understanding perimeter',['Boundary length','Perimeter of polygons','Perimeter in real-life situations'],dikshaMath[16]],
+['Understanding area',['Cover a surface with unit squares','Count squares on a grid','Compare areas'],dikshaMath[19]],
+['Area of rectangles and squares',['Build the area formula','Use length × breadth','Solve missing-side problems'],dikshaMath[19]],
+['Area and perimeter together',['Same perimeter, different area','Same area, different perimeter','Choose units and estimate'],null]]},
+{ id:'m7',subject:'Mathematics',number:7,title:'Fractions',book:mathBook,course:mathCourse,summary:'Represent fractions, compare them and perform operations using visual models and number lines.',topics:[
+['Meaning of fractions',['Equal parts of a whole','Numerator and denominator','Fractions greater than one'],null],
+['Equivalent fractions',['Equivalent fractions using models','Simplify a fraction','Compare fractions with related denominators'],dikshaMath[29]],
+['Comparing and ordering fractions',['Use benchmarks such as 0, 1/2 and 1','Compare unlike denominators','Place fractions on a number line'],dikshaMath[29]],
+['Adding and subtracting fractions',['Like denominators','Unlike denominators','Estimate and check an answer'],dikshaMath[30]]]},
+{ id:'m8',subject:'Mathematics',number:8,title:'Playing with Constructions',book:mathBook,course:mathCourse,summary:'Use ruler, compass and set squares to construct and investigate geometric figures.',topics:[
+['Tools and geometric constructions',['Use ruler and compass safely','Draw circles and arcs','Construct perpendicular and parallel lines'],dikshaMath[0]],
+['Constructing shapes',['Squares and rectangles','Parallelograms and trapeziums','Check properties after construction'],dikshaMath[1]],
+['Circles and patterns',['Centre, radius and diameter','Construct circles of given radius','Create designs using arcs'],dikshaMath[0]]]},
+{ id:'m9',subject:'Mathematics',number:9,title:'Symmetry',book:mathBook,course:mathCourse,summary:'Investigate line symmetry and rotational symmetry in shapes, patterns and the world around us.',topics:[
+['Line symmetry',['Lines of symmetry','Fold and test a shape','Complete a symmetric figure'],dikshaMath[7]],
+['Rotational symmetry',['Rotation and order','Identify rotational symmetry','Create a rotational pattern'],dikshaMath[7]],
+['Symmetry in designs',['Use tiles and motifs','Symmetry in nature and architecture','Explain a design rule'],dikshaMath[7]]]},
+{ id:'m10',subject:'Mathematics',number:10,title:'The Other Side of Zero',book:mathBook,course:mathCourse,summary:'Understand negative numbers, represent integers on a number line and reason about their order and operations.',topics:[
+['Integers in everyday contexts',['Temperature below zero','Floor levels and elevation','Represent positive and negative quantities'],dikshaMath[28]],
+['Ordering integers',['Number line representation','Compare and order integers','Distance from zero'],dikshaMath[29]],
+['Adding and subtracting integers',['Addition on a number line','Subtraction as movement','Use patterns to find a rule'],dikshaMath[29]],
+['Integer games and problem solving',['Integer snakes and ladders','Multi-step word problems','Explain a strategy'],dikshaMath[29]]]},
+{ id:'s1',subject:'Science',number:1,title:'The Wonderful World of Science',book:scienceBook,course:null,summary:'Learn how science begins with curiosity, careful observation, questions, fair tests and evidence.',topics:[
+['Science all around us',['Observe everyday phenomena','Ask testable questions','Distinguish observation from inference'],null],
+['Exploring and investigating',['Plan a simple investigation','Identify what to change and measure','Record observations clearly'],null],
+['Evidence and explanations',['Use evidence to support a claim','Compare explanations','Communicate findings'],null]]},
+{ id:'s2',subject:'Science',number:2,title:'Diversity in the Living World',book:scienceBook,course:null,summary:'Explore the variety of plants and animals, their features, habitats and ways of grouping living things.',topics:[
+['Exploring biodiversity',['Observe local plants and animals','Describe similarities and differences','Why biodiversity matters'],dikshaScience[0]],
+['Grouping plants',['Herbs, shrubs and trees','Roots, stems and leaves','Leaf venation and seed patterns'],dikshaScience[1]],
+['Grouping animals',['Body features and movement','Habitats and adaptations','Vertebrates and invertebrates'],dikshaScience[2]],
+['Life cycles and conservation',['Seed germination','Life cycles and growth','Endangered species and protection'],dikshaScience[4]]]},
+{ id:'s3',subject:'Science',number:3,title:'Mindful Eating: A Path to a Healthy Body',book:scienceBook,course:null,summary:'Understand food groups, nutrients, balanced diets, food labels and healthy everyday choices.',topics:[
+['Food and nutrients',['Carbohydrates, proteins and fats','Vitamins and minerals','Water and dietary fibre'],dikshaScience[5]],
+['Testing food components',['Test for starch','Test for fats and proteins','Record observations safely'],dikshaScience[6]],
+['Balanced diet and health',['Plan a balanced meal','Deficiency diseases','Food choices and food miles'],dikshaScience[7]]]},
+{ id:'s4',subject:'Science',number:4,title:'Exploring Magnets',book:scienceBook,course:null,summary:'Investigate magnetic and non-magnetic materials, poles, attraction, repulsion and compasses.',topics:[
+['Magnetic and non-magnetic materials',['Test common materials','Sort magnetic and non-magnetic objects','Use magnets safely'],dikshaScience[9]],
+['Poles of a magnet',['North and south poles','Like and unlike poles','Where magnetic force is strongest'],dikshaScience[8]],
+['Magnets in daily life',['Compass and direction','Magnetic separation','Make a simple magnetic toy'],dikshaScience[10]]]},
+{ id:'s5',subject:'Science',number:5,title:'Measurement of Length and Motion',book:scienceBook,course:null,summary:'Measure length with standard units and describe different kinds of motion.',topics:[
+['Measuring length',['SI unit of length','Choose suitable measuring tools','Measure curved lines'],dikshaScience[11]],
+['Accuracy in measurement',['Avoid parallax error','Use a broken scale','Estimate and record measurements'],dikshaScience[12]],
+['Describing motion',['Rectilinear motion','Circular motion','Periodic and oscillatory motion'],dikshaScience[13]]]},
+{ id:'s6',subject:'Science',number:6,title:'Materials Around Us',book:scienceBook,course:null,summary:'Classify materials by observable properties and connect those properties to their uses.',topics:[
+['Grouping materials',['Appearance and lustre','Hardness and texture','Transparent, translucent and opaque'],dikshaScience[14]],
+['Solubility and floating',['Soluble and insoluble materials','Float or sink','Choose materials for a purpose'],dikshaScience[15]],
+['Materials and their sources',['Natural and human-made materials','Fibres and fabrics','Reuse and responsible choices'],dikshaScience[16]]]},
+{ id:'s7',subject:'Science',number:7,title:'Temperature and its Measurement',book:scienceBook,course:null,summary:'Distinguish heat from temperature and measure temperature with suitable thermometers.',topics:[
+['Understanding temperature',['Hot and cold are relative','Temperature as a measurable quantity','Celsius scale'],dikshaScience[17]],
+['Using a thermometer',['Read a thermometer correctly','Measure water temperature','Safety and precautions'],dikshaScience[17]],
+['Temperature around us',['Daily temperature records','Compare materials and conditions','Interpret simple temperature data'],null]]},
+{ id:'s8',subject:'Science',number:8,title:'A Journey through States of Water',book:scienceBook,course:null,summary:'Investigate solid, liquid and gaseous states of water and the changes between them.',topics:[
+['States of water',['Ice, liquid water and water vapour','Particle model introduction','Changes of state'],dikshaScience[18]],
+['Evaporation and condensation',['Evaporation in daily life','Condensation on cool surfaces','Factors affecting evaporation'],dikshaScience[19]],
+['Water cycle',['Evaporation, condensation and precipitation','Cloud formation and rainfall','Water conservation'],dikshaScience[19]]]},
+{ id:'s9',subject:'Science',number:9,title:'Methods of Separation in Everyday Life',book:scienceBook,course:null,summary:'Choose appropriate techniques to separate mixtures based on their physical properties.',topics:[
+['Why mixtures are separated',['Useful and unwanted components','Properties used for separation','Choose a suitable method'],dikshaScience[20]],
+['Common separation methods',['Handpicking and threshing','Sieving and winnowing','Sedimentation, decantation and filtration'],dikshaScience[20]],
+['Evaporation and multiple steps',['Evaporation to recover dissolved solids','Separate a mixture of sand, salt and iron','Plan a sequence of methods'],dikshaScience[20]]]},
+{ id:'s10',subject:'Science',number:10,title:'Living Creatures: Exploring their Characteristics',book:scienceBook,course:null,summary:'Identify characteristics of living organisms, life processes, growth and responses to surroundings.',topics:[
+['Living and non-living',['Characteristics of living things','Growth and reproduction','Responding to stimuli'],dikshaScience[21]],
+['Movement and response',['Movement in plants and animals','Response to light and touch','Observe and record evidence'],dikshaScience[21]],
+['Life cycles',['Stages in an animal life cycle','Metamorphosis','Compare different life cycles'],dikshaScience[22]]]},
+{ id:'s11',subject:'Science',number:11,title:'Nature’s Treasures',book:scienceBook,course:null,summary:'Understand natural resources, ecosystems, conservation and responsible use of materials.',topics:[
+['Natural resources',['Air, water, soil and forests','Renewable and non-renewable resources','Interdependence in ecosystems'],dikshaScience[22]],
+['Reduce, reuse and recycle',['Waste segregation','Recycling paper','Composting and reducing waste'],dikshaScience[23]],
+['Protecting the environment',['Local biodiversity','Human impact on ecosystems','Small conservation actions'],dikshaScience[24]]]},
+{ id:'s12',subject:'Science',number:12,title:'Beyond Earth',book:scienceBook,course:null,summary:'Explore the Sun, Moon, planets, stars and patterns in the night sky.',topics:[
+['The night sky',['Stars and constellations','Apparent movement of the sky','Observe the Moon over time'],null],
+['The Solar System',['Sun, planets and dwarf planets','Order and scale of planets','Moons, asteroids and comets'],null],
+['Earth in space',['Rotation and day/night','Revolution and seasons','Why we see phases of the Moon'],null]]}
 ];
-window.ROADMAP_DATA={grades,examTimeline,hub};
-
+const subjects=[
+{name:'Mathematics',book:'Ganita Prakash',chapters:10,course:mathCourse},
+{name:'Science',book:'Curiosity',chapters:12,course:null}
+];
+window.LAUNCHPAD_DATA={subjects,chapters,resources:{mathBook,scienceBook,scienceBookAlt,mathCourse,mathFoundation,ciet},curriculumVersion:'NCERT Grade 6 · 2026–27'};
 })();
