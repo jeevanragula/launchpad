@@ -224,6 +224,12 @@
           }
         }
       }
+    },
+    "learningResources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/learningResource"
+      }
     }
   },
   "$defs": {
@@ -260,6 +266,38 @@
         "sourceUrl": {
           "type": "string",
           "format": "uri"
+        }
+      }
+    },
+    "learningResource": {
+      "type": "object",
+      "required": [
+        "provider",
+        "title",
+        "url",
+        "alignment",
+        "note"
+      ],
+      "properties": {
+        "provider": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "alignment": {
+          "type": "string",
+          "minLength": 1
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
         }
       }
     }
