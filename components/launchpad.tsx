@@ -44,6 +44,7 @@ type GradeEntry = { grade: number; stage: string; academicYear: string; curricul
 type GradeExam = { id: string; name: string; organiser: string; grades: string; category: string; subjects: string[]; url: string; syllabusUrl: string; status: string; topics: string[] };
 type GradeCatalogue = { grades: GradeEntry[]; officialResources: { title: string; url: string; description: string }[]; notes: string[] };
 type GradeExamCatalogue = { exams: GradeExam[]; note: string };
+type GradeTopicExamMap = Record<string, { grade: number; subject: string; topic: string; connections: { examId: string; relationship: string; note: string }[] }>; 
 declare global { interface Window { LAUNCHPAD_DATA?: Curriculum } }
 
 const LOCAL_KEY = "launchpad-learning-v3";
@@ -75,6 +76,7 @@ export default function Launchpad() {
   const [active, setActive] = useState<"today" | "learn" | "revision" | "exams" | "grades" | "parent">("today");
   const [gradeCatalogue, setGradeCatalogue] = useState<GradeCatalogue | null>(null);
   const [gradeExamCatalogue, setGradeExamCatalogue] = useState<GradeExamCatalogue | null>(null);
+  const [gradeTopicExamMap, setGradeTopicExamMap] = useState<GradeTopicExamMap>({});
   const [selectedGrade, setSelectedGrade] = useState(7);
   const [gradeSearch, setGradeSearch] = useState("");
   const [subject, setSubject] = useState("Mathematics");
@@ -121,6 +123,7 @@ export default function Launchpad() {
     }
     fetch("/grade-curricula-7-12.json").then(r => r.ok ? r.json() : null).then(data => { if (data?.grades) setGradeCatalogue(data as GradeCatalogue); }).catch(() => setGradeCatalogue(null));
     fetch("/grade-exams-7-12.json").then(r => r.ok ? r.json() : null).then(data => { if (data?.exams) setGradeExamCatalogue(data as GradeExamCatalogue); }).catch(() => setGradeExamCatalogue(null));
+    fetch("/topic-exam-map-7-12.json").then(r => r.ok ? r.json() : null).then(data => { if (data?.topics) setGradeTopicExamMap(data.topics as GradeTopicExamMap); }).catch(() => setGradeTopicExamMap({}));
     fetch("/resources.json").then(r => r.ok ? r.json() : null).then(data => {
       if (data?.topics) setResourceCatalog(data.topics as Record<string, CuratedTopicResources>);
     }).catch(() => setResourceCatalog({}));
@@ -436,7 +439,7 @@ export default function Launchpad() {
         {grade && <><div className="panel-title"><div><span className="section-kicker">{grade.stage.toUpperCase()} · {grade.academicYear}</span><h2>{"Grade " + grade.grade + " curriculum"}</h2></div><GraduationCap size={20}/></div>
           <p className="muted">{grade.status}</p><p className="muted tiny">{grade.curriculumAuthority}</p>
           <div className="search-box"><Search size={16}/><input value={gradeSearch} onChange={e=>setGradeSearch(e.target.value)} placeholder="Search subjects, books or topics…"/>{gradeSearch&&<button onClick={()=>setGradeSearch("")}><X size={14}/></button>}</div>
-          <div className="revision-list">{subjects.map(item=><article className="revision-card" key={item.id}><div><span className="daily-subject">{item.name}</span><h3>{item.book}</h3><div className="goal-list">{item.topics.map(t=><span className="status-pill" key={t}>{t}</span>)}</div><small className="muted">{item.sourceStatus}</small></div><div className="revision-actions"><a className="button button-primary" href={item.textbookUrl} target="_blank" rel="noreferrer">NCERT textbook PDFs <ExternalLink size={13}/></a><a className="button button-soft" href={item.syllabusUrl} target="_blank" rel="noreferrer">Official syllabus <ExternalLink size={13}/></a></div></article>)}</div>
+          <div className="revision-list">{subjects.map(item=><article className="revision-card" key={item.id}><div><span className="daily-subject">{item.name}</span><h3>{item.book}</h3><div className="goal-list">{item.topics.map((t,index)=>{const mapped=gradeTopicExamMap["g"+selectedGrade+"-"+item.id+"-"+(index+1)];const names=(mapped?.connections||[]).map(c=>gradeExamCatalogue?.exams.find(e=>e.id===c.examId)?.name).filter(Boolean);return <details className="topic-exam-detail" key={t}><summary className="status-pill">{t}</summary><small>{names.length ? "Related exam pathways: "+names.join(" · ") : "No mapped exam pathway yet"}</small></details>;})}</div><small className="muted">{item.sourceStatus}</small></div><div className="revision-actions"><a className="button button-primary" href={item.textbookUrl} target="_blank" rel="noreferrer">NCERT textbook PDFs <ExternalLink size={13}/></a><a className="button button-soft" href={item.syllabusUrl} target="_blank" rel="noreferrer">Official syllabus <ExternalLink size={13}/></a></div></article>)}</div>
         </>}
       </section>
       <section className="panel"><div className="panel-title"><div><span className="section-kicker">COMPETITIONS & CAREER PATHWAYS</span><h2>{"Exams relevant to Grade " + selectedGrade}</h2></div><Target size={20}/></div>
