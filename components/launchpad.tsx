@@ -38,6 +38,10 @@ type EnrichmentModule = { id: string; subject: string; title: string; sourceExam
 type CurriculumGap = { subject: string; topic: string; why: string; sourceExamIds: string[]; kind: string };
 type TextbookRecord = { id: string; subject: string; title: string; language: string; chapters: number | null; chapterTitles?: string[]; officialUrl: string; linkType: string; coverage: string };
 type PopularTopicGroup = { id: string; name: string; topics: string[]; exams: string[] };
+type ReasoningSkill = { id: string; name: string; description: string };
+type ReasoningQuestion = { id: string; skill: string; difficulty: "foundation" | "core" | "challenge"; type: string; prompt: string; options: string[]; answer: string; explanation: string; hint?: string; whyPrompt: string; estimatedMinutes: number };
+type ReasoningBank = { id: string; title: string; grade: number; ageRange: { min: number; max: number }; description: string; skills: ReasoningSkill[]; questions: ReasoningQuestion[]; sourceReferences: { id: string; title: string; url: string; use: string }[] };
+
 type Curriculum = { subjects: { name: string; book: string; chapters: number; course?: string | null }[]; chapters: Chapter[]; resources: { mathCourse: string; ciet: string } };
 type GradeSubject = { id: string; name: string; book: string; topics: string[]; textbookUrl: string; syllabusUrl: string; sourceStatus: string; chapterTitles?: string[]; chapterInventoryStatus?: string; verifiedSourceUrl?: string };
 type GradeEntry = { grade: number; stage: string; academicYear: string; curriculumAuthority: string; status: string; subjects: GradeSubject[] };
@@ -73,7 +77,7 @@ const subjectTone = (subject: string) => subject === "Mathematics" ? "math" : su
 export default function Launchpad() {
   const [curriculum, setCurriculum] = useState<Curriculum | null>(null);
   const [store, setStore] = useState<Store>(emptyStore);
-  const [active, setActive] = useState<"today" | "learn" | "revision" | "exams" | "grades" | "parent">("today");
+  const [active, setActive] = useState<"today" | "learn" | "revision" | "exams" | "grades" | "reasoning" | "parent">("today");
   const [gradeCatalogue, setGradeCatalogue] = useState<GradeCatalogue | null>(null);
   const [gradeExamCatalogue, setGradeExamCatalogue] = useState<GradeExamCatalogue | null>(null);
   const [gradeTopicExamMap, setGradeTopicExamMap] = useState<GradeTopicExamMap>({});
@@ -108,6 +112,20 @@ export default function Launchpad() {
   const [isParent, setIsParent] = useState(false);
   const [familyProfiles, setFamilyProfiles] = useState<FamilyProfile[]>([]);
   const [viewingLearnerId, setViewingLearnerId] = useState<string | null>(null);
+  const [reasoningBank, setReasoningBank] = useState<ReasoningBank | null>(null);
+  const [reasoningSkill, setReasoningSkill] = useState("all");
+  const [reasoningAnswers, setReasoningAnswers] = useState<Record<string, string>>({});
+  const [reasoningHints, setReasoningHints] = useState<Record<string, boolean>>({});
+
+
+  useEffect(() => {
+    let active = true;
+    fetch("/reasoning/ncert/grade-06.json")
+      .then(response => response.ok ? response.json() : null)
+      .then(data => { if (active) setReasoningBank(data); })
+      .catch(() => { if (active) setReasoningBank(null); });
+    return () => { active = false; };
+  }, []);
 
   useEffect(() => {
     const local = readLocal();
@@ -388,6 +406,48 @@ export default function Launchpad() {
     </>}
   </div>;
 
+  const renderReasoning = () => {
+    const questions = reasoningBank?.questions.filter(question => reasoningSkill === "all" || question.skill === reasoningSkill) || [];
+    const answered = questions.filter(question => reasoningAnswers[question.id] !== undefined);
+    const correct = answered.filter(question => reasoningAnswers[question.id] === question.answer);
+    return <div className="page-content">
+      <div className="page-heading">
+        <div><div className="eyebrow">THINK · NOTICE · EXPLAIN</div><h1>Logic & reasoning</h1><p>Build the habit of looking for clues, testing ideas and explaining why an answer makes sense.</p></div>
+        <div className="revision-count"><Brain size={20}/><b>{correct.length}/{answered.length}</b><span>correct so far</span></div>
+      </div>
+      <section className="panel reasoning-intro">
+        <div><span className="section-kicker">YOUR CURRENT LEVEL</span><h2>Grade 6 · Ages 10–12</h2><p>{reasoningBank?.description || "Loading age-appropriate reasoning challenges…"}</p></div>
+        <div className="reasoning-meta"><b>{reasoningBank?.questions.length || 0}</b><span>original questions</span><b>{reasoningBank?.skills.length || 0}</b><span>thinking skills</span></div>
+      </section>
+      <div className="reasoning-skill-filters">
+        <button className={cx("subject-tab", reasoningSkill === "all" && "active")} onClick={() => setReasoningSkill("all")}>All skills</button>
+        {reasoningBank?.skills.map(skill => <button key={skill.id} className={cx("subject-tab", reasoningSkill === skill.id && "active")} onClick={() => setReasoningSkill(skill.id)}>{skill.name}</button>)}
+      </div>
+      {reasoningBank && (reasoningSkill === "all" ? reasoningBank.skills : reasoningBank.skills.filter(skill => skill.id === reasoningSkill)).map(skill => {
+        const items = questions.filter(question => question.skill === skill.id);
+        if (!items.length) return null;
+        return <section className="panel reasoning-group" key={skill.id}>
+          <div className="panel-title"><div><span className="section-kicker">THINKING SKILL</span><h2>{skill.name}</h2><p className="muted">{skill.description}</p></div><span className="duration-chip">{items.length} challenges</span></div>
+          {items.map((question, index) => {
+            const selected = reasoningAnswers[question.id];
+            const revealed = selected !== undefined;
+            const right = selected === question.answer;
+            return <article className="reasoning-question" key={question.id}>
+              <div className="reasoning-question-head"><span className="reasoning-number">{index + 1}</span><span className={"reasoning-level " + question.difficulty}>{question.difficulty}</span><span className="muted">{question.estimatedMinutes} min</span></div>
+              <h3>{question.prompt}</h3>
+              <div className="reasoning-options">{question.options.map((option, optionIndex) => <button key={option} disabled={revealed} className={cx("reasoning-option", revealed && option === question.answer && "correct", revealed && selected === option && !right && "incorrect")} onClick={() => setReasoningAnswers(previous => ({ ...previous, [question.id]: option }))}><span>{String.fromCharCode(65 + optionIndex)}</span>{option}{revealed && option === question.answer && <CheckCircle2 size={16}/>}</button>)}</div>
+              {!revealed && <div className="reasoning-actions"><button className="text-button" onClick={() => setReasoningHints(previous => ({ ...previous, [question.id]: !previous[question.id] }))}><Lightbulb size={15}/>{reasoningHints[question.id] ? "Hide hint" : "Show a hint"}</button></div>}
+              {reasoningHints[question.id] && !revealed && question.hint && <p className="reasoning-hint">{question.hint}</p>}
+              {revealed && <div className={cx("reasoning-feedback", right ? "right" : "wrong")}><b>{right ? "That's right!" : "Not quite — keep thinking."}</b><p>{question.explanation}</p><p><b>Explain your thinking:</b> {question.whyPrompt}</p></div>}
+            </article>;
+          })}
+        </section>;
+      })}
+      {!reasoningBank && <section className="panel"><p>Reasoning content could not be loaded. Check that the content file exists and refresh.</p></section>}
+      <section className="panel reasoning-sources"><div className="section-heading compact"><div><span className="section-kicker">LEARNING DESIGN REFERENCES</span><h2>Where these skills come from</h2></div></div><p className="muted">These organisations inform the skill taxonomy and age progression. The questions above are original Launchpad content, not copied from their question banks.</p><ul>{reasoningBank?.sourceReferences.map(source => <li key={source.id}><a href={source.url} target="_blank" rel="noreferrer">{source.title}</a><span>{source.use}</span></li>)}</ul></section>
+    </div>;
+  };
+
   const renderRevision = () => <div className="page-content"><div className="page-heading"><div><div className="eyebrow">REMEMBER WHAT YOU LEARN</div><h1>Revision corner</h1><p>Short, spaced reviews help ideas stay with you. Be honest about what feels easy or tricky.</p></div><div className="revision-count"><RefreshCw size={20}/><b>{dueTopics.length}</b><span>ready to review</span></div></div>
     {dueTopics.length ? <div className="revision-list">{dueTopics.map(t => <article className="revision-card" key={t.id}><div><span className="daily-subject">{t.chapter.subject} · {t.chapter.title}</span><h3>{t.title}</h3><p>{t.points.slice(0, 2).join(" · ")}</p><small className="muted">{dueLabel(getState(t.id).reviewAt)}</small></div><div className="revision-actions"><button className="button button-soft" onClick={() => openTopic(t.id)}>Review topic</button><button className="button button-primary" onClick={() => reviewTopic(t.id, 4)}>I remember it</button></div></article>)}</div> : <div className="empty-panel"><div className="empty-icon"><Sparkles size={28}/></div><h2>You're all caught up</h2><p>When you review a topic and share how confident you feel, it will appear here when it is time to revisit it.</p><button className="button button-primary" onClick={() => setActive("learn")}>Explore a topic <ArrowRight size={15}/></button></div>}
     <section className="panel revision-how"><h3>How the revision rhythm works</h3><div className="interval-grid"><div><b>1 day</b><span>Need help</span></div><div><b>3 days</b><span>A little unsure</span></div><div><b>7 days</b><span>Getting there</span></div><div><b>14 days</b><span>Feeling confident</span></div></div><p className="muted tiny">This is a gentle reminder schedule, not a scientific diagnosis of mastery. You can change your confidence at any time.</p></section>
@@ -469,17 +529,18 @@ export default function Launchpad() {
   return <div className="app-shell">
     {mobileNav && <button className="mobile-scrim" onClick={() => setMobileNav(false)} aria-label="Close navigation"/>}
     <aside className={cx("app-sidebar", mobileNav && "open")}><div className="brand"><span className="brand-logo">L</span><span><b>launchpad</b><small>LEARN WITH CURIOSITY</small></span><button className="close-mobile" onClick={() => setMobileNav(false)}><X size={18}/></button></div>
-      <div className="nav-caption">YOUR SPACE</div><button className={cx("nav-item", active === "today" && "active")} onClick={() => { setActive("today"); setTopicId(null); setMobileNav(false); }}><Home size={18}/>Today</button><button className={cx("nav-item", active === "learn" && "active")} onClick={() => { setActive("learn"); setTopicId(null); setMobileNav(false); }}><Compass size={18}/>Explore learning</button><button className={cx("nav-item", active === "revision" && "active")} onClick={() => { setActive("revision"); setTopicId(null); setMobileNav(false); }}><RefreshCw size={18}/>Revision corner{dueTopics.length > 0 && <span className="nav-count">{dueTopics.length}</span>}</button><button className={cx("nav-item", active === "exams" && "active")} onClick={() => { setActive("exams"); setTopicId(null); setMobileNav(false); }}><GraduationCap size={18}/>Exams & Olympiads</button>
+      <div className="nav-caption">YOUR SPACE</div><button className={cx("nav-item", active === "today" && "active")} onClick={() => { setActive("today"); setTopicId(null); setMobileNav(false); }}><Home size={18}/>Today</button><button className={cx("nav-item", active === "learn" && "active")} onClick={() => { setActive("learn"); setTopicId(null); setMobileNav(false); }}><Compass size={18}/>Explore learning</button><button className={cx("nav-item", active === "revision" && "active")} onClick={() => { setActive("revision"); setTopicId(null); setMobileNav(false); }}><RefreshCw size={18}/>Revision corner{dueTopics.length > 0 && <span className="nav-count">{dueTopics.length}</span>}</button><button className={cx("nav-item", active === "exams" && "active")} onClick={() => { setActive("exams"); setTopicId(null); setMobileNav(false); }}><GraduationCap size={18}/>Exams & Olympiads</button><button className={cx("nav-item", active === "reasoning" && "active")} onClick={() => { setActive("reasoning"); setTopicId(null); setMobileNav(false); }}><Brain size={18}/>Logic & reasoning</button>
       <button className={cx("nav-item", active === "grades" && "active")} onClick={() => { setActive("grades"); setTopicId(null); setMobileNav(false); }}><Library size={18}/>Grades 7–12</button><div className="nav-divider"/><div className="nav-caption">FOR PARENTS</div><button className={cx("nav-item", active === "parent" && "active")} onClick={() => { setActive("parent"); setTopicId(null); setMobileNav(false); }}><Activity size={18}/>Learning snapshot</button>
       <div className="sidebar-grade"><GraduationCap size={18}/><div><b>Grade 6</b><small>NCERT · 2026–27</small></div><span>ACTIVE</span></div>
       <div className="sidebar-bottom"><div className="sync-line"><span className={cx("sync-dot", !!user && cloudReady && "online")}/><span>{syncing ? "Syncing progress…" : authMessage}</span></div>{user ? <div className="user-row"><span className="user-avatar">{(user.displayName || user.email || "S").charAt(0).toUpperCase()}</span><span className="user-meta"><b>{user.displayName || "Family account"}</b><small>{user.email}</small></span><button className="icon-button" onClick={signOutNow} title="Sign out"><LogOut size={16}/></button></div> : <button className="google-signin" onClick={signIn}><LogIn size={16}/> Sign in with Google</button>}<small className="sidebar-version">A calm place to learn, one idea at a time.</small></div>
     </aside>
-    <main className="main-area"><header className="top-header"><button className="menu-button" onClick={() => setMobileNav(true)}><Menu size={20}/></button><div className="breadcrumb">LAUNCHPAD <ChevronRight size={13}/> <span>{active === "today" ? "TODAY" : active === "learn" ? "EXPLORE" : active === "revision" ? "REVISION" : active === "exams" ? "EXAMS & OLYMPIADS" : active === "grades" ? "GRADES 7–12" : "PARENT VIEW"}</span></div><div className="header-actions"><span className={cx("cloud-status", !!user && cloudReady && "saved")}><Cloud size={15}/>{syncing ? "Saving…" : user && cloudReady ? "Cloud saved" : "Saved on device"}</span><span className="grade-chip">{active === "grades" ? "GRADE " + selectedGrade : "GRADE 6"}</span></div></header>
+    <main className="main-area"><header className="top-header"><button className="menu-button" onClick={() => setMobileNav(true)}><Menu size={20}/></button><div className="breadcrumb">LAUNCHPAD <ChevronRight size={13}/> <span>{active === "today" ? "TODAY" : active === "learn" ? "EXPLORE" : active === "revision" ? "REVISION" : active === "exams" ? "EXAMS & OLYMPIADS" : active === "grades" ? "GRADES 7–12" : active === "reasoning" ? "LOGIC & REASONING" : "PARENT VIEW"}</span></div><div className="header-actions"><span className={cx("cloud-status", !!user && cloudReady && "saved")}><Cloud size={15}/>{syncing ? "Saving…" : user && cloudReady ? "Cloud saved" : "Saved on device"}</span><span className="grade-chip">{active === "grades" ? "GRADE " + selectedGrade : "GRADE 6"}</span></div></header>
       {notice && <div className="notice"><span>{notice}</span><button onClick={() => setNotice("")}><X size={15}/></button></div>}
       {active === "today" && renderToday()}
       {active === "learn" && renderLearn()}
       {active === "revision" && renderRevision()}
       {active === "exams" && renderExams()}
+      {active === "reasoning" && renderReasoning()}
       {active === "grades" && renderGradeLibrary()}
       {active === "parent" && renderParent()}
       <footer className="app-footer"><span>Made for curious minds.</span><span>NCERT · CBSE · Grades 6–12 · 2026–27</span></footer>
