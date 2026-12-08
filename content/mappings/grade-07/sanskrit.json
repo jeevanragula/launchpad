@@ -3,7 +3,7 @@
   "grade": 7,
   "subject": "sanskrit",
   "topics": {
-    "g7-g7-s6-1": {
+    "g7-g7-sanskrit-1": {
       "grade": 7,
       "subject": "Sanskrit",
       "topic": "शब्दरूप और धातुरूप",
@@ -60,7 +60,7 @@
         }
       ]
     },
-    "g7-g7-s6-2": {
+    "g7-g7-sanskrit-2": {
       "grade": 7,
       "subject": "Sanskrit",
       "topic": "संधि",
@@ -117,7 +117,7 @@
         }
       ]
     },
-    "g7-g7-s6-3": {
+    "g7-g7-sanskrit-3": {
       "grade": 7,
       "subject": "Sanskrit",
       "topic": "कारक",
@@ -174,7 +174,7 @@
         }
       ]
     },
-    "g7-g7-s6-4": {
+    "g7-g7-sanskrit-4": {
       "grade": 7,
       "subject": "Sanskrit",
       "topic": "सर्वनाम",
@@ -231,7 +231,7 @@
         }
       ]
     },
-    "g7-g7-s6-5": {
+    "g7-g7-sanskrit-5": {
       "grade": 7,
       "subject": "Sanskrit",
       "topic": "संख्या",
@@ -288,7 +288,7 @@
         }
       ]
     },
-    "g7-g7-s6-6": {
+    "g7-g7-sanskrit-6": {
       "grade": 7,
       "subject": "Sanskrit",
       "topic": "सरल वाक्य रचना",
@@ -345,7 +345,7 @@
         }
       ]
     },
-    "g7-g7-s6-7": {
+    "g7-g7-sanskrit-7": {
       "grade": 7,
       "subject": "Sanskrit",
       "topic": "अपठित गद्यांश",
@@ -402,7 +402,7 @@
         }
       ]
     },
-    "g7-g7-s6-8": {
+    "g7-g7-sanskrit-8": {
       "grade": 7,
       "subject": "Sanskrit",
       "topic": "श्लोक और संवाद",
