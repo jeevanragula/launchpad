@@ -16,7 +16,14 @@ const en6=read(g6+"enrichment/manifest.json"), en6all=en6.modules.map(m=>read(g6
 const ga6=read(g6+"curriculum-gaps/manifest.json"), ga6all=ga6.groups.flatMap(g=>Object.values(read(g6+"curriculum-gaps/"+g.file).topics));write("curriculum-gaps.json",{schemaVersion:1,generatedFrom:ga6.generatedFrom,gaps:ga6all});
 write("textbooks.json",read(g6+"textbooks.json"));
 const po6=read(g6+"popular-topics/manifest.json");write("popular-exam-topics.json",{schemaVersion:1,grade:po6.grade,lastReviewed:po6.lastReviewed,note:po6.note,categories:po6.categories.map(c=>read(g6+"popular-topics/"+c.file).category)});
-fs.copyFileSync(path.join(base,g6+"runtime.js"),path.join(out,"data.js"));
+const runtimePath=path.join(base,g6+"runtime.js");
+const additionsPath=path.join(base,g6+"additions.json");
+const additions=fs.existsSync(additionsPath)?JSON.parse(fs.readFileSync(additionsPath,"utf8")):{chapters:[],topics:[]};
+const additionsCode=`chapters.push(...${JSON.stringify(additions.chapters||[])});\nfor(const item of ${JSON.stringify(additions.topics||[])}){const chapter=chapters.find(entry=>entry.id===item.chapterId);if(!chapter)throw new Error("Unknown curriculum extension chapter: "+item.chapterId);chapter.topics.push(item.topic);}\nfor(const chapter of chapters){if(!subjects.some(subject=>subject.name===chapter.subject))subjects.push({name:chapter.subject,book:chapter.book,chapters:0,course:null});}\nfor(const subject of subjects)subject.chapters=chapters.filter(chapter=>chapter.subject===subject.name).length;`;
+const runtimeSource=fs.readFileSync(runtimePath,"utf8");
+const marker="window.LAUNCHPAD_DATA={subjects,chapters,resources:";
+if(!runtimeSource.includes(marker)) throw new Error("Could not locate Grade 6 curriculum injection point.");
+fs.writeFileSync(path.join(out,"data.js"),runtimeSource.replace(marker,additionsCode+"\n"+marker));
 
 // Lessons are authored independently of UI components. Only reviewed/published lessons
 // are copied to the public runtime catalogue; drafts remain private in the source tree.
