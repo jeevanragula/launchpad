@@ -365,7 +365,7 @@ export default function Launchpad() {
   const currentAssessment = currentTopic ? resourceCatalog[currentTopic.id]?.assessment : undefined;
   const currentTopicExams = currentTopic ? (topicExamMap[currentTopic.id]?.exams || []).map(x => ({ ...x, exam: examCatalog.find(e => e.id === x.examId) })).filter(x => x.exam) : [];
   const currentQuizScore = currentAssessment ? currentAssessment.questions.filter(q => quizAnswers[q.id] === q.answer).length : 0;
-  const topicDetail = currentTopic?.id === "m7-1" ? <GradeSixLearningLoop progress={getState(currentTopic.id).lessonProgress} onProgressChange={(lessonProgress) => updateTopic(currentTopic.id, { lessonProgress })} readOnly={isParent} onBack={() => setTopicId(null)} /> : currentTopic ? (
+  const topicDetail = currentTopic?.id === "m7-1" ? <GradeSixLearningLoop progress={getState(currentTopic.id).lessonProgress} onProgressChange={(lessonProgress) => updateTopic(currentTopic.id, { lessonProgress })} readOnly={isParent} onBack={() => setTopicId(null)} onMastered={() => updateTopic(currentTopic.id, { status: "Mastered" })} /> : currentTopic ? (
     <div className="topic-detail">
       <button className="back-link" onClick={() => setTopicId(null)}><ArrowLeft size={16}/> Back to chapter</button>
       <div className="detail-head">
