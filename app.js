@@ -21,8 +21,9 @@ function subjectCounts(name){ const rows=D.chapters.filter(c=>c.subject===name);
 function statusClass(s){return s==='Mastered'?'mastered':s==='Practising'?'practising':s==='Learning'?'learning':'not-started';}
 function resourceLinks(ch,topic,index){
  const q=encodeURIComponent(topic+' Class 6 NCERT');
+ const bookName=D.subjects.find(s=>s.name===ch.subject)?.book || 'NCERT textbook';
  const links=[
-  {type:'Textbook',label:'NCERT · '+(ch.subject==='Mathematics'?'Ganita Prakash':'Curiosity'),detail:'Official textbook and chapter PDFs',url:ch.book,official:true},
+  {type:'Textbook',label:'NCERT · '+bookName,detail:'Official textbook and chapter PDFs',url:ch.book,official:true},
  ];
  if(ch.subject==='Mathematics') links.push({type:'Practice',label:'Khan Academy · Class 6 Maths',detail:'NCERT-aligned course with exercises and mastery checks',url:D.resources.mathCourse,official:true},{type:'Search',label:'Khan Academy · Find this topic',detail:'Search within Khan Academy for this exact concept',url:'https://www.khanacademy.org/search?page_search_query='+q,official:true});
  if(topic && ch.subject==='Science') links.push({type:'Explore',label:'PhET interactive science',detail:'Explore a relevant simulation or experiment',url:'https://phet.colorado.edu/',official:true});
@@ -65,6 +66,10 @@ function overviewPage(){
 function resourcesPage(){
  const items=[
  ['NCERT Textbooks','Official textbooks for Classes I–XII','https://ncert.nic.in/textbook.php','Official'],
+ ['Ganita Prakash','Grade 6 Mathematics textbook','https://ncert.nic.in/textbook.php?gegp1=0-11','NCERT'],
+ ['Curiosity','Grade 6 Science textbook','https://ncert.nic.in/textbook.php?fecu1=0-12','NCERT'],
+ ['Exploring Society: India and Beyond','Grade 6 Social Science textbook','https://ncert.nic.in/textbook.php?fees1=1-14','NCERT'],
+ ['Poorvi','Grade 6 English textbook','https://ncert.nic.in/textbook.php?gepr1=ps-2','NCERT'],
  ['NCERT CIET · Grade 6','Digital activities mapped to Grade 6 chapters','https://ciet.ncert.gov.in/activity/grade6','Official'],
  ['Khan Academy · NCERT Class 6 Maths','111 skills across the 10 new NCERT mathematics units','https://www.khanacademy.org/math/class-6-ncf','Course'],
  ['Khan Academy India','Free India-aligned learning resources for Grades 1–12','https://india.khanacademy.org/','Course'],
