@@ -1,32 +1,35 @@
 # Documentation index
 
-Start here, depending on what you are changing.
+Start here based on the type of change.
 
-| Document | Use it for |
+| Document | Purpose |
 | --- | --- |
-| [Project README](../README.md) | Product scope, local setup, Firebase configuration and current limitations |
-| [Content authoring guide](../content/README.md) | Canonical JSON/data layout, adding curriculum and reasoning content, validation |
+| [Project README](../README.md) | Product scope, local setup, Firebase configuration and limitations |
+| [Repository structure](repository-structure.md) | Top-level architecture, folder ownership, generated files and known layout debt |
+| [Content authoring guide](../content/README.md) | Canonical JSON layout, adding curriculum/reasoning content and validation |
 | [Grade 6 exam research](grade6-exam-research.md) | Competition syllabus references and Grade 6 topic synthesis |
-| [Grades 7–12 research](grade7-12-research.md) | NCERT/CBSE transition notes, subject catalogues and exam pathways |
-| [Grade 7 video resources](grade7-video-resources.md) | Source pages and editorial policy for linked Grade 7 YouTube videos |
-| [Grade 6–7 alignment and content-quality audit](grade-6-7-alignment-audit.md) | Structural comparison, resource coverage and remaining Grade 7 content-quality gaps |
-| [Content quality audit](content-quality-audit-2026-12-08.json) | Snapshot of Grade 6 topic coverage, automated integrity checks and editorial risks |
+| [Grades 7–12 research](grade7-12-research.md) | NCERT/CBSE transition, subject catalogues and exam pathways |
+| [Grade 7 video resources](grade7-video-resources.md) | Source directories, linked videos and editorial policy |
+| [Grade 6–7 alignment audit](grade-6-7-alignment-audit.md) | Grade structure, learning resources, reasoning, mappings and calendar |
+| [Grade 6 content-quality snapshot](content-quality-audit-2026-12-08.json) | Historical 8 December audit snapshot of Grade 6 coverage and editorial risks |
 
 ## Source-of-truth rules
 
-- Application code and UI live in `app/` and `components/`.
-- Canonical learning content lives in `content/`.
-- `public/` contains generated runtime catalogues and static assets. Regenerate it with `npm run build:content`; do not hand-edit generated catalogues.
-- The generator and validators in `scripts/` define the executable content pipeline.
-- The old root-level `olympiads.html` was a standalone prototype, not a Next.js route; it is retained under `docs/archive/` for reference. Grade 7–12 pathways and the source-reviewed 2026–27 calendar are now generated from canonical JSON and surfaced in the in-app Exams & Olympiads view.
-- Research documents explain the sources and limitations behind catalogue entries. They do not override the canonical data or current official organiser/board notices.
+- Product routes/layout/styles live in `app/`; reusable product UI lives in `components/`.
+- Canonical curriculum, resource, mapping, exam and reasoning data lives in `content/`.
+- `scripts/` contains the content generator and validators. The scripts define which canonical files are read and which runtime files are produced.
+- `public/` is generated at build time and is not currently committed. Do not edit generated catalogues by hand.
+- `docs/archive/` contains the retired standalone Olympiad HTML prototype for historical reference. The active calendar is sourced from canonical JSON and rendered in the application.
+- Research documents explain source decisions and limitations; canonical JSON and current official organiser/board notices take precedence.
 
-## Current scope at a glance
+## Current scope
 
-- Grades 6 and 7 use the same board → grade → subject → topic source structure. Grade 6 remains the more mature learning experience; Grade 7 has 80 subject-specific topic guides across ten subjects, chapter mappings for Mathematics/Science/Social Science/Physical Education, Khan Academy course links where relevant, YouTube discovery, its own reasoning bank and an integrated 2026–27 competition calendar. Hindi/Sanskrit full textbook contents still need confirmation, and Art/PE/Vocational/CTAI do not yet have curated direct video courses.
-- Grades 8–12 have curriculum discovery and exam-pathway catalogues, not complete lesson libraries.
-- NCERT/CBSE is the first populated board; Telangana State Board, ICSE/ISC and Cambridge IGCSE remain expansion targets until verified content is added.
-- Published logical reasoning banks cover NCERT Grades 6 and 7. Grade 7 is a new original question set and still needs classroom/editorial review.
+- Grade 6: four core subjects, a mature but editorial learning outline, companion resources/mappings and a published reasoning bank.
+- Grade 7: ten subjects, 80 topic guides, chapter relationships for Mathematics/Science/Social Science/Physical Education, Khan Academy links where declared, YouTube discovery/direct references, a published reasoning bank and a 41-event organiser-sourced calendar.
+- Grades 8–12: curriculum discovery and exam-pathway catalogues, not full lesson libraries.
+- NCERT/CBSE is the first populated board. Telangana State Board, ICSE/ISC and Cambridge IGCSE are expansion targets, not claims of complete coverage.
+
+Grade 7 optional curricular areas are listed separately. Their presence does not imply every school offers every subject. Hindi/Sanskrit chapter inventories and some direct-video recommendations remain subject to editorial/source review.
 
 ## Local review workflow
 
@@ -37,8 +40,8 @@ npm run typecheck
 npm run build
 ```
 
-GitHub Actions are intentionally paused/not used in the current workflow. Validate locally; do not dispatch or enable workflows as part of documentation or content changes.
+GitHub Actions are intentionally not part of the current workflow. Do not dispatch or enable workflows as part of documentation/content changes.
 
 ## Editorial maintenance
 
-When a change affects coverage, verification status, source claims or product limitations, update the relevant research/audit document and the README if the public-facing scope changes. Keep annual exam dates, fees and eligibility explicitly time-sensitive and verify them against the organiser's current notice before presenting them as current.
+When a change affects coverage, verification status, source claims or product limitations, update the relevant audit/research document and this index if public scope changes. Keep annual exam dates, fees and eligibility time-sensitive; verify them against current organiser notices before presenting them as current.
