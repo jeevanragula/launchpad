@@ -1,6 +1,6 @@
-# Launchpad — child-first NCERT learning companion
+# Launchpad — open-source child-first learning platform
 
-Launchpad is evolving from a topic tracker into a guided learning space for children and a calm progress companion for parents.
+Launchpad is an open-source learning platform for children and families. It combines curriculum-aligned lessons, logical reasoning practice, spaced revision and a parent progress view.
 
 ## Product principles
 
@@ -10,7 +10,7 @@ Launchpad is evolving from a topic tracker into a guided learning space for chil
 - Children control their learning pace. Parent visibility is limited to learning progress, not surveillance.
 - Local progress works without an account. Family cloud sync is optional.
 
-## Stack
+## Open source\n\nThe repository is public and the project is licensed under the [MIT License](LICENSE). Contributions are welcome. Keep questions and lessons original, include source references for educational frameworks, and never commit secrets or private learner data.\n\n## Stack
 
 - Next.js 15, React 19 and TypeScript
 - Responsive CSS design system and Lucide icons
@@ -50,6 +50,20 @@ In Firebase Console:
 6. Set the matching Netlify environment variables and redeploy.
 
 The Firestore data model is families/launchpad/learners/{uid}. Learners can read and write only their own progress. Approved parent accounts can read learner progress for the parent view. The parent view is read-only. The rules intentionally deny access until the placeholder emails are replaced.
+
+## Logical reasoning
+
+Launchpad includes a dedicated reasoning practice area for Grade 6 learners (approximately ages 10–12), with original questions across:
+- Patterns and sequences
+- Deductive reasoning
+- Codes and symbols
+- Spatial and visual reasoning
+- Verbal reasoning
+- Lateral thinking
+
+Questions are tagged by skill and difficulty (Foundation, Core, Challenge), with hints, worked explanations and explain-your-thinking prompts. The canonical question bank is `content/reasoning/`; the build copies it into `public/reasoning/`. Add new grade/age banks as separate JSON files and validate them with `npm run validate:reasoning`.
+
+The skill taxonomy and age progression are informed by public curriculum/pedagogy references such as [SOF Olympiad syllabi](https://sofworld.org/imo/class-6/imo-syllabus/imo-syllabus-class-6), [LogIQids](https://www.logiqids.com/test-rules-2026-27), [Math Kangaroo](https://mathkangaroo.org/mks/practice/free-question-samples/) and [NRICH reasoning activities](https://nrich.maths.org/reasoning-1). Launchpad questions are independently authored; do not copy proprietary worksheets or past papers.
 
 ## Current learning experience
 
