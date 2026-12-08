@@ -50,3 +50,6 @@
 .reasoning-sources li a{font-size:13px;font-weight:700}
 .reasoning-sources li span{font-size:11px;color:var(--muted);line-height:1.5}
 @media(max-width:640px){.reasoning-intro{align-items:flex-start;flex-direction:column}.reasoning-meta{grid-template-columns:auto auto}.reasoning-options{grid-template-columns:1fr}.reasoning-question{padding:15px 0}}
+
+.reasoning-grade-select{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:12px;margin:0 0 14px}
+.reasoning-grade-select select{border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);padding:7px 10px;font-size:12px}
