@@ -97,13 +97,11 @@ for (const grade of gradeCatalogue.grades) {
     if (subject.topicDetails && subject.topicDetails.length !== subject.topics.length) errors.push("Grade " + grade.grade + " subject " + subject.id + " topic detail count does not match topic labels");
     for (const video of subject.chapterVideos || []) if (!video.url?.startsWith("https://www.youtube.com/watch?v=")) errors.push("Grade " + grade.grade + " subject " + subject.id + " has an invalid chapter video URL");
     subject.topics.forEach((topic, index) => {
-      if (grade.grade >= 7) {
-        const key = "g" + grade.grade + "-" + subject.id + "-" + (index + 1);
-        if (!gradeTopicMap[key]) errors.push("Missing Grade " + grade.grade + " topic exam map for " + key);
-      }
+      const topicKey = "g" + grade.grade + "-" + subject.id + "-" + (index + 1);
+      if (grade.grade >= 7 && !gradeTopicMap[topicKey]) errors.push("Missing Grade " + grade.grade + " topic exam map for " + topicKey);
       const detail = subject.topicDetails?.[index];
-      if (grade.grade === 7 && (!detail?.description || !detail.learningObjectives?.length || !detail.examples?.length || !detail.activities?.length)) errors.push("Grade 7 topic " + key + " is missing its learning guide");
-      for (const video of detail?.videos || []) if (!video.url?.startsWith("https://www.youtube.com/watch?v=")) errors.push("Grade " + grade.grade + " topic " + key + " has an invalid YouTube video URL");
+      if (grade.grade === 7 && (!detail?.description || !detail.learningObjectives?.length || !detail.examples?.length || !detail.activities?.length)) errors.push("Grade 7 topic " + topicKey + " is missing its learning guide");
+      for (const video of detail?.videos || []) if (!video.url?.startsWith("https://www.youtube.com/watch?v=")) errors.push("Grade " + grade.grade + " topic " + topicKey + " has an invalid YouTube video URL");
     });
   }
 }
