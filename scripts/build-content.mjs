@@ -47,5 +47,5 @@ fs.mkdirSync(reasoningOut,{recursive:true});
 fs.writeFileSync(path.join(reasoningOut,"index.json"),JSON.stringify({
   schemaVersion:1,generatedAt:new Date().toISOString(),
   banks:reasoningBanks.sort((a,b)=>a.grade-b.grade||a.title.localeCompare(b.title))
-},null,2)+"\\n");
+},null,2)+"\n");
 console.log("Generated runtime catalogues, including "+reasoningBanks.length+" published reasoning bank(s).");
