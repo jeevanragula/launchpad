@@ -130,7 +130,7 @@ const chapters=[
 ['Rotational symmetry',['Rotation and order','Identify rotational symmetry','Create a rotational pattern'],dikshaMath[7]],
 ['Symmetry in designs',['Use tiles and motifs','Symmetry in nature and architecture','Explain a design rule'],dikshaMath[7]]]},
 { id:'m10',subject:'Mathematics',number:10,title:'The Other Side of Zero',book:mathBook,course:mathCourse,summary:'Understand negative numbers, represent integers on a number line and reason about their order and operations.',topics:[
-['Integers in everyday contexts',['Temperature below zero','Floor levels and elevation','Represent positive and negative quantities'],dikshaMath[45]],
+['Integers in everyday contexts',['Temperature below zero','Floor levels and elevation','Represent positive and negative quantities'],null],
 ['Ordering integers',['Number line representation','Compare and order integers','Distance from zero'],dikshaMath[46]],
 ['Adding and subtracting integers',['Addition on a number line','Subtraction as movement','Use patterns to find a rule'],dikshaMath[47]],
 ['Integer games and problem solving',['Integer snakes and ladders','Multi-step word problems','Explain a strategy'],dikshaMath[48]]]},
@@ -153,14 +153,14 @@ const chapters=[
 ['Magnets in daily life',['Compass and direction','Magnetic separation','Make a simple magnetic toy'],dikshaScience[10]]]},
 { id:'s5',subject:'Science',number:5,title:'Measurement of Length and Motion',book:scienceBook,course:null,summary:'Measure length with standard units and describe different kinds of motion.',topics:[
 ['Measuring length',['SI unit of length','Choose suitable measuring tools','Measure curved lines'],dikshaScience[11]],
-['Accuracy in measurement',['Avoid parallax error','Use a broken scale','Estimate and record measurements'],dikshaScience[12]],
+['Accuracy in measurement',['Avoid parallax error','Use a broken scale','Estimate and record measurements'],null],
 ['Describing motion',['Rectilinear motion','Circular motion','Periodic and oscillatory motion'],null]]},
 { id:'s6',subject:'Science',number:6,title:'Materials Around Us',book:scienceBook,course:null,summary:'Classify materials by observable properties and connect those properties to their uses.',topics:[
 ['Grouping materials',['Appearance and lustre','Hardness and texture','Transparent, translucent and opaque'],dikshaScience[13]],
-['Solubility and floating',['Soluble and insoluble materials','Float or sink','Choose materials for a purpose'],dikshaScience[14]],
-['Materials and their sources',['Natural and human-made materials','Fibres and fabrics','Reuse and responsible choices'],dikshaScience[15]]]},
+['Solubility and floating',['Soluble and insoluble materials','Float or sink','Choose materials for a purpose'],null],
+['Materials and their sources',['Natural and human-made materials','Fibres and fabrics','Reuse and responsible choices'],dikshaScience[14]]]},
 { id:'s7',subject:'Science',number:7,title:'Temperature and its Measurement',book:scienceBook,course:null,summary:'Distinguish heat from temperature and measure temperature with suitable thermometers.',topics:[
-['Understanding temperature',['Hot and cold are relative','Temperature as a measurable quantity','Celsius scale'],dikshaScience[17]],
+['Understanding temperature',['Hot and cold are relative','Temperature as a measurable quantity','Celsius scale'],dikshaScience[16]],
 ['Using a thermometer',['Read a thermometer correctly','Measure water temperature','Safety and precautions'],dikshaScience[17]],
 ['Temperature around us',['Daily temperature records','Compare materials and conditions','Interpret simple temperature data'],null]]},
 { id:'s8',subject:'Science',number:8,title:'A Journey through States of Water',book:scienceBook,course:null,summary:'Investigate solid, liquid and gaseous states of water and the changes between them.',topics:[
@@ -173,8 +173,8 @@ const chapters=[
 ['Evaporation and multiple steps',['Evaporation to recover dissolved solids','Separate a mixture of sand, salt and iron','Plan a sequence of methods'],dikshaScience[19]]]},
 { id:'s10',subject:'Science',number:10,title:'Living Creatures: Exploring their Characteristics',book:scienceBook,course:null,summary:'Identify characteristics of living organisms, life processes, growth and responses to surroundings.',topics:[
 ['Living and non-living',['Characteristics of living things','Growth and reproduction','Responding to stimuli'],dikshaScience[21]],
-['Movement and response',['Movement in plants and animals','Response to light and touch','Observe and record evidence'],dikshaScience[21]],
-['Life cycles',['Stages in an animal life cycle','Metamorphosis','Compare different life cycles'],dikshaScience[22]]]},
+['Movement and response',['Movement in plants and animals','Response to light and touch','Observe and record evidence'],null],
+['Life cycles',['Stages in an animal life cycle','Metamorphosis','Compare different life cycles'],dikshaScience[20]]]},
 { id:'s11',subject:'Science',number:11,title:'Nature’s Treasures',book:scienceBook,course:null,summary:'Understand natural resources, ecosystems, conservation and responsible use of materials.',topics:[
 ['Natural resources',['Air, water, soil and forests','Renewable and non-renewable resources','Interdependence in ecosystems'],dikshaScience[22]],
 ['Reduce, reuse and recycle',['Waste segregation','Recycling paper','Composting and reducing waste'],dikshaScience[23]],
