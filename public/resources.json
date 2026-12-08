@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "NCERT Grade 6 · 2026–27",
+  "topics": {
+    "m7-1": {
+      "textbook": {
+        "book": "Ganita Prakash",
+        "chapter": 7,
+        "chapterUrl": "https://ncert.nic.in/textbook.php?fegp1=0-10",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "topicPageStart": null,
+        "topicPageEnd": null,
+        "mappingStatus": "Official Grade 6 textbook entry point confirmed; printed page and topic-page mapping still requires checking against the English textbook."
+      },
+      "khanAcademy": {
+        "courseTitle": "NCERT Math Class 6 (New)",
+        "unitTitle": "Unit 7: Fractions",
+        "lessonTitle": "Equivalent fractions",
+        "courseUrl": "https://www.khanacademy.org/math/class-6-ncf",
+        "lessonUrl": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:fractions/x04ca845a9a148c80:equivalent-fractions/v/equivalent-fraction",
+        "status": "verified",
+        "verifiedOn": "2026-12-08"
+      },
+      "videos": [
+        {
+          "title": "Equivalent fractions",
+          "provider": "Khan Academy",
+          "url": "https://www.khanacademy.org/math/class-6-ncf/x04ca845a9a148c80:fractions/x04ca845a9a148c80:equivalent-fractions/v/equivalent-fraction",
+          "duration": "5:08",
+          "language": "English",
+          "status": "verified",
+          "verifiedOn": "2026-12-08",
+          "note": "Direct Grade 6 NCERT course video. Uses real-life sharing examples and a fraction wall."
+        }
+      ],
+      "articles": [
+        {
+          "title": "Visualizing equivalent fractions review",
+          "publisher": "Khan Academy",
+          "url": "https://www.khanacademy.org/math/arithmetic/fraction-arithmetic/a/equivalent-fractions-review",
+          "readingMinutes": 4,
+          "status": "reviewed",
+          "verifiedOn": "2026-12-08",
+          "note": "A visual refresher using fraction models and number lines; useful as supplementary reading."
+        }
+      ],
+      "practice": {
+        "title": "Fractions · Unit 7",
+        "url": "https://www.khanacademy.org/math/class-6-ncf",
+        "status": "course-mapped; exact exercise link pending"
+      }
+    }
+  }
+}
