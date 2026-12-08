@@ -165,9 +165,9 @@
       ],
       "videos": [
         {
-          "title": "How the Land Becomes Sacred",
+          "title": "The Rise of Empires",
           "provider": "KVS eContent video directory",
-          "url": "https://www.youtube.com/watch?v=BKsVY0DupCs",
+          "url": "https://www.youtube.com/watch?v=Udy2RXR9tLE",
           "status": "source-listed; preview before use",
           "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
         }
@@ -195,9 +195,9 @@
       ],
       "videos": [
         {
-          "title": "Types of Governments",
+          "title": "The Age of Reorganisation",
           "provider": "KVS eContent video directory",
-          "url": "https://www.youtube.com/watch?v=8IT96o5WFTo",
+          "url": "https://www.youtube.com/watch?v=W8ebK7Nastc",
           "status": "source-listed; preview before use",
           "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
         }
@@ -225,9 +225,9 @@
       ],
       "videos": [
         {
-          "title": "The Constitution of India",
+          "title": "The Gupta Era",
           "provider": "KVS eContent video directory",
-          "url": "https://www.youtube.com/watch?v=qUl015ATKr0",
+          "url": "https://www.youtube.com/watch?v=iEc8aIiL1j8",
           "status": "source-listed; preview before use",
           "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
         }
@@ -276,9 +276,9 @@
       ],
       "videos": [
         {
-          "title": "The Story of Indian Farming",
+          "title": "Types of Governments",
           "provider": "KVS eContent video directory",
-          "url": "https://www.youtube.com/watch?v=??",
+          "url": "https://www.youtube.com/watch?v=8IT96o5WFTo",
           "status": "source-listed; preview before use",
           "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
         }
@@ -303,6 +303,15 @@
       ],
       "activities": [
         "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+      ],
+      "videos": [
+        {
+          "title": "The Constitution of India",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=qUl015ATKr0",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+        }
       ]
     },
     {
@@ -324,6 +333,15 @@
       ],
       "activities": [
         "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+      ],
+      "videos": [
+        {
+          "title": "From Barter to Money",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=usBIhj2Mu_E",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+        }
       ]
     },
     {
@@ -345,6 +363,15 @@
       ],
       "activities": [
         "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+      ],
+      "videos": [
+        {
+          "title": "The Story of Indian Farming",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=usBIhj2Mu_E",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+        }
       ]
     }
   ],
