@@ -15,7 +15,7 @@
     "url": "https://ncert.nic.in/list-publication.php?ln=en",
     "reviewedAt": "2026-12-09"
   },
-  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority. Topic-level learning guides editorially revised on 2026-12-09; confirm the prescribed board syllabus and textbook edition before treating this outline as official.",
+  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority. Topic-level learning guides editorially revised on 2026-12-09; confirm the prescribed board syllabus and textbook edition before treating this outline as official. Added official textbook/curriculum links and source-listed learning resources on 2026-12-09; preview third-party directory videos before assigning.",
   "chapterTitles": [],
   "chapterInventoryStatus": null,
   "topics": [
@@ -132,6 +132,94 @@
         "पत्र में विषय और संबोधन की आवश्यकता नहीं होती।",
         "अनुच्छेद में विचारों का क्रम महत्त्वपूर्ण नहीं है।"
       ]
+    }
+  ],
+  "learningResources": [
+    {
+      "provider": "KVS eContent directory",
+      "title": "Grade 7 Malhar chapter video library",
+      "url": "https://nvsecontent.com/hindi/class-7/video-lesson/",
+      "alignment": "chapter-video-directory",
+      "note": "Lists 10 chapter-linked videos for Malhar. Preview each video; the independent site is not endorsed by KVS."
+    },
+    {
+      "provider": "NCERT",
+      "title": "Official NCERT textbook portal",
+      "url": "https://ncert.nic.in/textbook.php",
+      "alignment": "official-textbook-portal",
+      "note": "Select Grade 7 Hindi and confirm the prescribed Malhar edition."
+    }
+  ],
+  "chapterVideos": [
+    {
+      "title": "पाठ 1 – माँ, कह एक कहानी",
+      "url": "https://www.youtube.com/watch?v=W4aT_jxOEAA",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/hindi/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 2 – तीन बुद्धिमान (लोककथा)",
+      "url": "https://www.youtube.com/watch?v=bBA1nzFf7LE",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/hindi/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 3 – फूल और काँटा (कविता)",
+      "url": "https://www.youtube.com/watch?v=QPCkQgCg-P0",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/hindi/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 4 – पानी रे पानी (निबंध)",
+      "url": "https://www.youtube.com/watch?v=RQfUj59GumI",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/hindi/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 5 – नहीं होना बीमार (कहानी)",
+      "url": "https://www.youtube.com/watch?v=KTX3Wk825Uw",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/hindi/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 6 – गिरिधर कविराय की कुंडलिया",
+      "url": "https://www.youtube.com/watch?v=cmbk9nxyQ3k",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/hindi/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 7 – वर्षा-बहार",
+      "url": "https://www.youtube.com/watch?v=jAmYS66ZVh0",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/hindi/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 8 – बिरजू महाराज से साक्षात्कार",
+      "url": "https://www.youtube.com/watch?v=i0CVEUg6u5c",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/hindi/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 9 – चिड़िया",
+      "url": "https://www.youtube.com/watch?v=KF_gml0FOu4",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/hindi/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "पाठ 10 – मीरा के पद",
+      "url": "https://www.youtube.com/watch?v=p0dMSNZTvMQ",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/hindi/class-7/video-lesson/",
+      "status": "source-listed; preview before use"
     }
   ]
 }
