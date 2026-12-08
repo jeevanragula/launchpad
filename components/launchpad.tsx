@@ -438,7 +438,7 @@ export default function Launchpad() {
     return <div className="page-content">
       <div className="page-heading">
         <div><div className="eyebrow">THINK · NOTICE · EXPLAIN</div><h1>Logic & reasoning</h1><p>Build the habit of looking for clues, testing ideas and explaining why an answer makes sense.</p></div>
-        <div className="revision-count"><Brain size={20}/><b>{correct.length}/{answered.length}</b><span>correct so far</span></div>
+        <div className="revision-count"><Brain size={20}/><b>{correct.length}/{questions.length}</b><span>correct so far</span></div>
       </div>
       <section className="panel reasoning-intro">
         <div><span className="section-kicker">YOUR CURRENT LEVEL</span><h2>Grade {reasoningGrade} · Ages {reasoningBank?.ageRange.min ?? "—"}–{reasoningBank?.ageRange.max ?? "—"}</h2><p>{reasoningBank?.description || "Loading age-appropriate reasoning challenges…"}</p></div>
