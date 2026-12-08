@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "id": "ncert-grade-06-logical-reasoning-foundations",
+  "title": "Logical Reasoning — Grade 6",
+  "boardId": "ncert",
+  "grade": 6,
+  "ageRange": {
+    "min": 10,
+    "max": 12
+  },
+  "language": "en",
+  "status": "published",
+  "description": "Original, age-appropriate reasoning challenges for learners around ages 10–12. Questions are grouped by skill and gradually increase in complexity.",
+  "editorial": {
+    "contentOwner": "Launchpad community",
+    "reviewStatus": "community-review-needed",
+    "notes": "Original Launchpad-authored pilot set. Check answer keys and age fit before expanding. External sources inform topic selection and difficulty progression only; no question text is reproduced."
+  },
+  "sourceReferences": [
+    {
+      "id": "sof-imo",
+      "title": "SOF International Mathematics Olympiad syllabus and question patterns",
+      "url": "https://sofworld.org/imo/class-6/imo-syllabus/imo-syllabus-class-6",
+      "use": "Topic taxonomy inspiration: patterns, analogy, ranking, figure grouping, embedded figures and coding-decoding."
+    },
+    {
+      "id": "logiqids",
+      "title": "LogIQids mental aptitude and computational thinking programme",
+      "url": "https://www.logiqids.com/test-rules-2026-27",
+      "use": "Age-appropriate progression, short practice sheets and computational-thinking emphasis."
+    },
+    {
+      "id": "math-kangaroo",
+      "title": "Math Kangaroo free sample questions",
+      "url": "https://mathkangaroo.org/mks/practice/free-question-samples/",
+      "use": "Non-routine puzzles, visual reasoning and graded challenge design."
+    },
+    {
+      "id": "nrich",
+      "title": "NRICH reasoning activities",
+      "url": "https://nrich.maths.org/reasoning-1",
+      "use": "Open-ended explanation, mathematical thinking and problem-solving pedagogy."
+    }
+  ],
+  "skills": [
+    {
+      "id": "patterns",
+      "name": "Patterns & sequences",
+      "description": "Find rules, predict what comes next and explain repeating or changing structures."
+    },
+    {
+      "id": "deduction",
+      "name": "Deductive reasoning",
+      "description": "Use clues and constraints to work out what must be true."
+    },
+    {
+      "id": "coding",
+      "name": "Codes & symbols",
+      "description": "Discover simple rules that transform letters, numbers or symbols."
+    },
+    {
+      "id": "spatial",
+      "name": "Spatial & visual reasoning",
+      "description": "Imagine positions, rotations, routes and relationships between objects."
+    },
+    {
+      "id": "verbal",
+      "name": "Verbal reasoning",
+      "description": "Understand analogies, categories, relationships and precise statements."
+    },
+    {
+      "id": "lateral",
+      "name": "Lateral thinking",
+      "description": "Look beyond the first interpretation and test alternative explanations."
+    }
+  ],
+  "questions": [
+    {
+      "id": "p1",
+      "skill": "patterns",
+      "difficulty": "foundation",
+      "type": "multiple-choice",
+      "prompt": "Look at the sequence: 4, 7, 10, 13, __. Which number comes next?",
+      "options": [
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "answer": "16",
+      "explanation": "Each number is 3 more than the previous one. 13 + 3 = 16.",
+      "hint": "Compare the difference between neighbouring numbers.",
+      "whyPrompt": "How can you prove that the same rule works for every step?",
+      "estimatedMinutes": 1
+    },
+    {
+      "id": "p2",
+      "skill": "patterns",
+      "difficulty": "core",
+      "type": "multiple-choice",
+      "prompt": "A pattern repeats in this order: circle, triangle, square, star. What is the 14th shape?",
+      "options": [
+        "Circle",
+        "Triangle",
+        "Square",
+        "Star"
+      ],
+      "answer": "Triangle",
+      "explanation": "Every group has 4 shapes. The 12th is the end of the third group, so the 13th is a circle and the 14th is a triangle.",
+      "hint": "Group the positions into sets of four.",
+      "whyPrompt": "What is the remainder when 14 is divided by 4?",
+      "estimatedMinutes": 2
+    },
+    {
+      "id": "p3",
+      "skill": "patterns",
+      "difficulty": "challenge",
+      "type": "multiple-choice",
+      "prompt": "The numbers follow a rule: 2, 6, 12, 20, 30, __. What comes next?",
+      "options": [
+        "36",
+        "40",
+        "42",
+        "44"
+      ],
+      "answer": "42",
+      "explanation": "The differences are 4, 6, 8 and 10. The next difference is 12, so 30 + 12 = 42. Another way to see it is n × (n + 1): 1×2, 2×3, 3×4 and so on.",
+      "hint": "Look at the gaps between consecutive numbers.",
+      "whyPrompt": "Can you describe the pattern using the position number?",
+      "estimatedMinutes": 3
+    },
+    {
+      "id": "d1",
+      "skill": "deduction",
+      "difficulty": "foundation",
+      "type": "multiple-choice",
+      "prompt": "Asha is taller than Ben. Ben is taller than Charu. Who is the shortest?",
+      "options": [
+        "Asha",
+        "Ben",
+        "Charu",
+        "Cannot be known"
+      ],
+      "answer": "Charu",
+      "explanation": "Asha is taller than Ben, and Ben is taller than Charu. Therefore Charu is shorter than both.",
+      "hint": "Put the three names in order from tallest to shortest.",
+      "whyPrompt": "Which clue tells you that Charu is shorter than Asha?",
+      "estimatedMinutes": 1
+    },
+    {
+      "id": "d2",
+      "skill": "deduction",
+      "difficulty": "core",
+      "type": "multiple-choice",
+      "prompt": "Three boxes are labelled APPLES, ORANGES and MIXED. Every label is wrong. You may take one fruit from one box without looking inside. Which labelled box should you choose to identify all three boxes?",
+      "options": [
+        "APPLES",
+        "ORANGES",
+        "MIXED",
+        "Any box"
+      ],
+      "answer": "MIXED",
+      "explanation": "Because every label is wrong, the box labelled MIXED cannot contain a mixture. The one fruit you draw tells you whether that box contains only apples or only oranges. The other two boxes can then be identified because their labels are also wrong.",
+      "hint": "Start with the box whose label gives you the most information if it is false.",
+      "whyPrompt": "Explain why drawing from the APPLES-labelled box would give less information.",
+      "estimatedMinutes": 4
+    },
+    {
+      "id": "d3",
+      "skill": "deduction",
+      "difficulty": "challenge",
+      "type": "multiple-choice",
+      "prompt": "Four friends—Diya, Eshan, Farah and Gopal—stand in a line. Diya is not at either end. Eshan stands immediately to the left of Farah. Gopal is at the far right. Who stands second from the left?",
+      "options": [
+        "Diya",
+        "Eshan",
+        "Farah",
+        "Cannot be determined"
+      ],
+      "answer": "Cannot be determined",
+      "explanation": "Gopal is fourth. Diya cannot be first or fourth, so she must be second or third. Eshan must stand immediately before Farah. The only arrangement that fits is Eshan, Farah, Diya, Gopal or Diya, Eshan, Farah, Gopal. Wait: both satisfy the clues, so the second position is not uniquely determined. This is a deliberate logic-check question: the correct answer is that the information is insufficient.",
+      "hint": "Try writing every arrangement that obeys all the clues.",
+      "whyPrompt": "Why is checking whether a puzzle has one unique solution part of good reasoning?",
+      "estimatedMinutes": 4
+    },
+    {
+      "id": "c1",
+      "skill": "coding",
+      "difficulty": "foundation",
+      "type": "multiple-choice",
+      "prompt": "In a secret code, CAT is written as DBU: each letter moves one step forward in the alphabet. How is DOG written?",
+      "options": [
+        "EPH",
+        "CNG",
+        "EOG",
+        "FPH"
+      ],
+      "answer": "EPH",
+      "explanation": "D becomes E, O becomes P and G becomes H. So DOG becomes EPH.",
+      "hint": "Move each letter forward by exactly one alphabet position.",
+      "whyPrompt": "What would happen to Z if you moved it one step forward?",
+      "estimatedMinutes": 2
+    },
+    {
+      "id": "c2",
+      "skill": "coding",
+      "difficulty": "core",
+      "type": "multiple-choice",
+      "prompt": "A code changes each letter to the letter two places after it. If BIRD becomes DKTF, how will FISH be written?",
+      "options": [
+        "HKUJ",
+        "GJTI",
+        "HKSH",
+        "EHRG"
+      ],
+      "answer": "HKUJ",
+      "explanation": "F→H, I→K, S→U and H→J. Therefore FISH becomes HKUJ.",
+      "hint": "Apply the same shift separately to all four letters.",
+      "whyPrompt": "How could you decode HKUJ back to FISH?",
+      "estimatedMinutes": 2
+    },
+    {
+      "id": "c3",
+      "skill": "coding",
+      "difficulty": "challenge",
+      "type": "multiple-choice",
+      "prompt": "A machine changes a number by multiplying it by 2 and then subtracting 3. It changes 8 into 13. What will it change 12 into?",
+      "options": [
+        "18",
+        "19",
+        "21",
+        "24"
+      ],
+      "answer": "21",
+      "explanation": "12 × 2 = 24, and 24 − 3 = 21. The order of the two operations matters.",
+      "hint": "Follow the operations in the stated order.",
+      "whyPrompt": "Would subtracting 3 before multiplying give the same result? Test it.",
+      "estimatedMinutes": 2
+    },
+    {
+      "id": "s1",
+      "skill": "spatial",
+      "difficulty": "foundation",
+      "type": "multiple-choice",
+      "prompt": "You are facing north. You turn right, then turn right again. Which direction are you facing now?",
+      "options": [
+        "East",
+        "South",
+        "West",
+        "North"
+      ],
+      "answer": "South",
+      "explanation": "The first right turn points east. The second right turn points south.",
+      "hint": "Imagine the four compass directions as a cross.",
+      "whyPrompt": "How many right turns would bring you back to north?",
+      "estimatedMinutes": 1
+    },
+    {
+      "id": "s2",
+      "skill": "spatial",
+      "difficulty": "core",
+      "type": "multiple-choice",
+      "prompt": "A robot starts at the centre of a square grid. It moves 2 squares north, 3 east and 2 south. Where is it compared with its starting point?",
+      "options": [
+        "3 squares east",
+        "3 squares west",
+        "2 squares north",
+        "At the starting point"
+      ],
+      "answer": "3 squares east",
+      "explanation": "The 2 north moves and 2 south moves cancel each other. The robot remains 3 squares east of where it started.",
+      "hint": "Cancel movements in opposite directions.",
+      "whyPrompt": "Why do the north and south movements cancel?",
+      "estimatedMinutes": 2
+    },
+    {
+      "id": "s3",
+      "skill": "spatial",
+      "difficulty": "challenge",
+      "type": "multiple-choice",
+      "prompt": "A large cube is painted on all six faces and cut into 27 identical small cubes (3 × 3 × 3). How many small cubes have paint on exactly two faces?",
+      "options": [
+        "8",
+        "12",
+        "16",
+        "24"
+      ],
+      "answer": "12",
+      "explanation": "Cubes with exactly two painted faces lie in the middle of each edge, not at corners. A cube has 12 edges, and for a 3 × 3 × 3 cube there is one such small cube on each edge.",
+      "hint": "Separate corners, edge-middle cubes and face-centre cubes.",
+      "whyPrompt": "How would your answer change if the large cube were cut into 4 × 4 × 4 cubes?",
+      "estimatedMinutes": 4
+    },
+    {
+      "id": "v1",
+      "skill": "verbal",
+      "difficulty": "foundation",
+      "type": "multiple-choice",
+      "prompt": "Bird is to nest as bee is to ___.",
+      "options": [
+        "Web",
+        "Hive",
+        "Stable",
+        "Burrow"
+      ],
+      "answer": "Hive",
+      "explanation": "A nest is a home made or used by a bird. A hive is a home made or used by bees.",
+      "hint": "Think about where each animal lives.",
+      "whyPrompt": "Can you create another animal-to-home analogy?",
+      "estimatedMinutes": 1
+    },
+    {
+      "id": "v2",
+      "skill": "verbal",
+      "difficulty": "core",
+      "type": "multiple-choice",
+      "prompt": "Which word does not belong with the others?",
+      "options": [
+        "Minute",
+        "Hour",
+        "Kilogram",
+        "Second"
+      ],
+      "answer": "Kilogram",
+      "explanation": "Minute, hour and second are units of time. Kilogram is a unit of mass.",
+      "hint": "Find what the first, second and fourth options have in common.",
+      "whyPrompt": "Can you find another way to group the words, and explain your rule?",
+      "estimatedMinutes": 2
+    },
+    {
+      "id": "v3",
+      "skill": "verbal",
+      "difficulty": "challenge",
+      "type": "multiple-choice",
+      "prompt": "All tulips in a garden are flowers. Some flowers are yellow. Which statement must be true?",
+      "options": [
+        "All tulips are yellow",
+        "Some tulips are yellow",
+        "All yellow things are tulips",
+        "Tulips are flowers"
+      ],
+      "answer": "Tulips are flowers",
+      "explanation": "The first statement directly tells us that every tulip is a flower. The fact that some flowers are yellow does not tell us whether any tulips are yellow.",
+      "hint": "Choose only what is guaranteed by the statements, not what might be true.",
+      "whyPrompt": "Why can't we conclude that some tulips are yellow?",
+      "estimatedMinutes": 3
+    },
+    {
+      "id": "l1",
+      "skill": "lateral",
+      "difficulty": "foundation",
+      "type": "multiple-choice",
+      "prompt": "A farmer has 10 sheep. All but 3 run away. How many sheep remain?",
+      "options": [
+        "3",
+        "7",
+        "10",
+        "0"
+      ],
+      "answer": "3",
+      "explanation": "'All but 3' means every sheep except 3 ran away. So 3 remain.",
+      "hint": "Read the phrase 'all but 3' carefully.",
+      "whyPrompt": "How did the wording try to make you do a subtraction?",
+      "estimatedMinutes": 1
+    },
+    {
+      "id": "l2",
+      "skill": "lateral",
+      "difficulty": "core",
+      "type": "multiple-choice",
+      "prompt": "Two fathers and two sons go fishing. Each catches one fish, but they bring home only three fish. How is this possible?",
+      "options": [
+        "One fish was shared",
+        "There are only three people: grandfather, father and son",
+        "One person caught two fish",
+        "One fish was lost"
+      ],
+      "answer": "There are only three people: grandfather, father and son",
+      "explanation": "There are three people: a grandfather (who is a father), his son (who is both a father and a son), and his grandson (who is a son). That makes two fathers and two sons, but only three people.",
+      "hint": "One person can belong to both groups.",
+      "whyPrompt": "Can you draw a family tree to show the three people?",
+      "estimatedMinutes": 3
+    },
+    {
+      "id": "l3",
+      "skill": "lateral",
+      "difficulty": "challenge",
+      "type": "multiple-choice",
+      "prompt": "A clock takes 5 seconds to strike 6 times. Assuming equal time between strikes, how long does it take to strike 12 times?",
+      "options": [
+        "10 seconds",
+        "11 seconds",
+        "12 seconds",
+        "15 seconds"
+      ],
+      "answer": "11 seconds",
+      "explanation": "Six strikes create 5 gaps. If 5 gaps take 5 seconds, each gap is 1 second. Twelve strikes create 11 gaps, so they take 11 seconds.",
+      "hint": "Count the gaps between strikes, not the strikes themselves.",
+      "whyPrompt": "Why are there always one fewer gaps than strikes?",
+      "estimatedMinutes": 3
+    }
+  ]
+}
