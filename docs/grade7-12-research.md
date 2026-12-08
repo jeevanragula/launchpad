@@ -1,6 +1,6 @@
 # Grades 7–12 curriculum and exam research
 
-Reviewed: 8 December 2026. Academic year: 2026–27.
+Reviewed: 9 December 2026. Academic year: 2026–27.
 
 ## Important curriculum transition
 
@@ -28,7 +28,7 @@ The grade catalogue covers Mathematics, Science, Social Science, English, Hindi,
 - Grade 7 Social Science, *Exploring Society: India and Beyond* (Part 2 evidence): https://ncert.nic.in/textbook/pdf/gees208.pdf
 - NCERT textbooks portal: https://ncert.nic.in/textbook.php
 
-Grade 7 Mathematics, Science and Social Science topic guides now follow their 15/12/12 listed chapter inventories with explicit chapter IDs. English remains a skill-strand guide alongside its literature chapter list; Hindi and Sanskrit chapter inventories remain unfilled pending confirmation of the prescribed edition. Other Grade 7 subjects are editorial skill strands, not asserted textbook chapter lists.
+Grade 7 Mathematics, Science and Social Science topic guides follow their 15/12/12 listed chapter inventories; Physical Education & Well-being follows the six Khel Yatra units. Each has explicit chapter IDs. English remains a skill-strand guide alongside its literature chapter list; Hindi and Sanskrit chapter inventories remain unfilled pending confirmation of the prescribed edition. Other Grade 7 subjects are editorial skill strands, not asserted textbook chapter lists.
 
 ## Grade 9
 
@@ -87,7 +87,7 @@ The exam catalogue is not exhaustive of every regional, private, school-specific
 
 ## Topic-to-exam mapping
 
-`public/topic-exam-map-7-12.json` contains 80 Grade 7 topic mappings plus the Grade 8–12 mappings. These are broad-theme connections, not proof of exact exam-paper coverage. Grade 7 map keys match the UI's subject/topic IDs; relationships remain broad-theme connections, not proof of exact exam-paper coverage. The relationship is intentionally labelled `broad-theme-connection`: it indicates a related subject or skill, not proof that an exact topic appears in every exam paper. Official organiser syllabi take precedence.
+`public/topic-exam-map-7-12.json` contains 80 Grade 7 topic mappings plus the Grade 8–12 mappings. These are broad-theme connections, not proof of exact exam-paper coverage. Grade 7 map keys match the UI's subject/topic IDs. Each relationship is intentionally labelled `broad-theme-connection`: it indicates a related subject or skill, not proof that an exact topic appears in every exam paper. Official organiser syllabi take precedence.
 
 ## Copyright and accuracy policy
 
