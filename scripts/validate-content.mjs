@@ -36,7 +36,7 @@ for (const exam of exams) {
 }
 const dataMarker = "window.LAUNCHPAD_DATA=";
 const dataStart = curriculumSource.indexOf(dataMarker);
-const dataEnd = curriculumSource.lastIndexOf(";");
+const dataEnd = curriculumSource.indexOf(";", dataStart + dataMarker.length);
 let curriculumData = null;
 try { curriculumData = dataStart >= 0 ? JSON.parse(curriculumSource.slice(dataStart + dataMarker.length, dataEnd)) : null; } catch { errors.push("Generated Grade 6 runtime data is not valid JSON"); }
 const chapters = curriculumData?.chapters || [];
@@ -114,4 +114,4 @@ for (const [key, item] of Object.entries(gradeTopicMap)) {
   for (const connection of item.connections || []) if (!gradeExamIdSet.has(connection.examId)) errors.push("Grade topic map " + key + " references unknown exam " + connection.examId);
 }
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
-console.log("Content validation passed: " + chapters.length + " Grade 6 chapters, " + expectedIds.length + " Grade 6 topics, " + exams.length + " Grade 6 exams, " + gradeIds.length + " additional grades, " + gradeExams.length + " Grade 7–12 exam pathways, " + Object.keys(gradeTopicMap).length + " mapped Grade 7–12 topics, " + enrichment.length + " enrichment modules.");
+console.log("Content validation passed: " + chapters.length + " Grade 6 chapters, " + expectedIds.length + " Grade 6 topics, " + exams.length + " Grade 6 exams, " + gradeIds.length + " grades, " + gradeExams.length + " Grade 7–12 exam pathways, " + Object.keys(gradeTopicMap).length + " mapped Grade 7–12 topics, " + enrichment.length + " enrichment modules.");
