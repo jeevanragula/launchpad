@@ -1,9 +1,7 @@
 name: Launchpad CI
 
 on:
-  pull_request:
-  push:
-    branches: [main, nextjs-learning-platform]
+  workflow_dispatch:
 
 jobs:
   build:
