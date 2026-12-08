@@ -9,24 +9,28 @@
   "checks": {
     "topicIdsUnique": true,
     "allTopicIdsMapped": true,
-    "questionBankCoverage": "Only Equivalent Fractions currently has a checked-in scored quiz; other topics are reflection-only.",
-    "examCoverage": "All 124 current topics mapped to one or more relevant exam/skill pathways; mappings are indicative and not claims of exact question appearance.",
-    "subjectCoverage": "Added explicit exam enrichment gaps for decimals, percentages, profit/loss, ratio, calendar reasoning, magic squares, triangle area, 3D geometry, reasoning, English functional language, GK/current affairs, life skills and computational thinking."
+    "questionBankCoverage": "One existing five-question Equivalent Fractions quiz plus 13 enrichment modules containing 16 original MCQs. Answer keys are checked for option membership, duplicate options and explanation presence; independent educator review is still required.",
+    "examCoverage": "All 124 current topic IDs map to at least one of 8 catalogue pathways. Relationships are labelled direct syllabus, reasoning enrichment, computational-thinking skill, broad theme, language skill or future foundation.",
+    "subjectCoverage": "Added explicit exam enrichment gaps for decimals, percentages, profit/loss, ratio, calendar reasoning, magic squares, triangle area, 3D geometry, reasoning, English functional language, GK/current affairs, life skills and computational thinking.",
+    "automatedIntegrity": "scripts/validate-content.mjs checks unique exam/topic/module IDs, complete topic mapping, valid exam references, HTTPS source links and answer-key integrity; wired into CI."
   },
   "knownContentRisks": [
     "The existing Grade 6 curriculum is a topic outline, not a verified full NCERT chapter-by-chapter transcription. Validate against current official textbooks before claiming exhaustive NCERT coverage.",
     "Many existing DIKSHA URLs are assigned by array position and have not been opened and title-checked against the associated topic; treat them as unverified until reviewed.",
     "Only the Equivalent Fractions quiz has a curated answer key. Do not imply all topics have validated question banks.",
-    "The existing topic detail UI still links the chapter URL instead of using the topic-specific curated NCERT link in its first learning step.",
     "Some existing science chapter/topic wording may not exactly match the official NCERT Curiosity contents; verify all chapter headings and scope against the book.",
     "NMTC reference available during this audit is a 2023 AMTI prospectus; current annual prospectus must supersede it.",
-    "SOF dates and school registration windows are annual; never display stale dates as upcoming."
+    "SOF dates and school registration windows are annual; never display stale dates as upcoming.",
+    "No successful TypeScript/build CI run has yet been observed. The first CI attempt failed during setup-node because npm cache was configured without a package-lock; the cache dependency has been removed and CI now runs content validation before typecheck/build."
   ],
   "improvements": [
     "Created a canonical exam catalogue with source status and explicit eligibility caveats.",
     "Created one-to-many mapping for every existing topic ID.",
     "Created a separate gap list for topics and exam skills missing from the current Grade 6 topic outline.",
-    "Future-grade pathways are labelled future target, not current Grade 6 eligibility."
+    "Future-grade pathways are labelled future target, not current Grade 6 eligibility.",
+    "Added an Exams & Olympiads interface with official syllabus and registration-information links.",
+    "Added 13 original enrichment modules with 16 checked MCQs and explanations.",
+    "Added automated content integrity validation to CI."
   ],
   "sourceLinks": [
     "https://sofworld.org/imo/class-6/imo-syllabus/imo-syllabus-class-6",
