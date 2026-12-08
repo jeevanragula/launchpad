@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 6,
+  "stage": "Middle stage",
+  "academicYear": "2026–27",
+  "status": "Primary implemented learning experience; chapter and topic wording requires ongoing source verification.",
+  "subjects": [
+    {
+      "id": "mathematics",
+      "name": "Mathematics",
+      "file": "subjects/mathematics.json",
+      "topicCount": 40,
+      "chapterCount": 10
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "file": "subjects/science.json",
+      "topicCount": 37,
+      "chapterCount": 12
+    },
+    {
+      "id": "social-science",
+      "name": "Social Science",
+      "file": "subjects/social-science.json",
+      "topicCount": 31,
+      "chapterCount": 14
+    },
+    {
+      "id": "english",
+      "name": "English",
+      "file": "subjects/english.json",
+      "topicCount": 16,
+      "chapterCount": 5
+    }
+  ]
+}
