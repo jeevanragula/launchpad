@@ -531,7 +531,8 @@
         "printedPageEnd": null,
         "topicPageStart": null,
         "topicPageEnd": null,
-        "mappingStatus": "Official Grade 6 textbook entry point confirmed; printed page and topic-page mapping still requires checking against the English textbook."
+        "mappingStatus": "Official Grade 6 textbook entry point confirmed; printed page and topic-page mapping still requires checking against the English textbook.",
+        "chapterTitle": "Fractions"
       },
       "khanAcademy": {
         "courseTitle": "NCERT Math Class 6 (New)",
