@@ -1,0 +1,21 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://launchpad.local/schemas/reasoning-bank.schema.json",
+  "title":"Launchpad reasoning bank",
+  "type":"object",
+  "required":["schemaVersion","id","title","grade","ageRange","language","status","description","skills","questions","sourceReferences"],
+  "properties":{
+    "schemaVersion":{"const":1},
+    "id":{"type":"string","pattern":"^[a-z0-9-]+$"},
+    "title":{"type":"string","minLength":3},
+    "boardId":{"type":"string"},
+    "grade":{"type":"integer","minimum":1,"maximum":12},
+    "ageRange":{"type":"object","required":["min","max"],"properties":{"min":{"type":"integer","minimum":4,"maximum":18},"max":{"type":"integer","minimum":4,"maximum":18}}},
+    "language":{"type":"string"},
+    "status":{"enum":["draft","review","published","archived"]},
+    "description":{"type":"string"},
+    "skills":{"type":"array","minItems":1,"items":{"type":"object","required":["id","name","description"],"properties":{"id":{"type":"string"},"name":{"type":"string"},"description":{"type":"string"}}}},
+    "questions":{"type":"array","minItems":10,"items":{"type":"object","required":["id","skill","difficulty","type","prompt","options","answer","explanation","whyPrompt","estimatedMinutes"],"properties":{"id":{"type":"string"},"skill":{"type":"string"},"difficulty":{"enum":["foundation","core","challenge"]},"type":{"enum":["multiple-choice"]},"prompt":{"type":"string","minLength":8},"options":{"type":"array","minItems":2,"items":{"type":"string"}},"answer":{"type":"string"},"explanation":{"type":"string","minLength":10},"hint":{"type":"string"},"whyPrompt":{"type":"string"},"estimatedMinutes":{"type":"integer","minimum":1,"maximum":15}}}},
+    "sourceReferences":{"type":"array","items":{"type":"object","required":["id","title","url","use"],"properties":{"id":{"type":"string"},"title":{"type":"string"},"url":{"type":"string","format":"uri"},"use":{"type":"string"}}}}
+  }
+}
