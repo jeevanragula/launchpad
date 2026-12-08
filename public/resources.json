@@ -49,6 +49,72 @@
         "title": "Fractions · Unit 7",
         "url": "https://www.khanacademy.org/math/class-6-ncf",
         "status": "course-mapped; exact exercise link pending"
+      },
+      "assessment": {
+        "title": "Equivalent fractions · quick check",
+        "instruction": "Choose the best answer. These questions check the idea, not how quickly you answer.",
+        "questions": [
+          {
+            "id": "eq1",
+            "prompt": "Which fraction is equivalent to 1/2?",
+            "options": [
+              "2/3",
+              "2/4",
+              "3/5",
+              "3/4"
+            ],
+            "answer": "2/4",
+            "explanation": "Multiply both the numerator and denominator of 1/2 by 2 to get 2/4. The amount stays the same."
+          },
+          {
+            "id": "eq2",
+            "prompt": "Which fraction is equivalent to 3/4?",
+            "options": [
+              "6/8",
+              "3/8",
+              "4/6",
+              "6/10"
+            ],
+            "answer": "6/8",
+            "explanation": "3/4 × 2/2 = 6/8. Both fractions represent the same part of a whole."
+          },
+          {
+            "id": "eq3",
+            "prompt": "To make an equivalent fraction, what must you do to the numerator and denominator?",
+            "options": [
+              "Add the same number",
+              "Multiply or divide both by the same non-zero number",
+              "Change only the numerator",
+              "Add 1 to both"
+            ],
+            "answer": "Multiply or divide both by the same non-zero number",
+            "explanation": "The numerator and denominator must be changed by the same non-zero factor so the value does not change."
+          },
+          {
+            "id": "eq4",
+            "prompt": "Are 2/3 and 4/6 equivalent?",
+            "options": [
+              "Yes",
+              "No",
+              "Only when the whole is different",
+              "There is not enough information"
+            ],
+            "answer": "Yes",
+            "explanation": "2/3 × 2/2 = 4/6, so the fractions are equivalent."
+          },
+          {
+            "id": "eq5",
+            "prompt": "Half a metre of ribbon is the same length as which amount?",
+            "options": [
+              "2/3 metre",
+              "2/4 metre",
+              "3/4 metre",
+              "1/4 metre"
+            ],
+            "answer": "2/4 metre",
+            "explanation": "1/2 and 2/4 describe the same length. Imagine folding a one-metre strip into two equal parts or four equal parts."
+          }
+        ]
       }
     }
   }
