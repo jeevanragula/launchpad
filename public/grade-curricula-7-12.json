@@ -1,0 +1,1038 @@
+{
+  "schemaVersion": 1,
+  "lastReviewed": "2026-12-08",
+  "academicYear": "2026–27",
+  "officialResources": [
+    {
+      "title": "NCERT online textbooks (Classes I–XII)",
+      "url": "https://ncert.nic.in/textbook.php",
+      "description": "Official NCERT portal to download complete books or individual chapters. Links only; NCERT copyright prohibits third-party re-hosting."
+    },
+    {
+      "title": "NCERT Textbook Catalogue 2026–27",
+      "url": "https://www.ncert.nic.in/list-publication.php?ln=en",
+      "description": "Official current publication catalogue."
+    },
+    {
+      "title": "CBSE Curriculum 2026–27",
+      "url": "https://cbseacademic.nic.in/curriculum_2027.html",
+      "description": "Official class and subject-wise curriculum for IX–XII."
+    },
+    {
+      "title": "NCERT Grade 9 syllabus and transition advisory",
+      "url": "https://ncert.nic.in/pdf/announcement/notices/Advisory_ncertbooks.pdf",
+      "description": "Grade 9 new textbooks introduced in 2026–27; Grades 10 and 11 new textbooks planned for 2027–28; Grade 12 subject to subsequent transition."
+    }
+  ],
+  "grades": [
+    {
+      "grade": 7,
+      "stage": "Middle stage",
+      "academicYear": "2026–27",
+      "curriculumAuthority": "NCERT/NCF-SE 2023",
+      "status": "Official NCERT/CBSE syllabus links; textbook editions and school subject choices vary",
+      "subjects": [
+        {
+          "id": "g7-s1",
+          "name": "Mathematics",
+          "book": "Ganita Prakash",
+          "topics": [
+            "Number patterns",
+            "Integers",
+            "Fractions and decimals",
+            "Rational numbers",
+            "Algebraic expressions",
+            "Equations",
+            "Lines and angles",
+            "Triangles and congruence",
+            "Comparing quantities",
+            "Perimeter and area",
+            "Data handling",
+            "Symmetry and visualisation"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g7-s2",
+          "name": "Science",
+          "book": "Curiosity",
+          "topics": [
+            "Nutrition in plants and animals",
+            "Heat and temperature",
+            "Acids bases and salts",
+            "Physical and chemical changes",
+            "Weather climate and adaptations",
+            "Respiration",
+            "Transportation in plants and animals",
+            "Reproduction in plants",
+            "Motion and time",
+            "Electric current and circuits",
+            "Light",
+            "Forests and water"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g7-s3",
+          "name": "Social Science",
+          "book": "Exploring Society: India and Beyond",
+          "topics": [
+            "Earth and maps",
+            "Climate and weather",
+            "Landforms",
+            "Natural resources",
+            "Early kingdoms and new ideas",
+            "Medieval societies",
+            "India’s cultural heritage",
+            "Diversity and inclusion",
+            "State government",
+            "Democracy and equality",
+            "Markets and livelihoods",
+            "Money and banking"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g7-s4",
+          "name": "English",
+          "book": "Poorvi",
+          "topics": [
+            "Reading comprehension",
+            "Poetry and prose",
+            "Vocabulary in context",
+            "Grammar and sentence structure",
+            "Writing paragraphs and letters",
+            "Speaking and listening"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g7-s5",
+          "name": "Hindi",
+          "book": "Malhar",
+          "topics": [
+            "गद्य और पद्य पठन",
+            "शब्द भंडार",
+            "संज्ञा सर्वनाम विशेषण क्रिया",
+            "काल और वाक्य रचना",
+            "अपठित गद्यांश",
+            "अनुच्छेद और पत्र लेखन"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g7-s6",
+          "name": "Sanskrit",
+          "book": "Deepakam",
+          "topics": [
+            "शब्दरूप और धातुरूप",
+            "संधि",
+            "कारक",
+            "सर्वनाम",
+            "संख्या",
+            "सरल वाक्य रचना",
+            "अपठित गद्यांश",
+            "श्लोक और संवाद"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g7-s7",
+          "name": "Computational Thinking & AI",
+          "book": "NCERT/CBSE CT & AI modules",
+          "topics": [
+            "Decomposition",
+            "Pattern recognition",
+            "Algorithms",
+            "Data representation",
+            "Digital citizenship",
+            "AI concepts",
+            "Bias and responsible AI",
+            "Block-based programming"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g7-s8",
+          "name": "Arts, PE & Vocational Education",
+          "book": "Kriti; Khel Yatra; Kaushal Bodh",
+          "topics": [
+            "Visual arts",
+            "Music and rhythm",
+            "Theatre and storytelling",
+            "Dance and movement",
+            "Fitness and games",
+            "Yoga",
+            "Design thinking",
+            "Making and prototyping",
+            "Community projects"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        }
+      ]
+    },
+    {
+      "grade": 8,
+      "stage": "Middle stage",
+      "academicYear": "2026–27",
+      "curriculumAuthority": "NCERT/NCF-SE 2023",
+      "status": "Official NCERT/CBSE syllabus links; textbook editions and school subject choices vary",
+      "subjects": [
+        {
+          "id": "g8-s1",
+          "name": "Mathematics",
+          "book": "Ganita Prakash",
+          "topics": [
+            "Rational numbers",
+            "Linear equations in one variable",
+            "Understanding quadrilaterals",
+            "Data handling",
+            "Squares and square roots",
+            "Cubes and cube roots",
+            "Comparing quantities",
+            "Algebraic expressions and identities",
+            "Mensuration",
+            "Exponents and powers",
+            "Direct and inverse proportion",
+            "Factorisation",
+            "Introduction to graphs"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g8-s2",
+          "name": "Science",
+          "book": "Curiosity",
+          "topics": [
+            "Crop production",
+            "Microorganisms",
+            "Synthetic fibres and plastics",
+            "Metals and non-metals",
+            "Coal and petroleum",
+            "Combustion",
+            "Conservation of plants and animals",
+            "Cell structure",
+            "Reproduction in animals",
+            "Adolescence",
+            "Force and pressure",
+            "Friction",
+            "Sound",
+            "Chemical effects of electric current",
+            "Light",
+            "Natural phenomena",
+            "Stars and solar system",
+            "Pollution"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g8-s3",
+          "name": "Social Science",
+          "book": "Exploring Society: India and Beyond",
+          "topics": [
+            "Resources and development",
+            "Agriculture and industries",
+            "Human resources",
+            "Colonialism and resistance",
+            "National movement",
+            "Constitution and secularism",
+            "Parliament and lawmaking",
+            "Judiciary",
+            "Public facilities",
+            "Social justice",
+            "Markets and global connections",
+            "India’s cultural and scientific heritage"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g8-s4",
+          "name": "English",
+          "book": "Poorvi",
+          "topics": [
+            "Literature and poetry",
+            "Comprehension and inference",
+            "Vocabulary and idioms",
+            "Tenses and clauses",
+            "Active/passive voice",
+            "Reported speech",
+            "Formal and creative writing",
+            "Oral communication"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g8-s5",
+          "name": "Hindi",
+          "book": "Malhar",
+          "topics": [
+            "गद्य और काव्य",
+            "व्याकरण",
+            "समास और संधि",
+            "वाक्य परिवर्तन",
+            "मुहावरे और लोकोक्तियाँ",
+            "अपठित बोध",
+            "रचनात्मक लेखन"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g8-s6",
+          "name": "Sanskrit",
+          "book": "Deepakam",
+          "topics": [
+            "शब्दरूप धातुरूप",
+            "संधि और समास",
+            "विभक्ति और कारक",
+            "लकार",
+            "अव्यय",
+            "अनुवाद",
+            "श्लोक",
+            "संवाद लेखन"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g8-s7",
+          "name": "Computational Thinking & AI",
+          "book": "NCERT/CBSE CT & AI modules",
+          "topics": [
+            "Algorithms and flowcharts",
+            "Data and visualisation",
+            "Programming constructs",
+            "Networks and cyber safety",
+            "AI applications",
+            "Machine learning concepts",
+            "Ethics and privacy"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g8-s8",
+          "name": "Arts, PE & Vocational Education",
+          "book": "Kriti; Khel Yatra; Kaushal Bodh",
+          "topics": [
+            "Visual communication",
+            "Music and performance",
+            "Theatre and puppetry",
+            "Dance",
+            "Sports skills",
+            "Fitness and nutrition",
+            "Entrepreneurship",
+            "Design and fabrication"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        }
+      ]
+    },
+    {
+      "grade": 9,
+      "stage": "Secondary stage",
+      "academicYear": "2026–27",
+      "curriculumAuthority": "NCERT/CBSE 2026–27 transition curriculum",
+      "status": "New NCERT Grade 9 textbooks and syllabus for 2026–27; check the live catalogue for edition updates",
+      "subjects": [
+        {
+          "id": "g9-s1",
+          "name": "Mathematics",
+          "book": "NCERT Grade 9 Mathematics / Ganita Prakash",
+          "topics": [
+            "Number systems",
+            "Polynomials",
+            "Coordinate geometry",
+            "Linear equations in two variables",
+            "Euclid’s geometry",
+            "Lines and angles",
+            "Triangles",
+            "Quadrilaterals",
+            "Circles",
+            "Heron’s formula",
+            "Surface areas and volumes",
+            "Statistics"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g9-s2",
+          "name": "Science",
+          "book": "Exploration",
+          "topics": [
+            "Matter and its nature",
+            "Mixtures and separation",
+            "Atoms and molecules",
+            "Structure of atom",
+            "Cell and tissues",
+            "Motion",
+            "Force and laws of motion",
+            "Gravitation",
+            "Work and energy",
+            "Sound",
+            "Natural resources",
+            "Improvement in food resources",
+            "Scientific investigation and data"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g9-s3",
+          "name": "Social Science",
+          "book": "NCERT Grade 9 Social Science syllabus",
+          "topics": [
+            "India and the contemporary world",
+            "Physical geography of India and the world",
+            "Democracy and constitutional design",
+            "Electoral politics",
+            "Working of institutions",
+            "Economics and development",
+            "Poverty and food security",
+            "People as resource",
+            "Climate and environment"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g9-s4",
+          "name": "English",
+          "book": "Kaveri",
+          "topics": [
+            "Literature",
+            "Poetry",
+            "Reading comprehension",
+            "Vocabulary",
+            "Grammar and usage",
+            "Analytical and descriptive writing",
+            "Speaking and listening"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g9-s5",
+          "name": "Hindi / Other Languages",
+          "book": "NCERT language textbooks",
+          "topics": [
+            "Literature and poetry",
+            "Reading comprehension",
+            "Grammar",
+            "Translation where applicable",
+            "Creative and analytical writing",
+            "Oral communication"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g9-s6",
+          "name": "Individuals in Society",
+          "book": "NCERT Grade 9 curriculum",
+          "topics": [
+            "Identity and belonging",
+            "Family and community",
+            "Diversity",
+            "Rights and responsibilities",
+            "Social institutions",
+            "Civic participation",
+            "Well-being and relationships"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g9-s7",
+          "name": "Computational Thinking & AI",
+          "book": "CBSE/NCERT Grade 9 CT & AI",
+          "topics": [
+            "Computational thinking",
+            "Data literacy",
+            "Algorithms",
+            "AI foundations",
+            "Machine learning",
+            "AI ethics",
+            "Digital safety",
+            "Project-based problem solving"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g9-s8",
+          "name": "Arts, PE & Vocational Education",
+          "book": "NCERT/CBSE Grade 9 curriculum",
+          "topics": [
+            "Art forms and creative process",
+            "Physical fitness",
+            "Sports and yoga",
+            "Work education",
+            "Design thinking",
+            "Vocational skills",
+            "Projects and portfolios"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        }
+      ]
+    },
+    {
+      "grade": 10,
+      "stage": "Secondary stage",
+      "academicYear": "2026–27",
+      "curriculumAuthority": "CBSE/NCERT 2026–27",
+      "status": "Existing textbooks continue in 2026–27; new Grade 10 NCERT books scheduled for 2027–28",
+      "subjects": [
+        {
+          "id": "g10-s1",
+          "name": "Mathematics",
+          "book": "Mathematics (NCERT)",
+          "topics": [
+            "Real numbers",
+            "Polynomials",
+            "Pair of linear equations",
+            "Quadratic equations",
+            "Arithmetic progressions",
+            "Triangles",
+            "Coordinate geometry",
+            "Trigonometry",
+            "Circles",
+            "Areas related to circles",
+            "Surface areas and volumes",
+            "Statistics and probability"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g10-s2",
+          "name": "Science",
+          "book": "Science (NCERT)",
+          "topics": [
+            "Chemical reactions",
+            "Acids bases and salts",
+            "Metals and non-metals",
+            "Carbon compounds",
+            "Periodic classification",
+            "Life processes",
+            "Control and coordination",
+            "Reproduction",
+            "Heredity and evolution",
+            "Light",
+            "Human eye",
+            "Electricity",
+            "Magnetic effects",
+            "Energy sources",
+            "Environment"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g10-s3",
+          "name": "Social Science",
+          "book": "History, Geography, Political Science, Economics (NCERT)",
+          "topics": [
+            "Nationalism in Europe and India",
+            "Global world",
+            "Industrialisation",
+            "Print culture",
+            "Resources and development",
+            "Forest and wildlife",
+            "Water resources",
+            "Agriculture",
+            "Minerals and energy",
+            "Manufacturing",
+            "Power sharing",
+            "Federalism",
+            "Democracy",
+            "Political parties",
+            "Development",
+            "Sectors",
+            "Money and credit",
+            "Globalisation"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g10-s4",
+          "name": "English",
+          "book": "First Flight; Footprints Without Feet or current prescribed texts",
+          "topics": [
+            "Prose and poetry",
+            "Supplementary reading",
+            "Analytical comprehension",
+            "Grammar and editing",
+            "Formal writing",
+            "Article and letter writing",
+            "Literature-based responses"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g10-s5",
+          "name": "Hindi / Other Languages",
+          "book": "NCERT prescribed language course",
+          "topics": [
+            "Literature",
+            "Grammar",
+            "Reading comprehension",
+            "Writing",
+            "Language conventions",
+            "Oral communication"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g10-s6",
+          "name": "Computer Applications / Optional",
+          "book": "CBSE academic elective syllabus",
+          "topics": [
+            "Networking",
+            "Internet services",
+            "Cyber safety",
+            "HTML and web applications",
+            "Digital documentation",
+            "Spreadsheets",
+            "Database concepts",
+            "Practical project"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        }
+      ]
+    },
+    {
+      "grade": 11,
+      "stage": "Senior secondary",
+      "academicYear": "2026–27",
+      "curriculumAuthority": "CBSE/NCERT 2026–27",
+      "status": "Official NCERT/CBSE syllabus links; textbook editions and school subject choices vary",
+      "subjects": [
+        {
+          "id": "g11-s1",
+          "name": "Mathematics",
+          "book": "Mathematics / Applied Mathematics (stream choice)",
+          "topics": [
+            "Sets",
+            "Relations and functions",
+            "Trigonometric functions",
+            "Complex numbers",
+            "Linear inequalities",
+            "Permutations and combinations",
+            "Binomial theorem",
+            "Sequences and series",
+            "Straight lines",
+            "Conic sections",
+            "Limits and derivatives",
+            "Statistics and probability"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g11-s2",
+          "name": "Physics",
+          "book": "Physics (NCERT)",
+          "topics": [
+            "Units and measurements",
+            "Motion in a straight line and plane",
+            "Laws of motion",
+            "Work energy power",
+            "System of particles",
+            "Gravitation",
+            "Mechanical properties of solids and fluids",
+            "Thermal properties",
+            "Thermodynamics",
+            "Kinetic theory",
+            "Oscillations and waves"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g11-s3",
+          "name": "Chemistry",
+          "book": "Chemistry (NCERT)",
+          "topics": [
+            "Some basic concepts",
+            "Atomic structure",
+            "Periodicity",
+            "Chemical bonding",
+            "Thermodynamics",
+            "Equilibrium",
+            "Redox reactions",
+            "Organic chemistry basics",
+            "Hydrocarbons"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g11-s4",
+          "name": "Biology",
+          "book": "Biology (NCERT)",
+          "topics": [
+            "Living world",
+            "Biological classification",
+            "Plant and animal kingdoms",
+            "Morphology and anatomy",
+            "Cell biology",
+            "Biomolecules",
+            "Cell cycle",
+            "Plant physiology",
+            "Human physiology"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g11-s5",
+          "name": "Accountancy",
+          "book": "Accountancy (NCERT/CBSE)",
+          "topics": [
+            "Accounting concepts",
+            "Accounting equation",
+            "Journal and ledger",
+            "Trial balance",
+            "Cash book",
+            "Bank reconciliation",
+            "Depreciation",
+            "Bills of exchange",
+            "Financial statements",
+            "Computerised accounting"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g11-s6",
+          "name": "Business Studies",
+          "book": "Business Studies (NCERT/CBSE)",
+          "topics": [
+            "Nature and purpose of business",
+            "Forms of organisation",
+            "Public and private enterprises",
+            "Business services",
+            "Emerging modes",
+            "Social responsibility",
+            "Sources of finance",
+            "Small business",
+            "Internal trade",
+            "International business"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g11-s7",
+          "name": "Economics",
+          "book": "Statistics for Economics; Introductory Microeconomics",
+          "topics": [
+            "Collection and presentation of data",
+            "Statistical measures",
+            "Correlation",
+            "Index numbers",
+            "Introduction to microeconomics",
+            "Consumer behaviour",
+            "Demand",
+            "Producer behaviour",
+            "Cost and revenue",
+            "Market forms"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g11-s8",
+          "name": "Humanities electives",
+          "book": "History; Political Science; Geography; Psychology; Sociology; Legal Studies",
+          "topics": [
+            "Themes in world history",
+            "Constitution and political theory",
+            "Physical geography",
+            "Human development",
+            "Society and social institutions",
+            "Research methods",
+            "Legal reasoning"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g11-s9",
+          "name": "English and Languages",
+          "book": "Hornbill; Snapshots; prescribed language texts",
+          "topics": [
+            "Reading comprehension",
+            "Literature",
+            "Writing skills",
+            "Grammar in context",
+            "Speaking and listening"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        }
+      ]
+    },
+    {
+      "grade": 12,
+      "stage": "Senior secondary",
+      "academicYear": "2026–27",
+      "curriculumAuthority": "CBSE/NCERT 2026–27",
+      "status": "Official NCERT/CBSE syllabus links; textbook editions and school subject choices vary",
+      "subjects": [
+        {
+          "id": "g12-s1",
+          "name": "Mathematics",
+          "book": "Mathematics / Applied Mathematics (stream choice)",
+          "topics": [
+            "Relations and functions",
+            "Inverse trigonometric functions",
+            "Matrices",
+            "Determinants",
+            "Continuity and differentiability",
+            "Applications of derivatives",
+            "Integrals",
+            "Applications of integrals",
+            "Differential equations",
+            "Vectors",
+            "Three-dimensional geometry",
+            "Linear programming",
+            "Probability"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g12-s2",
+          "name": "Physics",
+          "book": "Physics (NCERT)",
+          "topics": [
+            "Electric charges and fields",
+            "Electrostatic potential",
+            "Current electricity",
+            "Moving charges and magnetism",
+            "Magnetism and matter",
+            "Electromagnetic induction",
+            "Alternating current",
+            "Electromagnetic waves",
+            "Ray optics",
+            "Wave optics",
+            "Dual nature",
+            "Atoms",
+            "Nuclei",
+            "Semiconductor electronics"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g12-s3",
+          "name": "Chemistry",
+          "book": "Chemistry (NCERT)",
+          "topics": [
+            "Solutions",
+            "Electrochemistry",
+            "Chemical kinetics",
+            "d- and f-block elements",
+            "Coordination compounds",
+            "Haloalkanes and haloarenes",
+            "Alcohols phenols ethers",
+            "Aldehydes ketones carboxylic acids",
+            "Amines",
+            "Biomolecules"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g12-s4",
+          "name": "Biology",
+          "book": "Biology (NCERT)",
+          "topics": [
+            "Reproduction",
+            "Human reproduction",
+            "Reproductive health",
+            "Principles of inheritance",
+            "Molecular basis of inheritance",
+            "Evolution",
+            "Human health and disease",
+            "Microbes",
+            "Biotechnology",
+            "Organisms and populations",
+            "Ecosystem",
+            "Biodiversity and conservation"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g12-s5",
+          "name": "Accountancy",
+          "book": "Accountancy (NCERT/CBSE)",
+          "topics": [
+            "Partnership fundamentals",
+            "Goodwill",
+            "Admission, retirement and death of partner",
+            "Dissolution",
+            "Share capital",
+            "Debentures",
+            "Financial statements",
+            "Cash flow statement",
+            "Ratio analysis",
+            "Computerised accounting"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g12-s6",
+          "name": "Business Studies",
+          "book": "Business Studies (NCERT/CBSE)",
+          "topics": [
+            "Nature and significance of management",
+            "Principles of management",
+            "Business environment",
+            "Planning",
+            "Organising",
+            "Staffing",
+            "Directing",
+            "Controlling",
+            "Financial management",
+            "Marketing",
+            "Consumer protection"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g12-s7",
+          "name": "Economics",
+          "book": "Introductory Macroeconomics; Indian Economic Development",
+          "topics": [
+            "National income",
+            "Money and banking",
+            "Income and employment",
+            "Government budget",
+            "Balance of payments",
+            "Economic reforms",
+            "Human capital",
+            "Rural development",
+            "Employment",
+            "Infrastructure",
+            "Environment and sustainable development"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g12-s8",
+          "name": "Humanities electives",
+          "book": "History; Political Science; Geography; Psychology; Sociology; Legal Studies",
+          "topics": [
+            "Modern Indian history",
+            "Contemporary world politics",
+            "Indian politics after independence",
+            "Human geography",
+            "Human development and behaviour",
+            "Social change",
+            "Indian society",
+            "Legal institutions and rights"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        },
+        {
+          "id": "g12-s9",
+          "name": "English and Languages",
+          "book": "Flamingo; Vistas; prescribed language texts",
+          "topics": [
+            "Literature and poetry",
+            "Reading comprehension",
+            "Notice and report writing",
+            "Formal correspondence",
+            "Article and speech writing",
+            "Grammar",
+            "Project and viva"
+          ],
+          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Classes 7–8 use the NCF-SE 2023 middle-stage curriculum and new NCERT textbooks. Exact book/part availability varies by subject and language.",
+    "Class 9 uses the new NCERT/CBSE curriculum for 2026–27; Kaveri (English) and Exploration (Science) are current Grade 9 titles. The official NCERT portal is the authoritative place for current chapter PDFs.",
+    "For 2026–27, NCERT says Grades 10 and 11 continue with existing textbooks; new Grades 10 and 11 textbooks are planned for 2027–28. Grade 12 follows the current CBSE/NCERT prescribed syllabus. Do not assume the same textbook set across years.",
+    "Grades 11–12 are stream- and school-subject-dependent. This catalogue lists common Science, Commerce and Humanities subjects; it is not a claim that every student takes every subject.",
+    "Topic lists are broad syllabus-level outlines for planning. They are not substitutes for official detailed syllabi or a claim of exact NCERT chapter wording."
+  ]
+}
