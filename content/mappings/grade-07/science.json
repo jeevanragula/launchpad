@@ -3,10 +3,10 @@
   "grade": 7,
   "subject": "science",
   "topics": {
-    "g7-g7-s2-1": {
+    "g7-g7-science-1": {
       "grade": 7,
       "subject": "Science",
-      "topic": "Nutrition in plants and animals",
+      "topic": "The Ever-Evolving World of Science",
       "connections": [
         {
           "examId": "sof-iso",
@@ -70,10 +70,10 @@
         }
       ]
     },
-    "g7-g7-s2-2": {
+    "g7-g7-science-2": {
       "grade": 7,
       "subject": "Science",
-      "topic": "Heat and temperature",
+      "topic": "Exploring Substances: Acidic, Basic, and Neutral",
       "connections": [
         {
           "examId": "sof-iso",
@@ -137,10 +137,10 @@
         }
       ]
     },
-    "g7-g7-s2-3": {
+    "g7-g7-science-3": {
       "grade": 7,
       "subject": "Science",
-      "topic": "Acids bases and salts",
+      "topic": "Electricity: Circuits and their Components",
       "connections": [
         {
           "examId": "sof-iso",
@@ -204,10 +204,10 @@
         }
       ]
     },
-    "g7-g7-s2-4": {
+    "g7-g7-science-4": {
       "grade": 7,
       "subject": "Science",
-      "topic": "Physical and chemical changes",
+      "topic": "The World of Metals and Non-metals",
       "connections": [
         {
           "examId": "sof-iso",
@@ -271,10 +271,10 @@
         }
       ]
     },
-    "g7-g7-s2-5": {
+    "g7-g7-science-5": {
       "grade": 7,
       "subject": "Science",
-      "topic": "Weather climate and adaptations",
+      "topic": "Changes Around Us: Physical and Chemical",
       "connections": [
         {
           "examId": "sof-iso",
@@ -338,10 +338,10 @@
         }
       ]
     },
-    "g7-g7-s2-6": {
+    "g7-g7-science-6": {
       "grade": 7,
       "subject": "Science",
-      "topic": "Respiration",
+      "topic": "Adolescence: A Stage of Growth and Change",
       "connections": [
         {
           "examId": "sof-iso",
@@ -405,10 +405,10 @@
         }
       ]
     },
-    "g7-g7-s2-7": {
+    "g7-g7-science-7": {
       "grade": 7,
       "subject": "Science",
-      "topic": "Transportation in plants and animals",
+      "topic": "Heat Transfer in Nature",
       "connections": [
         {
           "examId": "sof-iso",
@@ -472,10 +472,10 @@
         }
       ]
     },
-    "g7-g7-s2-8": {
+    "g7-g7-science-8": {
       "grade": 7,
       "subject": "Science",
-      "topic": "Reproduction in plants",
+      "topic": "Measurement of Time and Motion",
       "connections": [
         {
           "examId": "sof-iso",
@@ -539,10 +539,10 @@
         }
       ]
     },
-    "g7-g7-s2-9": {
+    "g7-g7-science-9": {
       "grade": 7,
       "subject": "Science",
-      "topic": "Motion and time",
+      "topic": "Life Processes in Animals",
       "connections": [
         {
           "examId": "sof-iso",
@@ -606,10 +606,10 @@
         }
       ]
     },
-    "g7-g7-s2-10": {
+    "g7-g7-science-10": {
       "grade": 7,
       "subject": "Science",
-      "topic": "Electric current and circuits",
+      "topic": "Life Processes in Plants",
       "connections": [
         {
           "examId": "sof-iso",
@@ -673,10 +673,10 @@
         }
       ]
     },
-    "g7-g7-s2-11": {
+    "g7-g7-science-11": {
       "grade": 7,
       "subject": "Science",
-      "topic": "Light",
+      "topic": "Light: Shadows and Reflections",
       "connections": [
         {
           "examId": "sof-iso",
@@ -740,10 +740,10 @@
         }
       ]
     },
-    "g7-g7-s2-12": {
+    "g7-g7-science-12": {
       "grade": 7,
       "subject": "Science",
-      "topic": "Forests and water",
+      "topic": "Earth, Moon, and the Sun",
       "connections": [
         {
           "examId": "sof-iso",
