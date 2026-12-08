@@ -75,6 +75,7 @@ export default function Launchpad() {
   useEffect(() => {
     const local = readLocal();
     setStore(local);
+    setDateLabel(new Date().toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long" }));
     if (window.LAUNCHPAD_DATA) { setCurriculum(window.LAUNCHPAD_DATA); return; }
     const script = document.createElement("script");
     script.src = "/data.js";
