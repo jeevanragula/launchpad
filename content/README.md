@@ -42,19 +42,20 @@ content/
 - `boards/registry.json` lists supported boards and their source metadata.
 - `schemas/` contains JSON Schemas for the supported content contracts.
 - `curricula/ncert/index.json` is the grade catalogue for NCERT source content.
-- Grades 7–12 use one `manifest.json` and one file per subject under `subjects/`.
-- Grade 6 and Grades 7–12 now share the same grade manifest and one-subject-per-file convention. Grade 6 subject files retain chapter-level detail and flattened topic records; Grades 7–12 use the same subject envelope with topic outlines and optional chapter inventories.
+- Every populated grade (6–12) has one `manifest.json` and one JSON file per subject under `subjects/`.
+- Every subject uses the same top-level envelope: board, grade, subject identity, academic year, textbook/source metadata and topic records. Chapter inventories, chapter summaries, direct videos and other lesson fields are optional extensions, not separate formats.
+- Grade 6 retains companion folders for resources, mappings, enrichment, curriculum gaps, popular topics and exam catalogue data; these are additive to the shared manifest/subject layout.
 - Grade 7–12 exam pathways are grouped under `exams/india/grade-07-12/`.
 - Grade 7–12 topic-to-exam mappings are separated under `mappings/grade-XX/`.
 - Reasoning banks are cross-curricular and live separately under `reasoning/<board>/`.
 
-The Grade 6 source layout and Grade 7–12 layout are not yet fully normalized. Do not assume the same manifest or subject-file convention exists for every grade. The generator in `scripts/build-content.mjs` is the executable source of truth for which files are read and which runtime catalogues are produced. Grade 6's `public/data.js` is generated from its subject JSON files, not maintained as a separate source file.
+The canonical curriculum layout is normalized across Grades 6–12. The generator in `scripts/build-content.mjs` is the executable source of truth for which files are read and which runtime catalogues are produced. Grade 6's `public/data.js` is generated from its subject JSON files, not maintained as a separate source file.
 
 ## Adding or updating curriculum content
 
 1. Confirm the board, grade, academic year and authoritative syllabus/textbook source.
 2. Register or update the board in `boards/registry.json` when needed.
-3. Follow the existing grade's layout and manifest conventions. For Grades 7–12, add/update the grade manifest and one subject file under `subjects/`. For Grade 6, update the relevant source file under `curricula/ncert/grade-06/`.
+3. Add/update the grade manifest and one subject file under `curricula/<board>/grade-XX/subjects/`. Keep chapter inventories and topic details in the subject file; use companion folders only for cross-topic catalogues or specialized resources.
 4. Use stable IDs. Avoid reusing IDs when a topic is renamed or moved.
 5. Add original learning objectives, explanations, examples, misconceptions, activities and practice; do not merely reproduce textbook chapter lists.
 6. Keep topic-to-exam mappings, resource records and exam catalogue entries in their dedicated files.
@@ -89,6 +90,10 @@ To add a grade or age band:
 ## YouTube and external learning videos
 
 Each topic in the grade library exposes a topic-specific YouTube search link. Grade 7 also includes direct chapter video links where a matching video was listed in the KVS eContent directory. These links are marked `source-listed; preview before use`; they are not independently endorsed or guaranteed to remain available. Preview the creator, language, age suitability and accuracy before assigning a video. See [Grade 7 video sources](../docs/grade7-video-resources.md).
+
+## Topic videos and resource links
+
+Each topic should expose a topic-specific YouTube discovery link in the interface. Add a direct `topics[].videos[]` entry only when the video is a meaningful match, and retain chapter-wide resources in `chapterVideos[]` rather than pretending they teach every topic. Record the source page and use a review status such as `source-listed; preview before use` until a human has checked the actual video. See [Grade 7 video resources](../docs/grade7-video-resources.md).
 
 ## Validation and generated output
 
