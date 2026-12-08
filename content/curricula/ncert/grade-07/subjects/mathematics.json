@@ -6,7 +6,7 @@
   "subjectName": "Mathematics",
   "academicYear": "2026–27",
   "language": "English",
-  "textbookTitle": "Ganita Prakash — Part I (NCERT)",
+  "textbookTitle": "Ganita Prakash (Parts I & II, NCERT)",
   "textbookUrl": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
   "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
   "verificationStatus": "verified",
@@ -396,6 +396,98 @@
       "url": "https://www.youtube.com/watch?v=9o79e7Vt4NI",
       "status": "source-listed; preview before use",
       "sourceUrl": "https://nvsecontent.com/math/class-7/video-lesson-part-2/"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "mathematics-chapter-01",
+      "number": 1,
+      "title": "Large Numbers Around Us",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "mathematics-chapter-02",
+      "number": 2,
+      "title": "Arithmetic Expressions",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "mathematics-chapter-03",
+      "number": 3,
+      "title": "A Peek Beyond the Point",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "mathematics-chapter-04",
+      "number": 4,
+      "title": "Expressions using Letter-Numbers",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "mathematics-chapter-05",
+      "number": 5,
+      "title": "Parallel and Intersecting Lines",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "mathematics-chapter-06",
+      "number": 6,
+      "title": "Number Play",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "mathematics-chapter-07",
+      "number": 7,
+      "title": "A Tale of Three Intersecting Lines",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "mathematics-chapter-08",
+      "number": 8,
+      "title": "Working with Fractions",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "mathematics-chapter-09",
+      "number": 9,
+      "title": "Geometric Twins",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "mathematics-chapter-10",
+      "number": 10,
+      "title": "Operations with Integers",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "mathematics-chapter-11",
+      "number": 11,
+      "title": "Finding Common Ground",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "mathematics-chapter-12",
+      "number": 12,
+      "title": "Another Peek Beyond the Point",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "mathematics-chapter-13",
+      "number": 13,
+      "title": "Connecting the Dots...",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "mathematics-chapter-14",
+      "number": 14,
+      "title": "Constructions and Tilings",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "mathematics-chapter-15",
+      "number": 15,
+      "title": "Finding the Unknown",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
     }
   ]
 }
