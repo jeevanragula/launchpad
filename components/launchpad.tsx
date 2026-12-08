@@ -157,8 +157,8 @@ export default function Launchpad() {
     const timer = window.setTimeout(async () => {
       setSyncing(true);
       try {
-        await setDoc(doc(db, "users", user.uid, "launchpad", "grade6"), {
-          topics: store.topics, schemaVersion: 3, updatedAt: serverTimestamp()
+        await setDoc(doc(db, "families", "launchpad", "learners", user.uid), {
+          topics: store.topics, email: user.email, displayName: user.displayName, schemaVersion: 3, updatedAt: serverTimestamp()
         }, { merge: true });
         setAuthMessage("All progress saved");
       } catch (error) {
@@ -173,6 +173,7 @@ export default function Launchpad() {
   }))) : [], [curriculum]);
   const getState = useCallback((id: string) => ({ ...defaultTopic(), ...(store.topics[id] || {}) }), [store]);
   const updateTopic = (id: string, patch: Partial<TopicRecord>) => {
+    if (isParent) { setNotice("Parent view is read-only. Sign in with the learner account to update progress."); return; }
     setStore(prev => {
       const old = { ...defaultTopic(), ...(prev.topics[id] || {}) };
       return { topics: { ...prev.topics, [id]: { ...old, ...patch, _updatedAt: Date.now() } } };
