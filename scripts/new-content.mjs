@@ -24,6 +24,7 @@ if (fs.existsSync(destination)) throw new Error("Lesson already exists: " + path
 const titleFromSlug = (value) => value.split("-").map(part => part[0].toUpperCase() + part.slice(1)).join(" ");
 const subjectNames = { mathematics: "Mathematics", science: "Science", "social-science": "Social Science", english: "English" };
 let topicId = args["existing-topic-id"] || "";
+let resolvedChapterId = args["chapter-id"] || args.chapter;
 if (!topicId && args.board === "ncert" && grade === 6) {
   const curriculumDirectory = path.join(root, "content", "curricula", "ncert", "grade-06");
   const runtimePath = path.join(curriculumDirectory, "runtime.js");
@@ -71,6 +72,7 @@ if (!topicId && args.board === "ncert" && grade === 6) {
   }
 
   if (chapter.subject !== subjectName) throw new Error("The selected chapter belongs to " + chapter.subject + ", not " + subjectName + ".");
+  resolvedChapterId = chapter.id;
   if (chapter.topics.some(topic => topic[0].toLowerCase() === topicTitle.toLowerCase())) throw new Error("A topic with this title already exists in the selected chapter.");
   topicId = chapter.id + "-" + chapter.topics.length;
   additions.topics.push({ chapterId: chapter.id, topic: [topicTitle, points, null] });
@@ -86,7 +88,7 @@ template.title = args["topic-title"] || titleFromSlug(args.topic);
 template.boardId = args.board;
 template.grade = grade;
 template.subjectId = args.subject;
-template.chapterId = args.chapter;
+template.chapterId = resolvedChapterId;
 template.topicId = topicId;
 fs.mkdirSync(lessonDirectory, { recursive: true });
 fs.writeFileSync(destination, JSON.stringify(template, null, 2) + "\n");
