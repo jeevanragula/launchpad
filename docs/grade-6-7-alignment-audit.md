@@ -5,9 +5,9 @@ Scope: canonical NCERT grade manifests, Grade 7 topic guides, chapter relationsh
 
 ## Structural alignment
 
-Grades 6 and 7 share the same source-of-truth pattern: board → grade manifest → one subject JSON per subject → topic-level learning records. Grade 7 has eight subject files and Grade 6 has four core subjects. The broader Grade 7 subject set is intentional; optional subjects should not be mistaken for a claim that every school offers them.
+Grades 6 and 7 share the same source-of-truth pattern: board → grade manifest → one subject JSON per subject → topic-level learning records. Grade 7 has ten separate subject files and Grade 6 has four core subjects. Art Education, Physical Education & Well-being, and Vocational Education are separate curricular areas rather than one combined subject. The broader Grade 7 subject set is intentional; optional subjects should not be mistaken for a claim that every school offers them.
 
-Grade 7 now has 76 topic records across eight subjects. Every topic has a subject-specific description, learning objectives, examples, misconceptions and an activity. Manifest counts and topic IDs are checked against the subject files.
+Grade 7 now has 80 topic records across ten subjects. Every topic has a subject-specific description, learning objectives, examples, misconceptions and an activity. Manifest counts and topic IDs are checked against the subject files.
 
 | Subject | Topics | Chapter inventory | Topic-to-chapter links | Topic video links |
 |---|---:|---:|---:|---:|
@@ -18,9 +18,11 @@ Grade 7 now has 76 topic records across eight subjects. Every topic has a subjec
 | Hindi | 6 skill strands | Not supplied | Not applicable | 10 chapter / 0 topic |
 | Sanskrit | 8 skill strands | Not supplied | Not applicable | 21 chapter / 0 topic |
 | Computational Thinking & AI | 8 skill strands | Not a textbook chapter inventory | Not applicable | 0 direct videos; official handbook linked |
-| Arts, PE & Vocational Education | 9 skill strands | Not supplied | Not applicable | 0 direct videos; official PE textbook and resource directories linked |
+| Art Education | 4 skill strands | Not supplied | Not applicable | 0 direct videos; resource directory linked |
+| Physical Education & Well-being | 6 topics | 6 Khel Yatra units | 6 | 0 direct videos; official NCERT textbook linked |
+| Vocational Education | 3 skill strands | Not supplied | Not applicable | 0 direct videos; resource directory linked |
 
-For Mathematics, the 15 topic guides now follow the 15 Ganita Prakash chapter titles. For Science and Social Science, the 12 topic guides follow the listed 12-chapter inventories. Chapter IDs are explicit in the topic records and displayed on the topic cards. The English strand remains a set of reading/writing/speaking skills; the 15 literature chapter titles are shown separately rather than inventing a false one-to-one mapping. Hindi and Sanskrit chapter inventories remain unfilled until the prescribed textbook edition is confirmed.
+For Mathematics, the 15 topic guides now follow the 15 Ganita Prakash chapter titles. For Science and Social Science, the 12 topic guides follow the listed 12-chapter inventories. Physical Education is split into its own subject file and mapped to the six Khel Yatra units. Chapter IDs are explicit in the topic records and displayed on the topic cards. The English strand remains a set of reading/writing/speaking skills; the 15 literature chapter titles are shown separately rather than inventing a false one-to-one mapping. Hindi and Sanskrit chapter inventories remain unfilled until the prescribed textbook edition is confirmed.
 
 ## Learning-resource policy
 
@@ -46,7 +48,7 @@ Grade 6 and Grade 7 now both have published NCERT reasoning banks. Grade 7 conta
 ## Validation performed
 
 - Compared all eight Grade 7 subject files with the Grade 7 curriculum manifest and mapping manifest.
-- Checked all 76 topic records have descriptions, objectives, examples, misconceptions and activities.
+- Checked all 80 topic records have descriptions, objectives, examples, misconceptions and activities.
 - Checked Mathematics, Science and Social Science topic-to-chapter IDs resolve to existing chapter records.
 - Checked direct video counts, learning-resource metadata, and duplicate examples/activities.
 - Checked all Grade 7 topic mapping keys exist and align to topic indices.
