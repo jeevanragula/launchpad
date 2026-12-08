@@ -38,9 +38,19 @@
       "count": 8
     },
     {
-      "subject": "arts-pe-vocational-education",
-      "file": "arts-pe-vocational-education.json",
-      "count": 9
+      "subject": "art-education",
+      "file": "art-education.json",
+      "count": 4
+    },
+    {
+      "subject": "physical-education-wellbeing",
+      "file": "physical-education-wellbeing.json",
+      "count": 6
+    },
+    {
+      "subject": "vocational-education",
+      "file": "vocational-education.json",
+      "count": 3
     }
   ]
 }
