@@ -19,7 +19,7 @@ import {
   doc, getDoc, getFirestore, setDoc, serverTimestamp, collection, getDocs, type Firestore
 } from "firebase/firestore";
 
-type TopicRecord = { status?: string; steps?: boolean[]; notes?: string; _updatedAt?: number; confidence?: number; reviewAt?: number; lastReviewed?: number; dailyDone?: string; lastQuizScore?: number; lastQuizAt?: number };
+type LessonProgress = { stage?: number; answers?: Record<string, string>; checked?: Record<string, boolean>; reflection?: string; masteryScore?: number; masteredAt?: number };\ntype TopicRecord = { lessonProgress?: LessonProgress; status?: string; steps?: boolean[]; notes?: string; _updatedAt?: number; confidence?: number; reviewAt?: number; lastReviewed?: number; dailyDone?: string; lastQuizScore?: number; lastQuizAt?: number };
 type Store = { topics: Record<string, TopicRecord> };
 type FamilyProfile = { id: string; email?: string; displayName?: string; topics: Record<string, TopicRecord> };
 type CuratedTopicResources = {
@@ -365,7 +365,7 @@ export default function Launchpad() {
   const currentAssessment = currentTopic ? resourceCatalog[currentTopic.id]?.assessment : undefined;
   const currentTopicExams = currentTopic ? (topicExamMap[currentTopic.id]?.exams || []).map(x => ({ ...x, exam: examCatalog.find(e => e.id === x.examId) })).filter(x => x.exam) : [];
   const currentQuizScore = currentAssessment ? currentAssessment.questions.filter(q => quizAnswers[q.id] === q.answer).length : 0;
-  const topicDetail = currentTopic ? (
+  const topicDetail = currentTopic?.id === "m7-1" ? <GradeSixLearningLoop progress={getState(currentTopic.id).lessonProgress} onProgressChange={(lessonProgress) => updateTopic(currentTopic.id, { lessonProgress })} readOnly={isParent} /> : currentTopic ? (
     <div className="topic-detail">
       <button className="back-link" onClick={() => setTopicId(null)}><ArrowLeft size={16}/> Back to chapter</button>
       <div className="detail-head">

@@ -65,4 +65,9 @@ fs.writeFileSync(path.join(reasoningOut,"index.json"),JSON.stringify({
   schemaVersion:1,generatedAt:new Date().toISOString(),
   banks:reasoningBanks.sort((a,b)=>a.grade-b.grade||a.title.localeCompare(b.title))
 },null,2)+"\n");
-console.log("Generated runtime catalogues, including "+reasoningBanks.length+" published reasoning bank(s).");
+// Publish structured lessons from canonical content. The app consumes only generated output.
+const lessonsSource=path.join(base,"lessons");
+const lessonsOutput=path.join(out,"lessons");
+fs.rmSync(lessonsOutput,{recursive:true,force:true});
+if(fs.existsSync(lessonsSource)) fs.cpSync(lessonsSource,lessonsOutput,{recursive:true});
+console.log("Generated runtime catalogues, including "+reasoningBanks.length+" published reasoning bank(s) and structured lessons.");

@@ -15,7 +15,7 @@ Priority is not approval. Proposed items must pass spec readiness review before 
 
 | ID | Priority | Work item / outcome | Status | Spec |
 | --- | --- | --- | --- | --- |
-| LP-LEARN-001 | P0 | Prove one complete Grade 6 Mathematics learning loop with objective-based mastery | Proposed | [Spec](../specs/active/LP-LEARN-001-grade-6-learning-loop.md) |
+| LP-LEARN-001 | P0 | Prove one complete Grade 6 Mathematics learning loop with objective-based mastery | In progress | [Spec](../specs/active/LP-LEARN-001-grade-6-learning-loop.md) |
 | LP-VIDEO-001 | P1 | Audit and verify Grade 6/7 educational video narration, relevance and quality | Proposed | [Spec](../specs/active/LP-VIDEO-001-video-verification.md) |
 | LP-EXAM-001 | P1 | Audit exam/calendar coverage and improve lifecycle, eligibility and freshness | Proposed | [Spec](../specs/active/LP-EXAM-001-exam-calendar.md) |
 

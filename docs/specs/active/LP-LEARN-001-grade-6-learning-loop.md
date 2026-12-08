@@ -1,6 +1,6 @@
 # LP-LEARN-001 — Grade 6 learning loop and mastery pilot
 
-> Status: Proposed  
+> Status: In progress  
 > Priority: P0  
 > Owner: TBD  
 > Created: 2026-12-09  
@@ -11,7 +11,7 @@
 
 Launchpad has curriculum/topic catalogues, learning resources and reasoning practice, but the product needs a coherent end-to-end learning experience that helps a learner understand a concept, practise it, apply it independently and see what they have mastered. The planning direction is to prove one complete learning loop before expanding breadth indiscriminately.
 
-Grade 6 Mathematics is the proposed pilot. Select a topic only after inspecting the existing canonical content and prerequisite relationships; fractions were discussed as an example, not a locked choice.
+Grade 6 Mathematics is the proposed pilot. Select a topic only after inspecting the existing canonical content and prerequisite relationships; Equivalent fractions (`m7-1`) is selected for the pilot because the current Grade 6 Mathematics catalogue defines three assessable objectives, the topic has a direct Khan Academy lesson mapping, and visual fraction models make reasoning observable.
 
 ## 2. Goals and success measures
 
@@ -109,15 +109,15 @@ The pilot must include objectives, prerequisites, concept explanation, worked ex
 
 | Question | Why it matters | Resolution / status |
 | --- | --- | --- |
-| Which Grade 6 Mathematics topic is the best pilot? | Must be grounded in existing content and prerequisites | Open |
+| Which Grade 6 Mathematics topic is the best pilot? | Must be grounded in existing content and prerequisites | Resolved: Equivalent fractions (`m7-1`) |
 | What are the mastery thresholds and retry rules? | Prevent arbitrary mastery labels | Open |
 | What learner/parent progress detail is already supported? | Avoid duplicate or incompatible persistence | Open |
 | What age-appropriate usability test will be used? | Defines acceptance evidence | Open |
 
 ## 11. Implementation plan
 
-- [ ] **TASK-01:** Audit existing Grade 6 Mathematics content schemas, topic guides, question formats, UI and progress persistence.
-- [ ] **TASK-02:** Recommend one pilot topic and document prerequisites and learning objectives.
+- [x] **TASK-01:** Audit existing Grade 6 Mathematics content schemas, topic guides, question formats, UI and progress persistence.
+- [x] **TASK-02:** Select equivalent fractions (`m7-1`); document prerequisite checks and three learning objectives.
 - [ ] **TASK-03:** Finalise lesson schema and representative content; add validation.
 - [ ] **TASK-04:** Implement the learner journey using existing UI patterns.
 - [ ] **TASK-05:** Implement practice evaluation, explanations, hints and remediation.
@@ -157,6 +157,6 @@ Pilot one topic behind the existing navigation/content conventions. Do not remov
 ## Related work
 
 - Backlog: `docs/backlog/README.md`
-- SDD process: `docs/spec-driven-development.md`
+- SDD process: `docs/development/spec-driven-development.md`
 - Content authoring: `content/README.md`
-- Grade alignment: `docs/grade-6-7-alignment-audit.md`
+- Grade alignment: `docs/quality/grade-6-7-alignment-audit.md`

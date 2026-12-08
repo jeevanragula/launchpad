@@ -16,6 +16,20 @@ const gradeTopicMap = read("../public/topic-exam-map-7-12.json").topics;
 const curriculumSource = fs.readFileSync(new URL("../public/data.js", import.meta.url), "utf8");
 
 const errors = [];
+
+const structuredLesson = read("../content/lessons/ncert/grade-06/mathematics/equivalent-fractions.json");
+if (structuredLesson.grade !== 6 || structuredLesson.topicId !== "m7-1") errors.push("Equivalent fractions pilot lesson must map to Grade 6 topic m7-1");
+const objectiveIds = new Set((structuredLesson.objectives || []).map(x => x.id));
+for (const stage of ["guidedPractice", "independentPractice", "mastery"]) {
+  const ids = structuredLesson[stage].map(q => q.id);
+  if (new Set(ids).size !== ids.length) errors.push("Structured lesson has duplicate question IDs in " + stage);
+  for (const q of structuredLesson[stage]) {
+    if (!q.options?.includes(q.answer)) errors.push("Structured lesson question " + q.id + " has an answer outside its options");
+    if (!q.explanation || !objectiveIds.has(q.objectiveId)) errors.push("Structured lesson question " + q.id + " has missing explanation or unknown objective");
+  }
+}
+if (structuredLesson.mastery.length !== structuredLesson.masteryRule.totalQuestions) errors.push("Structured lesson mastery question count does not match its mastery rule");
+
 const grade6Manifest = read("../content/curricula/ncert/grade-06/manifest.json");
 if (grade6Manifest.grade !== 6 || grade6Manifest.subjects.length !== 4) errors.push("Grade 6 manifest must define four core subject files");
 for (const entry of grade6Manifest.subjects) {

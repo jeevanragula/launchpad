@@ -14,7 +14,7 @@ See [Spec-driven development](../development/spec-driven-development.md) for the
 
 | ID | Specification | Priority | Status |
 | --- | --- | --- | --- |
-| LP-LEARN-001 | [Grade 6 learning loop and mastery pilot](active/LP-LEARN-001-grade-6-learning-loop.md) | P0 | Proposed |
+| LP-LEARN-001 | [Grade 6 learning loop and mastery pilot](active/LP-LEARN-001-grade-6-learning-loop.md) | P0 | In progress |
 | LP-VIDEO-001 | [English-language educational video verification](active/LP-VIDEO-001-video-verification.md) | P1 | Proposed |
 | LP-EXAM-001 | [Exam calendar and lifecycle completeness](active/LP-EXAM-001-exam-calendar.md) | P1 | Proposed |
 
