@@ -4,8 +4,8 @@ An open-source, child-first learning platform for families. Launchpad combines c
 
 ## Project status
 
-- Grade 6 is the primary implemented learning experience.
-- Grades 7–12 have curriculum discovery and exam-pathway catalogues; these are not complete lesson libraries.
+- Grades 6 and 7 use the shared board → grade → subject → topic structure. Grade 6 remains the primary learning experience; Grade 7 now includes topic learning guides, chapter inventories and linked video resources.
+- Grades 8–12 currently provide curriculum discovery and exam-pathway catalogues, not complete lesson libraries.
 - NCERT/CBSE is the first populated board. Telangana State Board, ICSE/ISC and Cambridge IGCSE are registered as expansion targets, not claims of complete coverage.
 - Logical reasoning is a separate learning strand. The currently published question bank is NCERT Grade 6 (approximately ages 10–12).
 - Learning questions and explanations should be original. Public syllabi may inform skill selection, but proprietary worksheets and past papers must not be copied.
@@ -58,7 +58,7 @@ Generated files under `public/` are build output. Edit canonical source files un
 | `firestore.rules` | Firestore security rules |
 | `netlify.toml` | Netlify build/export configuration |
 
-Detailed content paths and the Grade 6 legacy layout are documented in [Content authoring](content/README.md).
+All grades use a grade manifest and one subject JSON file per subject. Grade 6's former runtime JavaScript catalogue is now generated from the same canonical subject files. See [Content authoring](content/README.md).
 
 ## Technology
 
