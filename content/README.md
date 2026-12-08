@@ -25,11 +25,15 @@ Content is independent of the React UI. The same lesson model can be rendered in
 
 ## Add a new lesson without changing application code
 
-Run:
+For a new Grade 6 NCERT topic in an existing chapter:
 
 ```bash
-npm run content:new -- --board=ncert --grade=6 --subject=mathematics --chapter=fractions --topic=equivalent-fractions
+npm run content:new -- --board=ncert --grade=6 --subject=mathematics --chapter=fractions --topic=fraction-word-problems
 ```
+
+The command adds the topic to `curricula/ncert/grade-06/additions.json` and creates its draft lesson file. The build merges the curriculum addition into the learner catalogue automatically.
+
+To add a topic under a new chapter, provide `--chapter-title`, `--subject-name` and optionally `--chapter-number`, `--chapter-summary` and `--textbook-url`. To author a lesson for a topic that already exists, pass `--existing-topic-id` (for example `--existing-topic-id=m7-1`) so the command does not add a duplicate curriculum topic.
 
 The command creates a draft JSON file under the matching board/grade/subject directory. Complete the lesson fields, then set its status to `review`. Run:
 
