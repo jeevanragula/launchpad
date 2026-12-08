@@ -41,6 +41,7 @@ type PopularTopicGroup = { id: string; name: string; topics: string[]; exams: st
 type ReasoningSkill = { id: string; name: string; description: string };
 type ReasoningQuestion = { id: string; skill: string; difficulty: "foundation" | "core" | "challenge"; type: string; prompt: string; options: string[]; answer: string; explanation: string; hint?: string; whyPrompt: string; estimatedMinutes: number };
 type ReasoningBank = { id: string; title: string; grade: number; ageRange: { min: number; max: number }; description: string; skills: ReasoningSkill[]; questions: ReasoningQuestion[]; sourceReferences: { id: string; title: string; url: string; use: string }[] };
+type ReasoningBankIndex = { banks: { id: string; title: string; boardId: string; grade: number; ageRange: { min: number; max: number }; path: string }[] };
 
 type Curriculum = { subjects: { name: string; book: string; chapters: number; course?: string | null }[]; chapters: Chapter[]; resources: { mathCourse: string; ciet: string } };
 type GradeSubject = { id: string; name: string; book: string; topics: string[]; textbookUrl: string; syllabusUrl: string; sourceStatus: string; chapterTitles?: string[]; chapterInventoryStatus?: string; verifiedSourceUrl?: string };
@@ -112,6 +113,8 @@ export default function Launchpad() {
   const [isParent, setIsParent] = useState(false);
   const [familyProfiles, setFamilyProfiles] = useState<FamilyProfile[]>([]);
   const [viewingLearnerId, setViewingLearnerId] = useState<string | null>(null);
+  const [reasoningCatalog, setReasoningCatalog] = useState<ReasoningBankIndex | null>(null);
+  const [reasoningGrade, setReasoningGrade] = useState(6);
   const [reasoningBank, setReasoningBank] = useState<ReasoningBank | null>(null);
   const [reasoningSkill, setReasoningSkill] = useState("all");
   const [reasoningAnswers, setReasoningAnswers] = useState<Record<string, string>>({});
@@ -120,12 +123,23 @@ export default function Launchpad() {
 
   useEffect(() => {
     let active = true;
-    fetch("/reasoning/ncert/grade-06.json")
+    fetch("/reasoning/index.json")
       .then(response => response.ok ? response.json() : null)
-      .then(data => { if (active) setReasoningBank(data); })
-      .catch(() => { if (active) setReasoningBank(null); });
+      .then(data => { if (active) setReasoningCatalog(data); })
+      .catch(() => { if (active) setReasoningCatalog(null); });
     return () => { active = false; };
   }, []);
+
+  useEffect(() => {
+    let active = true;
+    const entry = reasoningCatalog?.banks.find(bank => bank.grade === reasoningGrade && bank.boardId === "ncert");
+    if (!entry) { setReasoningBank(null); return () => { active = false; }; }
+    fetch(entry.path)
+      .then(response => response.ok ? response.json() : null)
+      .then(data => { if (active) { setReasoningBank(data); setReasoningSkill("all"); setReasoningAnswers({}); setReasoningHints({}); } })
+      .catch(() => { if (active) setReasoningBank(null); });
+    return () => { active = false; };
+  }, [reasoningCatalog, reasoningGrade]);
 
   useEffect(() => {
     const local = readLocal();
@@ -416,8 +430,8 @@ export default function Launchpad() {
         <div className="revision-count"><Brain size={20}/><b>{correct.length}/{answered.length}</b><span>correct so far</span></div>
       </div>
       <section className="panel reasoning-intro">
-        <div><span className="section-kicker">YOUR CURRENT LEVEL</span><h2>Grade 6 · Ages 10–12</h2><p>{reasoningBank?.description || "Loading age-appropriate reasoning challenges…"}</p></div>
-        <div className="reasoning-meta"><b>{reasoningBank?.questions.length || 0}</b><span>original questions</span><b>{reasoningBank?.skills.length || 0}</b><span>thinking skills</span></div>
+        <div><span className="section-kicker">YOUR CURRENT LEVEL</span><h2>Grade {reasoningGrade} · Ages {reasoningBank?.ageRange.min ?? "—"}–{reasoningBank?.ageRange.max ?? "—"}</h2><p>{reasoningBank?.description || "Loading age-appropriate reasoning challenges…"}</p></div>
+        <label className="reasoning-grade-select">Grade <select value={reasoningGrade} onChange={event => setReasoningGrade(Number(event.target.value))}>{reasoningCatalog?.banks.filter(bank => bank.boardId === "ncert").map(bank => <option key={bank.grade} value={bank.grade}>Grade {bank.grade}</option>)}</select></label><div className="reasoning-meta"><b>{reasoningBank?.questions.length || 0}</b><span>original questions</span><b>{reasoningBank?.skills.length || 0}</b><span>thinking skills</span></div>
       </section>
       <div className="reasoning-skill-filters">
         <button className={cx("subject-tab", reasoningSkill === "all" && "active")} onClick={() => setReasoningSkill("all")}>All skills</button>
