@@ -44,7 +44,9 @@ type ReasoningBank = { id: string; title: string; grade: number; ageRange: { min
 type ReasoningBankIndex = { banks: { id: string; title: string; boardId: string; grade: number; ageRange: { min: number; max: number }; path: string }[] };
 
 type Curriculum = { subjects: { name: string; book: string; chapters: number; course?: string | null }[]; chapters: Chapter[]; resources: { mathCourse: string; ciet: string } };
-type GradeSubject = { id: string; name: string; book: string; topics: string[]; textbookUrl: string; syllabusUrl: string; sourceStatus: string; chapterTitles?: string[]; chapterInventoryStatus?: string; verifiedSourceUrl?: string };
+type GradeTopicDetail = { id: string; title: string; description?: string; learningObjectives?: string[]; examples?: string[]; misconceptions?: string[]; activities?: string[]; videos?: { title: string; provider: string; url: string; status?: string; sourceUrl?: string }[]; activityUrl?: string | null };
+type GradeChapterVideo = { title: string; provider: string; url: string; status?: string; sourceUrl?: string };
+type GradeSubject = { id: string; name: string; book: string; topics: string[]; topicDetails?: GradeTopicDetail[]; chapterVideos?: GradeChapterVideo[]; chapters?: { id: string; number: number; title: string; summary: string }[]; textbookUrl: string; syllabusUrl: string; sourceStatus: string; chapterTitles?: string[]; chapterInventoryStatus?: string; verifiedSourceUrl?: string };
 type GradeEntry = { grade: number; stage: string; academicYear: string; curriculumAuthority: string; status: string; subjects: GradeSubject[] };
 type GradeExam = { id: string; name: string; organiser: string; grades: string; category: string; subjects: string[]; url: string; syllabusUrl: string; status: string; topics: string[] };
 type GradeCatalogue = { grades: GradeEntry[]; officialResources: { title: string; url: string; description: string }[]; notes: string[] };
@@ -166,7 +168,7 @@ export default function Launchpad() {
       script.onerror = () => setNotice("Curriculum data could not be loaded. Please refresh.");
       document.head.appendChild(script);
     }
-    fetch("/grade-curricula-7-12.json").then(r => r.ok ? r.json() : null).then(data => { if (data?.grades) setGradeCatalogue(data as GradeCatalogue); }).catch(() => setGradeCatalogue(null));
+    fetch("/grade-curricula.json").then(r => r.ok ? r.json() : null).then(data => { if (data?.grades) setGradeCatalogue(data as GradeCatalogue); }).catch(() => setGradeCatalogue(null));
     fetch("/grade-exams-7-12.json").then(r => r.ok ? r.json() : null).then(data => { if (data?.exams) setGradeExamCatalogue(data as GradeExamCatalogue); }).catch(() => setGradeExamCatalogue(null));
     fetch("/topic-exam-map-7-12.json").then(r => r.ok ? r.json() : null).then(data => { if (data?.topics) setGradeTopicExamMap(data.topics as GradeTopicExamMap); }).catch(() => setGradeTopicExamMap({}));
     fetch("/resources.json").then(r => r.ok ? r.json() : null).then(data => {
@@ -518,24 +520,56 @@ export default function Launchpad() {
     const query = gradeSearch.trim().toLowerCase();
     const subjects = (grade?.subjects || []).filter(item => !query || (item.name + " " + item.book + " " + item.topics.join(" ")).toLowerCase().includes(query));
     const exams = (gradeExamCatalogue?.exams || []).filter(e => {
-      const match = e.grades.match(/\d+/g)?.map(Number) || [];
+      const match = e.grades.match(/\\d+/g)?.map(Number) || [];
       const gradeMatch = e.grades.includes("1–12") || e.grades.includes("1-12") || e.grades.includes("School students") || (match.length === 1 && selectedGrade === match[0]) || (match.length >= 2 && selectedGrade >= match[0] && selectedGrade <= match[match.length - 1]);
       return gradeMatch && (!query || (e.name + " " + e.organiser + " " + e.subjects.join(" ") + " " + e.topics.join(" ")).toLowerCase().includes(query));
     });
     return <div className="page-content">
-      <div className="page-heading"><div><div className="eyebrow">NCERT · CBSE · MIDDLE TO SENIOR SECONDARY</div><h1>Explore Grades 7–12</h1><p>Choose a grade to browse its subject pathways, learning topics, official textbooks and exam opportunities.</p></div></div>
+      <div className="page-heading"><div><div className="eyebrow">NCERT · CBSE · MIDDLE TO SENIOR SECONDARY</div><h1>Explore Grades 6–12</h1><p>Browse subject pathways, topic learning guides, videos, official textbooks and exam opportunities.</p></div></div>
       <section className="panel">
-        <div className="subject-tabs">{[7,8,9,10,11,12].map(g=><button key={g} className={cx("subject-tab",selectedGrade===g&&"active")} onClick={()=>{setSelectedGrade(g);setGradeSearch("");}}>{"Grade " + g}</button>)}</div>
+        <div className="subject-tabs">{[6,7,8,9,10,11,12].map(g=><button key={g} className={cx("subject-tab",selectedGrade===g&&"active")} onClick={()=>{setSelectedGrade(g);setGradeSearch("");}}>{"Grade " + g}</button>)}</div>
         {grade && <><div className="panel-title"><div><span className="section-kicker">{grade.stage.toUpperCase()} · {grade.academicYear}</span><h2>{"Grade " + grade.grade + " curriculum"}</h2></div><GraduationCap size={20}/></div>
           <p className="muted">{grade.status}</p><p className="muted tiny">{grade.curriculumAuthority}</p>
           <div className="search-box"><Search size={16}/><input value={gradeSearch} onChange={e=>setGradeSearch(e.target.value)} placeholder="Search subjects, books or topics…"/>{gradeSearch&&<button onClick={()=>setGradeSearch("")}><X size={14}/></button>}</div>
-          <div className="revision-list">{subjects.map(item=>{const completed=item.topics.filter((_,i)=>!!gradeProgress["g"+selectedGrade+"-"+item.id+"-"+i]).length;return <article className="revision-card" key={item.id}><div><span className="daily-subject">{item.name} · {completed}/{item.topics.length} topics explored</span><h3>{item.book}</h3><div className="goal-list">{item.topics.map((t,index)=>{const key="g"+selectedGrade+"-"+item.id+"-"+index;const mapped=gradeTopicExamMap["g"+selectedGrade+"-"+item.id+"-"+(index+1)];const names=(mapped?.connections||[]).map(c=>gradeExamCatalogue?.exams.find(e=>e.id===c.examId)?.name).filter(Boolean);return <div className="topic-exam-detail" key={t}><label className="grade-topic-progress"><input type="checkbox" checked={!!gradeProgress[key]} onChange={e=>setGradeProgress(prev=>({...prev,[key]:e.target.checked}))}/><span className="status-pill">{t}</span></label><details><summary>Exam connections</summary><small>{names.length ? names.join(" · ") : "No mapped exam pathway yet"}</small></details></div>;})}</div><small className="muted">{item.sourceStatus}</small>{item.chapterTitles?.length ? <details><summary>Verified chapter inventory ({item.chapterTitles.length})</summary><ol className="parent-tips">{item.chapterTitles.map((title,i)=><li key={i}>{title}</li>)}</ol></details> : null}{item.chapterInventoryStatus ? <small className="muted">{item.chapterInventoryStatus}</small> : null}{item.verifiedSourceUrl ? <small><a href={item.verifiedSourceUrl} target="_blank" rel="noreferrer">View NCERT source <ExternalLink size={12}/></a></small> : null}</div><div className="revision-actions"><a className="button button-primary" href={item.textbookUrl} target="_blank" rel="noreferrer">NCERT textbook PDFs <ExternalLink size={13}/></a><a className="button button-soft" href={item.syllabusUrl} target="_blank" rel="noreferrer">Official syllabus <ExternalLink size={13}/></a></div></article>;})}</div>
+          <div className="revision-list">{subjects.map(item=>{
+            const completed=item.topics.filter((_,i)=>!!gradeProgress["g"+selectedGrade+"-"+item.id+"-"+i]).length;
+            return <article className="revision-card" key={item.id}><div>
+              <span className="daily-subject">{item.name} · {completed}/{item.topics.length} topics explored</span><h3>{item.book}</h3>
+              <div className="goal-list">{item.topics.map((t,index)=>{
+                const key="g"+selectedGrade+"-"+item.id+"-"+index;
+                const detail=item.topicDetails?.[index];
+                const mapped=gradeTopicExamMap["g"+selectedGrade+"-"+item.id+"-"+(index+1)];
+                const names=(mapped?.connections||[]).map(c=>gradeExamCatalogue?.exams.find(e=>e.id===c.examId)?.name).filter(Boolean);
+                const searchUrl="https://www.youtube.com/results?search_query="+encodeURIComponent("NCERT Grade "+selectedGrade+" "+item.name+" "+t+" explained");
+                return <div className="topic-exam-detail" key={t}>
+                  <label className="grade-topic-progress"><input type="checkbox" checked={!!gradeProgress[key]} onChange={e=>setGradeProgress(prev=>({...prev,[key]:e.target.checked}))}/><span className="status-pill">{t}</span></label>
+                  {detail && <details><summary>Learning guide</summary><div className="parent-tips">
+                    {detail.description && <p>{detail.description}</p>}
+                    {detail.learningObjectives?.length ? <><b>By the end, you can</b><ul>{detail.learningObjectives.map(x=><li key={x}>{x}</li>)}</ul></> : null}
+                    {detail.examples?.length ? <><b>Examples to explore</b><ul>{detail.examples.map(x=><li key={x}>{x}</li>)}</ul></> : null}
+                    {detail.misconceptions?.length ? <><b>Watch out for</b><ul>{detail.misconceptions.map(x=><li key={x}>{x}</li>)}</ul></> : null}
+                    {detail.activities?.length ? <><b>Try this</b><ul>{detail.activities.map(x=><li key={x}>{x}</li>)}</ul></> : null}
+                  </div></details>}
+                  <div className="resource-row">
+                    {(detail?.videos||[]).map(video=><a key={video.url} href={video.url} target="_blank" rel="noreferrer"><Youtube size={14}/> {video.title}</a>)}
+                    <a href={searchUrl} target="_blank" rel="noreferrer"><Youtube size={14}/> Find YouTube lessons</a>
+                  </div>
+                  <details><summary>Exam connections</summary><small>{names.length ? names.join(" · ") : "No mapped exam pathway for this topic yet"}</small></details>
+                </div>;
+              })}</div>
+              <small className="muted">{item.sourceStatus}</small>
+              {item.chapterTitles?.length ? <details><summary>Chapter list ({item.chapterTitles.length})</summary><ol className="parent-tips">{item.chapterTitles.map((title,i)=><li key={i}>{title}</li>)}</ol></details> : null}
+              {item.chapterInventoryStatus ? <small className="muted">{item.chapterInventoryStatus}</small> : null}
+              {item.chapterVideos?.length ? <details><summary>Chapter video library ({item.chapterVideos.length})</summary><div className="revision-list">{item.chapterVideos.map(video=><div className="support-row" key={video.url}><div><b>{video.title}</b><small>{video.provider} · {video.status || "Preview before use"}</small></div><a href={video.url} target="_blank" rel="noreferrer">YouTube <ExternalLink size={12}/></a></div>)}</div></details> : null}
+              {item.verifiedSourceUrl ? <small><a href={item.verifiedSourceUrl} target="_blank" rel="noreferrer">View NCERT source <ExternalLink size={12}/></a></small> : null}
+            </div><div className="revision-actions"><a className="button button-primary" href={item.textbookUrl} target="_blank" rel="noreferrer">NCERT textbook PDFs <ExternalLink size={13}/></a><a className="button button-soft" href={item.syllabusUrl} target="_blank" rel="noreferrer">Official syllabus <ExternalLink size={13}/></a></div></article>;
+          })}</div>
         </>}
       </section>
-      <section className="panel"><div className="panel-title"><div><span className="section-kicker">COMPETITIONS & CAREER PATHWAYS</span><h2>{"Exams relevant to Grade " + selectedGrade}</h2></div><Target size={20}/></div>
+      {selectedGrade >= 7 && <section className="panel"><div className="panel-title"><div><span className="section-kicker">COMPETITIONS & CAREER PATHWAYS</span><h2>{"Exams relevant to Grade " + selectedGrade}</h2></div><Target size={20}/></div>
         <p className="muted">{gradeExamCatalogue?.note}</p>
         <div className="revision-list">{exams.map(e=><article className="revision-card" key={e.id}><div><span className="daily-subject">{e.organiser} · {e.category} · Grades {e.grades}</span><h3>{e.name}</h3><p>{e.status}</p><div className="goal-list">{e.topics.map(t=><span className="status-pill" key={t}>{t}</span>)}</div></div><div className="revision-actions"><a className="button button-primary" href={e.url} target="_blank" rel="noreferrer">Official website <ExternalLink size={13}/></a><a className="button button-soft" href={e.syllabusUrl} target="_blank" rel="noreferrer">Syllabus / rules <ExternalLink size={13}/></a></div></article>)}</div>
-      </section>
+      </section>}
       <section className="panel"><div className="panel-title"><div><span className="section-kicker">OFFICIAL SOURCES</span><h2>Textbooks and curriculum</h2></div><BookOpen size={20}/></div>
         <div className="revision-list">{(gradeCatalogue?.officialResources||[]).map(r=><div className="support-row" key={r.title}><div><b>{r.title}</b><small>{r.description}</small></div><a href={r.url} target="_blank" rel="noreferrer">Open <ExternalLink size={13}/></a></div>)}</div>
         <ul className="parent-tips">{(gradeCatalogue?.notes||[]).map(n=><li key={n}>{n}</li>)}</ul>
