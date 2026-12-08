@@ -59,7 +59,10 @@ for (const module of enrichment) {
 for (const gap of gaps) for (const examId of gap.sourceExamIds || []) if (!examIdSet.has(examId)) errors.push("Curriculum gap " + gap.topic + " references unknown exam " + examId);
 const textbookIds = textbooks.map(book => book.id);
 if (new Set(textbookIds).size !== textbookIds.length) errors.push("Duplicate NCERT textbook IDs");
-for (const book of textbooks) if (!book.officialUrl?.startsWith("https://")) errors.push("Textbook " + book.id + " has no HTTPS NCERT link");
+for (const book of textbooks) {
+  if (!book.officialUrl?.startsWith("https://")) errors.push("Textbook " + book.id + " has no HTTPS NCERT link");
+  if (book.chapterTitles && book.chapters !== book.chapterTitles.length) errors.push("Textbook " + book.id + " chapter count does not match its chapter list");
+}
 const popularTopicIds = popularTopics.map(group => group.id);
 if (new Set(popularTopicIds).size !== popularTopicIds.length) errors.push("Duplicate popular exam topic groups");
 for (const group of popularTopics) {
