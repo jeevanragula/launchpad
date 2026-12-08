@@ -552,6 +552,7 @@ export default function Launchpad() {
                   </div></details>}
                   <div className="resource-row">
                     {(detail?.videos||[]).map(video=><a key={video.url} href={video.url} target="_blank" rel="noreferrer"><Youtube size={14}/> {video.title}</a>)}
+                    <a href={"https://www.khanacademy.org/search?page_search_query="+encodeURIComponent(item.name+" "+t+" grade "+selectedGrade)} target="_blank" rel="noreferrer"><BookOpen size={14}/> Khan Academy lessons & practice</a>
                     <a href={searchUrl} target="_blank" rel="noreferrer"><Youtube size={14}/> Find YouTube lessons</a>
                   </div>
                   <details><summary>Exam connections</summary><small>{names.length ? names.join(" · ") : "No mapped exam pathway for this topic yet"}</small></details>
