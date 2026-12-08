@@ -6,6 +6,8 @@ const mapping = read("../public/topic-exam-map.json").topics;
 const enrichment = read("../public/enrichment-practice.json").modules;
 const gaps = read("../public/curriculum-gaps.json").gaps;
 const resources = read("../public/resources.json").topics;
+const textbooks = read("../public/textbooks.json").books;
+const popularTopics = read("../public/popular-exam-topics.json").categories;
 const curriculumSource = fs.readFileSync(new URL("../public/data.js", import.meta.url), "utf8");
 
 const errors = [];
@@ -55,5 +57,14 @@ for (const module of enrichment) {
   }
 }
 for (const gap of gaps) for (const examId of gap.sourceExamIds || []) if (!examIdSet.has(examId)) errors.push("Curriculum gap " + gap.topic + " references unknown exam " + examId);
+const textbookIds = textbooks.map(book => book.id);
+if (new Set(textbookIds).size !== textbookIds.length) errors.push("Duplicate NCERT textbook IDs");
+for (const book of textbooks) if (!book.officialUrl?.startsWith("https://")) errors.push("Textbook " + book.id + " has no HTTPS NCERT link");
+const popularTopicIds = popularTopics.map(group => group.id);
+if (new Set(popularTopicIds).size !== popularTopicIds.length) errors.push("Duplicate popular exam topic groups");
+for (const group of popularTopics) {
+  if (!group.topics?.length) errors.push("Popular topic group " + group.id + " is empty");
+  for (const examId of group.exams || []) if (!examIdSet.has(examId)) errors.push("Popular topic group " + group.id + " references unknown exam " + examId);
+}
 if (errors.length) { console.error(errors.join("\n")); process.exit(1); }
 console.log("Content validation passed: " + chapterMatches.length + " chapters, " + expectedIds.length + " topics, " + Object.keys(mapping).length + " mapped topics, " + exams.length + " exams, " + enrichment.length + " enrichment modules, " + enrichment.reduce((n, m) => n + m.questions.length, 0) + " questions, " + Object.keys(resources).length + " curated resource records.");
