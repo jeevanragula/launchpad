@@ -15,7 +15,7 @@
     "url": "https://ncert.nic.in/list-publication.php?ln=en",
     "reviewedAt": "2026-12-09"
   },
-  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority. Topic-level learning guides editorially revised on 2026-12-09; confirm the prescribed board syllabus and textbook edition before treating this outline as official.",
+  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority. Topic-level learning guides editorially revised on 2026-12-09; confirm the prescribed board syllabus and textbook edition before treating this outline as official. Added official textbook/curriculum links and source-listed learning resources on 2026-12-09; preview third-party directory videos before assigning.",
   "chapterTitles": [],
   "chapterInventoryStatus": null,
   "topics": [
@@ -170,6 +170,29 @@
         "Blocks remove the need to think logically about program order.",
         "A program that runs once is automatically correct."
       ]
+    }
+  ],
+  "learningResources": [
+    {
+      "provider": "CBSE",
+      "title": "Grade 7 CT & AI Student Handbook (2026–27)",
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain27/CTAI_Pri7SH_2026-27.pdf",
+      "alignment": "official-grade-handbook",
+      "note": "Official Grade 7 student handbook. Use it as the primary source for CT/AI topic sequence and activities."
+    },
+    {
+      "provider": "CBSE",
+      "title": "CT & AI curriculum and resource books",
+      "url": "https://cbseacademic.nic.in/ct-ai.html",
+      "alignment": "official-curriculum-and-resources",
+      "note": "Contains the 2026–27 curriculum, student/teacher resource books and webinar links for Grades 3–8."
+    },
+    {
+      "provider": "KVS eContent directory",
+      "title": "Grade 7 CTAI resource library",
+      "url": "https://nvsecontent.com/ctai/class-7/",
+      "alignment": "supplemental-teaching-resources",
+      "note": "Lists handbook files, chapter PPTs, teaching plans and worksheets. Check each item against the CBSE handbook."
     }
   ]
 }
