@@ -13,59 +13,425 @@
   "source": {
     "authority": "NCERT / CBSE",
     "url": "https://ncert.nic.in/list-publication.php?ln=en",
-    "reviewedAt": "2026-12-08"
+    "reviewedAt": "2026-12-09"
   },
-  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
-  "chapterTitles": [],
-  "chapterInventoryStatus": null,
+  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority.",
+  "chapterTitles": [
+    "Geographical Diversity of India",
+    "Understanding the Weather",
+    "Climates of India",
+    "New Beginnings: Cities and States",
+    "The Rise of Empires",
+    "The Age of Reorganisation",
+    "The Gupta Era",
+    "How the Land Becomes Sacred",
+    "Types of Governments",
+    "The Constitution of India",
+    "From Barter to Money",
+    "The Story of Indian Farming"
+  ],
+  "chapterInventoryStatus": "Partial chapter/video index only; do not treat this list as exhaustive or as an official NCERT contents transcription.",
   "topics": [
     {
       "id": "social-science-01",
-      "title": "Earth and maps"
+      "title": "Earth and maps",
+      "description": "Explore earth and maps using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "learningObjectives": [
+        "Locate and describe relevant places or physical features using maps.",
+        "Explain relationships between climate, landforms and human activity.",
+        "Use evidence to compare environments without stereotyping them."
+      ],
+      "examples": [
+        "Compare a coastal area with a plateau using a map.",
+        "Read a weather map and explain what its symbols show."
+      ],
+      "misconceptions": [
+        "Weather and climate mean the same thing.",
+        "Maps show every feature at the same scale and level of detail."
+      ],
+      "activities": [
+        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+      ],
+      "videos": [
+        {
+          "title": "Geographical Diversity of India",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=MIHrQtV4y1Y",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+        }
+      ]
     },
     {
       "id": "social-science-02",
-      "title": "Climate and weather"
+      "title": "Climate and weather",
+      "description": "Explore climate and weather using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "learningObjectives": [
+        "Locate and describe relevant places or physical features using maps.",
+        "Explain relationships between climate, landforms and human activity.",
+        "Use evidence to compare environments without stereotyping them."
+      ],
+      "examples": [
+        "Compare a coastal area with a plateau using a map.",
+        "Read a weather map and explain what its symbols show."
+      ],
+      "misconceptions": [
+        "Weather and climate mean the same thing.",
+        "Maps show every feature at the same scale and level of detail."
+      ],
+      "activities": [
+        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+      ],
+      "videos": [
+        {
+          "title": "Understanding the Weather",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=73dOhIoL8F0",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+        }
+      ]
     },
     {
       "id": "social-science-03",
-      "title": "Landforms"
+      "title": "Landforms",
+      "description": "Explore landforms using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "learningObjectives": [
+        "Locate and describe relevant places or physical features using maps.",
+        "Explain relationships between climate, landforms and human activity.",
+        "Use evidence to compare environments without stereotyping them."
+      ],
+      "examples": [
+        "Compare a coastal area with a plateau using a map.",
+        "Read a weather map and explain what its symbols show."
+      ],
+      "misconceptions": [
+        "Weather and climate mean the same thing.",
+        "Maps show every feature at the same scale and level of detail."
+      ],
+      "activities": [
+        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+      ],
+      "videos": [
+        {
+          "title": "Geographical Diversity of India",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=MIHrQtV4y1Y",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+        }
+      ]
     },
     {
       "id": "social-science-04",
-      "title": "Natural resources"
+      "title": "Natural resources",
+      "description": "Explore natural resources using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "learningObjectives": [
+        "Explain how people produce, exchange and use goods or services.",
+        "Compare needs, resources and choices in an economic setting.",
+        "Use a simple example to describe fairness and interdependence."
+      ],
+      "examples": [
+        "Compare barter with a money-based purchase.",
+        "Map how a local vegetable reaches a market."
+      ],
+      "misconceptions": [
+        "Money has value only because of the material it is made from.",
+        "Every economic activity is paid work."
+      ],
+      "activities": [
+        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+      ]
     },
     {
       "id": "social-science-05",
-      "title": "Early kingdoms and new ideas"
+      "title": "Early kingdoms and new ideas",
+      "description": "Explore early kingdoms and new ideas using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "learningObjectives": [
+        "Place events and developments in a chronological sequence.",
+        "Use material, written and oral sources to support an interpretation.",
+        "Recognise regional diversity and change over time."
+      ],
+      "examples": [
+        "Build a timeline from three historical sources.",
+        "Compare what an inscription and an artefact can reveal."
+      ],
+      "misconceptions": [
+        "A historical source is automatically unbiased.",
+        "A single dynasty or community represents the whole period."
+      ],
+      "activities": [
+        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+      ],
+      "videos": [
+        {
+          "title": "How the Land Becomes Sacred",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=BKsVY0DupCs",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+        }
+      ]
     },
     {
       "id": "social-science-06",
-      "title": "Medieval societies"
+      "title": "Medieval societies",
+      "description": "Explore medieval societies using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "learningObjectives": [
+        "Place events and developments in a chronological sequence.",
+        "Use material, written and oral sources to support an interpretation.",
+        "Recognise regional diversity and change over time."
+      ],
+      "examples": [
+        "Build a timeline from three historical sources.",
+        "Compare what an inscription and an artefact can reveal."
+      ],
+      "misconceptions": [
+        "A historical source is automatically unbiased.",
+        "A single dynasty or community represents the whole period."
+      ],
+      "activities": [
+        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+      ],
+      "videos": [
+        {
+          "title": "Types of Governments",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=8IT96o5WFTo",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+        }
+      ]
     },
     {
       "id": "social-science-07",
-      "title": "India’s cultural heritage"
+      "title": "India’s cultural heritage",
+      "description": "Explore india’s cultural heritage using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "learningObjectives": [
+        "Place events and developments in a chronological sequence.",
+        "Use material, written and oral sources to support an interpretation.",
+        "Recognise regional diversity and change over time."
+      ],
+      "examples": [
+        "Build a timeline from three historical sources.",
+        "Compare what an inscription and an artefact can reveal."
+      ],
+      "misconceptions": [
+        "A historical source is automatically unbiased.",
+        "A single dynasty or community represents the whole period."
+      ],
+      "activities": [
+        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+      ],
+      "videos": [
+        {
+          "title": "The Constitution of India",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=qUl015ATKr0",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+        }
+      ]
     },
     {
       "id": "social-science-08",
-      "title": "Diversity and inclusion"
+      "title": "Diversity and inclusion",
+      "description": "Explore diversity and inclusion using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "learningObjectives": [
+        "Identify the key people, places, institutions or processes involved.",
+        "Interpret a map, timeline, source or real-world example.",
+        "Explain how the topic affects communities and everyday life."
+      ],
+      "examples": [
+        "Use a local or Indian example to explore diversity and inclusion.",
+        "Compare two places, periods or viewpoints using evidence."
+      ],
+      "misconceptions": [
+        "A single source or viewpoint tells the whole story.",
+        "A broad pattern applies identically to every region and community."
+      ],
+      "activities": [
+        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+      ]
     },
     {
       "id": "social-science-09",
-      "title": "State government"
+      "title": "State government",
+      "description": "Explore state government using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "learningObjectives": [
+        "Describe the roles of institutions and levels of government.",
+        "Explain how rules, rights and representation support democracy.",
+        "Apply civic ideas to a realistic community situation."
+      ],
+      "examples": [
+        "Trace how a local issue can be raised with a public body.",
+        "Identify a right and a responsibility in a school scenario."
+      ],
+      "misconceptions": [
+        "Democracy is only about voting.",
+        "A constitution is only a list of government offices."
+      ],
+      "activities": [
+        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+      ],
+      "videos": [
+        {
+          "title": "The Story of Indian Farming",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=??",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+        }
+      ]
     },
     {
       "id": "social-science-10",
-      "title": "Democracy and equality"
+      "title": "Democracy and equality",
+      "description": "Explore democracy and equality using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "learningObjectives": [
+        "Describe the roles of institutions and levels of government.",
+        "Explain how rules, rights and representation support democracy.",
+        "Apply civic ideas to a realistic community situation."
+      ],
+      "examples": [
+        "Trace how a local issue can be raised with a public body.",
+        "Identify a right and a responsibility in a school scenario."
+      ],
+      "misconceptions": [
+        "Democracy is only about voting.",
+        "A constitution is only a list of government offices."
+      ],
+      "activities": [
+        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+      ]
     },
     {
       "id": "social-science-11",
-      "title": "Markets and livelihoods"
+      "title": "Markets and livelihoods",
+      "description": "Explore markets and livelihoods using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "learningObjectives": [
+        "Explain how people produce, exchange and use goods or services.",
+        "Compare needs, resources and choices in an economic setting.",
+        "Use a simple example to describe fairness and interdependence."
+      ],
+      "examples": [
+        "Compare barter with a money-based purchase.",
+        "Map how a local vegetable reaches a market."
+      ],
+      "misconceptions": [
+        "Money has value only because of the material it is made from.",
+        "Every economic activity is paid work."
+      ],
+      "activities": [
+        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+      ]
     },
     {
       "id": "social-science-12",
-      "title": "Money and banking"
+      "title": "Money and banking",
+      "description": "Explore money and banking using maps, timelines, examples and multiple perspectives. Connect what you learn to people, places and decisions in society.",
+      "learningObjectives": [
+        "Explain how people produce, exchange and use goods or services.",
+        "Compare needs, resources and choices in an economic setting.",
+        "Use a simple example to describe fairness and interdependence."
+      ],
+      "examples": [
+        "Compare barter with a money-based purchase.",
+        "Map how a local vegetable reaches a market."
+      ],
+      "misconceptions": [
+        "Money has value only because of the material it is made from.",
+        "Every economic activity is paid work."
+      ],
+      "activities": [
+        "Create a one-page visual summary using a map, timeline or comparison table and cite the evidence used."
+      ]
+    }
+  ],
+  "chapterVideos": [
+    {
+      "title": "Geographical Diversity of India",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=MIHrQtV4y1Y",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+    },
+    {
+      "title": "Understanding the Weather",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=73dOhIoL8F0",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+    },
+    {
+      "title": "Climates of India",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=9KefwNra5Ic",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+    },
+    {
+      "title": "New Beginnings: Cities and States",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=tsrLbxhU_E8",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+    },
+    {
+      "title": "The Rise of Empires",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=Udy2RXR9tLE",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+    },
+    {
+      "title": "The Age of Reorganisation",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=W8ebK7Nastc",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+    },
+    {
+      "title": "The Gupta Era",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=iEc8aIiL1j8",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+    },
+    {
+      "title": "How the Land Becomes Sacred",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=BKsVY0DupCs",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+    },
+    {
+      "title": "Types of Governments",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=8IT96o5WFTo",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+    },
+    {
+      "title": "The Constitution of India",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=qUl015ATKr0",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+    },
+    {
+      "title": "From Barter to Money",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=usBIhj2Mu_E",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+    },
+    {
+      "title": "The Story of Indian Farming",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=usBIhj2Mu_E",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
     }
   ]
 }
