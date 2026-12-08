@@ -1,11 +1,13 @@
-# Launchpad — child-first NCERT learning companion
+# Launchpad — child-first learning platform
 
-Launchpad is evolving from a topic tracker into a guided learning space for children and a calm progress companion for parents.
+Launchpad is a guided learning platform for children, with a family progress companion and a content system designed to grow across boards, grades, subjects, languages and learning formats.
 
 ## Product principles
 
 - Understanding matters more than ticking a box.
-- Every topic should have a clear path: read, watch, explore, practise, explain and review.
+- A daily session focuses on one concept and takes about 20–30 minutes.
+- A learner demonstrates mastery through explanation, transfer and spaced revisit—not confidence alone.
+- Content is independent of UI code. New lessons are added as structured content, not React changes.
 - Curriculum references and external resources must be verified; never invent textbook page numbers, video IDs or lesson links.
 - Children control their learning pace. Parent visibility is limited to learning progress, not surveillance.
 - Local progress works without an account. Family cloud sync is optional.
@@ -17,6 +19,7 @@ Launchpad is evolving from a topic tracker into a guided learning space for chil
 - Firebase Authentication (Google provider)
 - Cloud Firestore for per-learner progress
 - Netlify static export (out/)
+- Version-controlled JSON content with generated public catalogues
 
 ## Run locally
 
@@ -51,41 +54,56 @@ In Firebase Console:
 
 The Firestore data model is families/launchpad/learners/{uid}. Learners can read and write only their own progress. Approved parent accounts can read learner progress for the parent view. The parent view is read-only. The rules intentionally deny access until the placeholder emails are replaced.
 
-## Current learning experience
+## Learning experience
 
-- Daily learning plan with adjustable study-time target
 - Grade 6 subject and chapter explorer
-- Topic-level learning goals, notes and self-reflection
-- Resource shelf for NCERT, Khan Academy, DIKSHA, video discovery and interactive science resources
-- Self-reported confidence and spaced revision reminders
+- Topic learning goals, reflection and formative questions
+- Resource shelf for NCERT, Khan Academy, DIKSHA and discovery resources
+- Confidence and spaced revision reminders
 - Parent learning snapshot with subject-level progress and topics that may need support
 - Local-first persistence and optional family cloud sync
 
-## Content quality and honest limitations
+## Extensible content system
 
-The Grade 6 curriculum currently contains four subjects, 41 chapters/units and 124 topics. Existing curriculum data is preserved in public/data.js. Curated topic-level resource overrides live in public/resources.json and are loaded by the app.
+The canonical content source lives under `content/`. Curriculum alignment and teaching material are separate:
 
-The first curated resource pilot is Equivalent Fractions (m7-1): it has a direct Khan Academy Grade 6 video lesson, a supplementary Khan Academy article, a direct Fractions course mapping and a five-question formative check with explanations. The NCERT chapter entry point is mapped, but the exact printed page and topic-page range are still pending verification. Not every other topic yet has a verified individual video, article, Khan Academy lesson, NCERT printed-page range or exercise mapping. The interface labels discovery searches and chapter-level links honestly rather than presenting them as vetted resources. These mappings require editorial verification against the official 2026–27 textbooks and the live resource pages.
+- Board → grade → subject → chapter → topic defines curriculum structure.
+- One lesson JSON file per concept defines explanation, worked examples, misconceptions, graded practice, explain-back prompts, activities and spaced mastery criteria.
+- Resources and exam/skill mappings are separate optional metadata.
+- Stable IDs protect learner progress when titles, languages or curriculum editions change.
 
-Khan Academy progress is not scraped. Scraping or automated extraction is not an appropriate integration. Launchpad links to learning resources and tracks its own topic progress and reflections. Any future progress import must use an officially supported export or integration.
+Add a lesson without changing application code:
 
-## Important product limitations
+~~~bash
+npm run content:new -- --board=ncert --grade=6 --subject=mathematics --chapter=fractions --topic=equivalent-fractions
+~~~
 
-- Grade 6 is the only active curriculum at this stage. Grades 7–12 are not represented as complete.
-- The parent dashboard reads profiles in the configured Launchpad family. A child must sign in once to create their profile.
-- The daily plan is a starter recommendation, not yet a school timetable-aware planner.
-- Self-assessment is child-reported and should not be interpreted as an objective grade.
-- Firestore rules and environment variables must be configured before cloud sync is available.
+Complete the generated file, set it to `review`, then run `npm run validate:content`. After a human review, set `status` to `published` and record the reviewer/date. The build emits only published lessons into `public/lessons/`. See [content authoring guide](content/README.md).
 
-## Next content milestones
+An illustrative Equivalent Fractions lesson is included at `content/lessons/ncert/grade-06/mathematics/equivalent-fractions.json`. It remains a draft until an educator/parent review is recorded.
 
-1. Verify Grade 6 Mathematics NCERT page and exercise mappings.
-2. Curate one individual video and one age-appropriate reading resource per topic, with creator/publisher, duration and verification date.
-3. Map exact Khan Academy units, lessons and exercises where an accurate match exists.
-4. Add reviewed question banks, worked solutions and topic-level mastery checks.
-5. Expand the same quality standard across Science, Social Science and English before adding Grades 7–12.
+## Content quality
 
+A reviewable/published lesson must have:
+- A plain-language explanation and why-it-works explanation
+- At least one worked example
+- Foundation, application and challenge questions
+- Answers, explanations and a "why" prompt for each question
+- Explain-back prompts, activities and mastery criteria
+- Spaced review intervals and source/editorial metadata
 
-## Curriculum content
+Original teaching content should be preferred over volume. Do not copy or re-host copyrighted textbooks or paid question banks.
 
-Canonical board-agnostic content lives in [`content/`](content/README.md), split by board, grade, subject and mapping. NCERT/CBSE is the first populated source. Telangana State Board, ICSE/ISC and Cambridge IGCSE are registered for future verified content. The product is learning-first: develop original explanations, examples, misconceptions, activities and practice beyond textbook chapter lists. Runtime catalogues are generated by `npm run build:content`.
+## Validation and CI
+
+~~~bash
+npm run validate:content
+npm run typecheck
+npm run build
+~~~
+
+GitHub Actions runs content validation, TypeScript checks and the production build on pushes and pull requests.
+
+## Current limitations
+
+The existing child and parent screens are being migrated incrementally to consume the new lesson catalogue. The content authoring foundation is in place, but a visual multi-editor CMS, teacher/parent publishing roles, and the full mastery/session analytics experience remain separate product milestones. Do not treat a lesson file being present as proof that it has been reviewed or is already shown in the learner UI.
