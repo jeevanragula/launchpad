@@ -23,7 +23,7 @@ Start here, depending on what you are changing.
 
 ## Current scope at a glance
 
-- Grades 6 and 7 use the same board → grade → subject → topic source structure. Grade 6 remains the more mature learning experience; Grade 7 has 80 subject-specific topic guides across ten subjects, chapter mappings for Mathematics/Science/Social Science, Khan Academy course links where relevant, YouTube discovery, its own reasoning bank and an integrated 2026–27 competition calendar. Hindi/Sanskrit chapter inventories and direct video coverage for several subjects remain intentionally incomplete until reliable sources are verified.
+- Grades 6 and 7 use the same board → grade → subject → topic source structure. Grade 6 remains the more mature learning experience; Grade 7 has 80 subject-specific topic guides across ten subjects, chapter mappings for Mathematics/Science/Social Science/Physical Education, Khan Academy course links where relevant, YouTube discovery, its own reasoning bank and an integrated 2026–27 competition calendar. Hindi/Sanskrit chapter inventories and direct video coverage for several subjects remain intentionally incomplete until reliable sources are verified.
 - Grades 8–12 have curriculum discovery and exam-pathway catalogues, not complete lesson libraries.
 - NCERT/CBSE is the first populated board; Telangana State Board, ICSE/ISC and Cambridge IGCSE remain expansion targets until verified content is added.
 - Published logical reasoning banks cover NCERT Grades 6 and 7. Grade 7 is a new original question set and still needs classroom/editorial review.
