@@ -12,6 +12,8 @@ Open `index.html` or run `python3 -m http.server 8000` in this directory. No npm
 ## Current Grade 6 scope
 - Mathematics: 10 chapters, with topic and subtopic breakdowns
 - Science: 12 chapters, with topic and subtopic breakdowns
+- Social Science: 14 chapters, with topic and subtopic breakdowns
+- English: 5 thematic units, with lesson-level topics and subtopics
 - Per-topic resources: official NCERT textbook, Khan Academy course/topic search for mathematics, NCERT CIET/DIKSHA activities where mapped, topic-specific YouTube search, and relevant interactive science resources
 - Topic progress: Not started, Learning, Practising, Mastered
 - Four-step learning checklist and personal notes
