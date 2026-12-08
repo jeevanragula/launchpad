@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "category": {
+    "id": "english",
+    "name": "English language and communication",
+    "topics": [
+      "Parts of speech: nouns, pronouns, verbs, adjectives and adverbs",
+      "Articles, prepositions, conjunctions and punctuation",
+      "Tenses, subject-verb agreement, voice and narration",
+      "Spellings, vocabulary, synonyms and antonyms",
+      "Idioms, phrasal verbs and collocations",
+      "Reading comprehension and inference",
+      "Reading information in notices, timetables, brochures and letters",
+      "Functional language: requests, refusals, apologies and agreement",
+      "Spoken and written expression",
+      "Jumbled words, sentences and paragraphs"
+    ],
+    "exams": [
+      "sof-ieo-6",
+      "silverzone-ioel-6"
+    ]
+  }
+}

@@ -1,7 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastReviewed": "2026-12-08",
-  "reviewPolicy": "Catalogue covers popular Class 6 opportunities found in official organiser sources. This is not a claim that every local/private contest is listed. Re-check current prospectus, school registration route, eligibility, dates and fees before each annual cycle; syllabus details can change.",
+  "category": "other",
   "exams": [
     {
       "id": "sof-imo-6",

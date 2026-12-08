@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "module": {
+    "id": "triangle-area",
+    "subject": "Mathematics",
+    "title": "Triangles and Area",
+    "sourceExams": [
+      "math-kangaroo-benjamin",
+      "nmtc-gauss"
+    ],
+    "goals": [
+      "Classify triangles by sides and angles",
+      "Understand base and perpendicular height",
+      "Calculate triangle area using a model"
+    ],
+    "example": "Triangle area = ½ × base × perpendicular height.",
+    "questions": [
+      {
+        "prompt": "A triangle has base 10 cm and perpendicular height 6 cm. What is its area?",
+        "options": [
+          "16 cm²",
+          "30 cm²",
+          "60 cm²",
+          "120 cm²"
+        ],
+        "answer": "30 cm²",
+        "explanation": "½ × 10 × 6 = 30 cm²."
+      }
+    ]
+  }
+}

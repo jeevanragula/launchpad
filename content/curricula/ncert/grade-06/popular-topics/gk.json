@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "category": {
+    "id": "gk",
+    "name": "General knowledge and life skills",
+    "topics": [
+      "Current affairs and recent developments",
+      "India: history, geography, polity and culture",
+      "World geography, countries, capitals and currencies",
+      "Plants, animals, environment and universe",
+      "Science, technology and inventions",
+      "Books, authors, language, arts and entertainment",
+      "Sports, tournaments and sportspersons",
+      "Quantitative aptitude and everyday reasoning",
+      "Empathy, communication, decision-making and problem-solving"
+    ],
+    "exams": [
+      "sof-igko-6",
+      "silverzone-gk-6",
+      "silverzone-isso-6"
+    ]
+  }
+}

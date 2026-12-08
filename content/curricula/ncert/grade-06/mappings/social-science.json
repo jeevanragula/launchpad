@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "topics": {
+    "ss1-0": {
+      "topic": "Maps and globes",
+      "subject": "Social Science",
+      "chapter": "Locating Places on the Earth",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss1-1": {
+      "topic": "Directions, scale and distance",
+      "subject": "Social Science",
+      "chapter": "Locating Places on the Earth",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss1-2": {
+      "topic": "Latitudes and longitudes",
+      "subject": "Social Science",
+      "chapter": "Locating Places on the Earth",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss2-0": {
+      "topic": "Continents and oceans",
+      "subject": "Social Science",
+      "chapter": "Oceans and Continents",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss2-1": {
+      "topic": "Earth’s surface",
+      "subject": "Social Science",
+      "chapter": "Oceans and Continents",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss3-0": {
+      "topic": "Major landforms",
+      "subject": "Social Science",
+      "chapter": "Landforms and Life",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss3-1": {
+      "topic": "Landforms and people",
+      "subject": "Social Science",
+      "chapter": "Landforms and Life",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss4-0": {
+      "topic": "Reading timelines",
+      "subject": "Social Science",
+      "chapter": "Timeline and Sources of History",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss4-1": {
+      "topic": "Sources of history",
+      "subject": "Social Science",
+      "chapter": "Timeline and Sources of History",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss4-2": {
+      "topic": "Interpreting the past",
+      "subject": "Social Science",
+      "chapter": "Timeline and Sources of History",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss5-0": {
+      "topic": "Names and identity",
+      "subject": "Social Science",
+      "chapter": "India, That Is Bharat",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss5-1": {
+      "topic": "Geographical foundations",
+      "subject": "Social Science",
+      "chapter": "India, That Is Bharat",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss6-0": {
+      "topic": "Early settlements",
+      "subject": "Social Science",
+      "chapter": "The Beginnings of Indian Civilisation",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss6-1": {
+      "topic": "Harappan cities",
+      "subject": "Social Science",
+      "chapter": "The Beginnings of Indian Civilisation",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss6-2": {
+      "topic": "Learning from artefacts",
+      "subject": "Social Science",
+      "chapter": "The Beginnings of Indian Civilisation",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss7-0": {
+      "topic": "Cultural traditions",
+      "subject": "Social Science",
+      "chapter": "India’s Cultural Roots",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss7-1": {
+      "topic": "Ideas and philosophies",
+      "subject": "Social Science",
+      "chapter": "India’s Cultural Roots",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss8-0": {
+      "topic": "Understanding diversity",
+      "subject": "Social Science",
+      "chapter": "Unity in Diversity, or Many in the One",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss8-1": {
+      "topic": "Shared culture and belonging",
+      "subject": "Social Science",
+      "chapter": "Unity in Diversity, or Many in the One",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss9-0": {
+      "topic": "Families and relationships",
+      "subject": "Social Science",
+      "chapter": "Family and Community",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss9-1": {
+      "topic": "Community life",
+      "subject": "Social Science",
+      "chapter": "Family and Community",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss10-0": {
+      "topic": "Why do we need government?",
+      "subject": "Social Science",
+      "chapter": "Grassroots Democracy — Part 1: Governance",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss10-1": {
+      "topic": "Democratic participation",
+      "subject": "Social Science",
+      "chapter": "Grassroots Democracy — Part 1: Governance",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss11-0": {
+      "topic": "Village governance",
+      "subject": "Social Science",
+      "chapter": "Grassroots Democracy — Part 2: Local Government in Rural Areas",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss11-1": {
+      "topic": "Local services and participation",
+      "subject": "Social Science",
+      "chapter": "Grassroots Democracy — Part 2: Local Government in Rural Areas",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss12-0": {
+      "topic": "Urban local bodies",
+      "subject": "Social Science",
+      "chapter": "Grassroots Democracy — Part 3: Local Government in Urban Areas",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss12-1": {
+      "topic": "City services and citizenship",
+      "subject": "Social Science",
+      "chapter": "Grassroots Democracy — Part 3: Local Government in Urban Areas",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss13-0": {
+      "topic": "Types of work",
+      "subject": "Social Science",
+      "chapter": "The Value of Work",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss13-1": {
+      "topic": "Dignity and contribution",
+      "subject": "Social Science",
+      "chapter": "The Value of Work",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss14-0": {
+      "topic": "Economic activities",
+      "subject": "Social Science",
+      "chapter": "Economic Activities Around Us",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "ss14-1": {
+      "topic": "How markets connect people",
+      "subject": "Social Science",
+      "chapter": "Economic Activities Around Us",
+      "exams": [
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    }
+  }
+}

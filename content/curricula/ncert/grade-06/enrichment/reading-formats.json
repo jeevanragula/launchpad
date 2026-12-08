@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "module": {
+    "id": "reading-formats",
+    "subject": "English",
+    "title": "Reading Comprehension Across Formats",
+    "sourceExams": [
+      "sof-ieo-6"
+    ],
+    "goals": [
+      "Find explicit details in notices and timetables",
+      "Infer meaning from context",
+      "Distinguish main idea from supporting detail"
+    ],
+    "example": "For a timetable question, locate the relevant row and column before calculating.",
+    "questions": [
+      {
+        "prompt": "A notice says: “Library closes at 4:30 pm. Books must be returned before closing.” You arrive at 4:35 pm. Can you return a book that day?",
+        "options": [
+          "Yes, before closing",
+          "Yes, exactly at 4:30",
+          "No, the library is already closed",
+          "Only if the book is new"
+        ],
+        "answer": "No, the library is already closed",
+        "explanation": "The notice says the library closes at 4:30 pm; arriving at 4:35 pm is after closing."
+      }
+    ]
+  }
+}

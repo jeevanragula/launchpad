@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "module": {
+    "id": "3d-geometry",
+    "subject": "Mathematics",
+    "title": "Cubes and Cuboids",
+    "sourceExams": [
+      "math-kangaroo-benjamin"
+    ],
+    "goals": [
+      "Identify faces, edges and vertices",
+      "Visualise nets of cubes and cuboids",
+      "Count unit cubes in simple arrangements"
+    ],
+    "example": "A cube has 6 faces, 12 edges and 8 vertices.",
+    "questions": [
+      {
+        "prompt": "How many faces does a cuboid have?",
+        "options": [
+          "4",
+          "6",
+          "8",
+          "12"
+        ],
+        "answer": "6",
+        "explanation": "A cuboid has six rectangular faces: top, bottom, front, back and two sides."
+      }
+    ]
+  }
+}

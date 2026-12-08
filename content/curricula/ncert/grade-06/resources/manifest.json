@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "NCERT Grade 6 · 2026–27",
+  "coverage": {
+    "topicRecords": 124,
+    "chapterLevelTextbookLinks": true,
+    "exactPrintedPages": "pending verification",
+    "directLessonMappings": 1
+  },
+  "editorialNote": "A topic record exists for every Grade 6 curriculum topic. Unless explicitly marked verified, links are chapter/course entry points or discovery searches, not individually verified direct lessons. Printed page numbers remain blank until checked against the current English textbook.",
+  "chapters": [
+    {
+      "id": "m1",
+      "file": "m1.json",
+      "count": 5
+    },
+    {
+      "id": "m2",
+      "file": "m2.json",
+      "count": 4
+    },
+    {
+      "id": "m3",
+      "file": "m3.json",
+      "count": 5
+    },
+    {
+      "id": "m4",
+      "file": "m4.json",
+      "count": 4
+    },
+    {
+      "id": "m5",
+      "file": "m5.json",
+      "count": 4
+    },
+    {
+      "id": "m6",
+      "file": "m6.json",
+      "count": 4
+    },
+    {
+      "id": "m7",
+      "file": "m7.json",
+      "count": 4
+    },
+    {
+      "id": "m8",
+      "file": "m8.json",
+      "count": 3
+    },
+    {
+      "id": "m9",
+      "file": "m9.json",
+      "count": 3
+    },
+    {
+      "id": "m10",
+      "file": "m10.json",
+      "count": 4
+    },
+    {
+      "id": "s1",
+      "file": "s1.json",
+      "count": 3
+    },
+    {
+      "id": "s2",
+      "file": "s2.json",
+      "count": 4
+    },
+    {
+      "id": "s3",
+      "file": "s3.json",
+      "count": 3
+    },
+    {
+      "id": "s4",
+      "file": "s4.json",
+      "count": 3
+    },
+    {
+      "id": "s5",
+      "file": "s5.json",
+      "count": 3
+    },
+    {
+      "id": "s6",
+      "file": "s6.json",
+      "count": 3
+    },
+    {
+      "id": "s7",
+      "file": "s7.json",
+      "count": 3
+    },
+    {
+      "id": "s8",
+      "file": "s8.json",
+      "count": 3
+    },
+    {
+      "id": "s9",
+      "file": "s9.json",
+      "count": 3
+    },
+    {
+      "id": "s10",
+      "file": "s10.json",
+      "count": 3
+    },
+    {
+      "id": "s11",
+      "file": "s11.json",
+      "count": 3
+    },
+    {
+      "id": "s12",
+      "file": "s12.json",
+      "count": 3
+    },
+    {
+      "id": "ss1",
+      "file": "ss1.json",
+      "count": 3
+    },
+    {
+      "id": "ss2",
+      "file": "ss2.json",
+      "count": 2
+    },
+    {
+      "id": "ss3",
+      "file": "ss3.json",
+      "count": 2
+    },
+    {
+      "id": "ss4",
+      "file": "ss4.json",
+      "count": 3
+    },
+    {
+      "id": "ss5",
+      "file": "ss5.json",
+      "count": 2
+    },
+    {
+      "id": "ss6",
+      "file": "ss6.json",
+      "count": 3
+    },
+    {
+      "id": "ss7",
+      "file": "ss7.json",
+      "count": 2
+    },
+    {
+      "id": "ss8",
+      "file": "ss8.json",
+      "count": 2
+    },
+    {
+      "id": "ss9",
+      "file": "ss9.json",
+      "count": 2
+    },
+    {
+      "id": "ss10",
+      "file": "ss10.json",
+      "count": 2
+    },
+    {
+      "id": "ss11",
+      "file": "ss11.json",
+      "count": 2
+    },
+    {
+      "id": "ss12",
+      "file": "ss12.json",
+      "count": 2
+    },
+    {
+      "id": "ss13",
+      "file": "ss13.json",
+      "count": 2
+    },
+    {
+      "id": "ss14",
+      "file": "ss14.json",
+      "count": 2
+    },
+    {
+      "id": "e1",
+      "file": "e1.json",
+      "count": 3
+    },
+    {
+      "id": "e2",
+      "file": "e2.json",
+      "count": 3
+    },
+    {
+      "id": "e3",
+      "file": "e3.json",
+      "count": 3
+    },
+    {
+      "id": "e4",
+      "file": "e4.json",
+      "count": 3
+    },
+    {
+      "id": "e5",
+      "file": "e5.json",
+      "count": 4
+    }
+  ]
+}

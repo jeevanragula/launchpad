@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "topics": {
+    "009-science-scientific-reasoning-and-data-interpretation": {
+      "subject": "Science",
+      "topic": "Scientific reasoning and data interpretation",
+      "why": "SOF ISO includes logical reasoning and higher-order-thinking questions; explicit scientific data/experimental reasoning should be practised.",
+      "sourceExamIds": [
+        "sof-iso-6"
+      ],
+      "kind": "Exam skill"
+    }
+  }
+}

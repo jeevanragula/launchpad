@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "module": {
+    "id": "reasoning",
+    "subject": "Mathematics",
+    "title": "Verbal and Non-verbal Reasoning",
+    "sourceExams": [
+      "sof-imo-6"
+    ],
+    "goals": [
+      "Find analogies and classifications",
+      "Identify visual and number patterns",
+      "Explain the rule behind an answer"
+    ],
+    "example": "A good reasoning solution identifies the rule first, then checks it against every item.",
+    "questions": [
+      {
+        "prompt": "Find the next number: 2, 5, 11, 23, __",
+        "options": [
+          "35",
+          "45",
+          "47",
+          "48"
+        ],
+        "answer": "47",
+        "explanation": "Each term is previous term × 2 + 1: 2→5→11→23→47."
+      }
+    ]
+  }
+}

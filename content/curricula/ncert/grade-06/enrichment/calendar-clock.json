@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "module": {
+    "id": "calendar-clock",
+    "subject": "Mathematics",
+    "title": "Calendar and Clock Reasoning",
+    "sourceExams": [
+      "nmtc-gauss",
+      "math-kangaroo-benjamin"
+    ],
+    "goals": [
+      "Calculate elapsed time",
+      "Use day-of-week cycles",
+      "Solve calendar patterns"
+    ],
+    "example": "A week repeats every 7 days. For day questions, use the remainder after dividing by 7.",
+    "questions": [
+      {
+        "prompt": "If today is Tuesday, what day will it be 17 days later?",
+        "options": [
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "answer": "Friday",
+        "explanation": "17 ÷ 7 leaves remainder 3. Three days after Tuesday is Friday."
+      },
+      {
+        "prompt": "A movie starts at 2:45 pm and lasts 1 hour 35 minutes. When does it end?",
+        "options": [
+          "4:10 pm",
+          "4:20 pm",
+          "4:30 pm",
+          "4:35 pm"
+        ],
+        "answer": "4:20 pm",
+        "explanation": "2:45 + 1 hour = 3:45; add 35 minutes = 4:20 pm."
+      }
+    ]
+  }
+}

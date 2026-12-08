@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "topics": {
+    "e1-0": {
+      "topic": "A Bottle of Dew",
+      "subject": "English",
+      "chapter": "Fables and Folk Tales",
+      "exams": [
+        {
+          "examId": "sof-ieo-6",
+          "relationship": "language-skill-connection",
+          "note": "The IEO tests functional English skills; the literature unit is useful reading material but not itself a named syllabus item."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "e1-1": {
+      "topic": "The Raven and the Fox",
+      "subject": "English",
+      "chapter": "Fables and Folk Tales",
+      "exams": [
+        {
+          "examId": "sof-ieo-6",
+          "relationship": "language-skill-connection",
+          "note": "The IEO tests functional English skills; the literature unit is useful reading material but not itself a named syllabus item."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "e1-2": {
+      "topic": "Rama to the Rescue",
+      "subject": "English",
+      "chapter": "Fables and Folk Tales",
+      "exams": [
+        {
+          "examId": "sof-ieo-6",
+          "relationship": "language-skill-connection",
+          "note": "The IEO tests functional English skills; the literature unit is useful reading material but not itself a named syllabus item."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "e2-0": {
+      "topic": "The Unlikely Best Friends",
+      "subject": "English",
+      "chapter": "Friendship",
+      "exams": [
+        {
+          "examId": "sof-ieo-6",
+          "relationship": "language-skill-connection",
+          "note": "The IEO tests functional English skills; the literature unit is useful reading material but not itself a named syllabus item."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "e2-1": {
+      "topic": "A Friend’s Prayer",
+      "subject": "English",
+      "chapter": "Friendship",
+      "exams": [
+        {
+          "examId": "sof-ieo-6",
+          "relationship": "language-skill-connection",
+          "note": "The IEO tests functional English skills; the literature unit is useful reading material but not itself a named syllabus item."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "e2-2": {
+      "topic": "The Chair",
+      "subject": "English",
+      "chapter": "Friendship",
+      "exams": [
+        {
+          "examId": "sof-ieo-6",
+          "relationship": "language-skill-connection",
+          "note": "The IEO tests functional English skills; the literature unit is useful reading material but not itself a named syllabus item."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "e3-0": {
+      "topic": "Neem Baba",
+      "subject": "English",
+      "chapter": "Nurturing Nature",
+      "exams": [
+        {
+          "examId": "sof-ieo-6",
+          "relationship": "language-skill-connection",
+          "note": "The IEO tests functional English skills; the literature unit is useful reading material but not itself a named syllabus item."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "e3-1": {
+      "topic": "What a Bird Thought",
+      "subject": "English",
+      "chapter": "Nurturing Nature",
+      "exams": [
+        {
+          "examId": "sof-ieo-6",
+          "relationship": "language-skill-connection",
+          "note": "The IEO tests functional English skills; the literature unit is useful reading material but not itself a named syllabus item."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "e3-2": {
+      "topic": "Spices That Heal Us",
+      "subject": "English",
+      "chapter": "Nurturing Nature",
+      "exams": [
+        {
+          "examId": "sof-ieo-6",
+          "relationship": "language-skill-connection",
+          "note": "The IEO tests functional English skills; the literature unit is useful reading material but not itself a named syllabus item."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "e4-0": {
+      "topic": "Change of Heart",
+      "subject": "English",
+      "chapter": "Sports and Wellness",
+      "exams": [
+        {
+          "examId": "sof-ieo-6",
+          "relationship": "language-skill-connection",
+          "note": "The IEO tests functional English skills; the literature unit is useful reading material but not itself a named syllabus item."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "e4-1": {
+      "topic": "The Winner",
+      "subject": "English",
+      "chapter": "Sports and Wellness",
+      "exams": [
+        {
+          "examId": "sof-ieo-6",
+          "relationship": "language-skill-connection",
+          "note": "The IEO tests functional English skills; the literature unit is useful reading material but not itself a named syllabus item."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "e4-2": {
+      "topic": "Yoga — A Way of Life",
+      "subject": "English",
+      "chapter": "Sports and Wellness",
+      "exams": [
+        {
+          "examId": "sof-ieo-6",
+          "relationship": "language-skill-connection",
+          "note": "The IEO tests functional English skills; the literature unit is useful reading material but not itself a named syllabus item."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "e5-0": {
+      "topic": "Hamara Bharat — Incredible India!",
+      "subject": "English",
+      "chapter": "Culture and Tradition",
+      "exams": [
+        {
+          "examId": "sof-ieo-6",
+          "relationship": "language-skill-connection",
+          "note": "The IEO tests functional English skills; the literature unit is useful reading material but not itself a named syllabus item."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "e5-1": {
+      "topic": "The Kites",
+      "subject": "English",
+      "chapter": "Culture and Tradition",
+      "exams": [
+        {
+          "examId": "sof-ieo-6",
+          "relationship": "language-skill-connection",
+          "note": "The IEO tests functional English skills; the literature unit is useful reading material but not itself a named syllabus item."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "e5-2": {
+      "topic": "Ila Sachani: Embroidering Dreams with her Feet",
+      "subject": "English",
+      "chapter": "Culture and Tradition",
+      "exams": [
+        {
+          "examId": "sof-ieo-6",
+          "relationship": "language-skill-connection",
+          "note": "The IEO tests functional English skills; the literature unit is useful reading material but not itself a named syllabus item."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "e5-3": {
+      "topic": "National War Memorial",
+      "subject": "English",
+      "chapter": "Culture and Tradition",
+      "exams": [
+        {
+          "examId": "sof-ieo-6",
+          "relationship": "language-skill-connection",
+          "note": "The IEO tests functional English skills; the literature unit is useful reading material but not itself a named syllabus item."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    }
+  }
+}

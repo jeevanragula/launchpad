@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "category": {
+    "id": "computing",
+    "name": "Computers, coding, AI and digital literacy",
+    "topics": [
+      "Computer fundamentals, hardware, software and input/output",
+      "Memory, storage and computer generations",
+      "Operating systems and file management",
+      "Word processing, spreadsheets and presentations",
+      "Internet, networking and cyber safety",
+      "Computer languages and basic HTML/CSS",
+      "Algorithms, flowcharts and decomposition",
+      "Block coding, variables, conditionals and loops",
+      "AI concepts, robotics and emerging technologies"
+    ],
+    "exams": [
+      "sof-icso-6",
+      "silverzone-computer-6",
+      "silverzone-stem-6",
+      "bebras-brahmagupta",
+      "silverzone-aio-6"
+    ]
+  }
+}

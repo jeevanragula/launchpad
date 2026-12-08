@@ -1,0 +1,759 @@
+{
+  "schemaVersion": 1,
+  "topics": {
+    "s1-0": {
+      "topic": "Science all around us",
+      "subject": "Science",
+      "chapter": "The Wonderful World of Science",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "bebras-brahmagupta",
+          "relationship": "computational-thinking-skill",
+          "note": "Skill connection to computational thinking (patterns, decomposition, algorithms or systematic reasoning), not a claim of a subject-syllabus match."
+        }
+      ]
+    },
+    "s1-1": {
+      "topic": "Exploring and investigating",
+      "subject": "Science",
+      "chapter": "The Wonderful World of Science",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "bebras-brahmagupta",
+          "relationship": "computational-thinking-skill",
+          "note": "Skill connection to computational thinking (patterns, decomposition, algorithms or systematic reasoning), not a claim of a subject-syllabus match."
+        }
+      ]
+    },
+    "s1-2": {
+      "topic": "Evidence and explanations",
+      "subject": "Science",
+      "chapter": "The Wonderful World of Science",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "bebras-brahmagupta",
+          "relationship": "computational-thinking-skill",
+          "note": "Skill connection to computational thinking (patterns, decomposition, algorithms or systematic reasoning), not a claim of a subject-syllabus match."
+        }
+      ]
+    },
+    "s2-0": {
+      "topic": "Exploring biodiversity",
+      "subject": "Science",
+      "chapter": "Diversity in the Living World",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s2-1": {
+      "topic": "Grouping plants",
+      "subject": "Science",
+      "chapter": "Diversity in the Living World",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s2-2": {
+      "topic": "Grouping animals",
+      "subject": "Science",
+      "chapter": "Diversity in the Living World",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s2-3": {
+      "topic": "Life cycles and conservation",
+      "subject": "Science",
+      "chapter": "Diversity in the Living World",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s3-0": {
+      "topic": "Food and nutrients",
+      "subject": "Science",
+      "chapter": "Mindful Eating: A Path to a Healthy Body",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s3-1": {
+      "topic": "Testing food components",
+      "subject": "Science",
+      "chapter": "Mindful Eating: A Path to a Healthy Body",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s3-2": {
+      "topic": "Balanced diet and health",
+      "subject": "Science",
+      "chapter": "Mindful Eating: A Path to a Healthy Body",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "s4-0": {
+      "topic": "Magnetic and non-magnetic materials",
+      "subject": "Science",
+      "chapter": "Exploring Magnets",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s4-1": {
+      "topic": "Poles of a magnet",
+      "subject": "Science",
+      "chapter": "Exploring Magnets",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s4-2": {
+      "topic": "Magnets in daily life",
+      "subject": "Science",
+      "chapter": "Exploring Magnets",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s5-0": {
+      "topic": "Measuring length",
+      "subject": "Science",
+      "chapter": "Measurement of Length and Motion",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "s5-1": {
+      "topic": "Accuracy in measurement",
+      "subject": "Science",
+      "chapter": "Measurement of Length and Motion",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "s5-2": {
+      "topic": "Describing motion",
+      "subject": "Science",
+      "chapter": "Measurement of Length and Motion",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s6-0": {
+      "topic": "Grouping materials",
+      "subject": "Science",
+      "chapter": "Materials Around Us",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s6-1": {
+      "topic": "Solubility and floating",
+      "subject": "Science",
+      "chapter": "Materials Around Us",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "s6-2": {
+      "topic": "Materials and their sources",
+      "subject": "Science",
+      "chapter": "Materials Around Us",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s7-0": {
+      "topic": "Understanding temperature",
+      "subject": "Science",
+      "chapter": "Temperature and its Measurement",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s7-1": {
+      "topic": "Using a thermometer",
+      "subject": "Science",
+      "chapter": "Temperature and its Measurement",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "s7-2": {
+      "topic": "Temperature around us",
+      "subject": "Science",
+      "chapter": "Temperature and its Measurement",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s8-0": {
+      "topic": "States of water",
+      "subject": "Science",
+      "chapter": "A Journey through States of Water",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s8-1": {
+      "topic": "Evaporation and condensation",
+      "subject": "Science",
+      "chapter": "A Journey through States of Water",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "s8-2": {
+      "topic": "Water cycle",
+      "subject": "Science",
+      "chapter": "A Journey through States of Water",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s9-0": {
+      "topic": "Why mixtures are separated",
+      "subject": "Science",
+      "chapter": "Methods of Separation in Everyday Life",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s9-1": {
+      "topic": "Common separation methods",
+      "subject": "Science",
+      "chapter": "Methods of Separation in Everyday Life",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s9-2": {
+      "topic": "Evaporation and multiple steps",
+      "subject": "Science",
+      "chapter": "Methods of Separation in Everyday Life",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "s10-0": {
+      "topic": "Living and non-living",
+      "subject": "Science",
+      "chapter": "Living Creatures: Exploring their Characteristics",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s10-1": {
+      "topic": "Movement and response",
+      "subject": "Science",
+      "chapter": "Living Creatures: Exploring their Characteristics",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "s10-2": {
+      "topic": "Life cycles",
+      "subject": "Science",
+      "chapter": "Living Creatures: Exploring their Characteristics",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s11-0": {
+      "topic": "Natural resources",
+      "subject": "Science",
+      "chapter": "Nature’s Treasures",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s11-1": {
+      "topic": "Reduce, reuse and recycle",
+      "subject": "Science",
+      "chapter": "Nature’s Treasures",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        }
+      ]
+    },
+    "s11-2": {
+      "topic": "Protecting the environment",
+      "subject": "Science",
+      "chapter": "Nature’s Treasures",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s12-0": {
+      "topic": "The night sky",
+      "subject": "Science",
+      "chapter": "Beyond Earth",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s12-1": {
+      "topic": "The Solar System",
+      "subject": "Science",
+      "chapter": "Beyond Earth",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    },
+    "s12-2": {
+      "topic": "Earth in space",
+      "subject": "Science",
+      "chapter": "Beyond Earth",
+      "exams": [
+        {
+          "examId": "sof-iso-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 ISO syllabus names this science chapter or its corresponding subject unit."
+        },
+        {
+          "examId": "sof-igko-6",
+          "relationship": "broad-theme-connection",
+          "note": "The topic overlaps a broad IGKO theme; the exam also covers current affairs and general awareness beyond this textbook unit."
+        },
+        {
+          "examId": "nsejs-future",
+          "relationship": "future-foundation",
+          "note": "A foundational science connection only. NSEJS is not a Grade 6 exam and eligibility must be checked against the current IAPT brochure."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "topics": {
+    "000-mathematics-decimals": {
+      "subject": "Mathematics",
+      "topic": "Decimals",
+      "why": "Explicitly listed in Math Kangaroo Benjamin syllabus; not a standalone topic in current Grade 6 topic list.",
+      "sourceExamIds": [
+        "math-kangaroo-benjamin"
+      ],
+      "kind": "Olympiad enrichment"
+    },
+    "001-mathematics-percentages": {
+      "subject": "Mathematics",
+      "topic": "Percentages",
+      "why": "Explicitly listed in NMTC Gauss prospectus; current curriculum does not cover it as a distinct topic.",
+      "sourceExamIds": [
+        "nmtc-gauss"
+      ],
+      "kind": "Olympiad enrichment"
+    },
+    "002-mathematics-profit-and-loss": {
+      "subject": "Mathematics",
+      "topic": "Profit and loss",
+      "why": "Explicitly listed in NMTC Gauss prospectus; add age-appropriate arithmetic and word problems.",
+      "sourceExamIds": [
+        "nmtc-gauss"
+      ],
+      "kind": "Olympiad enrichment"
+    },
+    "003-mathematics-ratio-and-proportion": {
+      "subject": "Mathematics",
+      "topic": "Ratio and proportion",
+      "why": "Explicitly listed in NMTC Gauss prospectus; missing as a named topic.",
+      "sourceExamIds": [
+        "nmtc-gauss"
+      ],
+      "kind": "Olympiad enrichment"
+    },
+    "004-mathematics-calendar-and-clock-reasoning": {
+      "subject": "Mathematics",
+      "topic": "Calendar and clock reasoning",
+      "why": "Explicitly listed in NMTC Gauss and Math Kangaroo Benjamin syllabi.",
+      "sourceExamIds": [
+        "nmtc-gauss",
+        "math-kangaroo-benjamin"
+      ],
+      "kind": "Olympiad enrichment"
+    },
+    "005-mathematics-magic-squares-and-mathematical-puzzles": {
+      "subject": "Mathematics",
+      "topic": "Magic squares and mathematical puzzles",
+      "why": "Explicitly listed in Math Kangaroo Benjamin syllabus; extend number play and reasoning.",
+      "sourceExamIds": [
+        "math-kangaroo-benjamin"
+      ],
+      "kind": "Olympiad enrichment"
+    },
+    "006-mathematics-triangle-area-and-properties": {
+      "subject": "Mathematics",
+      "topic": "Triangle area and properties",
+      "why": "Triangle area is explicitly listed by Math Kangaroo Benjamin; NMTC includes triangle geometry and angle properties.",
+      "sourceExamIds": [
+        "math-kangaroo-benjamin",
+        "nmtc-gauss"
+      ],
+      "kind": "Olympiad enrichment"
+    },
+    "007-mathematics-3d-geometry-cubes-and-cuboids": {
+      "subject": "Mathematics",
+      "topic": "3D geometry: cubes and cuboids",
+      "why": "Cubes and rectangular solids are explicitly listed in Math Kangaroo Benjamin syllabus.",
+      "sourceExamIds": [
+        "math-kangaroo-benjamin"
+      ],
+      "kind": "Olympiad enrichment"
+    },
+    "008-mathematics-verbal-and-non-verbal-reasoning": {
+      "subject": "Mathematics",
+      "topic": "Verbal and non-verbal reasoning",
+      "why": "Separate section in SOF IMO; currently not represented as explicit standalone topics.",
+      "sourceExamIds": [
+        "sof-imo-6"
+      ],
+      "kind": "Exam skill"
+    }
+  }
+}

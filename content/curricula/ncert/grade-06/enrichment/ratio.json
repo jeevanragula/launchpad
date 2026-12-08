@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "module": {
+    "id": "ratio",
+    "subject": "Mathematics",
+    "title": "Ratio and Proportion",
+    "sourceExams": [
+      "nmtc-gauss"
+    ],
+    "goals": [
+      "Compare quantities using ratios",
+      "Simplify ratios",
+      "Recognise equivalent ratios"
+    ],
+    "example": "2:3 and 4:6 are equivalent because both terms are multiplied by 2.",
+    "questions": [
+      {
+        "prompt": "The ratio of red to blue marbles is 2:3. If there are 10 red marbles, how many blue marbles are there?",
+        "options": [
+          "12",
+          "15",
+          "18",
+          "20"
+        ],
+        "answer": "15",
+        "explanation": "2 becomes 10 by multiplying by 5. Multiply 3 by 5 as well: 15."
+      }
+    ]
+  }
+}

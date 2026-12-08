@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "module": {
+    "id": "english-functional",
+    "subject": "English",
+    "title": "Functional Grammar and Word Structure",
+    "sourceExams": [
+      "sof-ieo-6"
+    ],
+    "goals": [
+      "Use parts of speech in context",
+      "Choose suitable tense and conjunctions",
+      "Interpret idioms and phrasal verbs"
+    ],
+    "example": "Choose grammar by meaning and context, not by memorising a rule in isolation.",
+    "questions": [
+      {
+        "prompt": "Choose the best completion: “By the time we arrived, the film ___.”",
+        "options": [
+          "starts",
+          "has started",
+          "had started",
+          "will start"
+        ],
+        "answer": "had started",
+        "explanation": "The film started before another past event (our arrival), so the past perfect is appropriate."
+      }
+    ]
+  }
+}

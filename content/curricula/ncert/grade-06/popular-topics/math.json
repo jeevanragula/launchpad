@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "category": {
+    "id": "math",
+    "name": "Mathematics and mathematical reasoning",
+    "topics": [
+      "Number sense, place value and operations",
+      "Number patterns, sequences and visual patterns",
+      "Factors, multiples, divisibility rules, primes",
+      "HCF and LCM",
+      "Fractions and decimals",
+      "Percentages",
+      "Ratio and proportion",
+      "Profit and loss",
+      "Algebraic thinking and simple equations",
+      "Lines, rays, angles and angle properties",
+      "Triangles and quadrilaterals",
+      "Circles and geometric constructions",
+      "Symmetry and transformations",
+      "Perimeter, area and mensuration",
+      "3D shapes, cubes and cuboids",
+      "Data handling, tables, pictographs and bar graphs",
+      "Calendar and clock problems",
+      "Magic squares and number puzzles",
+      "Mathematical logic and multi-step word problems"
+    ],
+    "exams": [
+      "sof-imo-6",
+      "math-kangaroo-benjamin",
+      "nmtc-gauss",
+      "silverzone-iom-6",
+      "unified-uimo-6",
+      "unified-nstse-6",
+      "silverzone-irao-6"
+    ]
+  }
+}

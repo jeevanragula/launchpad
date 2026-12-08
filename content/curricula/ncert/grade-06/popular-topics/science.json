@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "category": {
+    "id": "science",
+    "name": "Science and scientific reasoning",
+    "topics": [
+      "Scientific observation, questions and fair investigations",
+      "Food components, nutrients and balanced diet",
+      "Living things, biodiversity, plants and animals",
+      "Habitats, adaptations and life cycles",
+      "Materials, properties and classification",
+      "Mixtures and separation techniques",
+      "States of water and changes of state",
+      "Air, water and natural resources",
+      "Magnets, poles and compass",
+      "Measurement, units, motion and temperature",
+      "Light, shadows, reflection and transparency",
+      "Electricity, circuits, conductors and insulators",
+      "Earth, Sun, Moon, planets and space",
+      "Human body, bones, joints and movement",
+      "Interpret experiments, tables, graphs and evidence"
+    ],
+    "exams": [
+      "sof-iso-6",
+      "silverzone-ios-6",
+      "silverzone-stem-6",
+      "unified-nstse-6"
+    ]
+  }
+}

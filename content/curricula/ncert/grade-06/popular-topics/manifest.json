@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "grade": "Class 6",
+  "lastReviewed": "2026-12-08",
+  "note": "This is a cross-organiser topic discovery index, not a combined official syllabus. A topic may be tested differently by each organiser; consult the linked official syllabus for exact coverage and pattern. Topics not in NCERT Grade 6 are tagged enrichment.",
+  "categories": [
+    {
+      "id": "math",
+      "file": "math.json"
+    },
+    {
+      "id": "science",
+      "file": "science.json"
+    },
+    {
+      "id": "english",
+      "file": "english.json"
+    },
+    {
+      "id": "social",
+      "file": "social.json"
+    },
+    {
+      "id": "computing",
+      "file": "computing.json"
+    },
+    {
+      "id": "gk",
+      "file": "gk.json"
+    },
+    {
+      "id": "reasoning",
+      "file": "reasoning.json"
+    }
+  ]
+}

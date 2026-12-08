@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "module": {
+    "id": "profit-loss",
+    "subject": "Mathematics",
+    "title": "Profit and Loss",
+    "sourceExams": [
+      "nmtc-gauss"
+    ],
+    "goals": [
+      "Identify cost price and selling price",
+      "Calculate profit or loss",
+      "Solve simple real-life word problems"
+    ],
+    "example": "Profit = selling price − cost price when selling price is higher.",
+    "questions": [
+      {
+        "prompt": "A book costs ₹120 and is sold for ₹145. What is the profit?",
+        "options": [
+          "₹15",
+          "₹20",
+          "₹25",
+          "₹30"
+        ],
+        "answer": "₹25",
+        "explanation": "₹145 − ₹120 = ₹25 profit."
+      }
+    ]
+  }
+}

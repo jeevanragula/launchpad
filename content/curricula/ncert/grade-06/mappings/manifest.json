@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "NCERT Grade 6 · 2026–27",
+  "mappingPolicy": "Direct syllabus matches are distinguished from enrichment/future foundations. A link does not imply the exam tests this exact NCERT topic.",
+  "groups": [
+    {
+      "id": "mathematics",
+      "file": "mathematics.json",
+      "count": 40
+    },
+    {
+      "id": "science",
+      "file": "science.json",
+      "count": 37
+    },
+    {
+      "id": "social-science",
+      "file": "social-science.json",
+      "count": 31
+    },
+    {
+      "id": "english",
+      "file": "english.json",
+      "count": 16
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "module": {
+    "id": "magic-squares",
+    "subject": "Mathematics",
+    "title": "Magic Squares and Number Puzzles",
+    "sourceExams": [
+      "math-kangaroo-benjamin"
+    ],
+    "goals": [
+      "Recognise row and column constraints",
+      "Find missing values systematically",
+      "Explain a number pattern"
+    ],
+    "example": "In a 3×3 magic square, every row, column and main diagonal has the same sum.",
+    "questions": [
+      {
+        "prompt": "A row in a magic square has 8, 1 and 6. What is its row total?",
+        "options": [
+          "13",
+          "14",
+          "15",
+          "16"
+        ],
+        "answer": "15",
+        "explanation": "8 + 1 + 6 = 15. In the classic 1–9 3×3 magic square, each row, column and main diagonal totals 15."
+      }
+    ]
+  }
+}

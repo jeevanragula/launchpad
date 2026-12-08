@@ -1,0 +1,785 @@
+{
+  "schemaVersion": 1,
+  "topics": {
+    "m1-0": {
+      "topic": "Number sequences",
+      "subject": "Mathematics",
+      "chapter": "Patterns in Mathematics",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic develops mathematical reasoning useful for the contest; it is not separately named in the published syllabus."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic is useful mathematical preparation; it is not separately named in the archived prospectus consulted."
+        },
+        {
+          "examId": "bebras-brahmagupta",
+          "relationship": "computational-thinking-skill",
+          "note": "Skill connection to computational thinking (patterns, decomposition, algorithms or systematic reasoning), not a claim of a subject-syllabus match."
+        }
+      ]
+    },
+    "m1-1": {
+      "topic": "Visualising number patterns",
+      "subject": "Mathematics",
+      "chapter": "Patterns in Mathematics",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic develops mathematical reasoning useful for the contest; it is not separately named in the published syllabus."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic is useful mathematical preparation; it is not separately named in the archived prospectus consulted."
+        },
+        {
+          "examId": "bebras-brahmagupta",
+          "relationship": "computational-thinking-skill",
+          "note": "Skill connection to computational thinking (patterns, decomposition, algorithms or systematic reasoning), not a claim of a subject-syllabus match."
+        }
+      ]
+    },
+    "m1-2": {
+      "topic": "Patterns in shapes",
+      "subject": "Mathematics",
+      "chapter": "Patterns in Mathematics",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic develops mathematical reasoning useful for the contest; it is not separately named in the published syllabus."
+        },
+        {
+          "examId": "bebras-brahmagupta",
+          "relationship": "computational-thinking-skill",
+          "note": "Skill connection to computational thinking (patterns, decomposition, algorithms or systematic reasoning), not a claim of a subject-syllabus match."
+        }
+      ]
+    },
+    "m1-3": {
+      "topic": "Relations between sequences",
+      "subject": "Mathematics",
+      "chapter": "Patterns in Mathematics",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic develops mathematical reasoning useful for the contest; it is not separately named in the published syllabus."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic is useful mathematical preparation; it is not separately named in the archived prospectus consulted."
+        }
+      ]
+    },
+    "m1-4": {
+      "topic": "Patterns in everyday life",
+      "subject": "Mathematics",
+      "chapter": "Patterns in Mathematics",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic develops mathematical reasoning useful for the contest; it is not separately named in the published syllabus."
+        },
+        {
+          "examId": "bebras-brahmagupta",
+          "relationship": "computational-thinking-skill",
+          "note": "Skill connection to computational thinking (patterns, decomposition, algorithms or systematic reasoning), not a claim of a subject-syllabus match."
+        }
+      ]
+    },
+    "m2-0": {
+      "topic": "Geometrical building blocks",
+      "subject": "Mathematics",
+      "chapter": "Lines and Angles",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "direct-syllabus",
+          "note": "The Benjamin syllabus explicitly names this concept or its close category."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "direct-syllabus",
+          "note": "The AMTI primary prospectus explicitly lists this concept or its close category; check the latest annual prospectus."
+        }
+      ]
+    },
+    "m2-1": {
+      "topic": "Understanding angles",
+      "subject": "Mathematics",
+      "chapter": "Lines and Angles",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "direct-syllabus",
+          "note": "The Benjamin syllabus explicitly names this concept or its close category."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "direct-syllabus",
+          "note": "The AMTI primary prospectus explicitly lists this concept or its close category; check the latest annual prospectus."
+        }
+      ]
+    },
+    "m2-2": {
+      "topic": "Measuring and comparing angles",
+      "subject": "Mathematics",
+      "chapter": "Lines and Angles",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "direct-syllabus",
+          "note": "The Benjamin syllabus explicitly names this concept or its close category."
+        }
+      ]
+    },
+    "m2-3": {
+      "topic": "Constructing angles",
+      "subject": "Mathematics",
+      "chapter": "Lines and Angles",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic is useful mathematical preparation; it is not separately named in the archived prospectus consulted."
+        }
+      ]
+    },
+    "m3-0": {
+      "topic": "Large numbers and place value",
+      "subject": "Mathematics",
+      "chapter": "Number Play",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic is useful mathematical preparation; it is not separately named in the archived prospectus consulted."
+        }
+      ]
+    },
+    "m3-1": {
+      "topic": "Playing with digits",
+      "subject": "Mathematics",
+      "chapter": "Number Play",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic is useful mathematical preparation; it is not separately named in the archived prospectus consulted."
+        },
+        {
+          "examId": "bebras-brahmagupta",
+          "relationship": "computational-thinking-skill",
+          "note": "Skill connection to computational thinking (patterns, decomposition, algorithms or systematic reasoning), not a claim of a subject-syllabus match."
+        }
+      ]
+    },
+    "m3-2": {
+      "topic": "Mental mathematics",
+      "subject": "Mathematics",
+      "chapter": "Number Play",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic develops mathematical reasoning useful for the contest; it is not separately named in the published syllabus."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic is useful mathematical preparation; it is not separately named in the archived prospectus consulted."
+        }
+      ]
+    },
+    "m3-3": {
+      "topic": "Number puzzles and reasoning",
+      "subject": "Mathematics",
+      "chapter": "Number Play",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic develops mathematical reasoning useful for the contest; it is not separately named in the published syllabus."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic is useful mathematical preparation; it is not separately named in the archived prospectus consulted."
+        },
+        {
+          "examId": "bebras-brahmagupta",
+          "relationship": "computational-thinking-skill",
+          "note": "Skill connection to computational thinking (patterns, decomposition, algorithms or systematic reasoning), not a claim of a subject-syllabus match."
+        }
+      ]
+    },
+    "m3-4": {
+      "topic": "Operations and properties",
+      "subject": "Mathematics",
+      "chapter": "Number Play",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic develops mathematical reasoning useful for the contest; it is not separately named in the published syllabus."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic is useful mathematical preparation; it is not separately named in the archived prospectus consulted."
+        }
+      ]
+    },
+    "m4-0": {
+      "topic": "Collecting and organising data",
+      "subject": "Mathematics",
+      "chapter": "Data Handling and Presentation",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "bebras-brahmagupta",
+          "relationship": "computational-thinking-skill",
+          "note": "Skill connection to computational thinking (patterns, decomposition, algorithms or systematic reasoning), not a claim of a subject-syllabus match."
+        }
+      ]
+    },
+    "m4-1": {
+      "topic": "Pictographs",
+      "subject": "Mathematics",
+      "chapter": "Data Handling and Presentation",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "bebras-brahmagupta",
+          "relationship": "computational-thinking-skill",
+          "note": "Skill connection to computational thinking (patterns, decomposition, algorithms or systematic reasoning), not a claim of a subject-syllabus match."
+        }
+      ]
+    },
+    "m4-2": {
+      "topic": "Bar graphs",
+      "subject": "Mathematics",
+      "chapter": "Data Handling and Presentation",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "bebras-brahmagupta",
+          "relationship": "computational-thinking-skill",
+          "note": "Skill connection to computational thinking (patterns, decomposition, algorithms or systematic reasoning), not a claim of a subject-syllabus match."
+        }
+      ]
+    },
+    "m4-3": {
+      "topic": "Interpreting data",
+      "subject": "Mathematics",
+      "chapter": "Data Handling and Presentation",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "bebras-brahmagupta",
+          "relationship": "computational-thinking-skill",
+          "note": "Skill connection to computational thinking (patterns, decomposition, algorithms or systematic reasoning), not a claim of a subject-syllabus match."
+        }
+      ]
+    },
+    "m5-0": {
+      "topic": "Factors and multiples",
+      "subject": "Mathematics",
+      "chapter": "Prime Time",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "direct-syllabus",
+          "note": "The AMTI primary prospectus explicitly lists this concept or its close category; check the latest annual prospectus."
+        }
+      ]
+    },
+    "m5-1": {
+      "topic": "Divisibility tests",
+      "subject": "Mathematics",
+      "chapter": "Prime Time",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "direct-syllabus",
+          "note": "The AMTI primary prospectus explicitly lists this concept or its close category; check the latest annual prospectus."
+        }
+      ]
+    },
+    "m5-2": {
+      "topic": "Prime and composite numbers",
+      "subject": "Mathematics",
+      "chapter": "Prime Time",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "direct-syllabus",
+          "note": "The AMTI primary prospectus explicitly lists this concept or its close category; check the latest annual prospectus."
+        }
+      ]
+    },
+    "m5-3": {
+      "topic": "Prime factorisation",
+      "subject": "Mathematics",
+      "chapter": "Prime Time",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "direct-syllabus",
+          "note": "The AMTI primary prospectus explicitly lists this concept or its close category; check the latest annual prospectus."
+        }
+      ]
+    },
+    "m6-0": {
+      "topic": "Understanding perimeter",
+      "subject": "Mathematics",
+      "chapter": "Perimeter and Area",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "direct-syllabus",
+          "note": "The Benjamin syllabus explicitly names this concept or its close category."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic is useful mathematical preparation; it is not separately named in the archived prospectus consulted."
+        }
+      ]
+    },
+    "m6-1": {
+      "topic": "Understanding area",
+      "subject": "Mathematics",
+      "chapter": "Perimeter and Area",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "direct-syllabus",
+          "note": "The Benjamin syllabus explicitly names this concept or its close category."
+        }
+      ]
+    },
+    "m6-2": {
+      "topic": "Area of rectangles and squares",
+      "subject": "Mathematics",
+      "chapter": "Perimeter and Area",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "direct-syllabus",
+          "note": "The Benjamin syllabus explicitly names this concept or its close category."
+        }
+      ]
+    },
+    "m6-3": {
+      "topic": "Area and perimeter together",
+      "subject": "Mathematics",
+      "chapter": "Perimeter and Area",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic develops mathematical reasoning useful for the contest; it is not separately named in the published syllabus."
+        }
+      ]
+    },
+    "m7-0": {
+      "topic": "Meaning of fractions",
+      "subject": "Mathematics",
+      "chapter": "Fractions",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "direct-syllabus",
+          "note": "The Benjamin syllabus explicitly names this concept or its close category."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "direct-syllabus",
+          "note": "The AMTI primary prospectus explicitly lists this concept or its close category; check the latest annual prospectus."
+        }
+      ]
+    },
+    "m7-1": {
+      "topic": "Equivalent fractions",
+      "subject": "Mathematics",
+      "chapter": "Fractions",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "direct-syllabus",
+          "note": "The Benjamin syllabus explicitly names this concept or its close category."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "direct-syllabus",
+          "note": "The AMTI primary prospectus explicitly lists this concept or its close category; check the latest annual prospectus."
+        }
+      ]
+    },
+    "m7-2": {
+      "topic": "Comparing and ordering fractions",
+      "subject": "Mathematics",
+      "chapter": "Fractions",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "direct-syllabus",
+          "note": "The Benjamin syllabus explicitly names this concept or its close category."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "direct-syllabus",
+          "note": "The AMTI primary prospectus explicitly lists this concept or its close category; check the latest annual prospectus."
+        }
+      ]
+    },
+    "m7-3": {
+      "topic": "Adding and subtracting fractions",
+      "subject": "Mathematics",
+      "chapter": "Fractions",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "direct-syllabus",
+          "note": "The Benjamin syllabus explicitly names this concept or its close category."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "direct-syllabus",
+          "note": "The AMTI primary prospectus explicitly lists this concept or its close category; check the latest annual prospectus."
+        }
+      ]
+    },
+    "m8-0": {
+      "topic": "Tools and geometric constructions",
+      "subject": "Mathematics",
+      "chapter": "Playing with Constructions",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic develops mathematical reasoning useful for the contest; it is not separately named in the published syllabus."
+        }
+      ]
+    },
+    "m8-1": {
+      "topic": "Constructing shapes",
+      "subject": "Mathematics",
+      "chapter": "Playing with Constructions",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic develops mathematical reasoning useful for the contest; it is not separately named in the published syllabus."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic is useful mathematical preparation; it is not separately named in the archived prospectus consulted."
+        }
+      ]
+    },
+    "m8-2": {
+      "topic": "Circles and patterns",
+      "subject": "Mathematics",
+      "chapter": "Playing with Constructions",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic develops mathematical reasoning useful for the contest; it is not separately named in the published syllabus."
+        },
+        {
+          "examId": "nmtc-gauss",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic is useful mathematical preparation; it is not separately named in the archived prospectus consulted."
+        }
+      ]
+    },
+    "m9-0": {
+      "topic": "Line symmetry",
+      "subject": "Mathematics",
+      "chapter": "Symmetry",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic develops mathematical reasoning useful for the contest; it is not separately named in the published syllabus."
+        },
+        {
+          "examId": "bebras-brahmagupta",
+          "relationship": "computational-thinking-skill",
+          "note": "Skill connection to computational thinking (patterns, decomposition, algorithms or systematic reasoning), not a claim of a subject-syllabus match."
+        }
+      ]
+    },
+    "m9-1": {
+      "topic": "Rotational symmetry",
+      "subject": "Mathematics",
+      "chapter": "Symmetry",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "bebras-brahmagupta",
+          "relationship": "computational-thinking-skill",
+          "note": "Skill connection to computational thinking (patterns, decomposition, algorithms or systematic reasoning), not a claim of a subject-syllabus match."
+        }
+      ]
+    },
+    "m9-2": {
+      "topic": "Symmetry in designs",
+      "subject": "Mathematics",
+      "chapter": "Symmetry",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "math-kangaroo-benjamin",
+          "relationship": "reasoning-enrichment",
+          "note": "This topic develops mathematical reasoning useful for the contest; it is not separately named in the published syllabus."
+        },
+        {
+          "examId": "bebras-brahmagupta",
+          "relationship": "computational-thinking-skill",
+          "note": "Skill connection to computational thinking (patterns, decomposition, algorithms or systematic reasoning), not a claim of a subject-syllabus match."
+        }
+      ]
+    },
+    "m10-0": {
+      "topic": "Integers in everyday contexts",
+      "subject": "Mathematics",
+      "chapter": "The Other Side of Zero",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        }
+      ]
+    },
+    "m10-1": {
+      "topic": "Ordering integers",
+      "subject": "Mathematics",
+      "chapter": "The Other Side of Zero",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        }
+      ]
+    },
+    "m10-2": {
+      "topic": "Adding and subtracting integers",
+      "subject": "Mathematics",
+      "chapter": "The Other Side of Zero",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        }
+      ]
+    },
+    "m10-3": {
+      "topic": "Integer games and problem solving",
+      "subject": "Mathematics",
+      "chapter": "The Other Side of Zero",
+      "exams": [
+        {
+          "examId": "sof-imo-6",
+          "relationship": "direct-syllabus",
+          "note": "The official Class 6 IMO syllabus names the NCERT chapter; this topic is within that chapter."
+        },
+        {
+          "examId": "bebras-brahmagupta",
+          "relationship": "computational-thinking-skill",
+          "note": "Skill connection to computational thinking (patterns, decomposition, algorithms or systematic reasoning), not a claim of a subject-syllabus match."
+        }
+      ]
+    }
+  }
+}

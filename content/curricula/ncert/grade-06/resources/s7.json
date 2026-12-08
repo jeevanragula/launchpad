@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "topics": {
+    "s7-0": {
+      "textbook": {
+        "book": "Curiosity",
+        "chapter": 7,
+        "chapterTitle": "Temperature and its Measurement",
+        "chapterUrl": "https://ncert.nic.in/textbook.php?fecu1=0-12",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "topicPageStart": null,
+        "topicPageEnd": null,
+        "mappingStatus": "Official NCERT textbook chapter entry point. Exact printed page and topic-page numbers are not published here because they have not yet been independently checked against the current English edition."
+      }
+    },
+    "s7-1": {
+      "textbook": {
+        "book": "Curiosity",
+        "chapter": 7,
+        "chapterTitle": "Temperature and its Measurement",
+        "chapterUrl": "https://ncert.nic.in/textbook.php?fecu1=0-12",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "topicPageStart": null,
+        "topicPageEnd": null,
+        "mappingStatus": "Official NCERT textbook chapter entry point. Exact printed page and topic-page numbers are not published here because they have not yet been independently checked against the current English edition."
+      }
+    },
+    "s7-2": {
+      "textbook": {
+        "book": "Curiosity",
+        "chapter": 7,
+        "chapterTitle": "Temperature and its Measurement",
+        "chapterUrl": "https://ncert.nic.in/textbook.php?fecu1=0-12",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "topicPageStart": null,
+        "topicPageEnd": null,
+        "mappingStatus": "Official NCERT textbook chapter entry point. Exact printed page and topic-page numbers are not published here because they have not yet been independently checked against the current English edition."
+      }
+    }
+  }
+}

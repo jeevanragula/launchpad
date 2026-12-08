@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "module": {
+    "id": "decimals",
+    "subject": "Mathematics",
+    "title": "Decimals",
+    "sourceExams": [
+      "math-kangaroo-benjamin"
+    ],
+    "goals": [
+      "Read and write decimals to hundredths",
+      "Compare decimals using place value",
+      "Connect tenths and hundredths to fractions"
+    ],
+    "example": "0.4 = 4/10 = 40/100. Align decimal points when adding or comparing.",
+    "questions": [
+      {
+        "prompt": "Which is greatest?",
+        "options": [
+          "0.7",
+          "0.65",
+          "0.605",
+          "0.56"
+        ],
+        "answer": "0.7",
+        "explanation": "Write them to thousandths: 0.700, 0.650, 0.605 and 0.560. So 0.700 is greatest."
+      },
+      {
+        "prompt": "A ribbon is 2.35 m long. Another is 1.4 m. What is their total length?",
+        "options": [
+          "3.39 m",
+          "3.75 m",
+          "2.49 m",
+          "3.65 m"
+        ],
+        "answer": "3.75 m",
+        "explanation": "Align decimal points: 2.35 + 1.40 = 3.75 m."
+      }
+    ]
+  }
+}

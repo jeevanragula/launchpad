@@ -10,3 +10,13 @@ out
 /public/grade-curricula-7-12.json
 /public/grade-exams-7-12.json
 /public/topic-exam-map-7-12.json
+
+# Generated Grade 6 runtime catalogues
+/public/exams.json
+/public/topic-exam-map.json
+/public/resources.json
+/public/enrichment-practice.json
+/public/curriculum-gaps.json
+/public/textbooks.json
+/public/popular-exam-topics.json
+/public/data.js

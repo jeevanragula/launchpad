@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "module": {
+    "id": "current-affairs",
+    "subject": "General Knowledge",
+    "title": "India, the World and Current Affairs",
+    "sourceExams": [
+      "sof-igko-6"
+    ],
+    "goals": [
+      "Build a reliable daily news-reading habit",
+      "Identify reliable sources and distinguish fact from opinion",
+      "Connect geography, science, society and current events"
+    ],
+    "example": "For current affairs, record the date and source. Facts can change, so avoid undated quiz banks.",
+    "questions": [
+      {
+        "prompt": "Which is the most reliable way to verify a recent government announcement?",
+        "options": [
+          "A forwarded message",
+          "An anonymous social post",
+          "The relevant official government website or notification",
+          "A meme page"
+        ],
+        "answer": "The relevant official government website or notification",
+        "explanation": "Primary official notifications are the best source for verifying government announcements."
+      }
+    ]
+  }
+}

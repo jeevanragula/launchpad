@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "topics": {
+    "s9-0": {
+      "textbook": {
+        "book": "Curiosity",
+        "chapter": 9,
+        "chapterTitle": "Methods of Separation in Everyday Life",
+        "chapterUrl": "https://ncert.nic.in/textbook.php?fecu1=0-12",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "topicPageStart": null,
+        "topicPageEnd": null,
+        "mappingStatus": "Official NCERT textbook chapter entry point. Exact printed page and topic-page numbers are not published here because they have not yet been independently checked against the current English edition."
+      }
+    },
+    "s9-1": {
+      "textbook": {
+        "book": "Curiosity",
+        "chapter": 9,
+        "chapterTitle": "Methods of Separation in Everyday Life",
+        "chapterUrl": "https://ncert.nic.in/textbook.php?fecu1=0-12",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "topicPageStart": null,
+        "topicPageEnd": null,
+        "mappingStatus": "Official NCERT textbook chapter entry point. Exact printed page and topic-page numbers are not published here because they have not yet been independently checked against the current English edition."
+      }
+    },
+    "s9-2": {
+      "textbook": {
+        "book": "Curiosity",
+        "chapter": 9,
+        "chapterTitle": "Methods of Separation in Everyday Life",
+        "chapterUrl": "https://ncert.nic.in/textbook.php?fecu1=0-12",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "topicPageStart": null,
+        "topicPageEnd": null,
+        "mappingStatus": "Official NCERT textbook chapter entry point. Exact printed page and topic-page numbers are not published here because they have not yet been independently checked against the current English edition."
+      }
+    }
+  }
+}

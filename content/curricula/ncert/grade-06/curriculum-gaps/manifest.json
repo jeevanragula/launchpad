@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "generatedFrom": "Official published syllabi and the current Grade 6 curriculum outline",
+  "groups": [
+    {
+      "id": "mathematics",
+      "file": "mathematics.json",
+      "count": 9
+    },
+    {
+      "id": "science",
+      "file": "science.json",
+      "count": 1
+    },
+    {
+      "id": "english",
+      "file": "english.json",
+      "count": 3
+    },
+    {
+      "id": "general-knowledge",
+      "file": "general-knowledge.json",
+      "count": 2
+    },
+    {
+      "id": "life-skills",
+      "file": "life-skills.json",
+      "count": 1
+    },
+    {
+      "id": "computational-thinking",
+      "file": "computational-thinking.json",
+      "count": 1
+    }
+  ]
+}

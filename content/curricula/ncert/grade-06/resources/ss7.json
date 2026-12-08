@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "topics": {
+    "ss7-0": {
+      "textbook": {
+        "book": "Exploring Society: India and Beyond",
+        "chapter": 7,
+        "chapterTitle": "India’s Cultural Roots",
+        "chapterUrl": "https://ncert.nic.in/textbook.php?fees1=1-14",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "topicPageStart": null,
+        "topicPageEnd": null,
+        "mappingStatus": "Official NCERT textbook chapter entry point. Exact printed page and topic-page numbers are not published here because they have not yet been independently checked against the current English edition."
+      }
+    },
+    "ss7-1": {
+      "textbook": {
+        "book": "Exploring Society: India and Beyond",
+        "chapter": 7,
+        "chapterTitle": "India’s Cultural Roots",
+        "chapterUrl": "https://ncert.nic.in/textbook.php?fees1=1-14",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "topicPageStart": null,
+        "topicPageEnd": null,
+        "mappingStatus": "Official NCERT textbook chapter entry point. Exact printed page and topic-page numbers are not published here because they have not yet been independently checked against the current English edition."
+      }
+    }
+  }
+}

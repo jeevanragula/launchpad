@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "topics": {
+    "013-general-knowledge-india-and-the-world-current-affairs": {
+      "subject": "General Knowledge",
+      "topic": "India and the world; current affairs",
+      "why": "SOF IGKO explicitly tests general awareness and current affairs; no dedicated GK curriculum exists.",
+      "sourceExamIds": [
+        "sof-igko-6"
+      ],
+      "kind": "New subject strand"
+    },
+    "014-general-knowledge-science-and-technology-earth-and-environment-universe": {
+      "subject": "General Knowledge",
+      "topic": "Science and technology; Earth and environment; universe",
+      "why": "Explicit IGKO themes; some overlap with Science chapters, but needs current-events and cross-topic coverage.",
+      "sourceExamIds": [
+        "sof-igko-6"
+      ],
+      "kind": "New subject strand"
+    }
+  }
+}

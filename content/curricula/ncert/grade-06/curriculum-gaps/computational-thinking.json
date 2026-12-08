@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "topics": {
+    "016-computational-thinking-abstraction-algorithms-decomposition-and-evaluation": {
+      "subject": "Computational Thinking",
+      "topic": "Abstraction, algorithms, decomposition and evaluation",
+      "why": "Bebras explicitly tags tasks with these computational-thinking skills; current curriculum has no explicit CT strand.",
+      "sourceExamIds": [
+        "bebras-brahmagupta"
+      ],
+      "kind": "New subject strand"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "module": {
+    "id": "computational-thinking",
+    "subject": "Computational Thinking",
+    "title": "Abstraction, Algorithms and Decomposition",
+    "sourceExams": [
+      "bebras-brahmagupta"
+    ],
+    "goals": [
+      "Break a complex task into smaller steps",
+      "Ignore irrelevant details and focus on useful information",
+      "Describe a repeatable algorithm"
+    ],
+    "example": "An algorithm is a finite, ordered set of steps that solves a problem.",
+    "questions": [
+      {
+        "prompt": "You need to organise 100 books by subject and then title. Which approach best uses decomposition?",
+        "options": [
+          "Read every book from start to finish",
+          "First group books by subject, then sort each group by title",
+          "Arrange books by colour only",
+          "Put all books in one pile"
+        ],
+        "answer": "First group books by subject, then sort each group by title",
+        "explanation": "The task is divided into two manageable subproblems: grouping by subject and sorting within each group."
+      }
+    ]
+  }
+}

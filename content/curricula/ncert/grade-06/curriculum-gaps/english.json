@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "topics": {
+    "010-english-functional-grammar-and-word-structure": {
+      "subject": "English",
+      "topic": "Functional grammar and word structure",
+      "why": "IEO class 6 syllabus includes parts of speech, tenses, voice, narration, vocabulary and usage.",
+      "sourceExamIds": [
+        "sof-ieo-6"
+      ],
+      "kind": "Exam enrichment"
+    },
+    "011-english-reading-comprehension-across-formats": {
+      "subject": "English",
+      "topic": "Reading comprehension across formats",
+      "why": "IEO includes news headlines, brochures, letters, itineraries, narratives, timetables and messages.",
+      "sourceExamIds": [
+        "sof-ieo-6"
+      ],
+      "kind": "Exam enrichment"
+    },
+    "012-english-spoken-and-written-expression": {
+      "subject": "English",
+      "topic": "Spoken and written expression",
+      "why": "IEO has a distinct communication section; current literature units do not fully cover functional communication practice.",
+      "sourceExamIds": [
+        "sof-ieo-6"
+      ],
+      "kind": "Exam enrichment"
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "topics": {
+    "m1-0": {
+      "textbook": {
+        "book": "Ganita Prakash",
+        "chapter": 1,
+        "chapterTitle": "Patterns in Mathematics",
+        "chapterUrl": "https://ncert.nic.in/textbook.php?fegp1=0-10",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "topicPageStart": null,
+        "topicPageEnd": null,
+        "mappingStatus": "Official NCERT textbook chapter entry point. Exact printed page and topic-page numbers are not published here because they have not yet been independently checked against the current English edition."
+      },
+      "khanAcademy": {
+        "courseTitle": "NCERT Math Class 6 (New)",
+        "unitTitle": "Unit 1: Patterns in Mathematics",
+        "courseUrl": "https://www.khanacademy.org/math/class-6-ncf",
+        "status": "course-mapped; exact topic lesson not yet verified"
+      }
+    },
+    "m1-1": {
+      "textbook": {
+        "book": "Ganita Prakash",
+        "chapter": 1,
+        "chapterTitle": "Patterns in Mathematics",
+        "chapterUrl": "https://ncert.nic.in/textbook.php?fegp1=0-10",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "topicPageStart": null,
+        "topicPageEnd": null,
+        "mappingStatus": "Official NCERT textbook chapter entry point. Exact printed page and topic-page numbers are not published here because they have not yet been independently checked against the current English edition."
+      },
+      "khanAcademy": {
+        "courseTitle": "NCERT Math Class 6 (New)",
+        "unitTitle": "Unit 1: Patterns in Mathematics",
+        "courseUrl": "https://www.khanacademy.org/math/class-6-ncf",
+        "status": "course-mapped; exact topic lesson not yet verified"
+      }
+    },
+    "m1-2": {
+      "textbook": {
+        "book": "Ganita Prakash",
+        "chapter": 1,
+        "chapterTitle": "Patterns in Mathematics",
+        "chapterUrl": "https://ncert.nic.in/textbook.php?fegp1=0-10",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "topicPageStart": null,
+        "topicPageEnd": null,
+        "mappingStatus": "Official NCERT textbook chapter entry point. Exact printed page and topic-page numbers are not published here because they have not yet been independently checked against the current English edition."
+      },
+      "khanAcademy": {
+        "courseTitle": "NCERT Math Class 6 (New)",
+        "unitTitle": "Unit 1: Patterns in Mathematics",
+        "courseUrl": "https://www.khanacademy.org/math/class-6-ncf",
+        "status": "course-mapped; exact topic lesson not yet verified"
+      }
+    },
+    "m1-3": {
+      "textbook": {
+        "book": "Ganita Prakash",
+        "chapter": 1,
+        "chapterTitle": "Patterns in Mathematics",
+        "chapterUrl": "https://ncert.nic.in/textbook.php?fegp1=0-10",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "topicPageStart": null,
+        "topicPageEnd": null,
+        "mappingStatus": "Official NCERT textbook chapter entry point. Exact printed page and topic-page numbers are not published here because they have not yet been independently checked against the current English edition."
+      },
+      "khanAcademy": {
+        "courseTitle": "NCERT Math Class 6 (New)",
+        "unitTitle": "Unit 1: Patterns in Mathematics",
+        "courseUrl": "https://www.khanacademy.org/math/class-6-ncf",
+        "status": "course-mapped; exact topic lesson not yet verified"
+      }
+    },
+    "m1-4": {
+      "textbook": {
+        "book": "Ganita Prakash",
+        "chapter": 1,
+        "chapterTitle": "Patterns in Mathematics",
+        "chapterUrl": "https://ncert.nic.in/textbook.php?fegp1=0-10",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "topicPageStart": null,
+        "topicPageEnd": null,
+        "mappingStatus": "Official NCERT textbook chapter entry point. Exact printed page and topic-page numbers are not published here because they have not yet been independently checked against the current English edition."
+      },
+      "khanAcademy": {
+        "courseTitle": "NCERT Math Class 6 (New)",
+        "unitTitle": "Unit 1: Patterns in Mathematics",
+        "courseUrl": "https://www.khanacademy.org/math/class-6-ncf",
+        "status": "course-mapped; exact topic lesson not yet verified"
+      }
+    }
+  }
+}

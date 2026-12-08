@@ -8,4 +8,13 @@ const grades=ix.grades.map(({grade})=>{const d="curricula/ncert/grade-"+String(g
 write("grade-curricula-7-12.json",{schemaVersion:1,lastReviewed:ix.lastReviewed,academicYear:ix.academicYear,officialResources:ix.officialResources,grades,notes:ix.notes});
 const em=read("exams/india/grade-07-12/manifest.json"),ex=em.categories.flatMap(c=>read("exams/india/grade-07-12/"+c.file).exams);write("grade-exams-7-12.json",{lastReviewed:ix.lastReviewed,note:em.note,exams:ex});
 const tm={};for(const g of grades){const d="mappings/grade-"+String(g.grade).padStart(2,"0"),m=read(d+"/manifest.json");for(const s of m.subjects)Object.assign(tm,read(d+"/"+s.file).topics);}write("topic-exam-map-7-12.json",{schemaVersion:1,lastReviewed:ix.lastReviewed,note:"Broad theme connections only; verify exact coverage against current official exam syllabi.",topics:tm});
-console.log("Generated runtime catalogues from "+grades.length+" grade manifests and "+grades.reduce((n,g)=>n+g.subjects.length,0)+" subject files.");
+const g6="curricula/ncert/grade-06/";
+const ex6=read(g6+"exams/manifest.json"), ex6all=ex6.categories.flatMap(c=>read(g6+"exams/"+c.file).exams);write("exams.json",{schemaVersion:1,lastReviewed:ex6.lastReviewed,reviewPolicy:ex6.reviewPolicy,exams:ex6all});
+const mp6=read(g6+"mappings/manifest.json"), mp6all={};for(const g of mp6.groups)Object.assign(mp6all,read(g6+"mappings/"+g.file).topics);write("topic-exam-map.json",{schemaVersion:1,curriculum:mp6.curriculum,mappingPolicy:mp6.mappingPolicy,topics:mp6all});
+const rs6=read(g6+"resources/manifest.json"), rs6all={};for(const c of rs6.chapters)Object.assign(rs6all,read(g6+"resources/"+c.file).topics);write("resources.json",{schemaVersion:1,curriculum:rs6.curriculum,coverage:rs6.coverage,editorialNote:rs6.editorialNote,topics:rs6all});
+const en6=read(g6+"enrichment/manifest.json"), en6all=en6.modules.map(m=>read(g6+"enrichment/"+m.file).module);write("enrichment-practice.json",{schemaVersion:1,createdAt:en6.createdAt,editorialNote:en6.editorialNote,modules:en6all});
+const ga6=read(g6+"curriculum-gaps/manifest.json"), ga6all=ga6.groups.flatMap(g=>Object.values(read(g6+"curriculum-gaps/"+g.file).topics));write("curriculum-gaps.json",{schemaVersion:1,generatedFrom:ga6.generatedFrom,gaps:ga6all});
+write("textbooks.json",read(g6+"textbooks.json"));
+const po6=read(g6+"popular-topics/manifest.json");write("popular-exam-topics.json",{schemaVersion:1,grade:po6.grade,lastReviewed:po6.lastReviewed,note:po6.note,categories:po6.categories.map(c=>read(g6+"popular-topics/"+c.file).category)});
+fs.copyFileSync(path.join(base,g6+"runtime.js"),path.join(out,"data.js"));
+console.log("Generated runtime catalogues from canonical board/grade/subject content.");

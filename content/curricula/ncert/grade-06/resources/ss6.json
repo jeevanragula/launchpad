@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "topics": {
+    "ss6-0": {
+      "textbook": {
+        "book": "Exploring Society: India and Beyond",
+        "chapter": 6,
+        "chapterTitle": "The Beginnings of Indian Civilisation",
+        "chapterUrl": "https://ncert.nic.in/textbook.php?fees1=1-14",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "topicPageStart": null,
+        "topicPageEnd": null,
+        "mappingStatus": "Official NCERT textbook chapter entry point. Exact printed page and topic-page numbers are not published here because they have not yet been independently checked against the current English edition."
+      }
+    },
+    "ss6-1": {
+      "textbook": {
+        "book": "Exploring Society: India and Beyond",
+        "chapter": 6,
+        "chapterTitle": "The Beginnings of Indian Civilisation",
+        "chapterUrl": "https://ncert.nic.in/textbook.php?fees1=1-14",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "topicPageStart": null,
+        "topicPageEnd": null,
+        "mappingStatus": "Official NCERT textbook chapter entry point. Exact printed page and topic-page numbers are not published here because they have not yet been independently checked against the current English edition."
+      }
+    },
+    "ss6-2": {
+      "textbook": {
+        "book": "Exploring Society: India and Beyond",
+        "chapter": 6,
+        "chapterTitle": "The Beginnings of Indian Civilisation",
+        "chapterUrl": "https://ncert.nic.in/textbook.php?fees1=1-14",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "topicPageStart": null,
+        "topicPageEnd": null,
+        "mappingStatus": "Official NCERT textbook chapter entry point. Exact printed page and topic-page numbers are not published here because they have not yet been independently checked against the current English edition."
+      }
+    }
+  }
+}

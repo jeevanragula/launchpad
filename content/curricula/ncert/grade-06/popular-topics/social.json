@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "category": {
+    "id": "social",
+    "name": "Social studies, geography and general awareness",
+    "topics": [
+      "Locating places, maps, globes, directions and scale",
+      "Continents, oceans, landforms and physical geography",
+      "Early humans, early settlements and Indian civilisation",
+      "Historical timelines and sources",
+      "India’s cultural roots, heritage and diversity",
+      "Family, community and social relationships",
+      "Democracy, governance and local government",
+      "Livelihoods, work and economic life",
+      "India and the world: countries, capitals and institutions",
+      "Environment, conservation and natural hazards"
+    ],
+    "exams": [
+      "sof-isso-6",
+      "sof-igko-6",
+      "silverzone-gk-6",
+      "silverzone-isso-6"
+    ]
+  }
+}

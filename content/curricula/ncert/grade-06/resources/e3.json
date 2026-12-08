@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "topics": {
+    "e3-0": {
+      "textbook": {
+        "book": "Poorvi",
+        "chapter": 3,
+        "chapterTitle": "Nurturing Nature",
+        "chapterUrl": "https://ncert.nic.in/textbook.php",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "topicPageStart": null,
+        "topicPageEnd": null,
+        "mappingStatus": "Official NCERT textbook chapter entry point. Exact printed page and topic-page numbers are not published here because they have not yet been independently checked against the current English edition."
+      }
+    },
+    "e3-1": {
+      "textbook": {
+        "book": "Poorvi",
+        "chapter": 3,
+        "chapterTitle": "Nurturing Nature",
+        "chapterUrl": "https://ncert.nic.in/textbook.php",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "topicPageStart": null,
+        "topicPageEnd": null,
+        "mappingStatus": "Official NCERT textbook chapter entry point. Exact printed page and topic-page numbers are not published here because they have not yet been independently checked against the current English edition."
+      }
+    },
+    "e3-2": {
+      "textbook": {
+        "book": "Poorvi",
+        "chapter": 3,
+        "chapterTitle": "Nurturing Nature",
+        "chapterUrl": "https://ncert.nic.in/textbook.php",
+        "printedPageStart": null,
+        "printedPageEnd": null,
+        "topicPageStart": null,
+        "topicPageEnd": null,
+        "mappingStatus": "Official NCERT textbook chapter entry point. Exact printed page and topic-page numbers are not published here because they have not yet been independently checked against the current English edition."
+      }
+    }
+  }
+}

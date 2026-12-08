@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-12-08",
+  "editorialNote": "Original practice items written for Launchpad; not copied from official exam papers. Answers are internally checked and should receive teacher/parent review before high-stakes use.",
+  "modules": [
+    {
+      "id": "decimals",
+      "file": "decimals.json",
+      "questionCount": 2
+    },
+    {
+      "id": "percentages",
+      "file": "percentages.json",
+      "questionCount": 2
+    },
+    {
+      "id": "profit-loss",
+      "file": "profit-loss.json",
+      "questionCount": 1
+    },
+    {
+      "id": "ratio",
+      "file": "ratio.json",
+      "questionCount": 1
+    },
+    {
+      "id": "calendar-clock",
+      "file": "calendar-clock.json",
+      "questionCount": 2
+    },
+    {
+      "id": "magic-squares",
+      "file": "magic-squares.json",
+      "questionCount": 1
+    },
+    {
+      "id": "triangle-area",
+      "file": "triangle-area.json",
+      "questionCount": 1
+    },
+    {
+      "id": "3d-geometry",
+      "file": "3d-geometry.json",
+      "questionCount": 1
+    },
+    {
+      "id": "reasoning",
+      "file": "reasoning.json",
+      "questionCount": 1
+    },
+    {
+      "id": "english-functional",
+      "file": "english-functional.json",
+      "questionCount": 1
+    },
+    {
+      "id": "reading-formats",
+      "file": "reading-formats.json",
+      "questionCount": 1
+    },
+    {
+      "id": "current-affairs",
+      "file": "current-affairs.json",
+      "questionCount": 1
+    },
+    {
+      "id": "computational-thinking",
+      "file": "computational-thinking.json",
+      "questionCount": 1
+    }
+  ]
+}

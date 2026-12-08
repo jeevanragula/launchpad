@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "topics": {
+    "015-life-skills-critical-thinking-empathy-and-decision-making": {
+      "subject": "Life Skills",
+      "topic": "Critical thinking, empathy and decision making",
+      "why": "SOF IGKO lists life skills as a separate assessed section.",
+      "sourceExamIds": [
+        "sof-igko-6"
+      ],
+      "kind": "New subject strand"
+    }
+  }
+}

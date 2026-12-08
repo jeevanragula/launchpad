@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "category": {
+    "id": "reasoning",
+    "name": "Logical reasoning and computational thinking",
+    "topics": [
+      "Verbal and non-verbal reasoning",
+      "Number and letter series",
+      "Coding-decoding and analogies",
+      "Classification and odd-one-out",
+      "Direction sense, ranking and ordering",
+      "Mirror images, embedded figures and visual patterns",
+      "Deduction, inductive reasoning and systematic listing",
+      "Abstraction, decomposition, pattern recognition and algorithms",
+      "Evaluation, constraints and optimisation",
+      "Higher-order thinking and unfamiliar problem solving"
+    ],
+    "exams": [
+      "sof-imo-6",
+      "sof-iso-6",
+      "sof-ieo-6",
+      "sof-icso-6",
+      "math-kangaroo-benjamin",
+      "nmtc-gauss",
+      "bebras-brahmagupta",
+      "unified-nstse-6",
+      "unified-uimo-6",
+      "silverzone-iom-6",
+      "silverzone-ios-6",
+      "silverzone-irao-6",
+      "silverzone-abho-6",
+      "silverzone-aio-6",
+      "silverzone-ioel-6"
+    ]
+  }
+}

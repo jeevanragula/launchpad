@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "module": {
+    "id": "percentages",
+    "subject": "Mathematics",
+    "title": "Percentages",
+    "sourceExams": [
+      "nmtc-gauss"
+    ],
+    "goals": [
+      "Understand percent as per hundred",
+      "Convert simple fractions to percentages",
+      "Find a percentage of a quantity"
+    ],
+    "example": "25% means 25 out of 100, which is one quarter.",
+    "questions": [
+      {
+        "prompt": "What is 25% of 80?",
+        "options": [
+          "10",
+          "15",
+          "20",
+          "25"
+        ],
+        "answer": "20",
+        "explanation": "25% is one quarter. 80 ÷ 4 = 20."
+      },
+      {
+        "prompt": "3/5 is equal to what percentage?",
+        "options": [
+          "30%",
+          "50%",
+          "60%",
+          "80%"
+        ],
+        "answer": "60%",
+        "explanation": "3/5 = 60/100 = 60%."
+      }
+    ]
+  }
+}
