@@ -13,59 +13,398 @@
   "source": {
     "authority": "NCERT / CBSE",
     "url": "https://ncert.nic.in/list-publication.php?ln=en",
-    "reviewedAt": "2026-12-08"
+    "reviewedAt": "2026-12-09"
   },
-  "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
-  "chapterTitles": [],
-  "chapterInventoryStatus": null,
+  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority.",
+  "chapterTitles": [
+    "The Ever-Evolving World of Science",
+    "Exploring Substances: Acidic, Basic, and Neutral",
+    "Electricity: Circuits and their Components",
+    "The World of Metals and Non-metals",
+    "Changes Around Us: Physical and Chemical",
+    "Adolescence: A Stage of Growth and Change",
+    "Heat Transfer in Nature",
+    "Measurement of Time and Motion",
+    "Life Processes in Animals",
+    "Life Processes in Plants",
+    "Light: Shadows and Reflections",
+    "Earth, Moon, and the Sun"
+  ],
+  "chapterInventoryStatus": "Chapter titles compiled from the Grade 7 Curiosity video/resource index; verify the current prescribed edition against NCERT.",
   "topics": [
     {
       "id": "science-01",
-      "title": "Nutrition in plants and animals"
+      "title": "Nutrition in plants and animals",
+      "description": "Investigate nutrition in plants and animals by connecting scientific ideas to observable evidence and simple models. Ask what changes, what stays the same and how you could test an explanation safely.",
+      "learningObjectives": [
+        "Identify the structures involved in the life process.",
+        "Describe how materials move or energy is released in organisms.",
+        "Compare how plants and animals meet their needs."
+      ],
+      "examples": [
+        "Trace the path of food through the digestive system.",
+        "Compare gas exchange in a leaf and in a human."
+      ],
+      "misconceptions": [
+        "Plants do not respire.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "activities": [
+        "Make a labelled diagram or observation table, then write a short evidence-based explanation."
+      ]
     },
     {
       "id": "science-02",
-      "title": "Heat and temperature"
+      "title": "Heat and temperature",
+      "description": "Investigate heat and temperature by connecting scientific ideas to observable evidence and simple models. Ask what changes, what stays the same and how you could test an explanation safely.",
+      "learningObjectives": [
+        "Distinguish temperature from the transfer of thermal energy.",
+        "Compare conduction, convection and radiation where relevant.",
+        "Explain how materials and surroundings affect heating or cooling."
+      ],
+      "examples": [
+        "Compare a metal spoon and wooden spoon in warm water.",
+        "Explain why sunlight warms a dark surface."
+      ],
+      "misconceptions": [
+        "Cold flows from an object into a warmer object.",
+        "Temperature and heat are interchangeable words."
+      ],
+      "activities": [
+        "Make a labelled diagram or observation table, then write a short evidence-based explanation."
+      ],
+      "videos": [
+        {
+          "title": "Light: Shadows and Reflections",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=rVdvifWp5-4",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+        }
+      ]
     },
     {
       "id": "science-03",
-      "title": "Acids bases and salts"
+      "title": "Acids bases and salts",
+      "description": "Investigate acids bases and salts by connecting scientific ideas to observable evidence and simple models. Ask what changes, what stays the same and how you could test an explanation safely.",
+      "learningObjectives": [
+        "Classify familiar substances as acidic, basic or neutral using indicators.",
+        "Describe safe ways to test a substance.",
+        "Explain why unknown substances must never be tasted."
+      ],
+      "examples": [
+        "Use litmus to compare lemon juice and soapy water.",
+        "Record the colour change of an indicator in a table."
+      ],
+      "misconceptions": [
+        "All sour-tasting substances are safe to test by tasting.",
+        "A neutral solution is the same as pure water in every case."
+      ],
+      "activities": [
+        "Make a labelled diagram or observation table, then write a short evidence-based explanation."
+      ],
+      "videos": [
+        {
+          "title": "Heat Transfer in Nature",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=eNs6gVUAJWs",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+        }
+      ]
     },
     {
       "id": "science-04",
-      "title": "Physical and chemical changes"
+      "title": "Physical and chemical changes",
+      "description": "Investigate physical and chemical changes by connecting scientific ideas to observable evidence and simple models. Ask what changes, what stays the same and how you could test an explanation safely.",
+      "learningObjectives": [
+        "Compare physical and chemical changes using observable evidence.",
+        "Identify when a new substance may have formed.",
+        "Separate reversible change from chemical change."
+      ],
+      "examples": [
+        "Compare melting ice with rusting iron.",
+        "Observe a safe reaction such as vinegar and baking soda with adult guidance."
+      ],
+      "misconceptions": [
+        "Every irreversible change is chemical.",
+        "A change in shape always creates a new substance."
+      ],
+      "activities": [
+        "Make a labelled diagram or observation table, then write a short evidence-based explanation."
+      ],
+      "videos": [
+        {
+          "title": "Measurement of Time and Motion",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=z95wouWVXKQ",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+        }
+      ]
     },
     {
       "id": "science-05",
-      "title": "Weather climate and adaptations"
+      "title": "Weather climate and adaptations",
+      "description": "Investigate weather climate and adaptations by connecting scientific ideas to observable evidence and simple models. Ask what changes, what stays the same and how you could test an explanation safely.",
+      "learningObjectives": [
+        "Describe the key idea or process using accurate scientific vocabulary.",
+        "Use an observation, model or simple investigation as evidence.",
+        "Explain how the concept connects to an everyday phenomenon."
+      ],
+      "examples": [
+        "Look for an everyday example of weather climate and adaptations at home or outdoors.",
+        "Draw a labelled model and explain what each part does."
+      ],
+      "misconceptions": [
+        "A model is an exact copy of the real system.",
+        "One observation is enough to establish a general scientific rule."
+      ],
+      "activities": [
+        "Make a labelled diagram or observation table, then write a short evidence-based explanation."
+      ]
     },
     {
       "id": "science-06",
-      "title": "Respiration"
+      "title": "Respiration",
+      "description": "Investigate respiration by connecting scientific ideas to observable evidence and simple models. Ask what changes, what stays the same and how you could test an explanation safely.",
+      "learningObjectives": [
+        "Identify the structures involved in the life process.",
+        "Describe how materials move or energy is released in organisms.",
+        "Compare how plants and animals meet their needs."
+      ],
+      "examples": [
+        "Trace the path of food through the digestive system.",
+        "Compare gas exchange in a leaf and in a human."
+      ],
+      "misconceptions": [
+        "Plants do not respire.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "activities": [
+        "Make a labelled diagram or observation table, then write a short evidence-based explanation."
+      ]
     },
     {
       "id": "science-07",
-      "title": "Transportation in plants and animals"
+      "title": "Transportation in plants and animals",
+      "description": "Investigate transportation in plants and animals by connecting scientific ideas to observable evidence and simple models. Ask what changes, what stays the same and how you could test an explanation safely.",
+      "learningObjectives": [
+        "Identify the structures involved in the life process.",
+        "Describe how materials move or energy is released in organisms.",
+        "Compare how plants and animals meet their needs."
+      ],
+      "examples": [
+        "Trace the path of food through the digestive system.",
+        "Compare gas exchange in a leaf and in a human."
+      ],
+      "misconceptions": [
+        "Plants do not respire.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "activities": [
+        "Make a labelled diagram or observation table, then write a short evidence-based explanation."
+      ]
     },
     {
       "id": "science-08",
-      "title": "Reproduction in plants"
+      "title": "Reproduction in plants",
+      "description": "Investigate reproduction in plants by connecting scientific ideas to observable evidence and simple models. Ask what changes, what stays the same and how you could test an explanation safely.",
+      "learningObjectives": [
+        "Identify the structures involved in the life process.",
+        "Describe how materials move or energy is released in organisms.",
+        "Compare how plants and animals meet their needs."
+      ],
+      "examples": [
+        "Trace the path of food through the digestive system.",
+        "Compare gas exchange in a leaf and in a human."
+      ],
+      "misconceptions": [
+        "Plants do not respire.",
+        "Respiration and breathing mean exactly the same process."
+      ],
+      "activities": [
+        "Make a labelled diagram or observation table, then write a short evidence-based explanation."
+      ]
     },
     {
       "id": "science-09",
-      "title": "Motion and time"
+      "title": "Motion and time",
+      "description": "Investigate motion and time by connecting scientific ideas to observable evidence and simple models. Ask what changes, what stays the same and how you could test an explanation safely.",
+      "learningObjectives": [
+        "Describe motion relative to a reference point.",
+        "Measure time and distance using suitable units.",
+        "Interpret simple distance-time information."
+      ],
+      "examples": [
+        "Measure the time taken for a toy car to travel a fixed distance.",
+        "Compare the motion of two walkers using a table."
+      ],
+      "misconceptions": [
+        "An object is moving only if its position changes relative to every observer.",
+        "A longer time always means faster motion."
+      ],
+      "activities": [
+        "Make a labelled diagram or observation table, then write a short evidence-based explanation."
+      ],
+      "videos": [
+        {
+          "title": "Life Processes in Plants",
+          "provider": "KVS eContent video directory",
+          "url": "https://www.youtube.com/watch?v=ZS2gZt7EOx4",
+          "status": "source-listed; preview before use",
+          "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+        }
+      ]
     },
     {
       "id": "science-10",
-      "title": "Electric current and circuits"
+      "title": "Electric current and circuits",
+      "description": "Investigate electric current and circuits by connecting scientific ideas to observable evidence and simple models. Ask what changes, what stays the same and how you could test an explanation safely.",
+      "learningObjectives": [
+        "Identify cells, wires, switches and components in a circuit.",
+        "Distinguish open and closed circuits.",
+        "Draw and interpret a simple circuit diagram."
+      ],
+      "examples": [
+        "Build a simple cell-bulb-switch circuit.",
+        "Predict what happens when a wire is disconnected."
+      ],
+      "misconceptions": [
+        "Current is used up by a bulb.",
+        "A circuit works when there is a gap in the conducting path."
+      ],
+      "activities": [
+        "Make a labelled diagram or observation table, then write a short evidence-based explanation."
+      ]
     },
     {
       "id": "science-11",
-      "title": "Light"
+      "title": "Light",
+      "description": "Investigate light by connecting scientific ideas to observable evidence and simple models. Ask what changes, what stays the same and how you could test an explanation safely.",
+      "learningObjectives": [
+        "Describe how light travels and interacts with objects.",
+        "Distinguish transparent, translucent and opaque materials.",
+        "Explain shadow formation and reflection with diagrams."
+      ],
+      "examples": [
+        "Trace how a shadow changes when a torch moves.",
+        "Observe reflection in a plane mirror."
+      ],
+      "misconceptions": [
+        "A shadow is a coloured image of an object.",
+        "We see an object because our eyes send light to it."
+      ],
+      "activities": [
+        "Make a labelled diagram or observation table, then write a short evidence-based explanation."
+      ]
     },
     {
       "id": "science-12",
-      "title": "Forests and water"
+      "title": "Forests and water",
+      "description": "Investigate forests and water by connecting scientific ideas to observable evidence and simple models. Ask what changes, what stays the same and how you could test an explanation safely.",
+      "learningObjectives": [
+        "Describe the key idea or process using accurate scientific vocabulary.",
+        "Use an observation, model or simple investigation as evidence.",
+        "Explain how the concept connects to an everyday phenomenon."
+      ],
+      "examples": [
+        "Look for an everyday example of forests and water at home or outdoors.",
+        "Draw a labelled model and explain what each part does."
+      ],
+      "misconceptions": [
+        "A model is an exact copy of the real system.",
+        "One observation is enough to establish a general scientific rule."
+      ],
+      "activities": [
+        "Make a labelled diagram or observation table, then write a short evidence-based explanation."
+      ]
+    }
+  ],
+  "chapterVideos": [
+    {
+      "title": "The Ever-Evolving World of Science",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=UtLD8EdtFvc",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+    },
+    {
+      "title": "Exploring Substances: Acidic, Basic, and Neutral",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=25jFGibqriw",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+    },
+    {
+      "title": "Electricity: Circuits and their Components",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=kxK8s7wJ2g8",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+    },
+    {
+      "title": "The World of Metals and Non-metals",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=u4iGqMzF8KE",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+    },
+    {
+      "title": "Changes Around Us: Physical and Chemical",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=u4iGqMzF8KE",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+    },
+    {
+      "title": "Adolescence: A Stage of Growth and Change",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=DPNHKdKwGuE",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+    },
+    {
+      "title": "Heat Transfer in Nature",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=eNs6gVUAJWs",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+    },
+    {
+      "title": "Measurement of Time and Motion",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=z95wouWVXKQ",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+    },
+    {
+      "title": "Life Processes in Animals",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=ZBkfl9EdZBQ",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+    },
+    {
+      "title": "Life Processes in Plants",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=ZS2gZt7EOx4",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+    },
+    {
+      "title": "Light: Shadows and Reflections",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=rVdvifWp5-4",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+    },
+    {
+      "title": "Earth, Moon, and the Sun",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=tC5JY0m88yw",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
     }
   ]
 }
