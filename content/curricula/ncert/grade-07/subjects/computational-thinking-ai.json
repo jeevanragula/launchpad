@@ -15,176 +15,160 @@
     "url": "https://ncert.nic.in/list-publication.php?ln=en",
     "reviewedAt": "2026-12-09"
   },
-  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority.",
+  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority. Topic-level learning guides editorially revised on 2026-12-09; confirm the prescribed board syllabus and textbook edition before treating this outline as official.",
   "chapterTitles": [],
   "chapterInventoryStatus": null,
   "topics": [
     {
       "id": "computational-thinking-ai-01",
       "title": "Decomposition",
-      "description": "Learn decomposition as a practical problem-solving skill. Use small examples, clear steps and reflection to understand how people and digital systems approach problems.",
-      "learningObjectives": [
-        "Break a problem into smaller, manageable parts.",
-        "Describe a repeatable process using clear steps or a simple diagram.",
-        "Test a solution and explain limitations or possible bias."
-      ],
+      "description": "Decomposition",
+      "learningObjectives": "Break a complex task into smaller subproblems that can be solved and tested independently. Combine the parts into a complete solution.",
       "examples": [
-        "Write an algorithm for organising a school bag.",
-        "Compare two ways to sort a short list of numbers."
+        "Identify inputs, outputs and smaller tasks in a problem.",
+        "Separate essential steps from optional details.",
+        "Explain how the parts fit into the final solution."
       ],
       "misconceptions": [
-        "A computer automatically understands an unclear instruction.",
-        "An AI output is always correct and unbiased."
+        "Break planning a class trip into transport, permissions, budget and schedule.",
+        "Split a school library search into locating, filtering and checking a book."
       ],
       "activities": [
-        "Design a small example, test it with two inputs and record what worked and what needs improvement."
+        "Breaking a task into parts means ignoring how the parts connect.",
+        "Every subproblem must be solved by a computer."
       ]
     },
     {
       "id": "computational-thinking-ai-02",
       "title": "Pattern recognition",
-      "description": "Learn pattern recognition as a practical problem-solving skill. Use small examples, clear steps and reflection to understand how people and digital systems approach problems.",
-      "learningObjectives": [
-        "Break a problem into smaller, manageable parts.",
-        "Describe a repeatable process using clear steps or a simple diagram.",
-        "Test a solution and explain limitations or possible bias."
-      ],
+      "description": "Pattern recognition",
+      "learningObjectives": "Find repeated structures in data or tasks and use them to simplify a problem. Check whether a pattern is supported by enough examples.",
       "examples": [
-        "Write an algorithm for organising a school bag.",
-        "Compare two ways to sort a short list of numbers."
+        "Identify repeated features across examples.",
+        "Distinguish a useful pattern from a coincidence.",
+        "Use a discovered pattern to predict or classify a new case."
       ],
       "misconceptions": [
-        "A computer automatically understands an unclear instruction.",
-        "An AI output is always correct and unbiased."
+        "Find a rule in a small sequence of numbers and test it on another term.",
+        "Compare two school timetables and identify repeated structures."
       ],
       "activities": [
-        "Design a small example, test it with two inputs and record what worked and what needs improvement."
+        "A pattern found in two examples must always continue.",
+        "Similar-looking data must have the same cause."
       ]
     },
     {
       "id": "computational-thinking-ai-03",
       "title": "Algorithms",
-      "description": "Learn algorithms as a practical problem-solving skill. Use small examples, clear steps and reflection to understand how people and digital systems approach problems.",
-      "learningObjectives": [
-        "Break a problem into smaller, manageable parts.",
-        "Describe a repeatable process using clear steps or a simple diagram.",
-        "Test a solution and explain limitations or possible bias."
-      ],
+      "description": "Algorithms",
+      "learningObjectives": "Design a finite, unambiguous sequence of steps for solving a problem. Use sequence, selection and repetition and test the algorithm with different inputs.",
       "examples": [
-        "Write an algorithm for organising a school bag.",
-        "Compare two ways to sort a short list of numbers."
+        "Write ordered steps with clear start and end conditions.",
+        "Use decisions and loops in a simple algorithm.",
+        "Trace an algorithm and identify errors."
       ],
       "misconceptions": [
-        "A computer automatically understands an unclear instruction.",
-        "An AI output is always correct and unbiased."
+        "Write steps for finding the largest of three numbers.",
+        "Create a flowchart that decides whether a number is even or odd."
       ],
       "activities": [
-        "Design a small example, test it with two inputs and record what worked and what needs improvement."
+        "An algorithm is the same as a programming language.",
+        "A correct algorithm needs no testing."
       ]
     },
     {
       "id": "computational-thinking-ai-04",
       "title": "Data representation",
-      "description": "Learn data representation as a practical problem-solving skill. Use small examples, clear steps and reflection to understand how people and digital systems approach problems.",
-      "learningObjectives": [
-        "Break a problem into smaller, manageable parts.",
-        "Describe a repeatable process using clear steps or a simple diagram.",
-        "Test a solution and explain limitations or possible bias."
-      ],
+      "description": "Data representation",
+      "learningObjectives": "Represent information using tables, categories, binary digits and simple charts. Understand that the chosen representation affects what is easy to store or interpret.",
       "examples": [
-        "Write an algorithm for organising a school bag.",
-        "Compare two ways to sort a short list of numbers."
+        "Organise data into fields and records.",
+        "Interpret simple binary patterns or digital symbols.",
+        "Choose a representation that suits the information."
       ],
       "misconceptions": [
-        "A computer automatically understands an unclear instruction.",
-        "An AI output is always correct and unbiased."
+        "Represent five students' book choices in a table.",
+        "Explain how a black-and-white image can be represented as a grid of 0s and 1s."
       ],
       "activities": [
-        "Design a small example, test it with two inputs and record what worked and what needs improvement."
+        "Data and information are identical in every context.",
+        "A digital device stores pictures exactly as visible coloured pixels without encoding."
       ]
     },
     {
       "id": "computational-thinking-ai-05",
       "title": "Digital citizenship",
-      "description": "Learn digital citizenship as a practical problem-solving skill. Use small examples, clear steps and reflection to understand how people and digital systems approach problems.",
-      "learningObjectives": [
-        "Break a problem into smaller, manageable parts.",
-        "Describe a repeatable process using clear steps or a simple diagram.",
-        "Test a solution and explain limitations or possible bias."
-      ],
+      "description": "Digital citizenship",
+      "learningObjectives": "Use digital services safely, respectfully and responsibly. Protect personal information, evaluate sources and understand how online actions can persist.",
       "examples": [
-        "Write an algorithm for organising a school bag.",
-        "Compare two ways to sort a short list of numbers."
+        "Identify personal and sensitive information that should not be shared publicly.",
+        "Recognise suspicious messages, misleading claims and unsafe links.",
+        "Practise respectful communication and report harmful behaviour to a trusted adult."
       ],
       "misconceptions": [
-        "A computer automatically understands an unclear instruction.",
-        "An AI output is always correct and unbiased."
+        "Compare a strong passphrase with a short predictable password without sharing real credentials.",
+        "Check the author, date and evidence behind an online claim."
       ],
       "activities": [
-        "Design a small example, test it with two inputs and record what worked and what needs improvement."
+        "A private account makes every post completely private.",
+        "A message from a familiar name is automatically trustworthy."
       ]
     },
     {
       "id": "computational-thinking-ai-06",
       "title": "AI concepts",
-      "description": "Learn ai concepts as a practical problem-solving skill. Use small examples, clear steps and reflection to understand how people and digital systems approach problems.",
-      "learningObjectives": [
-        "Break a problem into smaller, manageable parts.",
-        "Describe a repeatable process using clear steps or a simple diagram.",
-        "Test a solution and explain limitations or possible bias."
-      ],
+      "description": "AI concepts",
+      "learningObjectives": "Understand AI as a set of methods that find patterns or generate outputs from data. Distinguish examples of AI from ordinary rule-based automation.",
       "examples": [
-        "Write an algorithm for organising a school bag.",
-        "Compare two ways to sort a short list of numbers."
+        "Describe how examples or data can help a model learn patterns.",
+        "Distinguish training data, model and output at a basic level.",
+        "Identify tasks where AI may be useful and where human judgement is needed."
       ],
       "misconceptions": [
-        "A computer automatically understands an unclear instruction.",
-        "An AI output is always correct and unbiased."
+        "Compare a fixed rule that sorts numbers with a model that classifies pictures.",
+        "Explain why an AI image classifier needs examples of different objects."
       ],
       "activities": [
-        "Design a small example, test it with two inputs and record what worked and what needs improvement."
+        "AI understands every output in the same way a person does.",
+        "A confident AI answer is necessarily correct."
       ]
     },
     {
       "id": "computational-thinking-ai-07",
       "title": "Bias and responsible AI",
-      "description": "Learn bias and responsible ai as a practical problem-solving skill. Use small examples, clear steps and reflection to understand how people and digital systems approach problems.",
-      "learningObjectives": [
-        "Identify how data or design choices can create unfair outcomes.",
-        "Give an example of a limitation in an AI system.",
-        "Suggest a human check or safeguard for a risky decision."
-      ],
+      "description": "Bias and responsible AI",
+      "learningObjectives": "Investigate how incomplete data, design choices and evaluation can create unfair AI outcomes. Consider privacy, transparency and human oversight.",
       "examples": [
-        "Test whether a sample classifier treats two groups differently.",
-        "Discuss why an AI-generated answer needs fact-checking."
+        "Give examples of representation bias and measurement bias.",
+        "Compare model performance across different groups using a small fictional dataset.",
+        "Suggest safeguards such as review, transparency and data minimisation."
       ],
       "misconceptions": [
-        "A computer automatically understands an unclear instruction.",
-        "An AI output is always correct and unbiased."
+        "Test a fictional school-club recommender trained only on last year's members.",
+        "Explain why a face classifier trained on a narrow image set may fail for other users."
       ],
       "activities": [
-        "Design a small example, test it with two inputs and record what worked and what needs improvement."
+        "More data automatically removes every kind of bias.",
+        "An AI decision is fair if the same algorithm is used for everyone."
       ]
     },
     {
       "id": "computational-thinking-ai-08",
       "title": "Block-based programming",
-      "description": "Learn block-based programming as a practical problem-solving skill. Use small examples, clear steps and reflection to understand how people and digital systems approach problems.",
-      "learningObjectives": [
-        "Break a problem into smaller, manageable parts.",
-        "Describe a repeatable process using clear steps or a simple diagram.",
-        "Test a solution and explain limitations or possible bias."
-      ],
+      "description": "Block-based programming",
+      "learningObjectives": "Create programs by arranging visual blocks that represent instructions. Use events, sequence, loops, conditions and variables to build and debug interactive projects.",
       "examples": [
-        "Write an algorithm for organising a school bag.",
-        "Compare two ways to sort a short list of numbers."
+        "Identify events, sequences, loops and conditions in a block program.",
+        "Use variables to store and update values.",
+        "Test and debug a simple interactive program."
       ],
       "misconceptions": [
-        "A computer automatically understands an unclear instruction.",
-        "An AI output is always correct and unbiased."
+        "Create a sprite that moves 10 steps when a key is pressed.",
+        "Use a loop to draw a square and explain why four repetitions are needed."
       ],
       "activities": [
-        "Design a small example, test it with two inputs and record what worked and what needs improvement."
+        "Blocks remove the need to think logically about program order.",
+        "A program that runs once is automatically correct."
       ]
     }
   ]
