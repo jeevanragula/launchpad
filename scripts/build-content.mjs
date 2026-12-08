@@ -17,4 +17,37 @@ const ga6=read(g6+"curriculum-gaps/manifest.json"), ga6all=ga6.groups.flatMap(g=
 write("textbooks.json",read(g6+"textbooks.json"));
 const po6=read(g6+"popular-topics/manifest.json");write("popular-exam-topics.json",{schemaVersion:1,grade:po6.grade,lastReviewed:po6.lastReviewed,note:po6.note,categories:po6.categories.map(c=>read(g6+"popular-topics/"+c.file).category)});
 fs.copyFileSync(path.join(base,g6+"runtime.js"),path.join(out,"data.js"));
-console.log("Generated runtime catalogues from canonical board/grade/subject content.");
+
+// Lessons are authored independently of UI components. Only reviewed/published lessons
+// are copied to the public runtime catalogue; drafts remain private in the source tree.
+const lessonsRoot=path.join(base,"lessons");
+const lessonsOut=path.join(out,"lessons");
+fs.rmSync(lessonsOut,{recursive:true,force:true});
+fs.mkdirSync(lessonsOut,{recursive:true});
+const lessonFiles=[];
+const walkLessons=(directory)=>{
+  if(!fs.existsSync(directory)) return;
+  for(const entry of fs.readdirSync(directory,{withFileTypes:true})){
+    const full=path.join(directory,entry.name);
+    if(entry.isDirectory()) walkLessons(full);
+    else if(entry.isFile() && entry.name.endsWith(".json")) lessonFiles.push(full);
+  }
+};
+walkLessons(lessonsRoot);
+const publishedLessons=[];
+for(const file of lessonFiles){
+  const lesson=JSON.parse(fs.readFileSync(file,"utf8"));
+  if(lesson.status!=="published") continue;
+  const relative=path.relative(lessonsRoot,file).split(path.sep).join("/");
+  const target=path.join(lessonsOut,relative);
+  fs.mkdirSync(path.dirname(target),{recursive:true});
+  fs.copyFileSync(file,target);
+  publishedLessons.push({
+    id:lesson.id,title:lesson.title,boardId:lesson.boardId,grade:lesson.grade,
+    subjectId:lesson.subjectId,chapterId:lesson.chapterId,topicId:lesson.topicId,
+    language:lesson.language,estimatedMinutes:lesson.estimatedMinutes,
+    path:"/lessons/"+relative
+  });
+}
+write("lessons/index.json",{schemaVersion:1,generatedAt:new Date().toISOString(),lessons:publishedLessons});
+console.log("Generated runtime catalogues and "+publishedLessons.length+" published lesson(s) from canonical content.");
