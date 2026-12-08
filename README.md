@@ -10,6 +10,19 @@ Launchpad is an open-source learning platform for children and families. It comb
 - Children control their learning pace. Parent visibility is limited to learning progress, not surveillance.
 - Local progress works without an account. Family cloud sync is optional.
 
+## Local validation (GitHub Actions paused)
+
+Automated GitHub Actions checks are intentionally not configured on `main` for now. Validate changes locally before building or deploying:
+
+~~~bash
+npm install
+npm run validate:content
+npm run typecheck
+npm run build
+~~~
+
+`npm run validate:content` also validates the reasoning question banks. `npm run build:content` generates the runtime curriculum and grade-indexed reasoning catalogue. No automatic deployment or CI build is expected from this repository at this stage.
+
 ## Open source\n\nThe repository is public and the project is licensed under the [MIT License](LICENSE). Contributions are welcome. Keep questions and lessons original, include source references for educational frameworks, and never commit secrets or private learner data.\n\n## Stack
 
 - Next.js 15, React 19 and TypeScript
