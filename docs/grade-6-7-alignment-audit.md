@@ -11,14 +11,14 @@ Grade 7 now has 76 topic records across eight subjects. Every topic has a subjec
 
 | Subject | Topics | Chapter inventory | Topic-to-chapter links | Topic video links |
 |---|---:|---:|---:|---:|
-| Mathematics | 15 | 15 | 15 | 12 |
-| Science | 12 | 12 | 12 | 8 |
-| Social Science | 12 | 12 | 12 | 10 |
-| English | 6 skill strands | 15 literature chapters | Skill strands intentionally not forced onto individual chapters | 0 |
-| Hindi | 6 skill strands | Not supplied | Not applicable | 0 |
-| Sanskrit | 8 skill strands | Not supplied | Not applicable | 0 |
-| Computational Thinking & AI | 8 skill strands | Not a textbook chapter inventory | Not applicable | 0 |
-| Arts, PE & Vocational Education | 9 skill strands | Not supplied | Not applicable | 0 |
+| Mathematics | 15 | 15 | 15 | 15 chapter / 12 topic |
+| Science | 12 | 12 | 12 | 18 chapter / 18 topic |
+| Social Science | 12 | 12 | 12 | 24 chapter / 24 topic |
+| English | 6 skill strands | 15 literature chapters | Skill strands intentionally not forced onto individual chapters | 15 chapter / 0 topic |
+| Hindi | 6 skill strands | Not supplied | Not applicable | 10 chapter / 0 topic |
+| Sanskrit | 8 skill strands | Not supplied | Not applicable | 21 chapter / 0 topic |
+| Computational Thinking & AI | 8 skill strands | Not a textbook chapter inventory | Not applicable | 0 direct videos; official handbook linked |
+| Arts, PE & Vocational Education | 9 skill strands | Not supplied | Not applicable | 0 direct videos; official PE textbook and resource directories linked |
 
 For Mathematics, the 15 topic guides now follow the 15 Ganita Prakash chapter titles. For Science and Social Science, the 12 topic guides follow the listed 12-chapter inventories. Chapter IDs are explicit in the topic records and displayed on the topic cards. The English strand remains a set of reading/writing/speaking skills; the 15 literature chapter titles are shown separately rather than inventing a false one-to-one mapping. Hindi and Sanskrit chapter inventories remain unfilled until the prescribed textbook edition is confirmed.
 
@@ -27,8 +27,8 @@ For Mathematics, the 15 topic guides now follow the 15 Ganita Prakash chapter ti
 - Mathematics links directly to Khan Academy's **KA Math Class 7 (New NCF)** course: https://www.khanacademy.org/math/ka-math-class-7-ncf. Its 15-unit sequence matches the current 15 chapter titles.
 - Science links to Khan Academy's **Practice Course Grade 7 Science** as supplemental practice only: https://www.khanacademy.org/science/grade-7-science. It includes topics outside the current NCERT chapter list and is not labelled as NCERT-aligned.
 - Khan Academy topic-search links appear only for subjects with an explicit Khan Academy course record. Language, Arts and other subjects no longer show irrelevant generic Khan Academy links.
-- All topics retain YouTube discovery links. Direct videos remain labelled source-listed and should be previewed before classroom use. Existing KVS eContent video links were retained and mapped to matching Science chapter topics; the links are not presented as independently reviewed endorsements.
-- No direct video is invented for a topic simply to fill a count. Subjects without a suitable direct video use a topic-specific YouTube search link.
+- All topics retain YouTube discovery links. Direct videos remain labelled source-listed and should be previewed before classroom use. KVS eContent directories now provide direct chapter videos for Mathematics, Science, Social Science, English, Hindi and Sanskrit; links are not presented as independently reviewed endorsements.
+- No direct video is invented for a topic simply to fill a count. Art, PE, Vocational Education and CT/AI use official handbook/textbook or resource-directory links where available, plus topic-specific YouTube discovery.
 
 ## Logical reasoning
 
