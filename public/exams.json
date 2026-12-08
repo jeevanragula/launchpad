@@ -402,7 +402,7 @@
     },
     {
       "id": "silverzone-computer-6",
-      "name": "SilverZone International Informatics Olympiad / Computer Olympiad",
+      "name": "SilverZone International Computer Science Olympiad (iCSO)",
       "organiser": "SilverZone Foundation",
       "grade": "Class 6",
       "subjects": [
@@ -516,6 +516,158 @@
         "Class-level number, arithmetic, geometry, fractions, decimals, data handling and algebra"
       ],
       "format": "Classes 6–10: 50 questions, 60 marks, 1 hour; includes single/multiple-correct mathematics, logical reasoning and critical thinking."
+    },
+    {
+      "id": "silverzone-ioel-6",
+      "name": "SilverZone International Olympiad of English Language (iOEL)",
+      "organiser": "SilverZone Foundation",
+      "grade": "Class 6",
+      "subjects": [
+        "English",
+        "Grammar",
+        "Vocabulary",
+        "Reading",
+        "Writing"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Classes 1–12; school-coordinated registration. Check current school registration requirements.",
+      "url": "https://www.silverzone.org/English-Olympiad/",
+      "registrationUrl": "https://www.silverzone.org/",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official Class 6 syllabus and sample paper",
+      "syllabus": [
+        "Parts of speech, articles, determiners and modals",
+        "Subject-verb agreement, tenses, gerunds and infinitives",
+        "Error finding",
+        "Jumbled words, synonyms, antonyms and one-word substitutions",
+        "Spelling, idioms and phrases",
+        "Reading comprehension",
+        "Writing and speaking ability",
+        "Excellence Zone"
+      ],
+      "format": "Classes 6–8: 35 questions, 40 minutes; school registration."
+    },
+    {
+      "id": "silverzone-aio-6",
+      "name": "SilverZone International Artificial Intelligence Olympiad (iAIO)",
+      "organiser": "SilverZone Foundation",
+      "grade": "Class 6",
+      "subjects": [
+        "Artificial Intelligence",
+        "Python",
+        "Machine learning",
+        "Data visualisation",
+        "AI ethics"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Classes 1–10; single level through schools. Current site states a minimum school cohort; confirm with organiser.",
+      "url": "https://test.silverzone.org/ai-Olympiad/",
+      "registrationUrl": "https://www.silverzone.org/",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official Class 6 syllabus and FAQ",
+      "syllabus": [
+        "The world of AI",
+        "Python programming: getting started",
+        "Simple machine learning with Python",
+        "Data and visualisation",
+        "Neural networks",
+        "AI and the Internet of Things",
+        "Ethics and safety in AI",
+        "Scholar’s Zone"
+      ],
+      "format": "Classes 6–8: 35 questions, 40 minutes; school registration."
+    },
+    {
+      "id": "silverzone-isso-6",
+      "name": "SilverZone International Social Studies Olympiad (iSSO)",
+      "organiser": "SilverZone Foundation",
+      "grade": "Class 6",
+      "subjects": [
+        "History",
+        "Geography",
+        "Civics",
+        "Economics",
+        "Culture"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Classes 1–10; school-coordinated registration. Check current school registration requirements.",
+      "url": "https://www.silverzone.org/Social-Studies-Olympiad",
+      "registrationUrl": "https://www.silverzone.org/",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official Class 6 syllabus",
+      "syllabus": [
+        "India and the world: locating places, oceans, continents, landforms",
+        "Timeline and sources of history",
+        "India, That Is Bharat",
+        "Beginnings of Indian civilisation",
+        "India’s cultural roots and unity in diversity",
+        "Family and community",
+        "Governance and democracy",
+        "Rural and urban local government",
+        "Value of work and economic activities",
+        "Scholar’s Zone"
+      ],
+      "format": "Classes 6–8: 35 questions, 40 minutes; five themes plus Scholar’s Zone."
+    },
+    {
+      "id": "silverzone-irao-6",
+      "name": "SilverZone International Reasoning and Mental Ability Olympiad (iRAO)",
+      "organiser": "SilverZone Foundation",
+      "grade": "Class 6",
+      "subjects": [
+        "Mental ability",
+        "Quantitative aptitude",
+        "Logical reasoning"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Check current class-wise eligibility and school registration requirements with SilverZone.",
+      "url": "https://www.silverzone.org/Reasoning-Olympiad",
+      "registrationUrl": "https://www.silverzone.org/",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official organiser syllabus and registration information",
+      "syllabus": [
+        "Mental ability and verbal reasoning",
+        "Visual and non-verbal reasoning",
+        "Quantitative aptitude",
+        "Patterns, series and classification",
+        "Problem solving and analytical reasoning",
+        "Scholar’s Zone"
+      ],
+      "format": "Reasoning-focused school Olympiad; verify the current Class 6 paper pattern and topic details with the organiser."
+    },
+    {
+      "id": "silverzone-abho-6",
+      "name": "SilverZone Akhil Bharatiya Hindi Olympiad (ABHO)",
+      "organiser": "SilverZone Foundation",
+      "grade": "Class 6",
+      "subjects": [
+        "Hindi",
+        "Grammar",
+        "Vocabulary",
+        "Reading comprehension"
+      ],
+      "type": "Olympiad",
+      "level": "Current grade",
+      "eligibility": "Check current class-wise eligibility and school registration requirements with SilverZone.",
+      "url": "https://test.silverzone.org/Hindi-Olympiad/",
+      "registrationUrl": "https://www.silverzone.org/",
+      "status": "Annual; verify current cycle",
+      "sourceStatus": "Official organiser FAQ and Class 6 syllabus overview",
+      "syllabus": [
+        "Language knowledge",
+        "Hindi grammar",
+        "Sandhi and samas",
+        "Prefixes and suffixes",
+        "Idioms",
+        "Synonyms and antonyms",
+        "Unseen prose and poetry comprehension",
+        "Scholar’s Zone"
+      ],
+      "format": "Hindi-language Olympiad; exact paper structure and annual rules should be confirmed with the organiser."
     }
   ]
 }
