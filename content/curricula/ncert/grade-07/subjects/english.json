@@ -15,7 +15,7 @@
     "url": "https://ncert.nic.in/list-publication.php?ln=en",
     "reviewedAt": "2026-12-09"
   },
-  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority. Topic-level learning guides editorially revised on 2026-12-09; confirm the prescribed board syllabus and textbook edition before treating this outline as official.",
+  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority. Topic-level learning guides editorially revised on 2026-12-09; confirm the prescribed board syllabus and textbook edition before treating this outline as official. Added official textbook/curriculum links and source-listed learning resources on 2026-12-09; preview third-party directory videos before assigning.",
   "chapterTitles": [
     "The Day the River Spoke",
     "Try Again",
@@ -347,6 +347,22 @@
       "number": 15,
       "title": "Rani Abbakka",
       "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    }
+  ],
+  "learningResources": [
+    {
+      "provider": "KVS eContent directory",
+      "title": "Grade 7 Poorvi chapter video library",
+      "url": "https://nvsecontent.com/english/class-7/video-lesson/",
+      "alignment": "chapter-video-directory",
+      "note": "Lists chapter-wise videos for all 15 Poorvi pieces. Preview each video; the independent site is not endorsed by KVS."
+    },
+    {
+      "provider": "NCERT",
+      "title": "Official NCERT textbook portal",
+      "url": "https://ncert.nic.in/textbook.php",
+      "alignment": "official-textbook-portal",
+      "note": "Select Grade 7 and the prescribed language/edition."
     }
   ]
 }
