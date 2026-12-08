@@ -119,7 +119,18 @@ export default function Launchpad() {
   const [reasoningSkill, setReasoningSkill] = useState("all");
   const [reasoningAnswers, setReasoningAnswers] = useState<Record<string, string>>({});
   const [reasoningHints, setReasoningHints] = useState<Record<string, boolean>>({});
+  const [reasoningProgressReady, setReasoningProgressReady] = useState(false);
 
+
+  useEffect(() => {
+    try { setReasoningAnswers(JSON.parse(localStorage.getItem("launchpad-reasoning-v1") || "{}")); }
+    catch { setReasoningAnswers({}); }
+    setReasoningProgressReady(true);
+  }, []);
+
+  useEffect(() => {
+    if (reasoningProgressReady) localStorage.setItem("launchpad-reasoning-v1", JSON.stringify(reasoningAnswers));
+  }, [reasoningAnswers, reasoningProgressReady]);
 
   useEffect(() => {
     let active = true;
@@ -136,7 +147,7 @@ export default function Launchpad() {
     if (!entry) { setReasoningBank(null); return () => { active = false; }; }
     fetch(entry.path)
       .then(response => response.ok ? response.json() : null)
-      .then(data => { if (active) { setReasoningBank(data); setReasoningSkill("all"); setReasoningAnswers({}); setReasoningHints({}); } })
+      .then(data => { if (active) { setReasoningBank(data); setReasoningSkill("all"); setReasoningHints({}); } })
       .catch(() => { if (active) setReasoningBank(null); });
     return () => { active = false; };
   }, [reasoningCatalog, reasoningGrade]);
@@ -422,8 +433,8 @@ export default function Launchpad() {
 
   const renderReasoning = () => {
     const questions = reasoningBank?.questions.filter(question => reasoningSkill === "all" || question.skill === reasoningSkill) || [];
-    const answered = questions.filter(question => reasoningAnswers[question.id] !== undefined);
-    const correct = answered.filter(question => reasoningAnswers[question.id] === question.answer);
+    const answered = questions.filter(question => reasoningAnswers[reasoningGrade + "-" + question.id] !== undefined);
+    const correct = answered.filter(question => reasoningAnswers[reasoningGrade + "-" + question.id] === question.answer);
     return <div className="page-content">
       <div className="page-heading">
         <div><div className="eyebrow">THINK · NOTICE · EXPLAIN</div><h1>Logic & reasoning</h1><p>Build the habit of looking for clues, testing ideas and explaining why an answer makes sense.</p></div>
@@ -443,13 +454,14 @@ export default function Launchpad() {
         return <section className="panel reasoning-group" key={skill.id}>
           <div className="panel-title"><div><span className="section-kicker">THINKING SKILL</span><h2>{skill.name}</h2><p className="muted">{skill.description}</p></div><span className="duration-chip">{items.length} challenges</span></div>
           {items.map((question, index) => {
-            const selected = reasoningAnswers[question.id];
+            const answerKey = reasoningGrade + "-" + question.id;
+            const selected = reasoningAnswers[answerKey];
             const revealed = selected !== undefined;
             const right = selected === question.answer;
             return <article className="reasoning-question" key={question.id}>
               <div className="reasoning-question-head"><span className="reasoning-number">{index + 1}</span><span className={"reasoning-level " + question.difficulty}>{question.difficulty}</span><span className="muted">{question.estimatedMinutes} min</span></div>
               <h3>{question.prompt}</h3>
-              <div className="reasoning-options">{question.options.map((option, optionIndex) => <button key={option} disabled={revealed} className={cx("reasoning-option", revealed && option === question.answer && "correct", revealed && selected === option && !right && "incorrect")} onClick={() => setReasoningAnswers(previous => ({ ...previous, [question.id]: option }))}><span>{String.fromCharCode(65 + optionIndex)}</span>{option}{revealed && option === question.answer && <CheckCircle2 size={16}/>}</button>)}</div>
+              <div className="reasoning-options">{question.options.map((option, optionIndex) => <button key={option} disabled={revealed} className={cx("reasoning-option", revealed && option === question.answer && "correct", revealed && selected === option && !right && "incorrect")} onClick={() => setReasoningAnswers(previous => ({ ...previous, [answerKey]: option }))}><span>{String.fromCharCode(65 + optionIndex)}</span>{option}{revealed && option === question.answer && <CheckCircle2 size={16}/>}</button>)}</div>
               {!revealed && <div className="reasoning-actions"><button className="text-button" onClick={() => setReasoningHints(previous => ({ ...previous, [question.id]: !previous[question.id] }))}><Lightbulb size={15}/>{reasoningHints[question.id] ? "Hide hint" : "Show a hint"}</button></div>}
               {reasoningHints[question.id] && !revealed && question.hint && <p className="reasoning-hint">{question.hint}</p>}
               {revealed && <div className={cx("reasoning-feedback", right ? "right" : "wrong")}><b>{right ? "That's right!" : "Not quite — keep thinking."}</b><p>{question.explanation}</p><p><b>Explain your thinking:</b> {question.whyPrompt}</p></div>}
@@ -548,7 +560,7 @@ export default function Launchpad() {
       <div className="sidebar-grade"><GraduationCap size={18}/><div><b>Grade 6</b><small>NCERT · 2026–27</small></div><span>ACTIVE</span></div>
       <div className="sidebar-bottom"><div className="sync-line"><span className={cx("sync-dot", !!user && cloudReady && "online")}/><span>{syncing ? "Syncing progress…" : authMessage}</span></div>{user ? <div className="user-row"><span className="user-avatar">{(user.displayName || user.email || "S").charAt(0).toUpperCase()}</span><span className="user-meta"><b>{user.displayName || "Family account"}</b><small>{user.email}</small></span><button className="icon-button" onClick={signOutNow} title="Sign out"><LogOut size={16}/></button></div> : <button className="google-signin" onClick={signIn}><LogIn size={16}/> Sign in with Google</button>}<small className="sidebar-version">A calm place to learn, one idea at a time.</small></div>
     </aside>
-    <main className="main-area"><header className="top-header"><button className="menu-button" onClick={() => setMobileNav(true)}><Menu size={20}/></button><div className="breadcrumb">LAUNCHPAD <ChevronRight size={13}/> <span>{active === "today" ? "TODAY" : active === "learn" ? "EXPLORE" : active === "revision" ? "REVISION" : active === "exams" ? "EXAMS & OLYMPIADS" : active === "grades" ? "GRADES 7–12" : active === "reasoning" ? "LOGIC & REASONING" : "PARENT VIEW"}</span></div><div className="header-actions"><span className={cx("cloud-status", !!user && cloudReady && "saved")}><Cloud size={15}/>{syncing ? "Saving…" : user && cloudReady ? "Cloud saved" : "Saved on device"}</span><span className="grade-chip">{active === "grades" ? "GRADE " + selectedGrade : "GRADE 6"}</span></div></header>
+    <main className="main-area"><header className="top-header"><button className="menu-button" onClick={() => setMobileNav(true)}><Menu size={20}/></button><div className="breadcrumb">LAUNCHPAD <ChevronRight size={13}/> <span>{active === "today" ? "TODAY" : active === "learn" ? "EXPLORE" : active === "revision" ? "REVISION" : active === "exams" ? "EXAMS & OLYMPIADS" : active === "grades" ? "GRADES 7–12" : active === "reasoning" ? "LOGIC & REASONING" : "PARENT VIEW"}</span></div><div className="header-actions"><span className={cx("cloud-status", !!user && cloudReady && "saved")}><Cloud size={15}/>{syncing ? "Saving…" : user && cloudReady ? "Cloud saved" : "Saved on device"}</span><span className="grade-chip">{active === "grades" ? "GRADE " + selectedGrade : active === "reasoning" ? "GRADE " + reasoningGrade : "GRADE 6"}</span></div></header>
       {notice && <div className="notice"><span>{notice}</span><button onClick={() => setNotice("")}><X size={15}/></button></div>}
       {active === "today" && renderToday()}
       {active === "learn" && renderLearn()}
