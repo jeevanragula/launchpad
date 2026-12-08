@@ -3,7 +3,7 @@
   "grade": 7,
   "subject": "arts-pe-vocational-education",
   "topics": {
-    "g7-g7-s8-1": {
+    "g7-g7-arts-pe-vocational-education-1": {
       "grade": 7,
       "subject": "Arts, PE & Vocational Education",
       "topic": "Visual arts",
@@ -60,7 +60,7 @@
         }
       ]
     },
-    "g7-g7-s8-2": {
+    "g7-g7-arts-pe-vocational-education-2": {
       "grade": 7,
       "subject": "Arts, PE & Vocational Education",
       "topic": "Music and rhythm",
@@ -117,7 +117,7 @@
         }
       ]
     },
-    "g7-g7-s8-3": {
+    "g7-g7-arts-pe-vocational-education-3": {
       "grade": 7,
       "subject": "Arts, PE & Vocational Education",
       "topic": "Theatre and storytelling",
@@ -174,7 +174,7 @@
         }
       ]
     },
-    "g7-g7-s8-4": {
+    "g7-g7-arts-pe-vocational-education-4": {
       "grade": 7,
       "subject": "Arts, PE & Vocational Education",
       "topic": "Dance and movement",
@@ -231,7 +231,7 @@
         }
       ]
     },
-    "g7-g7-s8-5": {
+    "g7-g7-arts-pe-vocational-education-5": {
       "grade": 7,
       "subject": "Arts, PE & Vocational Education",
       "topic": "Fitness and games",
@@ -288,7 +288,7 @@
         }
       ]
     },
-    "g7-g7-s8-6": {
+    "g7-g7-arts-pe-vocational-education-6": {
       "grade": 7,
       "subject": "Arts, PE & Vocational Education",
       "topic": "Yoga",
@@ -345,7 +345,7 @@
         }
       ]
     },
-    "g7-g7-s8-7": {
+    "g7-g7-arts-pe-vocational-education-7": {
       "grade": 7,
       "subject": "Arts, PE & Vocational Education",
       "topic": "Design thinking",
@@ -402,7 +402,7 @@
         }
       ]
     },
-    "g7-g7-s8-8": {
+    "g7-g7-arts-pe-vocational-education-8": {
       "grade": 7,
       "subject": "Arts, PE & Vocational Education",
       "topic": "Making and prototyping",
@@ -459,7 +459,7 @@
         }
       ]
     },
-    "g7-g7-s8-9": {
+    "g7-g7-arts-pe-vocational-education-9": {
       "grade": 7,
       "subject": "Arts, PE & Vocational Education",
       "topic": "Community projects",
