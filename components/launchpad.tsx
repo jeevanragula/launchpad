@@ -67,6 +67,7 @@ export default function Launchpad() {
   const [notice, setNotice] = useState("");
   const [answerDraft, setAnswerDraft] = useState("");
   const [scheduleMinutes, setScheduleMinutes] = useState(90);
+  const [dateLabel, setDateLabel] = useState("Today");
   const [isParent, setIsParent] = useState(false);
   const [familyProfiles, setFamilyProfiles] = useState<FamilyProfile[]>([]);
   const [viewingLearnerId, setViewingLearnerId] = useState<string | null>(null);
@@ -283,7 +284,7 @@ export default function Launchpad() {
   ) : null;
 
   const renderToday = () => <div className="page-content">
-    <div className="welcome-row"><div><div className="eyebrow">YOUR LEARNING SPACE · GRADE 6</div><h1>Good to see you<span className="hello-dot">.</span></h1><p>Small steps every day add up to big discoveries.</p></div><div className="date-card"><CalendarDays size={18}/><span>{new Date().toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long" })}</span></div></div>
+    <div className="welcome-row"><div><div className="eyebrow">YOUR LEARNING SPACE · GRADE 6</div><h1>Good to see you<span className="hello-dot">.</span></h1><p>Small steps every day add up to big discoveries.</p></div><div className="date-card"><CalendarDays size={18}/><span>{dateLabel}</span></div></div>
     <div className="hero-card"><div className="hero-copy"><span className="hero-tag"><Sparkles size={13}/> A LITTLE LEARNING, EVERY DAY</span><h2>Curiosity is your<br/>superpower.</h2><p>Choose a topic, explore an idea, and see what you can figure out today.</p><button className="button button-light" onClick={() => todaysPlan[0] && openTopic(todaysPlan[0].id)}>Start learning <ArrowRight size={16}/></button></div><div className="hero-art"><div className="orbit orbit-one"/><div className="orbit orbit-two"/><div className="planet"><Lightbulb size={54}/></div><span className="star star-a">✦</span><span className="star star-b">✧</span><span className="star star-c">✦</span></div></div>
     <div className="stats-grid"><div className="stat-card"><span className="stat-icon green"><CheckCircle2 size={18}/></span><div><b>{counts.mastered}</b><small>Topics mastered</small></div></div><div className="stat-card"><span className="stat-icon blue"><BookOpen size={18}/></span><div><b>{counts.started}</b><small>Topics explored</small></div></div><div className="stat-card"><span className="stat-icon amber"><RefreshCw size={18}/></span><div><b>{dueTopics.length}</b><small>Topics to revise</small></div></div><div className="stat-card"><span className="stat-icon violet"><Flame size={18}/></span><div><b>{weeklyTouched}</b><small>Topics touched this week</small></div></div></div>
     <div className="section-heading"><div><span className="section-kicker">A GENTLE PLAN</span><h2>Today's learning path</h2><p>One small step from each subject, with room to explore.</p></div><label className="duration-select"><Clock3 size={15}/><select value={scheduleMinutes} onChange={e => setScheduleMinutes(Number(e.target.value))}><option value={60}>About 1 hour</option><option value={90}>About 1.5 hours</option><option value={120}>About 2 hours</option></select></label></div>
