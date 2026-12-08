@@ -1,0 +1,657 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 6,
+  "subjectId": "mathematics",
+  "subjectName": "Mathematics",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "https://ncert.nic.in/textbook.php?fegp1=0-10",
+  "textbookUrl": "https://ncert.nic.in/textbook.php?fegp1=0-10",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://ncert.nic.in/textbook.php",
+    "reviewedAt": "2026-12-09"
+  },
+  "sourceStatus": "Migrated from the former Grade 6 runtime catalogue into the shared subject schema. Verify exact chapter wording and edition against the current official textbook.",
+  "chapterTitles": [
+    "Patterns in Mathematics",
+    "Lines and Angles",
+    "Number Play",
+    "Data Handling and Presentation",
+    "Prime Time",
+    "Perimeter and Area",
+    "Fractions",
+    "Playing with Constructions",
+    "Symmetry",
+    "The Other Side of Zero"
+  ],
+  "chapterInventoryStatus": "Chapter titles migrated from the former Grade 6 runtime catalogue; independent edition-level editorial verification remains pending.",
+  "chapters": [
+    {
+      "id": "m1",
+      "number": 1,
+      "title": "Patterns in Mathematics",
+      "summary": "Discover how numbers and shapes follow rules, and learn to describe, extend and explain patterns."
+    },
+    {
+      "id": "m2",
+      "number": 2,
+      "title": "Lines and Angles",
+      "summary": "Build geometric language and use instruments and paper-folding to explore angles."
+    },
+    {
+      "id": "m3",
+      "number": 3,
+      "title": "Number Play",
+      "summary": "Use place value, mental strategies, estimation and playful number puzzles to reason with whole numbers."
+    },
+    {
+      "id": "m4",
+      "number": 4,
+      "title": "Data Handling and Presentation",
+      "summary": "Collect, organise, represent and interpret data using tables, pictographs and bar graphs."
+    },
+    {
+      "id": "m5",
+      "number": 5,
+      "title": "Prime Time",
+      "summary": "Explore factors, multiples, divisibility, prime numbers and prime factorisation."
+    },
+    {
+      "id": "m6",
+      "number": 6,
+      "title": "Perimeter and Area",
+      "summary": "Measure boundaries and surfaces, then use patterns to understand formulas for familiar shapes."
+    },
+    {
+      "id": "m7",
+      "number": 7,
+      "title": "Fractions",
+      "summary": "Represent fractions, compare them and perform operations using visual models and number lines."
+    },
+    {
+      "id": "m8",
+      "number": 8,
+      "title": "Playing with Constructions",
+      "summary": "Use ruler, compass and set squares to construct and investigate geometric figures."
+    },
+    {
+      "id": "m9",
+      "number": 9,
+      "title": "Symmetry",
+      "summary": "Investigate line symmetry and rotational symmetry in shapes, patterns and the world around us."
+    },
+    {
+      "id": "m10",
+      "number": 10,
+      "title": "The Other Side of Zero",
+      "summary": "Understand negative numbers, represent integers on a number line and reason about their order and operations."
+    }
+  ],
+  "topics": [
+    {
+      "id": "m1-0",
+      "chapterId": "m1",
+      "chapterNumber": 1,
+      "chapterTitle": "Patterns in Mathematics",
+      "title": "Number sequences",
+      "description": "Discover how numbers and shapes follow rules, and learn to describe, extend and explain patterns.",
+      "learningObjectives": [
+        "Recognise a sequence",
+        "Find the rule between terms",
+        "Extend and create number patterns"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3145800137516154881586"
+    },
+    {
+      "id": "m1-1",
+      "chapterId": "m1",
+      "chapterNumber": 1,
+      "chapterTitle": "Patterns in Mathematics",
+      "title": "Visualising number patterns",
+      "description": "Discover how numbers and shapes follow rules, and learn to describe, extend and explain patterns.",
+      "learningObjectives": [
+        "Triangular numbers",
+        "Square numbers",
+        "Cube numbers",
+        "Hexagonal numbers"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/content/do_314629495641702400179"
+    },
+    {
+      "id": "m1-2",
+      "chapterId": "m1",
+      "chapterNumber": 1,
+      "chapterTitle": "Patterns in Mathematics",
+      "title": "Patterns in shapes",
+      "description": "Discover how numbers and shapes follow rules, and learn to describe, extend and explain patterns.",
+      "learningObjectives": [
+        "Repeat and grow patterns",
+        "Describe a shape sequence",
+        "Predict a missing figure"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/content/do_314695305782730752184"
+    },
+    {
+      "id": "m1-3",
+      "chapterId": "m1",
+      "chapterNumber": 1,
+      "chapterTitle": "Patterns in Mathematics",
+      "title": "Relations between sequences",
+      "description": "Discover how numbers and shapes follow rules, and learn to describe, extend and explain patterns.",
+      "learningObjectives": [
+        "Compare two sequences",
+        "Connect visual and numerical patterns",
+        "Explain why a pattern works"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/content/do_3146953752544870401107"
+    },
+    {
+      "id": "m1-4",
+      "chapterId": "m1",
+      "chapterNumber": 1,
+      "chapterTitle": "Patterns in Mathematics",
+      "title": "Patterns in everyday life",
+      "description": "Discover how numbers and shapes follow rules, and learn to describe, extend and explain patterns.",
+      "learningObjectives": [
+        "Calendar and clock patterns",
+        "Repeating designs",
+        "Create a pattern puzzle"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "m2-0",
+      "chapterId": "m2",
+      "chapterNumber": 2,
+      "chapterTitle": "Lines and Angles",
+      "title": "Geometrical building blocks",
+      "description": "Build geometric language and use instruments and paper-folding to explore angles.",
+      "learningObjectives": [
+        "Point, line, line segment and ray",
+        "Parallel and intersecting lines",
+        "Name and draw geometric objects"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/content/do_314629563433959424120"
+    },
+    {
+      "id": "m2-1",
+      "chapterId": "m2",
+      "chapterNumber": 2,
+      "chapterTitle": "Lines and Angles",
+      "title": "Understanding angles",
+      "description": "Build geometric language and use instruments and paper-folding to explore angles.",
+      "learningObjectives": [
+        "Vertex and arms",
+        "Acute, right, obtuse, straight and reflex angles",
+        "Identify angles in objects"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/content/do_3146394923390402561183"
+    },
+    {
+      "id": "m2-2",
+      "chapterId": "m2",
+      "chapterNumber": 2,
+      "chapterTitle": "Lines and Angles",
+      "title": "Measuring and comparing angles",
+      "description": "Build geometric language and use instruments and paper-folding to explore angles.",
+      "learningObjectives": [
+        "Estimate angle size",
+        "Use a protractor",
+        "Compare and classify angles"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3145998152983019521428"
+    },
+    {
+      "id": "m2-3",
+      "chapterId": "m2",
+      "chapterNumber": 2,
+      "chapterTitle": "Lines and Angles",
+      "title": "Constructing angles",
+      "description": "Build geometric language and use instruments and paper-folding to explore angles.",
+      "learningObjectives": [
+        "Draw a given angle",
+        "Bisect an angle by folding",
+        "Make a simple paper protractor"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_31441073693204480017"
+    },
+    {
+      "id": "m3-0",
+      "chapterId": "m3",
+      "chapterNumber": 3,
+      "chapterTitle": "Number Play",
+      "title": "Large numbers and place value",
+      "description": "Use place value, mental strategies, estimation and playful number puzzles to reason with whole numbers.",
+      "learningObjectives": [
+        "Read and write large numbers",
+        "Compare and order numbers",
+        "Place value and expanded form"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "m3-1",
+      "chapterId": "m3",
+      "chapterNumber": 3,
+      "chapterTitle": "Number Play",
+      "title": "Playing with digits",
+      "description": "Use place value, mental strategies, estimation and playful number puzzles to reason with whole numbers.",
+      "learningObjectives": [
+        "Digit sums",
+        "Palindromic numbers",
+        "Kaprekar constant exploration"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3146004383738757121466"
+    },
+    {
+      "id": "m3-2",
+      "chapterId": "m3",
+      "chapterNumber": 3,
+      "chapterTitle": "Number Play",
+      "title": "Mental mathematics",
+      "description": "Use place value, mental strategies, estimation and playful number puzzles to reason with whole numbers.",
+      "learningObjectives": [
+        "Estimation before calculation",
+        "Flexible addition and subtraction",
+        "Multiplication strategies"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/content/do_314629612638617600123"
+    },
+    {
+      "id": "m3-3",
+      "chapterId": "m3",
+      "chapterNumber": 3,
+      "chapterTitle": "Number Play",
+      "title": "Number puzzles and reasoning",
+      "description": "Use place value, mental strategies, estimation and playful number puzzles to reason with whole numbers.",
+      "learningObjectives": [
+        "Supercells",
+        "Patterns in clocks and calendars",
+        "Collatz sequence exploration"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3146004686335508481478"
+    },
+    {
+      "id": "m3-4",
+      "chapterId": "m3",
+      "chapterNumber": 3,
+      "chapterTitle": "Number Play",
+      "title": "Operations and properties",
+      "description": "Use place value, mental strategies, estimation and playful number puzzles to reason with whole numbers.",
+      "learningObjectives": [
+        "Commutative and associative ideas",
+        "Distributive property",
+        "Use properties to calculate efficiently"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/content/do_31460406701010944015530"
+    },
+    {
+      "id": "m4-0",
+      "chapterId": "m4",
+      "chapterNumber": 4,
+      "chapterTitle": "Data Handling and Presentation",
+      "title": "Collecting and organising data",
+      "description": "Collect, organise, represent and interpret data using tables, pictographs and bar graphs.",
+      "learningObjectives": [
+        "Ask a statistical question",
+        "Tally marks and frequency tables",
+        "Sort and classify observations"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/content/do_31458709860992614411789"
+    },
+    {
+      "id": "m4-1",
+      "chapterId": "m4",
+      "chapterNumber": 4,
+      "chapterTitle": "Data Handling and Presentation",
+      "title": "Pictographs",
+      "description": "Collect, organise, represent and interpret data using tables, pictographs and bar graphs.",
+      "learningObjectives": [
+        "Choose a symbol key",
+        "Read a pictograph",
+        "Create a pictograph and interpret it"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/content/do_3146287924356055041489"
+    },
+    {
+      "id": "m4-2",
+      "chapterId": "m4",
+      "chapterNumber": 4,
+      "chapterTitle": "Data Handling and Presentation",
+      "title": "Bar graphs",
+      "description": "Collect, organise, represent and interpret data using tables, pictographs and bar graphs.",
+      "learningObjectives": [
+        "Choose a suitable scale",
+        "Read and compare bars",
+        "Draw a bar graph from data"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_31458709860992614411789"
+    },
+    {
+      "id": "m4-3",
+      "chapterId": "m4",
+      "chapterNumber": 4,
+      "chapterTitle": "Data Handling and Presentation",
+      "title": "Interpreting data",
+      "description": "Collect, organise, represent and interpret data using tables, pictographs and bar graphs.",
+      "learningObjectives": [
+        "Compare categories",
+        "Answer multi-step questions",
+        "Identify what a graph does not tell us"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_314405879175143424177"
+    },
+    {
+      "id": "m5-0",
+      "chapterId": "m5",
+      "chapterNumber": 5,
+      "chapterTitle": "Prime Time",
+      "title": "Factors and multiples",
+      "description": "Explore factors, multiples, divisibility, prime numbers and prime factorisation.",
+      "learningObjectives": [
+        "Factor pairs",
+        "Common factors and common multiples",
+        "Odd and even numbers"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_31459405499278131211128"
+    },
+    {
+      "id": "m5-1",
+      "chapterId": "m5",
+      "chapterNumber": 5,
+      "chapterTitle": "Prime Time",
+      "title": "Divisibility tests",
+      "description": "Explore factors, multiples, divisibility, prime numbers and prime factorisation.",
+      "learningObjectives": [
+        "Tests for 2, 3, 5, 9 and 10",
+        "Use divisibility to check a number",
+        "Explain why a test works"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3146288720786063361496"
+    },
+    {
+      "id": "m5-2",
+      "chapterId": "m5",
+      "chapterNumber": 5,
+      "chapterTitle": "Prime Time",
+      "title": "Prime and composite numbers",
+      "description": "Explore factors, multiples, divisibility, prime numbers and prime factorisation.",
+      "learningObjectives": [
+        "Prime versus composite",
+        "Sieve of Eratosthenes",
+        "Prime puzzles"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/content/do_3146288940389580801497"
+    },
+    {
+      "id": "m5-3",
+      "chapterId": "m5",
+      "chapterNumber": 5,
+      "chapterTitle": "Prime Time",
+      "title": "Prime factorisation",
+      "description": "Explore factors, multiples, divisibility, prime numbers and prime factorisation.",
+      "learningObjectives": [
+        "Write a number as a product of primes",
+        "Factor trees",
+        "Use prime factors to find HCF and LCM"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_31464865968455680013"
+    },
+    {
+      "id": "m6-0",
+      "chapterId": "m6",
+      "chapterNumber": 6,
+      "chapterTitle": "Perimeter and Area",
+      "title": "Understanding perimeter",
+      "description": "Measure boundaries and surfaces, then use patterns to understand formulas for familiar shapes.",
+      "learningObjectives": [
+        "Boundary length",
+        "Perimeter of polygons",
+        "Perimeter in real-life situations"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3146006059690885121530"
+    },
+    {
+      "id": "m6-1",
+      "chapterId": "m6",
+      "chapterNumber": 6,
+      "chapterTitle": "Perimeter and Area",
+      "title": "Understanding area",
+      "description": "Measure boundaries and surfaces, then use patterns to understand formulas for familiar shapes.",
+      "learningObjectives": [
+        "Cover a surface with unit squares",
+        "Count squares on a grid",
+        "Compare areas"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_314450362498310144110753"
+    },
+    {
+      "id": "m6-2",
+      "chapterId": "m6",
+      "chapterNumber": 6,
+      "chapterTitle": "Perimeter and Area",
+      "title": "Area of rectangles and squares",
+      "description": "Measure boundaries and surfaces, then use patterns to understand formulas for familiar shapes.",
+      "learningObjectives": [
+        "Build the area formula",
+        "Use length × breadth",
+        "Solve missing-side problems"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_314450362498310144110753"
+    },
+    {
+      "id": "m6-3",
+      "chapterId": "m6",
+      "chapterNumber": 6,
+      "chapterTitle": "Perimeter and Area",
+      "title": "Area and perimeter together",
+      "description": "Measure boundaries and surfaces, then use patterns to understand formulas for familiar shapes.",
+      "learningObjectives": [
+        "Same perimeter, different area",
+        "Same area, different perimeter",
+        "Choose units and estimate"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "m7-0",
+      "chapterId": "m7",
+      "chapterNumber": 7,
+      "chapterTitle": "Fractions",
+      "title": "Meaning of fractions",
+      "description": "Represent fractions, compare them and perform operations using visual models and number lines.",
+      "learningObjectives": [
+        "Equal parts of a whole",
+        "Numerator and denominator",
+        "Fractions greater than one"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "m7-1",
+      "chapterId": "m7",
+      "chapterNumber": 7,
+      "chapterTitle": "Fractions",
+      "title": "Equivalent fractions",
+      "description": "Represent fractions, compare them and perform operations using visual models and number lines.",
+      "learningObjectives": [
+        "Equivalent fractions using models",
+        "Simplify a fraction",
+        "Compare fractions with related denominators"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_31429971363444326415490"
+    },
+    {
+      "id": "m7-2",
+      "chapterId": "m7",
+      "chapterNumber": 7,
+      "chapterTitle": "Fractions",
+      "title": "Comparing and ordering fractions",
+      "description": "Represent fractions, compare them and perform operations using visual models and number lines.",
+      "learningObjectives": [
+        "Use benchmarks such as 0, 1/2 and 1",
+        "Compare unlike denominators",
+        "Place fractions on a number line"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3145800080881254401579"
+    },
+    {
+      "id": "m7-3",
+      "chapterId": "m7",
+      "chapterNumber": 7,
+      "chapterTitle": "Fractions",
+      "title": "Adding and subtracting fractions",
+      "description": "Represent fractions, compare them and perform operations using visual models and number lines.",
+      "learningObjectives": [
+        "Like denominators",
+        "Unlike denominators",
+        "Estimate and check an answer"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_31429972697634406415506"
+    },
+    {
+      "id": "m8-0",
+      "chapterId": "m8",
+      "chapterNumber": 8,
+      "chapterTitle": "Playing with Constructions",
+      "title": "Tools and geometric constructions",
+      "description": "Use ruler, compass and set squares to construct and investigate geometric figures.",
+      "learningObjectives": [
+        "Use ruler and compass safely",
+        "Draw circles and arcs",
+        "Construct perpendicular and parallel lines"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3145912062577295361179"
+    },
+    {
+      "id": "m8-1",
+      "chapterId": "m8",
+      "chapterNumber": 8,
+      "chapterTitle": "Playing with Constructions",
+      "title": "Constructing shapes",
+      "description": "Use ruler, compass and set squares to construct and investigate geometric figures.",
+      "learningObjectives": [
+        "Squares and rectangles",
+        "Parallelograms and trapeziums",
+        "Check properties after construction"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_31439585263307161612022"
+    },
+    {
+      "id": "m8-2",
+      "chapterId": "m8",
+      "chapterNumber": 8,
+      "chapterTitle": "Playing with Constructions",
+      "title": "Circles and patterns",
+      "description": "Use ruler, compass and set squares to construct and investigate geometric figures.",
+      "learningObjectives": [
+        "Centre, radius and diameter",
+        "Construct circles of given radius",
+        "Create designs using arcs"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3146012199407288321576"
+    },
+    {
+      "id": "m9-0",
+      "chapterId": "m9",
+      "chapterNumber": 9,
+      "chapterTitle": "Symmetry",
+      "title": "Line symmetry",
+      "description": "Investigate line symmetry and rotational symmetry in shapes, patterns and the world around us.",
+      "learningObjectives": [
+        "Lines of symmetry",
+        "Fold and test a shape",
+        "Complete a symmetric figure"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/content/do_314695305782730752184"
+    },
+    {
+      "id": "m9-1",
+      "chapterId": "m9",
+      "chapterNumber": 9,
+      "chapterTitle": "Symmetry",
+      "title": "Rotational symmetry",
+      "description": "Investigate line symmetry and rotational symmetry in shapes, patterns and the world around us.",
+      "learningObjectives": [
+        "Rotation and order",
+        "Identify rotational symmetry",
+        "Create a rotational pattern"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/content/do_314695305782730752184"
+    },
+    {
+      "id": "m9-2",
+      "chapterId": "m9",
+      "chapterNumber": 9,
+      "chapterTitle": "Symmetry",
+      "title": "Symmetry in designs",
+      "description": "Investigate line symmetry and rotational symmetry in shapes, patterns and the world around us.",
+      "learningObjectives": [
+        "Use tiles and motifs",
+        "Symmetry in nature and architecture",
+        "Explain a design rule"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/content/do_314695305782730752184"
+    },
+    {
+      "id": "m10-0",
+      "chapterId": "m10",
+      "chapterNumber": 10,
+      "chapterTitle": "The Other Side of Zero",
+      "title": "Integers in everyday contexts",
+      "description": "Understand negative numbers, represent integers on a number line and reason about their order and operations.",
+      "learningObjectives": [
+        "Temperature below zero",
+        "Floor levels and elevation",
+        "Represent positive and negative quantities"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "m10-1",
+      "chapterId": "m10",
+      "chapterNumber": 10,
+      "chapterTitle": "The Other Side of Zero",
+      "title": "Ordering integers",
+      "description": "Understand negative numbers, represent integers on a number line and reason about their order and operations.",
+      "learningObjectives": [
+        "Number line representation",
+        "Compare and order integers",
+        "Distance from zero"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "m10-2",
+      "chapterId": "m10",
+      "chapterNumber": 10,
+      "chapterTitle": "The Other Side of Zero",
+      "title": "Adding and subtracting integers",
+      "description": "Understand negative numbers, represent integers on a number line and reason about their order and operations.",
+      "learningObjectives": [
+        "Addition on a number line",
+        "Subtraction as movement",
+        "Use patterns to find a rule"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3143866517523251201593"
+    },
+    {
+      "id": "m10-3",
+      "chapterId": "m10",
+      "chapterNumber": 10,
+      "chapterTitle": "The Other Side of Zero",
+      "title": "Integer games and problem solving",
+      "description": "Understand negative numbers, represent integers on a number line and reason about their order and operations.",
+      "learningObjectives": [
+        "Integer snakes and ladders",
+        "Multi-step word problems",
+        "Explain a strategy"
+      ],
+      "activityUrl": "https://diksha.gov.in/play/collection/do_3135898415885271041284?contentId=do_3146501120777502721524"
+    }
+  ]
+}
