@@ -15,7 +15,7 @@
     "url": "https://ncert.nic.in/list-publication.php?ln=en",
     "reviewedAt": "2026-12-09"
   },
-  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority.",
+  "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority. Topic-level learning guides editorially revised on 2026-12-09; confirm the prescribed board syllabus and textbook edition before treating this outline as official.",
   "chapterTitles": [
     "The Day the River Spoke",
     "Try Again",
@@ -38,127 +38,115 @@
     {
       "id": "english-01",
       "title": "Reading comprehension",
-      "description": "Develop English language and literary skills through reading comprehension. Practise understanding meaning, noticing how language works and expressing ideas clearly for a reader or listener.",
-      "learningObjectives": [
-        "Identify the main idea, supporting details and relevant evidence.",
-        "Explain the effect of vocabulary, structure or point of view.",
-        "Communicate an organised response in speech or writing."
-      ],
+      "description": "Reading comprehension",
+      "learningObjectives": "Read fiction and non-fiction actively. Identify the central idea, supporting details, point of view, tone and evidence; distinguish what the text states from what the reader infers.",
       "examples": [
-        "Summarise a short passage in three sentences.",
-        "Support an interpretation with a phrase or detail from the text."
+        "Identify the main idea and supporting details.",
+        "Infer a character's motive or an author's viewpoint using textual evidence.",
+        "Summarise a passage without adding unsupported information."
       ],
       "misconceptions": [
-        "A summary should include every detail from the original text.",
-        "A word always has the same meaning regardless of context."
+        "Read a short report and separate facts from the writer's opinion.",
+        "Support an inference about a character with two details from the passage."
       ],
       "activities": [
-        "Read a short text aloud, annotate unfamiliar words and write a response using evidence from the text."
+        "A summary is a list of every event.",
+        "An inference is a guess that does not need evidence."
       ]
     },
     {
       "id": "english-02",
       "title": "Poetry and prose",
-      "description": "Develop English language and literary skills through poetry and prose. Practise understanding meaning, noticing how language works and expressing ideas clearly for a reader or listener.",
-      "learningObjectives": [
-        "Identify the main idea, supporting details and relevant evidence.",
-        "Explain the effect of vocabulary, structure or point of view.",
-        "Communicate an organised response in speech or writing."
-      ],
+      "description": "Poetry and prose",
+      "learningObjectives": "Explore how poets and prose writers use imagery, sound, structure, dialogue and narrative voice to create meaning. Respond to a text with evidence rather than only personal reaction.",
       "examples": [
-        "Summarise a short passage in three sentences.",
-        "Support an interpretation with a phrase or detail from the text."
+        "Recognise speaker, setting, mood and theme.",
+        "Identify imagery, repetition, rhyme or dialogue where relevant.",
+        "Explain how a language choice affects the reader."
       ],
       "misconceptions": [
-        "A summary should include every detail from the original text.",
-        "A word always has the same meaning regardless of context."
+        "Compare the mood created by two contrasting images in a poem.",
+        "Explain how dialogue reveals a character's personality."
       ],
       "activities": [
-        "Read a short text aloud, annotate unfamiliar words and write a response using evidence from the text."
+        "The poet and the speaker are always the same person.",
+        "A poem has only one possible interpretation."
       ]
     },
     {
       "id": "english-03",
       "title": "Vocabulary in context",
-      "description": "Develop English language and literary skills through vocabulary in context. Practise understanding meaning, noticing how language works and expressing ideas clearly for a reader or listener.",
-      "learningObjectives": [
-        "Identify the main idea, supporting details and relevant evidence.",
-        "Explain the effect of vocabulary, structure or point of view.",
-        "Communicate an organised response in speech or writing."
-      ],
+      "description": "Vocabulary in context",
+      "learningObjectives": "Build vocabulary by using context clues, word parts, synonyms, antonyms and a dictionary. Notice how meaning and tone change with context.",
       "examples": [
-        "Summarise a short passage in three sentences.",
-        "Support an interpretation with a phrase or detail from the text."
+        "Infer an unfamiliar word's meaning from surrounding sentences.",
+        "Use prefixes, suffixes and roots to investigate word meaning.",
+        "Choose vocabulary appropriate to audience and tone."
       ],
       "misconceptions": [
-        "A summary should include every detail from the original text.",
-        "A word always has the same meaning regardless of context."
+        "Infer the meaning of 'reluctant' from a sentence that shows hesitation.",
+        "Compare 'slim', 'thin' and 'skinny' and discuss their connotations."
       ],
       "activities": [
-        "Read a short text aloud, annotate unfamiliar words and write a response using evidence from the text."
+        "A synonym can replace a word in every context without changing tone.",
+        "A dictionary's first meaning always fits the sentence."
       ]
     },
     {
       "id": "english-04",
       "title": "Grammar and sentence structure",
-      "description": "Develop English language and literary skills through grammar and sentence structure. Practise understanding meaning, noticing how language works and expressing ideas clearly for a reader or listener.",
-      "learningObjectives": [
-        "Identify the main idea, supporting details and relevant evidence.",
-        "Explain the effect of vocabulary, structure or point of view.",
-        "Communicate an organised response in speech or writing."
-      ],
+      "description": "Grammar and sentence structure",
+      "learningObjectives": "Use parts of speech, tense, agreement, clauses, punctuation and sentence variety to communicate clearly. Edit for meaning as well as correctness.",
       "examples": [
-        "Summarise a short passage in three sentences.",
-        "Support an interpretation with a phrase or detail from the text."
+        "Identify nouns, pronouns, verbs, adjectives, adverbs and conjunctions in context.",
+        "Maintain subject–verb agreement and consistent tense.",
+        "Combine clauses and punctuate sentences accurately."
       ],
       "misconceptions": [
-        "A summary should include every detail from the original text.",
-        "A word always has the same meaning regardless of context."
+        "Correct 'Neither of the players are ready' and explain the agreement.",
+        "Combine two short sentences using a suitable conjunction."
       ],
       "activities": [
-        "Read a short text aloud, annotate unfamiliar words and write a response using evidence from the text."
+        "Longer sentences are automatically more sophisticated.",
+        "Punctuation is decoration and does not affect meaning."
       ]
     },
     {
       "id": "english-05",
       "title": "Writing paragraphs and letters",
-      "description": "Develop English language and literary skills through writing paragraphs and letters. Practise understanding meaning, noticing how language works and expressing ideas clearly for a reader or listener.",
-      "learningObjectives": [
-        "Identify the main idea, supporting details and relevant evidence.",
-        "Explain the effect of vocabulary, structure or point of view.",
-        "Communicate an organised response in speech or writing."
-      ],
+      "description": "Writing paragraphs and letters",
+      "learningObjectives": "Plan and organise writing for a clear purpose and audience. Develop a paragraph around one controlling idea and use appropriate formats for letters.",
       "examples": [
-        "Summarise a short passage in three sentences.",
-        "Support an interpretation with a phrase or detail from the text."
+        "Write a topic sentence supported by relevant details.",
+        "Use linking words to create logical flow.",
+        "Choose a suitable tone, format and closing for a formal or informal letter."
       ],
       "misconceptions": [
-        "A summary should include every detail from the original text.",
-        "A word always has the same meaning regardless of context."
+        "Write a paragraph proposing one improvement to the school library.",
+        "Draft a polite formal letter requesting information from an organisation."
       ],
       "activities": [
-        "Read a short text aloud, annotate unfamiliar words and write a response using evidence from the text."
+        "A paragraph is complete once it reaches a fixed number of sentences.",
+        "Formal writing should use complicated words rather than clear language."
       ]
     },
     {
       "id": "english-06",
       "title": "Speaking and listening",
-      "description": "Develop English language and literary skills through speaking and listening. Practise understanding meaning, noticing how language works and expressing ideas clearly for a reader or listener.",
-      "learningObjectives": [
-        "Identify the main idea, supporting details and relevant evidence.",
-        "Explain the effect of vocabulary, structure or point of view.",
-        "Communicate an organised response in speech or writing."
-      ],
+      "description": "Speaking and listening",
+      "learningObjectives": "Communicate ideas clearly, listen actively and respond thoughtfully. Practise asking relevant questions, taking turns and adapting speech to audience and purpose.",
       "examples": [
-        "Summarise a short passage in three sentences.",
-        "Support an interpretation with a phrase or detail from the text."
+        "Summarise a speaker's key points accurately.",
+        "Ask follow-up questions that clarify or extend an idea.",
+        "Present an organised explanation using an appropriate pace and tone."
       ],
       "misconceptions": [
-        "A summary should include every detail from the original text.",
-        "A word always has the same meaning regardless of context."
+        "Listen to a short explanation and give a three-sentence summary.",
+        "Present a one-minute explanation of a process using sequence words."
       ],
       "activities": [
-        "Read a short text aloud, annotate unfamiliar words and write a response using evidence from the text."
+        "Listening means waiting silently for one's turn to speak.",
+        "Speaking confidently means speaking quickly and without pauses."
       ]
     }
   ],
