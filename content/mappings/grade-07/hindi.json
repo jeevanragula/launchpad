@@ -3,7 +3,7 @@
   "grade": 7,
   "subject": "hindi",
   "topics": {
-    "g7-g7-s5-1": {
+    "g7-g7-hindi-1": {
       "grade": 7,
       "subject": "Hindi",
       "topic": "गद्य और पद्य पठन",
@@ -15,7 +15,7 @@
         }
       ]
     },
-    "g7-g7-s5-2": {
+    "g7-g7-hindi-2": {
       "grade": 7,
       "subject": "Hindi",
       "topic": "शब्द भंडार",
@@ -27,7 +27,7 @@
         }
       ]
     },
-    "g7-g7-s5-3": {
+    "g7-g7-hindi-3": {
       "grade": 7,
       "subject": "Hindi",
       "topic": "संज्ञा सर्वनाम विशेषण क्रिया",
@@ -39,7 +39,7 @@
         }
       ]
     },
-    "g7-g7-s5-4": {
+    "g7-g7-hindi-4": {
       "grade": 7,
       "subject": "Hindi",
       "topic": "काल और वाक्य रचना",
@@ -51,7 +51,7 @@
         }
       ]
     },
-    "g7-g7-s5-5": {
+    "g7-g7-hindi-5": {
       "grade": 7,
       "subject": "Hindi",
       "topic": "अपठित गद्यांश",
@@ -63,7 +63,7 @@
         }
       ]
     },
-    "g7-g7-s5-6": {
+    "g7-g7-hindi-6": {
       "grade": 7,
       "subject": "Hindi",
       "topic": "अनुच्छेद और पत्र लेखन",
