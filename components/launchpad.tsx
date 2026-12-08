@@ -7,7 +7,7 @@ import {
   ExternalLink, FileText, Flame, GraduationCap, Home, LogIn, LogOut, Menu,
   MessageCircle, NotebookPen, PlayCircle, RefreshCw, Search, ShieldCheck,
   Sparkles, Target, TrendingUp, X, Youtube, Brain, Library, Lightbulb
-} from "lucide-react";
+} from "lucide-react";\nimport GradeSixLearningLoop from "./grade-six-learning-loop";
 import {
   getApp, getApps, initializeApp
 } from "firebase/app";
@@ -365,7 +365,7 @@ export default function Launchpad() {
   const currentAssessment = currentTopic ? resourceCatalog[currentTopic.id]?.assessment : undefined;
   const currentTopicExams = currentTopic ? (topicExamMap[currentTopic.id]?.exams || []).map(x => ({ ...x, exam: examCatalog.find(e => e.id === x.examId) })).filter(x => x.exam) : [];
   const currentQuizScore = currentAssessment ? currentAssessment.questions.filter(q => quizAnswers[q.id] === q.answer).length : 0;
-  const topicDetail = currentTopic?.id === "m7-1" ? <GradeSixLearningLoop progress={getState(currentTopic.id).lessonProgress} onProgressChange={(lessonProgress) => updateTopic(currentTopic.id, { lessonProgress })} readOnly={isParent} /> : currentTopic ? (
+  const topicDetail = currentTopic?.id === "m7-1" ? <GradeSixLearningLoop progress={getState(currentTopic.id).lessonProgress} onProgressChange={(lessonProgress) => updateTopic(currentTopic.id, { lessonProgress })} readOnly={isParent} onBack={() => setTopicId(null)} /> : currentTopic ? (
     <div className="topic-detail">
       <button className="back-link" onClick={() => setTopicId(null)}><ArrowLeft size={16}/> Back to chapter</button>
       <div className="detail-head">
