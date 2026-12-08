@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://launchpad.local/schemas/lesson.schema.json",
+  "title": "Launchpad lesson",
+  "description": "Board-aware, reusable lesson content independent of the application UI.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "id", "title", "boardId", "grade", "subjectId", "chapterId", "topicId", "language", "status", "estimatedMinutes", "learningObjectives", "explanation", "workedExamples", "practice", "explainBack", "review", "editorial"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "id": { "$ref": "#/$defs/slug" },
+    "title": { "type": "string", "minLength": 3 },
+    "boardId": { "$ref": "#/$defs/slug" },
+    "grade": { "type": "integer", "minimum": 1, "maximum": 12 },
+    "subjectId": { "$ref": "#/$defs/slug" },
+    "chapterId": { "$ref": "#/$defs/slug" },
+    "topicId": { "type": "string", "minLength": 1 },
+    "language": { "type": "string", "minLength": 2 },
+    "status": { "enum": ["draft", "review", "published", "archived"] },
+    "estimatedMinutes": { "type": "integer", "minimum": 5, "maximum": 60 },
+    "learningObjectives": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 5 } },
+    "prerequisites": { "type": "array", "items": { "type": "string" } },
+    "explanation": {
+      "type": "object",
+      "required": ["plainLanguage", "whyItWorks"],
+      "properties": {
+        "plainLanguage": { "type": "string", "minLength": 30 },
+        "whyItWorks": { "type": "string", "minLength": 20 },
+        "vocabulary": { "type": "array", "items": { "type": "object", "required": ["term", "meaning"], "properties": { "term": { "type": "string" }, "meaning": { "type": "string" } } } }
+      }
+    },
+    "workedExamples": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "object", "required": ["title", "problem", "steps", "answer"], "properties": { "title": { "type": "string" }, "problem": { "type": "string" }, "steps": { "type": "array", "minItems": 1, "items": { "type": "string" } }, "answer": { "type": "string" }, "whyPrompt": { "type": "string" } } }
+    },
+    "misconceptions": { "type": "array", "items": { "type": "object", "required": ["misconception", "correction"], "properties": { "misconception": { "type": "string" }, "correction": { "type": "string" } } } },
+    "practice": {
+      "type": "object",
+      "required": ["foundation", "application", "challenge"],
+      "properties": {
+        "foundation": { "$ref": "#/$defs/questionSet" },
+        "application": { "$ref": "#/$defs/questionSet" },
+        "challenge": { "$ref": "#/$defs/questionSet" }
+      }
+    },
+    "explainBack": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 8 } },
+    "activities": { "type": "array", "items": { "type": "object", "required": ["title", "instructions"], "properties": { "title": { "type": "string" }, "type": { "enum": ["puzzle", "project", "experiment", "reading", "discussion", "creative"] }, "materials": { "type": "array", "items": { "type": "string" } }, "instructions": { "type": "array", "minItems": 1, "items": { "type": "string" } } } } },
+    "review": { "type": "object", "required": ["spacedIntervalsDays", "masteryCriteria"], "properties": { "spacedIntervalsDays": { "type": "array", "items": { "type": "integer", "minimum": 1 }, "uniqueItems": true }, "masteryCriteria": { "type": "array", "minItems": 2, "items": { "type": "string" } } } },
+    "sources": { "type": "array", "items": { "type": "object", "required": ["title", "url", "kind"], "properties": { "title": { "type": "string" }, "url": { "type": "string", "format": "uri" }, "kind": { "enum": ["official-curriculum", "reference", "original-content", "external-lesson"] }, "verifiedOn": { "type": "string", "format": "date" } } } },
+    "editorial": { "type": "object", "required": ["contentOwner", "reviewStatus"], "properties": { "contentOwner": { "type": "string" }, "reviewStatus": { "enum": ["not-reviewed", "peer-reviewed", "teacher-reviewed", "approved"] }, "reviewedBy": { "type": "string" }, "reviewedAt": { "type": "string", "format": "date" }, "notes": { "type": "string" } } }
+  },
+  "$defs": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "questionSet": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "prompt", "answer", "explanation", "whyPrompt"],
+        "properties": {
+          "id": { "$ref": "#/$defs/slug" },
+          "type": { "enum": ["multiple-choice", "short-answer", "reasoning", "reflection"] },
+          "prompt": { "type": "string", "minLength": 8 },
+          "options": { "type": "array", "minItems": 2, "items": { "type": "string" } },
+          "answer": { "type": "string" },
+          "explanation": { "type": "string", "minLength": 10 },
+          "whyPrompt": { "type": "string", "minLength": 5 },
+          "hint": { "type": "string" },
+          "rubric": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}
