@@ -34,7 +34,8 @@
         "nmtc-gauss",
         "silverzone-iom-6",
         "unified-uimo-6",
-        "unified-nstse-6"
+        "unified-nstse-6",
+        "silverzone-irao-6"
       ]
     },
     {
@@ -80,7 +81,8 @@
         "Jumbled words, sentences and paragraphs"
       ],
       "exams": [
-        "sof-ieo-6"
+        "sof-ieo-6",
+        "silverzone-ioel-6"
       ]
     },
     {
@@ -101,7 +103,8 @@
       "exams": [
         "sof-isso-6",
         "sof-igko-6",
-        "silverzone-gk-6"
+        "silverzone-gk-6",
+        "silverzone-isso-6"
       ]
     },
     {
@@ -122,7 +125,8 @@
         "sof-icso-6",
         "silverzone-computer-6",
         "silverzone-stem-6",
-        "bebras-brahmagupta"
+        "bebras-brahmagupta",
+        "silverzone-aio-6"
       ]
     },
     {
@@ -141,7 +145,8 @@
       ],
       "exams": [
         "sof-igko-6",
-        "silverzone-gk-6"
+        "silverzone-gk-6",
+        "silverzone-isso-6"
       ]
     },
     {
@@ -170,7 +175,11 @@
         "unified-nstse-6",
         "unified-uimo-6",
         "silverzone-iom-6",
-        "silverzone-ios-6"
+        "silverzone-ios-6",
+        "silverzone-irao-6",
+        "silverzone-abho-6",
+        "silverzone-aio-6",
+        "silverzone-ioel-6"
       ]
     }
   ]
