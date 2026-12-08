@@ -87,7 +87,7 @@ The exam catalogue is not exhaustive of every regional, private, school-specific
 
 ## Topic-to-exam mapping
 
-`public/topic-exam-map-7-12.json` maps 76 Grade 7–12 topic records to related exam pathways. Grade 7 map keys match the UI's subject/topic IDs; relationships remain broad-theme connections, not proof of exact exam-paper coverage. The relationship is intentionally labelled `broad-theme-connection`: it indicates a related subject or skill, not proof that an exact topic appears in every exam paper. Official organiser syllabi take precedence.
+`public/topic-exam-map-7-12.json` contains 80 Grade 7 topic mappings plus the Grade 8–12 mappings. These are broad-theme connections, not proof of exact exam-paper coverage. Grade 7 map keys match the UI's subject/topic IDs; relationships remain broad-theme connections, not proof of exact exam-paper coverage. The relationship is intentionally labelled `broad-theme-connection`: it indicates a related subject or skill, not proof that an exact topic appears in every exam paper. Official organiser syllabi take precedence.
 
 ## Copyright and accuracy policy
 
