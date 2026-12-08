@@ -16,8 +16,19 @@
     "reviewedAt": "2026-12-09"
   },
   "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority. Topic-level learning guides editorially revised on 2026-12-09; confirm the prescribed board syllabus and textbook edition before treating this outline as official. Added official textbook/curriculum links and source-listed learning resources on 2026-12-09; preview third-party directory videos before assigning.",
-  "chapterTitles": [],
-  "chapterInventoryStatus": null,
+  "chapterTitles": [
+    "माँ, कह एक कहानी",
+    "तीन बुद्धिमान (लोककथा)",
+    "फूल और काँटा (कविता)",
+    "पानी रे पानी (निबंध)",
+    "नहीं होना बीमार (कहानी)",
+    "गिरिधर कविराय की कुंडलिया",
+    "वर्षा-बहार",
+    "बिरजू महाराज से साक्षात्कार",
+    "चिड़िया",
+    "मीरा के पद"
+  ],
+  "chapterInventoryStatus": "Video directory lists 10 lesson-linked entries. Treat this as a video-resource inventory, not a verified full NCERT contents list; check the prescribed Malhar edition.",
   "topics": [
     {
       "id": "hindi-01",
