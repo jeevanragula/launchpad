@@ -956,6 +956,23 @@
       ],
       "note": "Qualification through ZIO or ZCO; the official source specifies C++ for INOI.",
       "scheduleStatus": "published"
+    },
+    {
+      "id": "injso-2027",
+      "name": "Indian National Junior Science Olympiad (INJSO)",
+      "organiser": "IAPT",
+      "category": "National selection pathway",
+      "grades": "8–10",
+      "gradeMin": 8,
+      "gradeMax": 10,
+      "subjects": [
+        "Junior Science"
+      ],
+      "officialUrl": "https://jso.indapt.org.in/",
+      "eligibility": "Only students shortlisted from NSEJS 2026 and meeting the current IAPT eligibility criteria.",
+      "examDates": [],
+      "note": "The IAPT page says the NSEJS shortlist for INJSO 2027 will be displayed by December 30, 2026; the INJSO examination date is not yet confirmed.",
+      "scheduleStatus": "date-pending"
     }
   ],
   "calendarReviewedAt": "2026-12-09",
@@ -991,6 +1008,10 @@
     {
       "name": "IAPT Junior Science Olympiad",
       "url": "https://jso.indapt.org.in/"
+    },
+    {
+      "name": "IAPT National Standard Examination 2026",
+      "url": "https://iapt.org.in/?Itemid=647&id=2427&option=com_content&view=article"
     }
   ]
 }
