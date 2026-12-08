@@ -72,13 +72,13 @@ The canonical content source lives under `content/`. Curriculum alignment and te
 - Resources and exam/skill mappings are separate optional metadata.
 - Stable IDs protect learner progress when titles, languages or curriculum editions change.
 
-Add a lesson without changing application code:
+Add a new Grade 6 NCERT topic and lesson without changing application code:
 
 ~~~bash
-npm run content:new -- --board=ncert --grade=6 --subject=mathematics --chapter=fractions --topic=equivalent-fractions
+npm run content:new -- --board=ncert --grade=6 --subject=mathematics --chapter=fractions --topic=fraction-word-problems
 ~~~
 
-Complete the generated file, set it to `review`, then run `npm run validate:content`. After a human review, set `status` to `published` and record the reviewer/date. The build emits only published lessons into `public/lessons/`. See [content authoring guide](content/README.md).
+For a lesson attached to an existing topic, add `--existing-topic-id=m7-1`. The CLI updates the curriculum extension file and creates a lesson draft. Complete it, set it to `review`, then run `npm run validate:content`. After a human review, set `status` to `published` and record the reviewer/date. The build emits only published lessons into `public/lessons/`; the learner topic view discovers and renders them automatically. See [content authoring guide](content/README.md).
 
 An illustrative Equivalent Fractions lesson is included at `content/lessons/ncert/grade-06/mathematics/equivalent-fractions.json`. It remains a draft until an educator/parent review is recorded.
 
