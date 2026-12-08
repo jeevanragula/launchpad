@@ -3,7 +3,7 @@
   "grade": 7,
   "subject": "computational-thinking-ai",
   "topics": {
-    "g7-g7-s7-1": {
+    "g7-g7-computational-thinking-ai-1": {
       "grade": 7,
       "subject": "Computational Thinking & AI",
       "topic": "Decomposition",
@@ -45,7 +45,7 @@
         }
       ]
     },
-    "g7-g7-s7-2": {
+    "g7-g7-computational-thinking-ai-2": {
       "grade": 7,
       "subject": "Computational Thinking & AI",
       "topic": "Pattern recognition",
@@ -87,7 +87,7 @@
         }
       ]
     },
-    "g7-g7-s7-3": {
+    "g7-g7-computational-thinking-ai-3": {
       "grade": 7,
       "subject": "Computational Thinking & AI",
       "topic": "Algorithms",
@@ -129,7 +129,7 @@
         }
       ]
     },
-    "g7-g7-s7-4": {
+    "g7-g7-computational-thinking-ai-4": {
       "grade": 7,
       "subject": "Computational Thinking & AI",
       "topic": "Data representation",
@@ -171,7 +171,7 @@
         }
       ]
     },
-    "g7-g7-s7-5": {
+    "g7-g7-computational-thinking-ai-5": {
       "grade": 7,
       "subject": "Computational Thinking & AI",
       "topic": "Digital citizenship",
@@ -213,7 +213,7 @@
         }
       ]
     },
-    "g7-g7-s7-6": {
+    "g7-g7-computational-thinking-ai-6": {
       "grade": 7,
       "subject": "Computational Thinking & AI",
       "topic": "AI concepts",
@@ -255,7 +255,7 @@
         }
       ]
     },
-    "g7-g7-s7-7": {
+    "g7-g7-computational-thinking-ai-7": {
       "grade": 7,
       "subject": "Computational Thinking & AI",
       "topic": "Bias and responsible AI",
@@ -297,7 +297,7 @@
         }
       ]
     },
-    "g7-g7-s7-8": {
+    "g7-g7-computational-thinking-ai-8": {
       "grade": 7,
       "subject": "Computational Thinking & AI",
       "topic": "Block-based programming",
