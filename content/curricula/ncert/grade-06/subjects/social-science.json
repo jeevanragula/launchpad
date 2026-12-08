@@ -1,0 +1,558 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 6,
+  "subjectId": "social-science",
+  "subjectName": "Social Science",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "https://ncert.nic.in/textbook.php?fees1=1-14",
+  "textbookUrl": "https://ncert.nic.in/textbook.php?fees1=1-14",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://ncert.nic.in/textbook.php",
+    "reviewedAt": "2026-12-09"
+  },
+  "sourceStatus": "Migrated from the former Grade 6 runtime catalogue into the shared subject schema. Verify exact chapter wording and edition against the current official textbook.",
+  "chapterTitles": [
+    "Locating Places on the Earth",
+    "Oceans and Continents",
+    "Landforms and Life",
+    "Timeline and Sources of History",
+    "India, That Is Bharat",
+    "The Beginnings of Indian Civilisation",
+    "India’s Cultural Roots",
+    "Unity in Diversity, or Many in the One",
+    "Family and Community",
+    "Grassroots Democracy — Part 1: Governance",
+    "Grassroots Democracy — Part 2: Local Government in Rural Areas",
+    "Grassroots Democracy — Part 3: Local Government in Urban Areas",
+    "The Value of Work",
+    "Economic Activities Around Us"
+  ],
+  "chapterInventoryStatus": "Chapter titles migrated from the former Grade 6 runtime catalogue; independent edition-level editorial verification remains pending.",
+  "chapters": [
+    {
+      "id": "ss1",
+      "number": 1,
+      "title": "Locating Places on the Earth",
+      "summary": "Read maps and globes, use directions and coordinates, and understand how location is represented."
+    },
+    {
+      "id": "ss2",
+      "number": 2,
+      "title": "Oceans and Continents",
+      "summary": "Explore the major landmasses and oceans and understand their place in Earth’s geography."
+    },
+    {
+      "id": "ss3",
+      "number": 3,
+      "title": "Landforms and Life",
+      "summary": "Connect mountains, plateaus, plains and other landforms with climate, settlement and livelihoods."
+    },
+    {
+      "id": "ss4",
+      "number": 4,
+      "title": "Timeline and Sources of History",
+      "summary": "Understand chronology and use material, written and oral sources to investigate the past."
+    },
+    {
+      "id": "ss5",
+      "number": 5,
+      "title": "India, That Is Bharat",
+      "summary": "Explore the names, geographical identity and long historical continuities associated with India."
+    },
+    {
+      "id": "ss6",
+      "number": 6,
+      "title": "The Beginnings of Indian Civilisation",
+      "summary": "Investigate early settlements and the material evidence of the Indus-Sarasvati or Harappan civilisation."
+    },
+    {
+      "id": "ss7",
+      "number": 7,
+      "title": "India’s Cultural Roots",
+      "summary": "Explore ideas, traditions, texts and practices that have shaped India’s cultural heritage."
+    },
+    {
+      "id": "ss8",
+      "number": 8,
+      "title": "Unity in Diversity, or Many in the One",
+      "summary": "Understand how languages, food, festivals, art and shared experiences express diversity and belonging."
+    },
+    {
+      "id": "ss9",
+      "number": 9,
+      "title": "Family and Community",
+      "summary": "Explore relationships, cooperation, shared responsibilities and the role of communities."
+    },
+    {
+      "id": "ss10",
+      "number": 10,
+      "title": "Grassroots Democracy — Part 1: Governance",
+      "summary": "Understand why societies need rules and institutions and how democratic governance works."
+    },
+    {
+      "id": "ss11",
+      "number": 11,
+      "title": "Grassroots Democracy — Part 2: Local Government in Rural Areas",
+      "summary": "Study village-level governance, Gram Sabha and Panchayati Raj institutions."
+    },
+    {
+      "id": "ss12",
+      "number": 12,
+      "title": "Grassroots Democracy — Part 3: Local Government in Urban Areas",
+      "summary": "Explore municipalities, urban services and citizen participation in city governance."
+    },
+    {
+      "id": "ss13",
+      "number": 13,
+      "title": "The Value of Work",
+      "summary": "Recognise different forms of work and understand dignity, contribution and interdependence."
+    },
+    {
+      "id": "ss14",
+      "number": 14,
+      "title": "Economic Activities Around Us",
+      "summary": "Understand how people produce, distribute and consume goods and services in everyday life."
+    }
+  ],
+  "topics": [
+    {
+      "id": "ss1-0",
+      "chapterId": "ss1",
+      "chapterNumber": 1,
+      "chapterTitle": "Locating Places on the Earth",
+      "title": "Maps and globes",
+      "description": "Read maps and globes, use directions and coordinates, and understand how location is represented.",
+      "learningObjectives": [
+        "Globe versus map",
+        "Physical and political maps",
+        "Map symbols and legends"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss1-1",
+      "chapterId": "ss1",
+      "chapterNumber": 1,
+      "chapterTitle": "Locating Places on the Earth",
+      "title": "Directions, scale and distance",
+      "description": "Read maps and globes, use directions and coordinates, and understand how location is represented.",
+      "learningObjectives": [
+        "Cardinal directions",
+        "Map scale and distance",
+        "Use a map to describe a route"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss1-2",
+      "chapterId": "ss1",
+      "chapterNumber": 1,
+      "chapterTitle": "Locating Places on the Earth",
+      "title": "Latitudes and longitudes",
+      "description": "Read maps and globes, use directions and coordinates, and understand how location is represented.",
+      "learningObjectives": [
+        "Equator and hemispheres",
+        "Latitude and longitude",
+        "Locate a place using coordinates and time zones"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss2-0",
+      "chapterId": "ss2",
+      "chapterNumber": 2,
+      "chapterTitle": "Oceans and Continents",
+      "title": "Continents and oceans",
+      "description": "Explore the major landmasses and oceans and understand their place in Earth’s geography.",
+      "learningObjectives": [
+        "Seven continents",
+        "Five oceans",
+        "Locate them on a world map"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss2-1",
+      "chapterId": "ss2",
+      "chapterNumber": 2,
+      "chapterTitle": "Oceans and Continents",
+      "title": "Earth’s surface",
+      "description": "Explore the major landmasses and oceans and understand their place in Earth’s geography.",
+      "learningObjectives": [
+        "Land and water distribution",
+        "Continental and ocean features",
+        "Compare regions using maps"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss3-0",
+      "chapterId": "ss3",
+      "chapterNumber": 3,
+      "chapterTitle": "Landforms and Life",
+      "title": "Major landforms",
+      "description": "Connect mountains, plateaus, plains and other landforms with climate, settlement and livelihoods.",
+      "learningObjectives": [
+        "Mountains, plateaus and plains",
+        "Valleys, deserts and coasts",
+        "How landforms are formed"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss3-1",
+      "chapterId": "ss3",
+      "chapterNumber": 3,
+      "chapterTitle": "Landforms and Life",
+      "title": "Landforms and people",
+      "description": "Connect mountains, plateaus, plains and other landforms with climate, settlement and livelihoods.",
+      "learningObjectives": [
+        "Settlement patterns",
+        "Food, transport and occupations",
+        "How people adapt to environments"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss4-0",
+      "chapterId": "ss4",
+      "chapterNumber": 4,
+      "chapterTitle": "Timeline and Sources of History",
+      "title": "Reading timelines",
+      "description": "Understand chronology and use material, written and oral sources to investigate the past.",
+      "learningObjectives": [
+        "Before Common Era and Common Era",
+        "Sequence events",
+        "Calculate elapsed time"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss4-1",
+      "chapterId": "ss4",
+      "chapterNumber": 4,
+      "chapterTitle": "Timeline and Sources of History",
+      "title": "Sources of history",
+      "description": "Understand chronology and use material, written and oral sources to investigate the past.",
+      "learningObjectives": [
+        "Archaeological sources",
+        "Inscriptions, manuscripts and coins",
+        "Oral histories and evidence"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss4-2",
+      "chapterId": "ss4",
+      "chapterNumber": 4,
+      "chapterTitle": "Timeline and Sources of History",
+      "title": "Interpreting the past",
+      "description": "Understand chronology and use material, written and oral sources to investigate the past.",
+      "learningObjectives": [
+        "Compare sources",
+        "Separate evidence from assumption",
+        "Build a historical explanation"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss5-0",
+      "chapterId": "ss5",
+      "chapterNumber": 5,
+      "chapterTitle": "India, That Is Bharat",
+      "title": "Names and identity",
+      "description": "Explore the names, geographical identity and long historical continuities associated with India.",
+      "learningObjectives": [
+        "India, Bharat and historical references",
+        "Sources that mention the subcontinent",
+        "Understand names in context"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss5-1",
+      "chapterId": "ss5",
+      "chapterNumber": 5,
+      "chapterTitle": "India, That Is Bharat",
+      "title": "Geographical foundations",
+      "description": "Explore the names, geographical identity and long historical continuities associated with India.",
+      "learningObjectives": [
+        "The Indian subcontinent",
+        "Natural boundaries and connections",
+        "Geography and cultural exchange"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss6-0",
+      "chapterId": "ss6",
+      "chapterNumber": 6,
+      "chapterTitle": "The Beginnings of Indian Civilisation",
+      "title": "Early settlements",
+      "description": "Investigate early settlements and the material evidence of the Indus-Sarasvati or Harappan civilisation.",
+      "learningObjectives": [
+        "From villages to towns",
+        "Agriculture and crafts",
+        "Why settlements developed"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss6-1",
+      "chapterId": "ss6",
+      "chapterNumber": 6,
+      "chapterTitle": "The Beginnings of Indian Civilisation",
+      "title": "Harappan cities",
+      "description": "Investigate early settlements and the material evidence of the Indus-Sarasvati or Harappan civilisation.",
+      "learningObjectives": [
+        "Town planning and drainage",
+        "Weights, seals and craft production",
+        "Trade and exchange"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss6-2",
+      "chapterId": "ss6",
+      "chapterNumber": 6,
+      "chapterTitle": "The Beginnings of Indian Civilisation",
+      "title": "Learning from artefacts",
+      "description": "Investigate early settlements and the material evidence of the Indus-Sarasvati or Harappan civilisation.",
+      "learningObjectives": [
+        "What objects can tell us",
+        "Archaeological interpretation",
+        "Continuity and change"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss7-0",
+      "chapterId": "ss7",
+      "chapterNumber": 7,
+      "chapterTitle": "India’s Cultural Roots",
+      "title": "Cultural traditions",
+      "description": "Explore ideas, traditions, texts and practices that have shaped India’s cultural heritage.",
+      "learningObjectives": [
+        "Oral and written traditions",
+        "Stories, texts and practices",
+        "Regional diversity"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss7-1",
+      "chapterId": "ss7",
+      "chapterNumber": 7,
+      "chapterTitle": "India’s Cultural Roots",
+      "title": "Ideas and philosophies",
+      "description": "Explore ideas, traditions, texts and practices that have shaped India’s cultural heritage.",
+      "learningObjectives": [
+        "Questions about life and society",
+        "Schools of thought and teachings",
+        "How ideas travel and change"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss8-0",
+      "chapterId": "ss8",
+      "chapterNumber": 8,
+      "chapterTitle": "Unity in Diversity, or Many in the One",
+      "title": "Understanding diversity",
+      "description": "Understand how languages, food, festivals, art and shared experiences express diversity and belonging.",
+      "learningObjectives": [
+        "Language, food, clothing and festivals",
+        "Regional and local identities",
+        "Respectful comparison"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss8-1",
+      "chapterId": "ss8",
+      "chapterNumber": 8,
+      "chapterTitle": "Unity in Diversity, or Many in the One",
+      "title": "Shared culture and belonging",
+      "description": "Understand how languages, food, festivals, art and shared experiences express diversity and belonging.",
+      "learningObjectives": [
+        "Common practices across regions",
+        "Cultural exchange",
+        "Unity without uniformity"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss9-0",
+      "chapterId": "ss9",
+      "chapterNumber": 9,
+      "chapterTitle": "Family and Community",
+      "title": "Families and relationships",
+      "description": "Explore relationships, cooperation, shared responsibilities and the role of communities.",
+      "learningObjectives": [
+        "Different family structures",
+        "Care and responsibilities",
+        "Changing roles"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss9-1",
+      "chapterId": "ss9",
+      "chapterNumber": 9,
+      "chapterTitle": "Family and Community",
+      "title": "Community life",
+      "description": "Explore relationships, cooperation, shared responsibilities and the role of communities.",
+      "learningObjectives": [
+        "Shared spaces and institutions",
+        "Cooperation and mutual support",
+        "Community responses to common needs"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss10-0",
+      "chapterId": "ss10",
+      "chapterNumber": 10,
+      "chapterTitle": "Grassroots Democracy — Part 1: Governance",
+      "title": "Why do we need government?",
+      "description": "Understand why societies need rules and institutions and how democratic governance works.",
+      "learningObjectives": [
+        "Collective decisions",
+        "Rules, laws and public services",
+        "Levels of government"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss10-1",
+      "chapterId": "ss10",
+      "chapterNumber": 10,
+      "chapterTitle": "Grassroots Democracy — Part 1: Governance",
+      "title": "Democratic participation",
+      "description": "Understand why societies need rules and institutions and how democratic governance works.",
+      "learningObjectives": [
+        "Representation and elections",
+        "Rights and responsibilities",
+        "Accountability and public voice"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss11-0",
+      "chapterId": "ss11",
+      "chapterNumber": 11,
+      "chapterTitle": "Grassroots Democracy — Part 2: Local Government in Rural Areas",
+      "title": "Village governance",
+      "description": "Study village-level governance, Gram Sabha and Panchayati Raj institutions.",
+      "learningObjectives": [
+        "Gram Sabha and Gram Panchayat",
+        "Elected representatives",
+        "Local decision-making"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss11-1",
+      "chapterId": "ss11",
+      "chapterNumber": 11,
+      "chapterTitle": "Grassroots Democracy — Part 2: Local Government in Rural Areas",
+      "title": "Local services and participation",
+      "description": "Study village-level governance, Gram Sabha and Panchayati Raj institutions.",
+      "learningObjectives": [
+        "Water, roads and sanitation",
+        "Village development plans",
+        "How citizens raise local issues"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss12-0",
+      "chapterId": "ss12",
+      "chapterNumber": 12,
+      "chapterTitle": "Grassroots Democracy — Part 3: Local Government in Urban Areas",
+      "title": "Urban local bodies",
+      "description": "Explore municipalities, urban services and citizen participation in city governance.",
+      "learningObjectives": [
+        "Municipal corporation and municipality",
+        "Ward and councillor",
+        "Local administration"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss12-1",
+      "chapterId": "ss12",
+      "chapterNumber": 12,
+      "chapterTitle": "Grassroots Democracy — Part 3: Local Government in Urban Areas",
+      "title": "City services and citizenship",
+      "description": "Explore municipalities, urban services and citizen participation in city governance.",
+      "learningObjectives": [
+        "Waste, water, roads and public spaces",
+        "Budgets and civic responsibilities",
+        "Participate in neighbourhood improvement"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss13-0",
+      "chapterId": "ss13",
+      "chapterNumber": 13,
+      "chapterTitle": "The Value of Work",
+      "title": "Types of work",
+      "description": "Recognise different forms of work and understand dignity, contribution and interdependence.",
+      "learningObjectives": [
+        "Paid and unpaid work",
+        "Care work and household work",
+        "Skilled and unskilled work"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss13-1",
+      "chapterId": "ss13",
+      "chapterNumber": 13,
+      "chapterTitle": "The Value of Work",
+      "title": "Dignity and contribution",
+      "description": "Recognise different forms of work and understand dignity, contribution and interdependence.",
+      "learningObjectives": [
+        "Respect for every occupation",
+        "Interdependence in society",
+        "Fairness and shared responsibility"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss14-0",
+      "chapterId": "ss14",
+      "chapterNumber": 14,
+      "chapterTitle": "Economic Activities Around Us",
+      "title": "Economic activities",
+      "description": "Understand how people produce, distribute and consume goods and services in everyday life.",
+      "learningObjectives": [
+        "Production of goods",
+        "Providing services",
+        "Needs, wants and resources"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "ss14-1",
+      "chapterId": "ss14",
+      "chapterNumber": 14,
+      "chapterTitle": "Economic Activities Around Us",
+      "title": "How markets connect people",
+      "description": "Understand how people produce, distribute and consume goods and services in everyday life.",
+      "learningObjectives": [
+        "Buyers and sellers",
+        "Transport and exchange",
+        "Local livelihoods and supply chains"
+      ],
+      "activityUrl": null
+    }
+  ]
+}
