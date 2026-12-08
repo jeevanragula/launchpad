@@ -35,6 +35,7 @@ type Chapter = { id: string; subject: string; number: number; title: string; boo
 type ExamRecord = { id: string; name: string; organiser: string; grade: string; subjects: string[]; type: string; level: string; eligibility: string; url: string; registrationUrl: string; status: string; sourceStatus: string; syllabus: string[]; format: string; sampleUrl?: string };
 type TopicExamMap = Record<string, { topic: string; subject: string; chapter: string; exams: { examId: string; relationship: string; note: string }[] }>;
 type EnrichmentModule = { id: string; subject: string; title: string; sourceExams: string[]; goals: string[]; example: string; questions: { prompt: string; options: string[]; answer: string; explanation: string }[] };
+type CurriculumGap = { subject: string; topic: string; why: string; sourceExamIds: string[]; kind: string };
 type Curriculum = { subjects: { name: string; book: string; chapters: number; course?: string | null }[]; chapters: Chapter[]; resources: { mathCourse: string; ciet: string } };
 declare global { interface Window { LAUNCHPAD_DATA?: Curriculum } }
 
@@ -84,6 +85,7 @@ export default function Launchpad() {
   const [resourceCatalog, setResourceCatalog] = useState<Record<string, CuratedTopicResources>>({});
   const [examCatalog, setExamCatalog] = useState<ExamRecord[]>([]);
   const [enrichmentModules, setEnrichmentModules] = useState<EnrichmentModule[]>([]);
+  const [curriculumGaps, setCurriculumGaps] = useState<CurriculumGap[]>([]);
   const [topicExamMap, setTopicExamMap] = useState<TopicExamMap>({});
   const [examQuery, setExamQuery] = useState("");
   const [examFilter, setExamFilter] = useState("All");
@@ -104,12 +106,13 @@ export default function Launchpad() {
     fetch("/resources.json").then(r => r.ok ? r.json() : null).then(data => {
       if (data?.topics) setResourceCatalog(data.topics as Record<string, CuratedTopicResources>);
     }).catch(() => setResourceCatalog({}));
-    Promise.all([fetch("/exams.json"), fetch("/topic-exam-map.json"), fetch("/enrichment-practice.json")]).then(async ([a,b,c]) => {
-      if (!a.ok || !b.ok || !c.ok) throw new Error("Exam catalogue unavailable");
-      const [catalog, mapping, enrichment] = await Promise.all([a.json(), b.json(), c.json()]);
+    Promise.all([fetch("/exams.json"), fetch("/topic-exam-map.json"), fetch("/enrichment-practice.json"), fetch("/curriculum-gaps.json")]).then(async ([a,b,c,d]) => {
+      if (!a.ok || !b.ok || !c.ok || !d.ok) throw new Error("Exam catalogue unavailable");
+      const [catalog, mapping, enrichment, gapData] = await Promise.all([a.json(), b.json(), c.json(), d.json()]);
       setExamCatalog(catalog.exams || []);
       setTopicExamMap(mapping.topics || {});
       setEnrichmentModules(enrichment.modules || []);
+      setCurriculumGaps(gapData.gaps || []);
     }).catch(() => setNotice("Exam catalogue could not be loaded. Please refresh."));
   }, []);
 
@@ -363,7 +366,6 @@ export default function Launchpad() {
 
   const renderExams = () => {
     const filtered = examCatalog.filter(e => (examFilter === "All" || e.type === examFilter) && (e.name + " " + e.organiser + " " + e.subjects.join(" ") + " " + e.grade).toLowerCase().includes(examQuery.toLowerCase()));
-    const gaps: {subject:string;topic:string;why:string;kind:string;sourceExamIds:string[]}[] = (window as any).__curriculumGaps || [];
     return <div className="page-content">
       <div className="page-heading"><div><div className="eyebrow">CHALLENGES · OLYMPIADS · FUTURE PATHWAYS</div><h1>Exams & Olympiads</h1><p>Explore age-appropriate opportunities, understand their syllabus and build deeper problem-solving skills.</p></div></div>
       <section className="panel"><div className="panel-title"><div><span className="section-kicker">OPPORTUNITY CATALOGUE</span><h2>{examCatalog.length} exam pathways</h2></div><GraduationCap size={20}/></div>
@@ -373,10 +375,7 @@ export default function Launchpad() {
       </section>
       <section className="panel"><div className="panel-title"><div><span className="section-kicker">CURRICULUM GAP REVIEW</span><h2>Topics to add beyond NCERT</h2></div><Lightbulb size={20}/></div>
         <p className="muted">These are enrichment topics identified by comparing the current Grade 6 outline with published exam syllabi. They are not all missing NCERT requirements.</p>
-        <div className="goal-list">{[
-          ["Decimals","Math Kangaroo Benjamin"],["Percentages, profit and loss","NMTC Gauss"],["Ratio and proportion","NMTC Gauss"],["Calendar and clock reasoning","NMTC Gauss · Math Kangaroo"],["Magic squares","Math Kangaroo"],["Triangle area and geometry","Math Kangaroo · NMTC"],["Cubes and cuboids","Math Kangaroo"],["Verbal and non-verbal reasoning","SOF IMO"],["Functional grammar and reading formats","SOF IEO"],["Current affairs, GK and life skills","SOF IGKO"],["Abstraction, algorithms and decomposition","Bebras"],["Scientific reasoning and data interpretation","SOF ISO"]
-        ].map(([topic,source])=><div className="support-row" key={topic}><div><b>{topic}</b><small>Exam enrichment · {source}</small></div></div>)}
-        </div>
+        <div className="revision-list">{curriculumGaps.map(g=><div className="support-row" key={g.topic}><div><b>{g.topic}</b><small>{g.subject} · {g.kind}</small><small>{g.why}</small></div><small>{g.sourceExamIds.map(id=>examCatalog.find(e=>e.id===id)?.name || id).join(" · ")}</small></div>)}</div>
       </section>
       <section className="panel"><div className="panel-title"><div><span className="section-kicker">OLYMPIAD ENRICHMENT</span><h2>Build beyond the textbook</h2></div><Lightbulb size={20}/></div>
         <p className="muted">These original practice modules address syllabus gaps identified in the official exam comparisons. They are enrichment, not replacement for NCERT learning.</p>
