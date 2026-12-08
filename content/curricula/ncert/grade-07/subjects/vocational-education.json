@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 7,
+  "academicYear": "2026–27",
+  "language": "English",
+  "verificationStatus": "editorial-outline",
+  "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
+  "subjectId": "vocational-education",
+  "subjectName": "Vocational Education",
+  "textbookTitle": "Kaushal Bodh",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "source": {
+    "authority": "NCERT",
+    "url": "https://ncert.nic.in/list-publication.php?ln=en",
+    "reviewedAt": "2026-12-09"
+  },
+  "sourceStatus": "Grade 7 subject-specific learning outline. Topic explanations, examples, misconceptions and activities are original Launchpad material; confirm the school's prescribed subject plan and textbook edition.",
+  "chapterTitles": [],
+  "chapters": [],
+  "chapterInventoryStatus": "No official chapter inventory asserted; content is organised as curricular skill strands.",
+  "topics": [
+    {
+      "id": "voc-design-thinking",
+      "title": "Design Thinking",
+      "description": "Use empathy, problem definition, idea generation, prototyping and testing to solve a real user problem. Improve ideas using feedback.",
+      "learningObjectives": [
+        "Describe a user's need without jumping immediately to a solution.",
+        "Generate several possible ideas before selecting one.",
+        "Test a simple prototype and use feedback to improve it."
+      ],
+      "examples": [
+        "Design a desk organiser for a learner with limited desk space.",
+        "Interview a classmate about a daily inconvenience and restate the need."
+      ],
+      "misconceptions": [
+        "The first idea is usually the best.",
+        "A prototype must be polished before testing."
+      ],
+      "activities": [
+        "Build a paper prototype, ask a user to try it and record one improvement based on evidence."
+      ]
+    },
+    {
+      "id": "voc-making-prototyping",
+      "title": "Making and Prototyping",
+      "description": "Turn an idea into a simple model using safe, accessible materials. Measure, join, test and improve the prototype while considering waste and reuse.",
+      "learningObjectives": [
+        "Choose materials based on strength, flexibility and availability.",
+        "Measure and assemble parts accurately.",
+        "Test a model against stated criteria and improve it."
+      ],
+      "examples": [
+        "Build a paper bridge and test how many coins it supports.",
+        "Create a reusable packaging prototype for a small object."
+      ],
+      "misconceptions": [
+        "A prototype must look like the final product.",
+        "More material always makes a design stronger."
+      ],
+      "activities": [
+        "Make two versions of a simple structure and compare their performance using the same test."
+      ]
+    },
+    {
+      "id": "voc-community-projects",
+      "title": "Community Projects",
+      "description": "Identify a local need, plan a small collaborative response and evaluate its effect. Consider consent, inclusion, safety and realistic resources.",
+      "learningObjectives": [
+        "Gather information about a community need respectfully.",
+        "Set a clear, achievable project goal and assign roles.",
+        "Evaluate outcomes using observations or simple counts."
+      ],
+      "examples": [
+        "Plan a classroom book-sharing corner with permission.",
+        "Map a safe walking route to identify litter hotspots without collecting personal data."
+      ],
+      "misconceptions": [
+        "A project is successful only if it is large or expensive.",
+        "Helping a community means deciding what people need without asking them."
+      ],
+      "activities": [
+        "Create a one-week action plan with a goal, roles, permission checks and a simple way to measure progress."
+      ]
+    }
+  ],
+  "learningResources": [
+    {
+      "provider": "KVS eContent directory",
+      "title": "Grade 7 Vocational Education resource page",
+      "url": "https://nvsecontent.com/vocational/class-7/",
+      "alignment": "supplemental-resource-directory",
+      "note": "Lists current Grade 7 vocational resources and audio materials; no direct video course is claimed."
+    },
+    {
+      "provider": "DIKSHA",
+      "title": "National digital learning resource platform",
+      "url": "https://diksha.gov.in/",
+      "alignment": "official-open-learning-platform",
+      "note": "Search for NCERT/CBSE vocational learning resources by grade; confirm the publisher and curriculum before assigning."
+    }
+  ]
+}
