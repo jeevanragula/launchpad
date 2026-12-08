@@ -4,7 +4,7 @@ An open-source, child-first learning platform for families. Launchpad combines c
 
 ## Project status
 
-- Grades 6 and 7 use the shared board → grade → subject → topic structure. Grade 6 remains the primary learning experience; Grade 7 now includes 80 subject-specific topic guides across ten subjects, chapter mappings for Mathematics/Science/Social Science, Khan Academy course links where relevant, YouTube discovery, a Grade 7 reasoning bank and an integrated organiser-sourced competition calendar.
+- Grades 6 and 7 use the shared board → grade → subject → topic structure. Grade 6 remains the primary learning experience; Grade 7 now includes 80 subject-specific topic guides across ten subjects, chapter mappings for Mathematics/Science/Social Science/Physical Education, Khan Academy course links where relevant, YouTube discovery, a Grade 7 reasoning bank and an integrated organiser-sourced competition calendar.
 - Grades 8–12 currently provide curriculum discovery and exam-pathway catalogues, not complete lesson libraries.
 - NCERT/CBSE is the first populated board. Telangana State Board, ICSE/ISC and Cambridge IGCSE are registered as expansion targets, not claims of complete coverage.
 - Logical reasoning is a separate learning strand with published NCERT Grade 6 and Grade 7 banks (approximately ages 10–13); both include guided, core and challenge questions.
