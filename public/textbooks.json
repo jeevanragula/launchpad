@@ -51,50 +51,122 @@
       "subject": "Hindi",
       "title": "Malhar",
       "language": "Hindi",
-      "chapters": null,
-      "officialUrl": "https://ncert.nic.in/textbook.php",
-      "linkType": "NCERT textbook portal — select Class VI, Hindi, Malhar",
-      "coverage": "Book listed in NCERT Class VI publications; chapter/topic breakdown not yet added to Launchpad."
+      "chapters": 13,
+      "officialUrl": "https://ncert.nic.in/textbook.php?fhml1=0-13",
+      "linkType": "NCERT Class 6 book/chapter selector",
+      "coverage": "Chapter inventory added from the current NCERT book contents; activity/lesson-level subtopics and learner tracking are not yet broken out.",
+      "chapterTitles": [
+        "मातृभूमि",
+        "गोल",
+        "पहली बूँद",
+        "हार की जीत",
+        "रहीम के दोहे",
+        "मेरी माँ",
+        "जलाते चलो",
+        "सत्रिया और बिहू नृत्य",
+        "मैया मैं नहिं माखन खायो",
+        "परीक्षा",
+        "चेतक की वीरता",
+        "हिंद महासागर में छोटा-सा हिंदुस्तान",
+        "पेड़ की बात"
+      ]
     },
     {
       "id": "sanskrit",
       "subject": "Sanskrit",
       "title": "Deepakam",
       "language": "Sanskrit",
-      "chapters": null,
-      "officialUrl": "https://ncert.nic.in/textbook.php",
-      "linkType": "NCERT textbook portal — select Class VI, Sanskrit, Deepakam",
-      "coverage": "Book listed in NCERT Class VI publications; chapter/topic breakdown not yet added to Launchpad."
+      "chapters": 16,
+      "officialUrl": "https://ncert.nic.in/textbook.php?fsde1=0-15",
+      "linkType": "NCERT Class 6 book/chapter selector",
+      "coverage": "Chapter inventory added from the current NCERT book contents; activity/lesson-level subtopics and learner tracking are not yet broken out.",
+      "chapterTitles": [
+        "वयं वर्णमालां पठामः",
+        "संयुक्त-व्यञ्जनानि",
+        "एषः कः? एषा का? एतत् किम्?",
+        "अहं च त्वं च",
+        "संख्यागणना ननु सरला",
+        "अहं प्रातः उत्तिष्ठामि",
+        "शूराः वयं धीराः वयम्",
+        "सः एव महान् चित्रकारः",
+        "अतिथिदेवो भव",
+        "बुद्धिः सर्वार्थसाधिका",
+        "यः जानाति सः पण्डितः",
+        "त्वम् आपणं गच्छ",
+        "पृथिव्यां त्रीणि रत्नानि",
+        "आलस्यं हि मनुष्याणां शरीरस्थः महान् रिपुः",
+        "माधवस्य प्रियम् अङ्गम्",
+        "वृक्षाः सत्पुरुषाः इव"
+      ]
     },
     {
       "id": "arts",
       "subject": "Arts Education",
       "title": "Kriti – I",
       "language": "English",
-      "chapters": null,
+      "chapters": 22,
       "officialUrl": "https://ncert.nic.in/textbook.php",
       "linkType": "NCERT textbook portal — select Class VI, Arts Education, Kriti-I",
-      "coverage": "Book listed in NCERT Class VI publications; activity/topic breakdown not yet added to Launchpad."
+      "coverage": "Chapter inventory added from the current NCERT book contents; activity/lesson-level subtopics and learner tracking are not yet broken out.",
+      "chapterTitles": [
+        "Objects and Still Life",
+        "Changing the Typical Picture",
+        "Portraying People",
+        "Paper Crafts",
+        "Seals to Prints",
+        "Music and Your Emotions",
+        "Musical Instruments",
+        "Taal or Talam and Raga or Ragam in Indian Music",
+        "Melodies of Diversity",
+        "Songwriting",
+        "Music and Society",
+        "My Body in Motion",
+        "Breaking Barriers with Dance",
+        "Harmony in Motion",
+        "Dances of Our Land",
+        "Emotions Unveiled!",
+        "Let’s Design",
+        "In the Company of Theatre",
+        "Stories of Shadows and Strings — Puppetry",
+        "The Grand Finale",
+        "Integration of All Art Forms",
+        "Assessment"
+      ]
     },
     {
       "id": "pe",
       "subject": "Physical Education and Well-being",
       "title": "Khel Yatra",
       "language": "English",
-      "chapters": null,
+      "chapters": 5,
       "officialUrl": "https://ncert.nic.in/textbook.php",
       "linkType": "NCERT textbook portal — select Class VI, Physical Education, Khel Yatra",
-      "coverage": "Book listed in NCERT Class VI publications; activity/topic breakdown not yet added to Launchpad."
+      "coverage": "Chapter inventory added from the current NCERT book contents; activity/lesson-level subtopics and learner tracking are not yet broken out.",
+      "chapterTitles": [
+        "Importance of Physical Education and Well-being",
+        "Motor Fitness",
+        "Fundamental Skills of Kho-Kho",
+        "Fundamental Skills of Handball",
+        "Yoga"
+      ]
     },
     {
       "id": "vocational",
       "subject": "Vocational Education",
       "title": "Kaushal Bodh",
       "language": "English",
-      "chapters": null,
+      "chapters": 6,
       "officialUrl": "https://ncert.nic.in/textbook.php",
       "linkType": "NCERT textbook portal — select Class VI, Vocational Education, Kaushal Bodh",
-      "coverage": "Book listed in NCERT Class VI publications; activity/topic breakdown not yet added to Launchpad."
+      "coverage": "Chapter inventory added from the current NCERT book contents; activity/lesson-level subtopics and learner tracking are not yet broken out.",
+      "chapterTitles": [
+        "School Kitchen Garden",
+        "Biodiversity Register",
+        "Maker Skills",
+        "Animation and Games",
+        "School Museum",
+        "Cooking without Fire"
+      ]
     }
   ],
   "cataloguePdf": "https://ncert.nic.in/division/pd/pdf/list_of_publication.pdf"
