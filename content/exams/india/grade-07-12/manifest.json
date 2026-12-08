@@ -983,6 +983,14 @@
     {
       "name": "SilverZone live schedule",
       "url": "https://www.silverzone.org/olympiadsdates/"
+    },
+    {
+      "name": "MTA (India) IOQM 2026–27",
+      "url": "https://www.mtai.org.in/ioqm-2026/"
+    },
+    {
+      "name": "IAPT Junior Science Olympiad",
+      "url": "https://jso.indapt.org.in/"
     }
   ]
 }
