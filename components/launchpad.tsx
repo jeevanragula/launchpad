@@ -36,6 +36,8 @@ type ExamRecord = { id: string; name: string; organiser: string; grade: string; 
 type TopicExamMap = Record<string, { topic: string; subject: string; chapter: string; exams: { examId: string; relationship: string; note: string }[] }>;
 type EnrichmentModule = { id: string; subject: string; title: string; sourceExams: string[]; goals: string[]; example: string; questions: { prompt: string; options: string[]; answer: string; explanation: string }[] };
 type CurriculumGap = { subject: string; topic: string; why: string; sourceExamIds: string[]; kind: string };
+type TextbookRecord = { id: string; subject: string; title: string; language: string; chapters: number | null; officialUrl: string; linkType: string; coverage: string };
+type PopularTopicGroup = { id: string; name: string; topics: string[]; exams: string[] };
 type Curriculum = { subjects: { name: string; book: string; chapters: number; course?: string | null }[]; chapters: Chapter[]; resources: { mathCourse: string; ciet: string } };
 declare global { interface Window { LAUNCHPAD_DATA?: Curriculum } }
 
@@ -84,6 +86,8 @@ export default function Launchpad() {
   const [dateLabel, setDateLabel] = useState("Today");
   const [resourceCatalog, setResourceCatalog] = useState<Record<string, CuratedTopicResources>>({});
   const [examCatalog, setExamCatalog] = useState<ExamRecord[]>([]);
+  const [textbookCatalog, setTextbookCatalog] = useState<TextbookRecord[]>([]);
+  const [popularTopicGroups, setPopularTopicGroups] = useState<PopularTopicGroup[]>([]);
   const [enrichmentModules, setEnrichmentModules] = useState<EnrichmentModule[]>([]);
   const [curriculumGaps, setCurriculumGaps] = useState<CurriculumGap[]>([]);
   const [topicExamMap, setTopicExamMap] = useState<TopicExamMap>({});
@@ -109,13 +113,15 @@ export default function Launchpad() {
     fetch("/resources.json").then(r => r.ok ? r.json() : null).then(data => {
       if (data?.topics) setResourceCatalog(data.topics as Record<string, CuratedTopicResources>);
     }).catch(() => setResourceCatalog({}));
-    Promise.all([fetch("/exams.json"), fetch("/topic-exam-map.json"), fetch("/enrichment-practice.json"), fetch("/curriculum-gaps.json")]).then(async ([a,b,c,d]) => {
-      if (!a.ok || !b.ok || !c.ok || !d.ok) throw new Error("Exam catalogue unavailable");
-      const [catalog, mapping, enrichment, gapData] = await Promise.all([a.json(), b.json(), c.json(), d.json()]);
+    Promise.all([fetch("/exams.json"), fetch("/topic-exam-map.json"), fetch("/enrichment-practice.json"), fetch("/curriculum-gaps.json"), fetch("/textbooks.json"), fetch("/popular-exam-topics.json")]).then(async ([a,b,c,d,e,f]) => {
+      if (!a.ok || !b.ok || !c.ok || !d.ok || !e.ok || !f.ok) throw new Error("Learning catalogue unavailable");
+      const [catalog, mapping, enrichment, gapData, books, topicData] = await Promise.all([a.json(), b.json(), c.json(), d.json(), e.json(), f.json()]);
       setExamCatalog(catalog.exams || []);
       setTopicExamMap(mapping.topics || {});
       setEnrichmentModules(enrichment.modules || []);
       setCurriculumGaps(gapData.gaps || []);
+      setTextbookCatalog(books.books || []);
+      setPopularTopicGroups(topicData.categories || []);
     }).catch(() => setNotice("Exam catalogue could not be loaded. Please refresh."));
   }, []);
 
@@ -377,6 +383,15 @@ export default function Launchpad() {
         <div className="search-box"><Search size={16}/><input value={examQuery} onChange={e => setExamQuery(e.target.value)} placeholder="Search exams, subjects or organiser…"/></div>
         <div className="subject-tabs">{["All","Olympiad","International mathematics challenge","National mathematics contest","Online computational-thinking challenge","Junior science olympiad pathway"].map(x=><button key={x} className={cx("subject-tab",examFilter===x&&"active")} onClick={()=>setExamFilter(x)}>{x}</button>)}</div>
         <div className="revision-list">{filtered.map(e=><article className="revision-card" key={e.id}><div><span className="daily-subject">{e.organiser} · {e.grade}</span><h3>{e.name}</h3><p>{e.format}</p><small className="muted">{e.status} · {e.sourceStatus}</small><p className="muted tiny">{e.eligibility}</p><div className="goal-list">{e.syllabus.map(x=><span className="status-pill" key={x}>{x}</span>)}</div></div><div className="revision-actions"><a className="button button-soft" href={e.url} target="_blank" rel="noreferrer">Official syllabus <ExternalLink size={13}/></a><a className="button button-primary" href={e.registrationUrl} target="_blank" rel="noreferrer">Registration info <ExternalLink size={13}/></a></div></article>)}</div>
+      </section>
+      <section className="panel"><div className="panel-title"><div><span className="section-kicker">OFFICIAL TEXTBOOK LIBRARY</span><h2>NCERT Class 6 books and PDFs</h2></div><BookOpen size={20}/></div>
+        <p className="muted">Open the official NCERT portal to read or download complete books and individual chapters. Launchpad links to NCERT and does not host or redistribute textbook PDFs.</p>
+        <div className="revision-list">{textbookCatalog.map(book=><article className="revision-card" key={book.id}><div><span className="daily-subject">{book.subject} · {book.language}{book.chapters ? ` · ${book.chapters} chapters` : ""}</span><h3>{book.title}</h3><p>{book.coverage}</p><small className="muted">{book.linkType}</small></div><div className="revision-actions"><a className="button button-primary" href={book.officialUrl} target="_blank" rel="noreferrer">Open NCERT book <ExternalLink size={13}/></a></div></article>)}</div>
+        <p className="muted tiny"><a href="https://ncert.nic.in/division/pd/pdf/list_of_publication.pdf" target="_blank" rel="noreferrer">NCERT Class VI publication catalogue</a> · <a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noreferrer">NCERT textbook portal</a></p>
+      </section>
+      <section className="panel"><div className="panel-title"><div><span className="section-kicker">POPULAR EXAM TOPIC MAP</span><h2>What Olympiads commonly test</h2></div><Target size={20}/></div>
+        <p className="muted">A combined discovery checklist from the official Class 6 syllabi in this catalogue. It is not one organiser’s official syllabus; use each exam’s syllabus link above for exact requirements.</p>
+        <div className="revision-list">{popularTopicGroups.map(group=><article className="revision-card" key={group.id}><div><h3>{group.name}</h3><div className="goal-list">{group.topics.map(topic=><span className="status-pill" key={topic}>{topic}</span>)}</div><small className="muted">Relevant exams: {group.exams.map(id=>examCatalog.find(e=>e.id===id)?.name || id).join(" · ")}</small></div></article>)}</div>
       </section>
       <section className="panel"><div className="panel-title"><div><span className="section-kicker">CURRICULUM GAP REVIEW</span><h2>Topics to add beyond NCERT</h2></div><Lightbulb size={20}/></div>
         <p className="muted">These are enrichment topics identified by comparing the current Grade 6 outline with published exam syllabi. They are not all missing NCERT requirements.</p>
