@@ -60,7 +60,7 @@ Bebras is a computational-thinking challenge, not a conventional subject olympia
 
 ## Cross-exam topic synthesis
 
-The current catalogue contains 22 pathways (including future NSEJS as a non-eligible pathway), with 14 current-grade school competition entries. The SilverZone list also includes iOEL, iAIO, iSSO, iRAO and ABHO. The companion `public/popular-exam-topics.json` groups recurring topics across organiser syllabi:
+The current catalogue contains 22 pathways (including future NSEJS as a non-eligible pathway), with 21 current-grade competition entries. The SilverZone list also includes iOEL, iAIO, iSSO, iRAO and ABHO. The companion `public/popular-exam-topics.json` groups recurring topics across organiser syllabi:
 
 - Mathematics: number sense, patterns, factors/multiples, primes, HCF/LCM, fractions/decimals, percentages, ratio, profit/loss, algebraic thinking, geometry, mensuration, data handling, calendar/clock puzzles and mathematical logic.
 - Science: scientific method, food/nutrition, biodiversity, materials and mixtures, water, air/resources, magnets, measurement/motion/temperature, light, electricity, space and evidence interpretation.
