@@ -34,6 +34,7 @@ type TopicTuple = [string, string[], string | null];
 type Chapter = { id: string; subject: string; number: number; title: string; book: string; course?: string | null; summary: string; topics: TopicTuple[] };
 type ExamRecord = { id: string; name: string; organiser: string; grade: string; subjects: string[]; type: string; level: string; eligibility: string; url: string; registrationUrl: string; status: string; sourceStatus: string; syllabus: string[]; format: string; sampleUrl?: string };
 type TopicExamMap = Record<string, { topic: string; subject: string; chapter: string; exams: { examId: string; relationship: string; note: string }[] }>;
+type EnrichmentModule = { id: string; subject: string; title: string; sourceExams: string[]; goals: string[]; example: string; questions: { prompt: string; options: string[]; answer: string; explanation: string }[] };
 type Curriculum = { subjects: { name: string; book: string; chapters: number; course?: string | null }[]; chapters: Chapter[]; resources: { mathCourse: string; ciet: string } };
 declare global { interface Window { LAUNCHPAD_DATA?: Curriculum } }
 
@@ -82,6 +83,7 @@ export default function Launchpad() {
   const [dateLabel, setDateLabel] = useState("Today");
   const [resourceCatalog, setResourceCatalog] = useState<Record<string, CuratedTopicResources>>({});
   const [examCatalog, setExamCatalog] = useState<ExamRecord[]>([]);
+  const [enrichmentModules, setEnrichmentModules] = useState<EnrichmentModule[]>([]);
   const [topicExamMap, setTopicExamMap] = useState<TopicExamMap>({});
   const [examQuery, setExamQuery] = useState("");
   const [examFilter, setExamFilter] = useState("All");
@@ -102,11 +104,12 @@ export default function Launchpad() {
     fetch("/resources.json").then(r => r.ok ? r.json() : null).then(data => {
       if (data?.topics) setResourceCatalog(data.topics as Record<string, CuratedTopicResources>);
     }).catch(() => setResourceCatalog({}));
-    Promise.all([fetch("/exams.json"), fetch("/topic-exam-map.json")]).then(async ([a,b]) => {
-      if (!a.ok || !b.ok) throw new Error("Exam catalogue unavailable");
-      const [catalog, mapping] = await Promise.all([a.json(), b.json()]);
+    Promise.all([fetch("/exams.json"), fetch("/topic-exam-map.json"), fetch("/enrichment-practice.json")]).then(async ([a,b,c]) => {
+      if (!a.ok || !b.ok || !c.ok) throw new Error("Exam catalogue unavailable");
+      const [catalog, mapping, enrichment] = await Promise.all([a.json(), b.json(), c.json()]);
       setExamCatalog(catalog.exams || []);
       setTopicExamMap(mapping.topics || {});
+      setEnrichmentModules(enrichment.modules || []);
     }).catch(() => setNotice("Exam catalogue could not be loaded. Please refresh."));
   }, []);
 
@@ -296,7 +299,7 @@ export default function Launchpad() {
           <section className="panel">
             <div className="panel-title"><div><span className="section-kicker">YOUR LEARNING PATH</span><h2>Learn this topic</h2></div><Sparkles size={20}/></div>
             <p className="muted">Move through the steps at your own pace. Take a short break between activities if you need one.</p>
-            <div className="learning-step"><span className="step-number">01</span><div><b>Read the NCERT textbook</b><p>Start with the chapter and find the section that explains this topic.</p><a href={currentTopic.chapter.book} target="_blank" rel="noreferrer">Open official textbook <ExternalLink size={13}/></a><small className="quality-note">Exact printed page and exercise mapping is not verified yet.</small></div></div>
+            <div className="learning-step"><span className="step-number">01</span><div><b>Read the NCERT textbook</b><p>Start with the chapter and find the section that explains this topic.</p><a href={resourceLinks(currentTopic).find(x => x.kind === "Read")?.href || currentTopic.chapter.book} target="_blank" rel="noreferrer">Open official textbook <ExternalLink size={13}/></a><small className="quality-note">Exact printed page and exercise mapping is not verified yet.</small></div></div>
             <div className="learning-step"><span className="step-number">02</span><div><b>Watch and visualise</b><p>Choose one short explanation. Pause and try to explain the idea in your own words.</p><a href={resourceLinks(currentTopic).find(x => x.kind === "Watch")?.href} target="_blank" rel="noreferrer">Find a topic video <ExternalLink size={13}/></a></div></div>
             <div className="learning-step"><span className="step-number">03</span><div><b>Practise actively</b><p>Try questions without looking at the worked solution first.</p>{currentTopic.chapter.subject === "Mathematics" && <a href={curriculum.resources.mathCourse} target="_blank" rel="noreferrer">Open Khan Academy course <ExternalLink size={13}/></a>}</div></div>
             <div className="learning-step"><span className="step-number">04</span><div><b>Explain it back</b><p>Teach the idea to a parent, sibling, toy or even an imaginary student. If you can explain it clearly, you are making progress.</p></div></div>
@@ -374,6 +377,10 @@ export default function Launchpad() {
           ["Decimals","Math Kangaroo Benjamin"],["Percentages, profit and loss","NMTC Gauss"],["Ratio and proportion","NMTC Gauss"],["Calendar and clock reasoning","NMTC Gauss · Math Kangaroo"],["Magic squares","Math Kangaroo"],["Triangle area and geometry","Math Kangaroo · NMTC"],["Cubes and cuboids","Math Kangaroo"],["Verbal and non-verbal reasoning","SOF IMO"],["Functional grammar and reading formats","SOF IEO"],["Current affairs, GK and life skills","SOF IGKO"],["Abstraction, algorithms and decomposition","Bebras"],["Scientific reasoning and data interpretation","SOF ISO"]
         ].map(([topic,source])=><div className="support-row" key={topic}><div><b>{topic}</b><small>Exam enrichment · {source}</small></div></div>)}
         </div>
+      </section>
+      <section className="panel"><div className="panel-title"><div><span className="section-kicker">OLYMPIAD ENRICHMENT</span><h2>Build beyond the textbook</h2></div><Lightbulb size={20}/></div>
+        <p className="muted">These original practice modules address syllabus gaps identified in the official exam comparisons. They are enrichment, not replacement for NCERT learning.</p>
+        <div className="revision-list">{enrichmentModules.map(m=><article className="revision-card" key={m.id}><div><span className="daily-subject">{m.subject} · {m.sourceExams.map(id=>examCatalog.find(e=>e.id===id)?.name || id).join(" · ")}</span><h3>{m.title}</h3><ul className="parent-tips">{m.goals.map(g=><li key={g}>{g}</li>)}</ul><p><b>Worked idea:</b> {m.example}</p>{m.questions.map((q,i)=><details key={i}><summary>{q.prompt}</summary><div className="quiz-options">{q.options.map(o=><span className="quiz-option" key={o}>{o}</span>)}</div><p className="quiz-explanation"><b>Answer: {q.answer}.</b> {q.explanation}</p></details>)}</div></article>)}</div>
       </section>
       <section className="panel"><div className="panel-title"><div><span className="section-kicker">HOW TO PREPARE</span><h2>Learn deeply, then challenge yourself</h2></div><Target size={20}/></div>
         <div className="interval-grid"><div><b>1 · Understand</b><span>NCERT concept and examples</span></div><div><b>2 · Apply</b><span>Unfamiliar and real-life problems</span></div><div><b>3 · Challenge</b><span>Olympiad-style reasoning</span></div><div><b>4 · Reflect</b><span>Explain errors and retry</span></div></div>
