@@ -97,12 +97,15 @@ export default function Launchpad() {
     const local = readLocal();
     setStore(local);
     setDateLabel(new Date().toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long" }));
-    if (window.LAUNCHPAD_DATA) { setCurriculum(window.LAUNCHPAD_DATA); return; }
-    const script = document.createElement("script");
-    script.src = "/data.js";
-    script.onload = () => setCurriculum(window.LAUNCHPAD_DATA || null);
-    script.onerror = () => setNotice("Curriculum data could not be loaded. Please refresh.");
-    document.head.appendChild(script);
+    if (window.LAUNCHPAD_DATA) {
+      setCurriculum(window.LAUNCHPAD_DATA);
+    } else {
+      const script = document.createElement("script");
+      script.src = "/data.js";
+      script.onload = () => setCurriculum(window.LAUNCHPAD_DATA || null);
+      script.onerror = () => setNotice("Curriculum data could not be loaded. Please refresh.");
+      document.head.appendChild(script);
+    }
     fetch("/resources.json").then(r => r.ok ? r.json() : null).then(data => {
       if (data?.topics) setResourceCatalog(data.topics as Record<string, CuratedTopicResources>);
     }).catch(() => setResourceCatalog({}));
@@ -271,12 +274,14 @@ export default function Launchpad() {
     const links: { icon: typeof BookOpen; label: string; description: string; href: string; kind: string; quality: string }[] = [
       { icon: BookOpen, label: "NCERT textbook · " + (book?.book || curriculum.subjects.find(s => s.name === ch.subject)?.book || "Textbook"), description: book?.printedPageStart ? "Printed pages " + book.printedPageStart + "–" + book.printedPageEnd + ". " + (book.mappingStatus || "") : (book?.mappingStatus || "Official chapter-level textbook reference. Exact printed page mapping is awaiting verification."), href: book?.chapterUrl || ch.book, kind: "Read", quality: book?.printedPageStart ? "Chapter pages mapped · topic pages pending" : "Official · chapter mapped" }
     ];
-    if (ch.subject === "Mathematics") {
-      if (curated?.khanAcademy?.lessonUrl) links.push({ icon: GraduationCap, label: "Khan Academy · " + (curated.khanAcademy.lessonTitle || topic), description: (curated.khanAcademy.unitTitle || "Class 6 Maths") + " · direct lesson", href: curated.khanAcademy.lessonUrl, kind: "Practise", quality: "Direct lesson · " + (curated.khanAcademy.status || "reviewed") });
-      else links.push({ icon: GraduationCap, label: "Khan Academy · Class 6 Maths", description: "Open the aligned course and find the relevant unit.", href: curriculum.resources.mathCourse, kind: "Practise", quality: "Course link · lesson mapping pending" });
-      if (curated?.practice?.url) links.push({ icon: Target, label: curated.practice.title || "Khan Academy practice", description: curated.practice.status || "Practice resource", href: curated.practice.url, kind: "Practise", quality: "Course practice" });
-      else if (!curated?.khanAcademy?.lessonUrl) links.push({ icon: Target, label: "Find this topic on Khan Academy", description: "Search for a matching lesson; confirm the concept and grade before assigning.", href: "https://www.khanacademy.org/search?page_search_query=" + encodeURIComponent(topic), kind: "Practise", quality: "Discovery search · not a verified lesson" });
+    if (curated?.khanAcademy?.lessonUrl) {
+      links.push({ icon: GraduationCap, label: "Khan Academy · " + (curated.khanAcademy.lessonTitle || topic), description: (curated.khanAcademy.unitTitle || "Grade 6") + " · direct lesson", href: curated.khanAcademy.lessonUrl, kind: "Practise", quality: "Direct lesson · " + (curated.khanAcademy.status || "reviewed") });
+    } else {
+      const course = ch.subject === "Mathematics" ? curriculum.resources.mathCourse : "https://www.khanacademy.org/";
+      links.push({ icon: GraduationCap, label: "Khan Academy · find " + topic, description: "Search for this concept and check the lesson level before using it.", href: "https://www.khanacademy.org/search?page_search_query=" + encodeURIComponent("Grade 6 " + ch.subject + " " + topic), kind: "Practise", quality: "Discovery link · lesson not yet verified" });
+      if (ch.subject === "Mathematics") links.push({ icon: BookOpen, label: "NCERT-aligned Grade 6 Maths course", description: "Open the current NCERT Class 6 Mathematics course and choose the matching unit.", href: course, kind: "Practise", quality: "Course mapping · not a direct lesson" });
     }
+    if (curated?.practice?.url) links.push({ icon: Target, label: curated.practice.title || "Khan Academy practice", description: curated.practice.status || "Practice resource", href: curated.practice.url, kind: "Practise", quality: "Course practice" });
     if (curated?.videos?.length) curated.videos.forEach(video => links.push({ icon: Youtube, label: video.title, description: video.provider + (video.duration ? " · " + video.duration : "") + (video.language ? " · " + video.language : "") + (video.note ? " · " + video.note : ""), href: video.url, kind: "Watch", quality: video.status === "verified" ? "Direct video · reviewed" : "Video · needs review" }));
     else links.push({ icon: Youtube, label: "Video explanations for " + topic, description: "Topic-specific video search. A parent should preview the creator, language and accuracy.", href: "https://www.youtube.com/results?search_query=" + search + "+explained", kind: "Watch", quality: "Discovery search · not curated" });
     if (curated?.articles?.length) curated.articles.forEach(article => links.push({ icon: FileText, label: article.title, description: article.publisher + (article.readingMinutes ? " · " + article.readingMinutes + " min read" : "") + (article.note ? " · " + article.note : ""), href: article.url, kind: "Explore", quality: article.status === "reviewed" ? "Direct article · reviewed" : "Article · needs review" }));
