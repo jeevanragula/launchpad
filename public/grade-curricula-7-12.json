@@ -35,7 +35,7 @@
         {
           "id": "g7-s1",
           "name": "Mathematics",
-          "book": "Ganita Prakash",
+          "book": "Ganita Prakash — Part I (NCERT)",
           "topics": [
             "Number patterns",
             "Integers",
@@ -50,9 +50,21 @@
             "Data handling",
             "Symmetry and visualisation"
           ],
-          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "textbookUrl": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf",
           "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
-          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+          "chapterTitles": [
+            "Large Numbers Around Us",
+            "Arithmetic Expressions",
+            "A Peek Beyond the Point",
+            "Expressions using Letter-Numbers",
+            "Parallel and Intersecting Lines",
+            "Number Play",
+            "A Tale of Three Intersecting Lines",
+            "Working with Fractions"
+          ],
+          "chapterInventoryStatus": "Verified from NCERT Ganita Prakash Grade 7 Part I contents. This list is Part I only; use the portal to check for any additional volume.",
+          "verifiedSourceUrl": "https://ncert.nic.in/textbook/pdf/gegp1ps.pdf"
         },
         {
           "id": "g7-s2",
@@ -197,7 +209,7 @@
         {
           "id": "g8-s1",
           "name": "Mathematics",
-          "book": "Ganita Prakash",
+          "book": "Ganita Prakash — NCERT Grade 8",
           "topics": [
             "Rational numbers",
             "Linear equations in one variable",
@@ -215,7 +227,9 @@
           ],
           "textbookUrl": "https://ncert.nic.in/textbook.php",
           "syllabusUrl": "https://ncert.nic.in/list-publication.php?ln=en",
-          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
+          "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus.",
+          "chapterInventoryStatus": "New Grade 8 mathematics textbook title verified by NCERT bridge programme; chapter-level inventory still requires current book contents review.",
+          "verifiedSourceUrl": "https://www.ncert.nic.in/pdf/Bridge_Programme/Grade8/Bridge_Programme-Mathematics-Grade_8.pdf"
         },
         {
           "id": "g8-s2",
@@ -389,7 +403,7 @@
         {
           "id": "g9-s2",
           "name": "Science",
-          "book": "Exploration",
+          "book": "Exploration — NCERT Grade 9 Science",
           "topics": [
             "Matter and its nature",
             "Mixtures and separation",
@@ -405,7 +419,7 @@
             "Improvement in food resources",
             "Scientific investigation and data"
           ],
-          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "textbookUrl": "https://ncert.nic.in/textbook/pdf/iesc1ps.pdf",
           "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
           "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
         },
@@ -431,7 +445,7 @@
         {
           "id": "g9-s4",
           "name": "English",
-          "book": "Kaveri",
+          "book": "Kaveri — NCERT Grade 9 English",
           "topics": [
             "Literature",
             "Poetry",
@@ -441,7 +455,7 @@
             "Analytical and descriptive writing",
             "Speaking and listening"
           ],
-          "textbookUrl": "https://ncert.nic.in/textbook.php",
+          "textbookUrl": "https://www.ncert.nic.in/textbook/pdf/iebe1ps.pdf",
           "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
           "sourceStatus": "Topic outline for discovery and planning; verify exact chapter sequence and prescribed scope against the current official book/syllabus."
         },
