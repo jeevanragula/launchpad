@@ -51,7 +51,7 @@ Mathematics follows the 15 listed Ganita Prakash chapters. Science and Social Sc
 - Source directories provide direct chapter videos for Mathematics, Science, Social Science, English, Hindi and Sanskrit. These are not independently reviewed endorsements.
 - Art, Physical Education, Vocational Education and CT/AI link to relevant official handbook/textbook or resource directories where available; no direct video course is claimed where none was identified.
 
-See [Grade 7 video resources](grade7-video-resources.md) for source directories and review rules.
+See [Grade 7 video resources](../content/grade7-video-resources.md) for source directories and review rules.
 
 ## Logical reasoning
 
