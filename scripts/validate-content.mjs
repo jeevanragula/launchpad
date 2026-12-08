@@ -125,6 +125,7 @@ if (new Set(calendarIds).size !== calendarIds.length) errors.push("Duplicate Oly
 for (const event of gradeCalendarEvents) {
   if (!event.officialUrl?.startsWith("https://")) errors.push("Calendar event " + event.id + " has no HTTPS official URL");
   if (!Number.isInteger(event.gradeMin) || !Number.isInteger(event.gradeMax) || event.gradeMin > event.gradeMax) errors.push("Calendar event " + event.id + " has an invalid grade range");
+  if (!event.subjects?.length || !["published", "date-pending", "live-source"].includes(event.scheduleStatus)) errors.push("Calendar event " + event.id + " has invalid subjects or schedule status");
   if (!Array.isArray(event.examDates)) errors.push("Calendar event " + event.id + " has no examDates array");
   for (const date of event.examDates || []) if (!/^\d{4}-\d{2}-\d{2}$/.test(date.date) || Number.isNaN(Date.parse(date.date + "T00:00:00Z"))) errors.push("Calendar event " + event.id + " has an invalid ISO date");
 }
