@@ -173,11 +173,11 @@
       "options": [
         "5 : 20",
         "7 : 49",
-        "6 : 36",
+        "6 : 30",
         "9 : 72"
       ],
       "answer": "7 : 49",
-      "explanation": "64 is 8 squared. Similarly, 49 is 7 squared. The relationship is number : its square.",
+      "explanation": "64 is 8 squared. Among the choices, 49 is 7 squared, while 20, 30 and 72 are not the squares of 5, 6 and 9 respectively. The relationship is number : its square.",
       "hint": "Check whether the second number is the square of the first.",
       "whyPrompt": "Can you create another pair that follows the same rule?",
       "estimatedMinutes": 2
