@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "boardId": "ncert",
-  "lastReviewed": "2026-12-08",
+  "lastReviewed": "2026-12-09",
   "academicYear": "2026–27",
   "officialResources": [
     {
@@ -26,6 +26,11 @@
     }
   ],
   "grades": [
+    {
+      "grade": 6,
+      "file": "grade-06/manifest.json",
+      "subjectCount": 4
+    },
     {
       "grade": 7,
       "file": "grade-07/manifest.json",
