@@ -63,9 +63,9 @@ The Firestore data model is families/launchpad/learners/{uid}. Learners can read
 
 ## Content quality and honest limitations
 
-The Grade 6 curriculum currently contains four subjects, 41 chapters/units and 124 topics. Existing curriculum data is preserved in public/data.js.
+The Grade 6 curriculum currently contains four subjects, 41 chapters/units and 124 topics. Existing curriculum data is preserved in public/data.js. Curated topic-level resource overrides live in public/resources.json and are loaded by the app.
 
-Not every topic yet has a verified individual video, article, Khan Academy lesson, NCERT printed-page range or exercise mapping. The interface labels discovery searches and chapter-level links honestly rather than presenting them as vetted resources. These mappings require editorial verification against the official 2026–27 textbooks and the live resource pages.
+The first curated resource pilot is Equivalent Fractions (m7-1): it has a direct Khan Academy Grade 6 video lesson, a supplementary Khan Academy article and a direct Fractions course mapping. The NCERT chapter entry point is mapped, but the exact printed page and topic-page range are still pending verification. Not every other topic yet has a verified individual video, article, Khan Academy lesson, NCERT printed-page range or exercise mapping. The interface labels discovery searches and chapter-level links honestly rather than presenting them as vetted resources. These mappings require editorial verification against the official 2026–27 textbooks and the live resource pages.
 
 Khan Academy progress is not scraped. Scraping or automated extraction is not an appropriate integration. Launchpad links to learning resources and tracks its own topic progress and reflections. Any future progress import must use an officially supported export or integration.
 
