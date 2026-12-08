@@ -131,7 +131,7 @@ const chapters=[
 ['Symmetry in designs',['Use tiles and motifs','Symmetry in nature and architecture','Explain a design rule'],dikshaMath[7]]]},
 { id:'m10',subject:'Mathematics',number:10,title:'The Other Side of Zero',book:mathBook,course:mathCourse,summary:'Understand negative numbers, represent integers on a number line and reason about their order and operations.',topics:[
 ['Integers in everyday contexts',['Temperature below zero','Floor levels and elevation','Represent positive and negative quantities'],null],
-['Ordering integers',['Number line representation','Compare and order integers','Distance from zero'],dikshaMath[46]],
+['Ordering integers',['Number line representation','Compare and order integers','Distance from zero'],null],
 ['Adding and subtracting integers',['Addition on a number line','Subtraction as movement','Use patterns to find a rule'],dikshaMath[47]],
 ['Integer games and problem solving',['Integer snakes and ladders','Multi-step word problems','Explain a strategy'],dikshaMath[48]]]},
 { id:'s1',subject:'Science',number:1,title:'The Wonderful World of Science',book:scienceBook,course:null,summary:'Learn how science begins with curiosity, careful observation, questions, fair tests and evidence.',topics:[
@@ -161,7 +161,7 @@ const chapters=[
 ['Materials and their sources',['Natural and human-made materials','Fibres and fabrics','Reuse and responsible choices'],dikshaScience[14]]]},
 { id:'s7',subject:'Science',number:7,title:'Temperature and its Measurement',book:scienceBook,course:null,summary:'Distinguish heat from temperature and measure temperature with suitable thermometers.',topics:[
 ['Understanding temperature',['Hot and cold are relative','Temperature as a measurable quantity','Celsius scale'],dikshaScience[16]],
-['Using a thermometer',['Read a thermometer correctly','Measure water temperature','Safety and precautions'],dikshaScience[17]],
+['Using a thermometer',['Read a thermometer correctly','Measure water temperature','Safety and precautions'],dikshaScience[16]],
 ['Temperature around us',['Daily temperature records','Compare materials and conditions','Interpret simple temperature data'],null]]},
 { id:'s8',subject:'Science',number:8,title:'A Journey through States of Water',book:scienceBook,course:null,summary:'Investigate solid, liquid and gaseous states of water and the changes between them.',topics:[
 ['States of water',['Ice, liquid water and water vapour','Particle model introduction','Changes of state'],dikshaScience[18]],
