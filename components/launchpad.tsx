@@ -20,6 +20,17 @@ import {
 } from "firebase/firestore";
 
 type TopicRecord = { status?: string; steps?: boolean[]; notes?: string; _updatedAt?: number; confidence?: number; reviewAt?: number; lastReviewed?: number; dailyDone?: string; lastQuizScore?: number; lastQuizAt?: number };
+type LessonQuestion = { id: string; type: string; prompt: string; options?: string[]; answer: string; explanation: string; whyPrompt: string; hint?: string; rubric?: string[] };
+type LessonRecord = {
+  id: string; title: string; boardId: string; grade: number; subjectId: string; chapterId: string;
+  topicId: string; language: string; estimatedMinutes: number;
+  explanation: { plainLanguage: string; whyItWorks: string; vocabulary?: { term: string; meaning: string }[] };
+  workedExamples: { title: string; problem: string; steps: string[]; answer: string; whyPrompt?: string }[];
+  practice: { foundation: LessonQuestion[]; application: LessonQuestion[]; challenge: LessonQuestion[] };
+  explainBack: string[];
+  activities?: { title: string; type?: string; materials?: string[]; instructions: string[] }[];
+};
+
 type Store = { topics: Record<string, TopicRecord> };
 type FamilyProfile = { id: string; email?: string; displayName?: string; topics: Record<string, TopicRecord> };
 type CuratedTopicResources = {
@@ -97,6 +108,7 @@ export default function Launchpad() {
   const [scheduleMinutes, setScheduleMinutes] = useState(90);
   const [dateLabel, setDateLabel] = useState("Today");
   const [resourceCatalog, setResourceCatalog] = useState<Record<string, CuratedTopicResources>>({});
+  const [lessonCatalog, setLessonCatalog] = useState<LessonRecord[]>([]);
   const [examCatalog, setExamCatalog] = useState<ExamRecord[]>([]);
   const [textbookCatalog, setTextbookCatalog] = useState<TextbookRecord[]>([]);
   const [popularTopicGroups, setPopularTopicGroups] = useState<PopularTopicGroup[]>([]);
@@ -139,6 +151,22 @@ export default function Launchpad() {
       setTextbookCatalog(books.books || []);
       setPopularTopicGroups(topicData.categories || []);
     }).catch(() => setNotice("Exam catalogue could not be loaded. Please refresh."));
+  }, []);
+
+
+  useEffect(() => {
+    let active = true;
+    fetch("/lessons/index.json")
+      .then(response => response.ok ? response.json() : { lessons: [] })
+      .then(async index => {
+        const lessons = await Promise.all((index.lessons || []).map(async (entry: { path: string }) => {
+          const response = await fetch(entry.path);
+          return response.ok ? await response.json() as LessonRecord : null;
+        }));
+        if (active) setLessonCatalog(lessons.filter((lesson): lesson is LessonRecord => !!lesson));
+      })
+      .catch(() => { if (active) setLessonCatalog([]); });
+    return () => { active = false; };
   }, []);
 
   useEffect(() => { localStorage.setItem("launchpad-grade-progress-v1", JSON.stringify(gradeProgress)); }, [gradeProgress]);
@@ -256,6 +284,7 @@ export default function Launchpad() {
     return !!state.reviewAt && state.reviewAt <= Date.now();
   }).sort((a, b) => (getState(a.id).reviewAt || 0) - (getState(b.id).reviewAt || 0)), [allTopics, getState]);
   const currentTopic = allTopics.find(t => t.id === topicId) || null;
+  const currentLesson = currentTopic ? lessonCatalog.find(lesson => lesson.topicId === currentTopic.id && lesson.boardId === "ncert" && lesson.grade === 6) || null : null;
   const currentChapter = curriculum?.chapters.find(c => c.id === chapterId) || null;
   const filteredChapters = curriculum?.chapters.filter(ch => ch.subject === subject) || [];
   const searchResults = query.trim() ? allTopics.filter(t =>
@@ -328,6 +357,36 @@ export default function Launchpad() {
       </div>
       <div className="learning-layout">
         <div className="learning-main">
+          {currentLesson && <section className="panel">
+            <div className="panel-title"><div><span className="section-kicker">CURATED LESSON · {currentLesson.estimatedMinutes} MIN</span><h2>{currentLesson.title}</h2></div><BookOpen size={20}/></div>
+            <h3>Understand the idea</h3>
+            <p>{currentLesson.explanation.plainLanguage}</p>
+            <h3>Why does it work?</h3>
+            <p>{currentLesson.explanation.whyItWorks}</p>
+            {currentLesson.explanation.vocabulary?.length ? <div className="revision-list">{currentLesson.explanation.vocabulary.map(item => <div className="support-row" key={item.term}><div><b>{item.term}</b><small>{item.meaning}</small></div></div>)}</div> : null}
+            <div className="section-heading compact"><div><span className="section-kicker">LEARN BY EXAMPLE</span><h3>Worked examples</h3></div></div>
+            {currentLesson.workedExamples.map((example, index) => <details className="revision-card" key={example.title}>
+              <summary><b>{index + 1}. {example.title}</b></summary>
+              <p>{example.problem}</p><ol className="parent-tips">{example.steps.map((step, stepIndex) => <li key={stepIndex}>{step}</li>)}</ol>
+              <p><b>Answer:</b> {example.answer}</p>{example.whyPrompt && <p><b>Think about why:</b> {example.whyPrompt}</p>}
+            </details>)}
+            <div className="section-heading compact"><div><span className="section-kicker">PRACTISE WITH PURPOSE</span><h3>Three levels of practice</h3></div></div>
+            {(["foundation", "application", "challenge"] as const).map(level => <details className="revision-card" key={level} open={level === "foundation"}>
+              <summary><b>{level === "foundation" ? "1 · Build confidence" : level === "application" ? "2 · Apply the idea" : "3 · Stretch your thinking"}</b> · {currentLesson.practice[level].length} questions</summary>
+              {currentLesson.practice[level].map((question, index) => <details className="quiz-question" key={question.id}>
+                <summary><b>{index + 1}. {question.prompt}</b></summary>
+                {question.options?.length ? <ul className="parent-tips">{question.options.map(option => <li key={option}>{option}</li>)}</ul> : null}
+                {question.hint && <p><b>Hint:</b> {question.hint}</p>}
+                <p><b>Suggested answer:</b> {question.answer}</p>
+                <p className="quiz-explanation">{question.explanation}</p>
+                <p><b>Explain your reasoning:</b> {question.whyPrompt}</p>
+                {question.rubric?.length ? <ul className="parent-tips">{question.rubric.map(item => <li key={item}>{item}</li>)}</ul> : null}
+              </details>)}
+            </details>)}
+            <div className="section-heading compact"><div><span className="section-kicker">EXPLAIN IT BACK</span><h3>Teach someone else</h3></div></div>
+            <ul className="parent-tips">{currentLesson.explainBack.map((prompt, index) => <li key={index}>{prompt}</li>)}</ul>
+            {currentLesson.activities?.length ? <><div className="section-heading compact"><div><span className="section-kicker">TRY IT IN REAL LIFE</span><h3>Activities and mini-projects</h3></div></div>{currentLesson.activities.map(activity => <details className="revision-card" key={activity.title}><summary><b>{activity.title}</b></summary>{activity.materials?.length ? <p><b>Materials:</b> {activity.materials.join(", ")}</p> : null}<ol className="parent-tips">{activity.instructions.map((instruction, index) => <li key={index}>{instruction}</li>)}</ol></details>)}</> : null}
+          </section>}
           <section className="panel">
             <div className="panel-title"><div><span className="section-kicker">YOUR LEARNING PATH</span><h2>Learn this topic</h2></div><Sparkles size={20}/></div>
             <p className="muted">Move through the steps at your own pace. Take a short break between activities if you need one.</p>
