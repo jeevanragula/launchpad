@@ -202,6 +202,28 @@
       "items": {
         "$ref": "#/$defs/video"
       }
+    },
+    "textbookLinks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "title",
+          "url"
+        ],
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "sourceStatus": {
+            "type": "string"
+          }
+        }
+      }
     }
   },
   "$defs": {
