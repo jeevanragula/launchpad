@@ -15,7 +15,7 @@
     "url": "https://ncert.nic.in/list-publication.php?ln=en",
     "reviewedAt": "2026-12-09"
   },
-  "sourceStatus": "12 original topic guides mapped to the listed Social Science chapter-title inventory. Verify chapter titles and scope against the prescribed NCERT edition; no third-party course is presented as board-aligned. Topic guides revised on 2026-12-09 to align with the listed chapter inventory; review against the prescribed school edition.",
+  "sourceStatus": "12 original topic guides mapped to the listed Social Science chapter-title inventory. Verify chapter titles and scope against the prescribed NCERT edition; no third-party course is presented as board-aligned. Topic guides revised on 2026-12-09 to align with the listed chapter inventory; review against the prescribed school edition. All 24 listed chapter video parts are now linked and mapped to the corresponding 12 topic guides.",
   "chapterTitles": [
     "Geographical Diversity of India",
     "Understanding the Weather",
@@ -57,18 +57,11 @@
       "chapterTitle": "Geographical Diversity of India",
       "videos": [
         {
-          "title": "Geographical Diversity of India",
-          "provider": "KVS eContent video directory",
+          "title": "Chapter 1 – Geographical Diversity of India",
           "url": "https://www.youtube.com/watch?v=MIHrQtV4y1Y",
-          "status": "source-listed; preview before use",
-          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
-        },
-        {
-          "title": "Geographical Diversity of India",
           "provider": "KVS eContent video directory",
-          "url": "https://www.youtube.com/watch?v=MIHrQtV4y1Y",
-          "status": "source-listed; preview before use",
-          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
         }
       ]
     },
@@ -97,11 +90,18 @@
       "chapterTitle": "Understanding the Weather",
       "videos": [
         {
-          "title": "Understanding the Weather",
-          "provider": "KVS eContent video directory",
+          "title": "Chapter 2 – Understanding the Weather (Part 1)",
           "url": "https://www.youtube.com/watch?v=73dOhIoL8F0",
-          "status": "source-listed; preview before use",
-          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
+        },
+        {
+          "title": "Chapter 2 – Understanding the Weather (Part 2)",
+          "url": "https://www.youtube.com/watch?v=tK9X5Us4fIg",
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
         }
       ]
     },
@@ -127,7 +127,30 @@
       ],
       "chapterId": "social-science-chapter-03",
       "chapterNumber": 3,
-      "chapterTitle": "Climates of India"
+      "chapterTitle": "Climates of India",
+      "videos": [
+        {
+          "title": "Chapter 3 – Climates of India (Part 1)",
+          "url": "https://www.youtube.com/watch?v=9KefwNra5Ic",
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
+        },
+        {
+          "title": "Chapter 3 – Climates of India (Part 2)",
+          "url": "https://www.youtube.com/watch?v=OMPckSsPVRo",
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
+        },
+        {
+          "title": "Chapter 3 – Climates of India (Part 3)",
+          "url": "https://www.youtube.com/watch?v=ZojTjokljZI",
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
+        }
+      ]
     },
     {
       "id": "social-science-04",
@@ -151,7 +174,23 @@
       ],
       "chapterId": "social-science-chapter-04",
       "chapterNumber": 4,
-      "chapterTitle": "New Beginnings: Cities and States"
+      "chapterTitle": "New Beginnings: Cities and States",
+      "videos": [
+        {
+          "title": "Chapter 4 – New Beginnings: Cities and States (Part 1)",
+          "url": "https://www.youtube.com/watch?v=tsrLbxhU_E8",
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
+        },
+        {
+          "title": "Chapter 4 – New Beginnings: Cities and States (Part 2)",
+          "url": "https://www.youtube.com/watch?v=VfyLAkugPGs",
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
+        }
+      ]
     },
     {
       "id": "social-science-05",
@@ -178,11 +217,25 @@
       "chapterTitle": "The Rise of Empires",
       "videos": [
         {
-          "title": "The Rise of Empires",
-          "provider": "KVS eContent video directory",
+          "title": "Chapter 5 – The Rise of Empires (Part 1)",
           "url": "https://www.youtube.com/watch?v=Udy2RXR9tLE",
-          "status": "source-listed; preview before use",
-          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
+        },
+        {
+          "title": "Chapter 5 – The Rise of Empires (Part 2)",
+          "url": "https://www.youtube.com/watch?v=PsCelwh39Sw",
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
+        },
+        {
+          "title": "Chapter 5 – The Rise of Empires (Part 3)",
+          "url": "https://www.youtube.com/watch?v=8MKkLFLuY08",
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
         }
       ]
     },
@@ -211,11 +264,25 @@
       "chapterTitle": "The Age of Reorganisation",
       "videos": [
         {
-          "title": "The Age of Reorganisation",
-          "provider": "KVS eContent video directory",
+          "title": "Chapter 6 – The Age of Reorganisation (Part 1)",
           "url": "https://www.youtube.com/watch?v=W8ebK7Nastc",
-          "status": "source-listed; preview before use",
-          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
+        },
+        {
+          "title": "Chapter 6 – The Age of Reorganisation (Part 2)",
+          "url": "https://www.youtube.com/watch?v=AGspraCM4GA",
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
+        },
+        {
+          "title": "Chapter 6 – The Age of Reorganisation (Part 3)",
+          "url": "https://www.youtube.com/watch?v=GcVrTG3hFjk",
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
         }
       ]
     },
@@ -244,11 +311,25 @@
       "chapterTitle": "The Gupta Era",
       "videos": [
         {
-          "title": "The Gupta Era",
-          "provider": "KVS eContent video directory",
+          "title": "Chapter 7 – The Gupta Era (Part 1)",
           "url": "https://www.youtube.com/watch?v=iEc8aIiL1j8",
-          "status": "source-listed; preview before use",
-          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
+        },
+        {
+          "title": "Chapter 7 – The Gupta Era (Part 2)",
+          "url": "https://www.youtube.com/watch?v=QaisjWL032w",
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
+        },
+        {
+          "title": "Chapter 7 – The Gupta Era (Part 3)",
+          "url": "https://www.youtube.com/watch?v=6H4eaDjcl6E",
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
         }
       ]
     },
@@ -274,7 +355,16 @@
       ],
       "chapterId": "social-science-chapter-08",
       "chapterNumber": 8,
-      "chapterTitle": "How the Land Becomes Sacred"
+      "chapterTitle": "How the Land Becomes Sacred",
+      "videos": [
+        {
+          "title": "Chapter 8 – How the Land Becomes Sacred",
+          "url": "https://www.youtube.com/watch?v=BKsVY0DupCs",
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
+        }
+      ]
     },
     {
       "id": "social-science-09",
@@ -301,11 +391,18 @@
       "chapterTitle": "Types of Governments",
       "videos": [
         {
-          "title": "Types of Governments",
-          "provider": "KVS eContent video directory",
+          "title": "Chapter 9 – Types of Governments (Part 1)",
           "url": "https://www.youtube.com/watch?v=8IT96o5WFTo",
-          "status": "source-listed; preview before use",
-          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
+        },
+        {
+          "title": "Chapter 9 – Types of Governments (Part 2)",
+          "url": "https://www.youtube.com/watch?v=7wY7sBPvpmk",
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
         }
       ]
     },
@@ -334,11 +431,11 @@
       "chapterTitle": "The Constitution of India",
       "videos": [
         {
-          "title": "The Constitution of India",
-          "provider": "KVS eContent video directory",
+          "title": "Chapter 10 – The Constitution of India",
           "url": "https://www.youtube.com/watch?v=qUl015ATKr0",
-          "status": "source-listed; preview before use",
-          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
         }
       ]
     },
@@ -367,18 +464,18 @@
       "chapterTitle": "From Barter to Money",
       "videos": [
         {
-          "title": "From Barter to Money",
-          "provider": "KVS eContent video directory",
+          "title": "Chapter 11 – From Barter to Money (Part 1)",
           "url": "https://www.youtube.com/watch?v=usBIhj2Mu_E",
-          "status": "source-listed; preview before use",
-          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
         },
         {
-          "title": "From Barter to Money",
+          "title": "Chapter 11 – From Barter to Money (Part 2)",
+          "url": "https://www.youtube.com/watch?v=9ejXM0BQR1s",
           "provider": "KVS eContent video directory",
-          "url": "https://www.youtube.com/watch?v=usBIhj2Mu_E",
-          "status": "source-listed; preview before use",
-          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+          "status": "source-listed; preview before use"
         }
       ]
     },
@@ -404,93 +501,186 @@
       ],
       "chapterId": "social-science-chapter-12",
       "chapterNumber": 12,
-      "chapterTitle": "The Story of Indian Farming"
+      "chapterTitle": "The Story of Indian Farming",
+      "videos": [
+        {
+          "title": "Part 2, Chapter 1 – The Story of Indian Farming",
+          "url": "https://www.youtube.com/watch?v=HefLydhAyQE",
+          "provider": "KVS eContent video directory",
+          "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-2/",
+          "status": "source-listed; preview before use"
+        }
+      ]
     }
   ],
   "chapterVideos": [
     {
-      "title": "Geographical Diversity of India",
-      "provider": "KVS eContent video directory",
+      "title": "Chapter 1 – Geographical Diversity of India",
       "url": "https://www.youtube.com/watch?v=MIHrQtV4y1Y",
-      "status": "source-listed; preview before use",
-      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
     },
     {
-      "title": "Understanding the Weather",
-      "provider": "KVS eContent video directory",
+      "title": "Chapter 2 – Understanding the Weather (Part 1)",
       "url": "https://www.youtube.com/watch?v=73dOhIoL8F0",
-      "status": "source-listed; preview before use",
-      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
     },
     {
-      "title": "Climates of India",
+      "title": "Chapter 2 – Understanding the Weather (Part 2)",
+      "url": "https://www.youtube.com/watch?v=tK9X5Us4fIg",
       "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "Chapter 3 – Climates of India (Part 1)",
       "url": "https://www.youtube.com/watch?v=9KefwNra5Ic",
-      "status": "source-listed; preview before use",
-      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
     },
     {
-      "title": "New Beginnings: Cities and States",
+      "title": "Chapter 3 – Climates of India (Part 2)",
+      "url": "https://www.youtube.com/watch?v=OMPckSsPVRo",
       "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "Chapter 3 – Climates of India (Part 3)",
+      "url": "https://www.youtube.com/watch?v=ZojTjokljZI",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "Chapter 4 – New Beginnings: Cities and States (Part 1)",
       "url": "https://www.youtube.com/watch?v=tsrLbxhU_E8",
-      "status": "source-listed; preview before use",
-      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
     },
     {
-      "title": "The Rise of Empires",
+      "title": "Chapter 4 – New Beginnings: Cities and States (Part 2)",
+      "url": "https://www.youtube.com/watch?v=VfyLAkugPGs",
       "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "Chapter 5 – The Rise of Empires (Part 1)",
       "url": "https://www.youtube.com/watch?v=Udy2RXR9tLE",
-      "status": "source-listed; preview before use",
-      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
     },
     {
-      "title": "The Age of Reorganisation",
+      "title": "Chapter 5 – The Rise of Empires (Part 2)",
+      "url": "https://www.youtube.com/watch?v=PsCelwh39Sw",
       "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "Chapter 5 – The Rise of Empires (Part 3)",
+      "url": "https://www.youtube.com/watch?v=8MKkLFLuY08",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "Chapter 6 – The Age of Reorganisation (Part 1)",
       "url": "https://www.youtube.com/watch?v=W8ebK7Nastc",
-      "status": "source-listed; preview before use",
-      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
     },
     {
-      "title": "The Gupta Era",
+      "title": "Chapter 6 – The Age of Reorganisation (Part 2)",
+      "url": "https://www.youtube.com/watch?v=AGspraCM4GA",
       "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "Chapter 6 – The Age of Reorganisation (Part 3)",
+      "url": "https://www.youtube.com/watch?v=GcVrTG3hFjk",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "Chapter 7 – The Gupta Era (Part 1)",
       "url": "https://www.youtube.com/watch?v=iEc8aIiL1j8",
-      "status": "source-listed; preview before use",
-      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
     },
     {
-      "title": "How the Land Becomes Sacred",
+      "title": "Chapter 7 – The Gupta Era (Part 2)",
+      "url": "https://www.youtube.com/watch?v=QaisjWL032w",
       "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "Chapter 7 – The Gupta Era (Part 3)",
+      "url": "https://www.youtube.com/watch?v=6H4eaDjcl6E",
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "Chapter 8 – How the Land Becomes Sacred",
       "url": "https://www.youtube.com/watch?v=BKsVY0DupCs",
-      "status": "source-listed; preview before use",
-      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
     },
     {
-      "title": "Types of Governments",
-      "provider": "KVS eContent video directory",
+      "title": "Chapter 9 – Types of Governments (Part 1)",
       "url": "https://www.youtube.com/watch?v=8IT96o5WFTo",
-      "status": "source-listed; preview before use",
-      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
     },
     {
-      "title": "The Constitution of India",
+      "title": "Chapter 9 – Types of Governments (Part 2)",
+      "url": "https://www.youtube.com/watch?v=7wY7sBPvpmk",
       "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "Chapter 10 – The Constitution of India",
       "url": "https://www.youtube.com/watch?v=qUl015ATKr0",
-      "status": "source-listed; preview before use",
-      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
     },
     {
-      "title": "From Barter to Money",
-      "provider": "KVS eContent video directory",
+      "title": "Chapter 11 – From Barter to Money (Part 1)",
       "url": "https://www.youtube.com/watch?v=usBIhj2Mu_E",
-      "status": "source-listed; preview before use",
-      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/"
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
     },
     {
-      "title": "The Story of Indian Farming",
+      "title": "Chapter 11 – From Barter to Money (Part 2)",
+      "url": "https://www.youtube.com/watch?v=9ejXM0BQR1s",
       "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-1/",
+      "status": "source-listed; preview before use"
+    },
+    {
+      "title": "Part 2, Chapter 1 – The Story of Indian Farming",
       "url": "https://www.youtube.com/watch?v=HefLydhAyQE",
-      "status": "source-listed; preview before use",
-      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-2/"
+      "provider": "KVS eContent video directory",
+      "sourceUrl": "https://nvsecontent.com/social-science/class-7/video-lesson-part-2/",
+      "status": "source-listed; preview before use"
     }
   ],
   "chapters": [
@@ -574,6 +764,20 @@
       "url": "https://ncert.nic.in/textbook.php",
       "alignment": "official-textbook",
       "note": "Use the prescribed school edition as the primary source."
+    },
+    {
+      "provider": "KVS eContent directory",
+      "title": "Grade 7 Exploring Society chapter video library",
+      "url": "https://nvsecontent.com/social-science/class-7/",
+      "alignment": "chapter-video-directory",
+      "note": "Lists 23 video parts for Part 1 and one video for Part 2. Preview each video; the independent site is not endorsed by KVS."
+    },
+    {
+      "provider": "NCERT",
+      "title": "Official NCERT textbook portal",
+      "url": "https://ncert.nic.in/textbook.php",
+      "alignment": "official-textbook-portal",
+      "note": "Select Grade 7 Social Science and confirm the prescribed part/edition."
     }
   ]
 }
