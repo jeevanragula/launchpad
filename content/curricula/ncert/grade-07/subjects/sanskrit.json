@@ -16,8 +16,24 @@
     "reviewedAt": "2026-12-09"
   },
   "sourceStatus": "Grade 7 learning outline with original topic-level explanations, learning objectives, examples, misconceptions and activities. Chapter lists are marked according to source verification; use current official NCERT editions as the authority. Topic-level learning guides editorially revised on 2026-12-09; confirm the prescribed board syllabus and textbook edition before treating this outline as official. Added official textbook/curriculum links and source-listed learning resources on 2026-12-09; preview third-party directory videos before assigning.",
-  "chapterTitles": [],
-  "chapterInventoryStatus": null,
+  "chapterTitles": [
+    "वन्दे भारतमातरम्",
+    "नित्यं पिबामः सुभाषितरसम्",
+    "मित्राय नमः",
+    "न लभ्यते चेत् अम्लं द्राक्षाफलम्",
+    "सेवा हि परमो धर्मः",
+    "क्रीडाम वयं श्लोकान्त्याक्षरीम्",
+    "ईशावास्यमिदं सर्वम्",
+    "हितं मनोहारि च दुर्लभं वचः",
+    "अन्नाद् भवन्ति भूतानि",
+    "दशमः कः?",
+    "द्वीपेषु रम्यः द्वीपः अण्डमानः",
+    "वीराङ्गना पन्नाधाया",
+    "वर्णमात्रापरिचयः",
+    "शब्दरूपाणि (grammar appendix)",
+    "धातुरूपाणि (grammar appendix)"
+  ],
+  "chapterInventoryStatus": "Video directory lists 13 lesson titles and two grammar appendices, including multipart videos. Treat this as a linked-resource inventory, not a verified full NCERT contents list; check the prescribed Deepakam edition.",
   "topics": [
     {
       "id": "sanskrit-01",
