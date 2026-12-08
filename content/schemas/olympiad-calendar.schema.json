@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://launchpad.local/schemas/olympiad-calendar.schema.json",
+  "title": "Launchpad Olympiad and competition calendar",
+  "type": "object",
+  "required": [
+    "calendarReviewedAt",
+    "calendarSources",
+    "calendarEvents"
+  ],
+  "properties": {
+    "calendarReviewedAt": {
+      "type": "string",
+      "format": "date"
+    },
+    "calendarSources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "url"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      }
+    },
+    "calendarEvents": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/event"
+      }
+    }
+  },
+  "$defs": {
+    "event": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "organiser",
+        "category",
+        "grades",
+        "gradeMin",
+        "gradeMax",
+        "subjects",
+        "officialUrl",
+        "eligibility",
+        "examDates",
+        "note",
+        "scheduleStatus"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "organiser": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1
+        },
+        "grades": {
+          "type": "string",
+          "minLength": 1
+        },
+        "gradeMin": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 12
+        },
+        "gradeMax": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 12
+        },
+        "subjects": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "officialUrl": {
+          "type": "string",
+          "format": "uri"
+        },
+        "eligibility": {
+          "type": "string",
+          "minLength": 1
+        },
+        "examDates": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "label",
+              "date"
+            ],
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "date": {
+                "type": "string",
+                "format": "date"
+              },
+              "time": {
+                "type": "string"
+              },
+              "timezone": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "note": {
+          "type": "string"
+        },
+        "scheduleStatus": {
+          "enum": [
+            "published",
+            "date-pending",
+            "live-source"
+          ]
+        }
+      }
+    }
+  }
+}
