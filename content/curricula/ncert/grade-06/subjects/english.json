@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ncert",
+  "grade": 6,
+  "subjectId": "english",
+  "subjectName": "English",
+  "academicYear": "2026–27",
+  "language": "English",
+  "textbookTitle": "https://ncert.nic.in/textbook.php",
+  "textbookUrl": "https://ncert.nic.in/textbook.php",
+  "syllabusUrl": "https://cbseacademic.nic.in/curriculum_2027.html",
+  "verificationStatus": "editorial-outline",
+  "source": {
+    "authority": "NCERT / CBSE",
+    "url": "https://ncert.nic.in/textbook.php",
+    "reviewedAt": "2026-12-09"
+  },
+  "sourceStatus": "Migrated from the former Grade 6 runtime catalogue into the shared subject schema. Verify exact chapter wording and edition against the current official textbook.",
+  "chapterTitles": [
+    "Fables and Folk Tales",
+    "Friendship",
+    "Nurturing Nature",
+    "Sports and Wellness",
+    "Culture and Tradition"
+  ],
+  "chapterInventoryStatus": "Chapter titles migrated from the former Grade 6 runtime catalogue; independent edition-level editorial verification remains pending.",
+  "chapters": [
+    {
+      "id": "e1",
+      "number": 1,
+      "title": "Fables and Folk Tales",
+      "summary": "Read stories and fables closely, identify a central message and develop expressive reading and writing."
+    },
+    {
+      "id": "e2",
+      "number": 2,
+      "title": "Friendship",
+      "summary": "Explore friendship through stories and poems while building empathy, interpretation and expression."
+    },
+    {
+      "id": "e3",
+      "number": 3,
+      "title": "Nurturing Nature",
+      "summary": "Read texts about plants, birds and traditional knowledge while developing environmental vocabulary."
+    },
+    {
+      "id": "e4",
+      "number": 4,
+      "title": "Sports and Wellness",
+      "summary": "Read about sport, resilience and yoga and practise clear spoken and written communication."
+    },
+    {
+      "id": "e5",
+      "number": 5,
+      "title": "Culture and Tradition",
+      "summary": "Explore Indian culture and heritage through descriptive, narrative and reflective texts."
+    }
+  ],
+  "topics": [
+    {
+      "id": "e1-0",
+      "chapterId": "e1",
+      "chapterNumber": 1,
+      "chapterTitle": "Fables and Folk Tales",
+      "title": "A Bottle of Dew",
+      "description": "Read stories and fables closely, identify a central message and develop expressive reading and writing.",
+      "learningObjectives": [
+        "Sequence events",
+        "Character motivation and perseverance",
+        "Retell the story in your own words"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "e1-1",
+      "chapterId": "e1",
+      "chapterNumber": 1,
+      "chapterTitle": "Fables and Folk Tales",
+      "title": "The Raven and the Fox",
+      "description": "Read stories and fables closely, identify a central message and develop expressive reading and writing.",
+      "learningObjectives": [
+        "Fable and moral",
+        "Voice, dialogue and inference",
+        "Compare the characters’ choices"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "e1-2",
+      "chapterId": "e1",
+      "chapterNumber": 1,
+      "chapterTitle": "Fables and Folk Tales",
+      "title": "Rama to the Rescue",
+      "description": "Read stories and fables closely, identify a central message and develop expressive reading and writing.",
+      "learningObjectives": [
+        "Plot and problem solving",
+        "Clues and prediction",
+        "Write a short response"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "e2-0",
+      "chapterId": "e2",
+      "chapterNumber": 2,
+      "chapterTitle": "Friendship",
+      "title": "The Unlikely Best Friends",
+      "description": "Explore friendship through stories and poems while building empathy, interpretation and expression.",
+      "learningObjectives": [
+        "Character and setting",
+        "Friendship across differences",
+        "Describe a character with evidence"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "e2-1",
+      "chapterId": "e2",
+      "chapterNumber": 2,
+      "chapterTitle": "Friendship",
+      "title": "A Friend’s Prayer",
+      "description": "Explore friendship through stories and poems while building empathy, interpretation and expression.",
+      "learningObjectives": [
+        "Poetic voice and feeling",
+        "Meaning and imagery",
+        "Read aloud with expression"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "e2-2",
+      "chapterId": "e2",
+      "chapterNumber": 2,
+      "chapterTitle": "Friendship",
+      "title": "The Chair",
+      "description": "Explore friendship through stories and poems while building empathy, interpretation and expression.",
+      "learningObjectives": [
+        "Point of view",
+        "Inference and humour",
+        "Write a personal reflection"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "e3-0",
+      "chapterId": "e3",
+      "chapterNumber": 3,
+      "chapterTitle": "Nurturing Nature",
+      "title": "Neem Baba",
+      "description": "Read texts about plants, birds and traditional knowledge while developing environmental vocabulary.",
+      "learningObjectives": [
+        "Informational reading",
+        "Traditional knowledge and evidence",
+        "Summarise key information"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "e3-1",
+      "chapterId": "e3",
+      "chapterNumber": 3,
+      "chapterTitle": "Nurturing Nature",
+      "title": "What a Bird Thought",
+      "description": "Read texts about plants, birds and traditional knowledge while developing environmental vocabulary.",
+      "learningObjectives": [
+        "Speaker and perspective",
+        "Observation in nature",
+        "Use descriptive language"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "e3-2",
+      "chapterId": "e3",
+      "chapterNumber": 3,
+      "chapterTitle": "Nurturing Nature",
+      "title": "Spices That Heal Us",
+      "description": "Read texts about plants, birds and traditional knowledge while developing environmental vocabulary.",
+      "learningObjectives": [
+        "Fact and explanation",
+        "Vocabulary in context",
+        "Separate claim from supporting detail"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "e4-0",
+      "chapterId": "e4",
+      "chapterNumber": 4,
+      "chapterTitle": "Sports and Wellness",
+      "title": "Change of Heart",
+      "description": "Read about sport, resilience and yoga and practise clear spoken and written communication.",
+      "learningObjectives": [
+        "Character development",
+        "Conflict and resolution",
+        "Write a narrative response"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "e4-1",
+      "chapterId": "e4",
+      "chapterNumber": 4,
+      "chapterTitle": "Sports and Wellness",
+      "title": "The Winner",
+      "description": "Read about sport, resilience and yoga and practise clear spoken and written communication.",
+      "learningObjectives": [
+        "Theme and motivation",
+        "Compare perspectives",
+        "Summarise a story"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "e4-2",
+      "chapterId": "e4",
+      "chapterNumber": 4,
+      "chapterTitle": "Sports and Wellness",
+      "title": "Yoga — A Way of Life",
+      "description": "Read about sport, resilience and yoga and practise clear spoken and written communication.",
+      "learningObjectives": [
+        "Informational text features",
+        "Sequence instructions",
+        "Explain a healthy habit"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "e5-0",
+      "chapterId": "e5",
+      "chapterNumber": 5,
+      "chapterTitle": "Culture and Tradition",
+      "title": "Hamara Bharat — Incredible India!",
+      "description": "Explore Indian culture and heritage through descriptive, narrative and reflective texts.",
+      "learningObjectives": [
+        "Descriptive language",
+        "Cultural and geographical references",
+        "Write a short descriptive paragraph"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "e5-1",
+      "chapterId": "e5",
+      "chapterNumber": 5,
+      "chapterTitle": "Culture and Tradition",
+      "title": "The Kites",
+      "description": "Explore Indian culture and heritage through descriptive, narrative and reflective texts.",
+      "learningObjectives": [
+        "Poetic imagery and rhythm",
+        "Visualise and interpret",
+        "Read with expression"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "e5-2",
+      "chapterId": "e5",
+      "chapterNumber": 5,
+      "chapterTitle": "Culture and Tradition",
+      "title": "Ila Sachani: Embroidering Dreams with her Feet",
+      "description": "Explore Indian culture and heritage through descriptive, narrative and reflective texts.",
+      "learningObjectives": [
+        "Biography and chronology",
+        "Perseverance and achievement",
+        "Write a profile"
+      ],
+      "activityUrl": null
+    },
+    {
+      "id": "e5-3",
+      "chapterId": "e5",
+      "chapterNumber": 5,
+      "chapterTitle": "Culture and Tradition",
+      "title": "National War Memorial",
+      "description": "Explore Indian culture and heritage through descriptive, narrative and reflective texts.",
+      "learningObjectives": [
+        "Purpose and symbolism",
+        "Read informational text",
+        "Write a respectful reflection"
+      ],
+      "activityUrl": null
+    }
+  ]
+}
