@@ -3,10 +3,10 @@
   "grade": 7,
   "subject": "mathematics",
   "topics": {
-    "g7-g7-s1-1": {
+    "g7-g7-mathematics-1": {
       "grade": 7,
       "subject": "Mathematics",
-      "topic": "Number patterns",
+      "topic": "Large Numbers Around Us",
       "connections": [
         {
           "examId": "sof-imo",
@@ -70,10 +70,10 @@
         }
       ]
     },
-    "g7-g7-s1-2": {
+    "g7-g7-mathematics-2": {
       "grade": 7,
       "subject": "Mathematics",
-      "topic": "Integers",
+      "topic": "Arithmetic Expressions",
       "connections": [
         {
           "examId": "sof-imo",
@@ -137,10 +137,10 @@
         }
       ]
     },
-    "g7-g7-s1-3": {
+    "g7-g7-mathematics-3": {
       "grade": 7,
       "subject": "Mathematics",
-      "topic": "Fractions and decimals",
+      "topic": "A Peek Beyond the Point",
       "connections": [
         {
           "examId": "sof-imo",
@@ -204,10 +204,10 @@
         }
       ]
     },
-    "g7-g7-s1-4": {
+    "g7-g7-mathematics-4": {
       "grade": 7,
       "subject": "Mathematics",
-      "topic": "Rational numbers",
+      "topic": "Expressions using Letter-Numbers",
       "connections": [
         {
           "examId": "sof-imo",
@@ -271,10 +271,10 @@
         }
       ]
     },
-    "g7-g7-s1-5": {
+    "g7-g7-mathematics-5": {
       "grade": 7,
       "subject": "Mathematics",
-      "topic": "Algebraic expressions",
+      "topic": "Parallel and Intersecting Lines",
       "connections": [
         {
           "examId": "sof-imo",
@@ -338,10 +338,10 @@
         }
       ]
     },
-    "g7-g7-s1-6": {
+    "g7-g7-mathematics-6": {
       "grade": 7,
       "subject": "Mathematics",
-      "topic": "Equations",
+      "topic": "Number Play",
       "connections": [
         {
           "examId": "sof-imo",
@@ -405,10 +405,10 @@
         }
       ]
     },
-    "g7-g7-s1-7": {
+    "g7-g7-mathematics-7": {
       "grade": 7,
       "subject": "Mathematics",
-      "topic": "Lines and angles",
+      "topic": "A Tale of Three Intersecting Lines",
       "connections": [
         {
           "examId": "sof-imo",
@@ -472,10 +472,10 @@
         }
       ]
     },
-    "g7-g7-s1-8": {
+    "g7-g7-mathematics-8": {
       "grade": 7,
       "subject": "Mathematics",
-      "topic": "Triangles and congruence",
+      "topic": "Working with Fractions",
       "connections": [
         {
           "examId": "sof-imo",
@@ -539,10 +539,10 @@
         }
       ]
     },
-    "g7-g7-s1-9": {
+    "g7-g7-mathematics-9": {
       "grade": 7,
       "subject": "Mathematics",
-      "topic": "Comparing quantities",
+      "topic": "Geometric Twins",
       "connections": [
         {
           "examId": "sof-imo",
@@ -606,10 +606,10 @@
         }
       ]
     },
-    "g7-g7-s1-10": {
+    "g7-g7-mathematics-10": {
       "grade": 7,
       "subject": "Mathematics",
-      "topic": "Perimeter and area",
+      "topic": "Operations with Integers",
       "connections": [
         {
           "examId": "sof-imo",
@@ -673,10 +673,10 @@
         }
       ]
     },
-    "g7-g7-s1-11": {
+    "g7-g7-mathematics-11": {
       "grade": 7,
       "subject": "Mathematics",
-      "topic": "Data handling",
+      "topic": "Finding Common Ground",
       "connections": [
         {
           "examId": "sof-imo",
@@ -740,10 +740,211 @@
         }
       ]
     },
-    "g7-g7-s1-12": {
+    "g7-g7-mathematics-12": {
       "grade": 7,
       "subject": "Mathematics",
-      "topic": "Symmetry and visualisation",
+      "topic": "Another Peek Beyond the Point",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-math",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nstse",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "math-kangaroo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "ioqm",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-stem",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g7-g7-mathematics-13": {
+      "grade": 7,
+      "subject": "Mathematics",
+      "topic": "Connecting the Dots...",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-math",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nstse",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "math-kangaroo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "ioqm",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-stem",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g7-g7-mathematics-14": {
+      "grade": 7,
+      "subject": "Mathematics",
+      "topic": "Constructions and Tilings",
+      "connections": [
+        {
+          "examId": "sof-imo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-math",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nstse",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "uimo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "math-kangaroo",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "ioqm",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-main",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "jee-advanced",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "clat",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "nda",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "silverzone-stem",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        },
+        {
+          "examId": "cbse-aryabhata",
+          "relationship": "broad-theme-connection",
+          "note": "Related subject/skill area; confirm exact class-specific coverage in the organiser's current syllabus."
+        }
+      ]
+    },
+    "g7-g7-mathematics-15": {
+      "grade": 7,
+      "subject": "Mathematics",
+      "topic": "Finding the Unknown",
       "connections": [
         {
           "examId": "sof-imo",
