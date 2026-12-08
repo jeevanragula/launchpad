@@ -9,7 +9,7 @@ Start here, depending on what you are changing.
 | [Grade 6 exam research](grade6-exam-research.md) | Competition syllabus references and Grade 6 topic synthesis |
 | [Grades 7–12 research](grade7-12-research.md) | NCERT/CBSE transition notes, subject catalogues and exam pathways |
 | [Grade 7 video resources](grade7-video-resources.md) | Source pages and editorial policy for linked Grade 7 YouTube videos |
-| [Grade 6–7 alignment audit](grade-6-7-alignment-audit.md) | Structural comparison, resource coverage and remaining Grade 7 content-quality gaps |
+| [Grade 6–7 alignment and content-quality audit](grade-6-7-alignment-audit.md) | Structural comparison, resource coverage and remaining Grade 7 content-quality gaps |
 | [Content quality audit](content-quality-audit-2026-12-08.json) | Snapshot of Grade 6 topic coverage, automated integrity checks and editorial risks |
 
 ## Source-of-truth rules
