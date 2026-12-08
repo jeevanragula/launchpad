@@ -15,10 +15,10 @@
     "url": "https://ncert.nic.in/list-publication.php?ln=en",
     "reviewedAt": "2026-12-09"
   },
-  "sourceStatus": "Grade 7 subject-specific learning outline. Topic explanations, examples, misconceptions and activities are original Launchpad material; confirm the school's prescribed subject plan and textbook edition.",
+  "sourceStatus": "Six Khel Yatra units checked against the official NCERT Grade 7 textbook contents. Learning guides are original Launchpad material and should be taught alongside the prescribed book.",
   "chapterTitles": [
     "Foundational Basis of Physical Education and Well-being",
-    "Physical Motor Fitness",
+    "Physical and Motor Fitness",
     "Fundamental Skills of Badminton",
     "Fundamental Skills of Football",
     "Fundamental Skills of Kabaddi",
@@ -34,7 +34,7 @@
     {
       "id": "pe-chapter-02",
       "number": 2,
-      "title": "Physical Motor Fitness",
+      "title": "Physical and Motor Fitness",
       "summary": "Motor fitness components and age-appropriate activities."
     },
     {
@@ -90,7 +90,7 @@
     },
     {
       "id": "pe-motor-fitness",
-      "title": "Physical Motor Fitness",
+      "title": "Physical and Motor Fitness",
       "description": "Develop motor fitness through activities that build endurance, strength, flexibility, balance, coordination and agility. Track effort and improvement safely rather than comparing bodies.",
       "learningObjectives": [
         "Identify key components of motor fitness.",
@@ -110,7 +110,7 @@
       ],
       "chapterId": "pe-chapter-02",
       "chapterNumber": 2,
-      "chapterTitle": "Physical Motor Fitness"
+      "chapterTitle": "Physical and Motor Fitness"
     },
     {
       "id": "pe-badminton",
