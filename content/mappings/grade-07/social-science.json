@@ -3,10 +3,10 @@
   "grade": 7,
   "subject": "social-science",
   "topics": {
-    "g7-g7-s3-1": {
+    "g7-g7-social-science-1": {
       "grade": 7,
       "subject": "Social Science",
-      "topic": "Earth and maps",
+      "topic": "Geographical Diversity of India",
       "connections": [
         {
           "examId": "sof-iso",
@@ -70,10 +70,10 @@
         }
       ]
     },
-    "g7-g7-s3-2": {
+    "g7-g7-social-science-2": {
       "grade": 7,
       "subject": "Social Science",
-      "topic": "Climate and weather",
+      "topic": "Understanding the Weather",
       "connections": [
         {
           "examId": "sof-iso",
@@ -137,10 +137,10 @@
         }
       ]
     },
-    "g7-g7-s3-3": {
+    "g7-g7-social-science-3": {
       "grade": 7,
       "subject": "Social Science",
-      "topic": "Landforms",
+      "topic": "Climates of India",
       "connections": [
         {
           "examId": "sof-iso",
@@ -204,10 +204,10 @@
         }
       ]
     },
-    "g7-g7-s3-4": {
+    "g7-g7-social-science-4": {
       "grade": 7,
       "subject": "Social Science",
-      "topic": "Natural resources",
+      "topic": "New Beginnings: Cities and States",
       "connections": [
         {
           "examId": "sof-iso",
@@ -271,10 +271,10 @@
         }
       ]
     },
-    "g7-g7-s3-5": {
+    "g7-g7-social-science-5": {
       "grade": 7,
       "subject": "Social Science",
-      "topic": "Early kingdoms and new ideas",
+      "topic": "The Rise of Empires",
       "connections": [
         {
           "examId": "sof-iso",
@@ -338,10 +338,10 @@
         }
       ]
     },
-    "g7-g7-s3-6": {
+    "g7-g7-social-science-6": {
       "grade": 7,
       "subject": "Social Science",
-      "topic": "Medieval societies",
+      "topic": "The Age of Reorganisation",
       "connections": [
         {
           "examId": "sof-iso",
@@ -405,10 +405,10 @@
         }
       ]
     },
-    "g7-g7-s3-7": {
+    "g7-g7-social-science-7": {
       "grade": 7,
       "subject": "Social Science",
-      "topic": "India’s cultural heritage",
+      "topic": "The Gupta Era",
       "connections": [
         {
           "examId": "sof-iso",
@@ -472,10 +472,10 @@
         }
       ]
     },
-    "g7-g7-s3-8": {
+    "g7-g7-social-science-8": {
       "grade": 7,
       "subject": "Social Science",
-      "topic": "Diversity and inclusion",
+      "topic": "How the Land Becomes Sacred",
       "connections": [
         {
           "examId": "sof-iso",
@@ -539,10 +539,10 @@
         }
       ]
     },
-    "g7-g7-s3-9": {
+    "g7-g7-social-science-9": {
       "grade": 7,
       "subject": "Social Science",
-      "topic": "State government",
+      "topic": "Types of Governments",
       "connections": [
         {
           "examId": "sof-iso",
@@ -606,10 +606,10 @@
         }
       ]
     },
-    "g7-g7-s3-10": {
+    "g7-g7-social-science-10": {
       "grade": 7,
       "subject": "Social Science",
-      "topic": "Democracy and equality",
+      "topic": "The Constitution of India",
       "connections": [
         {
           "examId": "sof-iso",
@@ -673,10 +673,10 @@
         }
       ]
     },
-    "g7-g7-s3-11": {
+    "g7-g7-social-science-11": {
       "grade": 7,
       "subject": "Social Science",
-      "topic": "Markets and livelihoods",
+      "topic": "From Barter to Money",
       "connections": [
         {
           "examId": "sof-iso",
@@ -740,10 +740,10 @@
         }
       ]
     },
-    "g7-g7-s3-12": {
+    "g7-g7-social-science-12": {
       "grade": 7,
       "subject": "Social Science",
-      "topic": "Money and banking",
+      "topic": "The Story of Indian Farming",
       "connections": [
         {
           "examId": "sof-iso",
