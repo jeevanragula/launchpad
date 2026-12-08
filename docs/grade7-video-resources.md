@@ -16,6 +16,8 @@ Each subject may contain:
 
 - Mathematics, Part I: https://nvsecontent.com/math/class-7/video-lesson-part-1/
 - Mathematics, Part II: https://nvsecontent.com/math/class-7/video-lesson-part-2/
+- Mathematics Part II school resource calendar (video links and chapter references): https://cdnbbsr.s3waas.gov.in/s3kv024a04cc7c870cd1cea818dea66958/uploads/2026/04/2026043072.pdf
+- Mathematics Part II school resource calendar (continued): https://cdnbbsr.s3waas.gov.in/s3kv061558a66d5404eecccad19f8fd3b2/uploads/2026/06/2026060956.pdf
 - Science: https://nvsecontent.com/science/class-7/video-lesson/
 - Social Science, Part I: https://nvsecontent.com/social-science/class-7/video-lesson-part-1/
 - Social Science, Part II: https://nvsecontent.com/social-science/class-7/video-lesson-part-2/
@@ -35,7 +37,7 @@ The directory pages link to YouTube videos and identify their chapter context. T
 
 ## Current coverage
 
-- Mathematics: direct chapter videos for 9 of 15 listed chapters; 5 topic-level direct links.
+- Mathematics: direct chapter videos for all 15 listed chapters (Part I and Part II); 10 topic-level direct links.
 - Science: direct chapter videos for all 12 listed chapters; 9 topic-level direct links.
 - Social Science: 12 linked chapter entries, including a Part II entry; 10 topic-level direct links. The chapter list is explicitly partial, not a complete textbook contents list.
 - English: direct chapter videos for all 15 listed Poorvi pieces; broader language-skill topics use YouTube search links.
