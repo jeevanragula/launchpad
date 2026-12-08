@@ -465,5 +465,79 @@
       "status": "source-listed; preview before use",
       "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
     }
+  ],
+  "chapters": [
+    {
+      "id": "science-chapter-01",
+      "number": 1,
+      "title": "The Ever-Evolving World of Science",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "science-chapter-02",
+      "number": 2,
+      "title": "Exploring Substances: Acidic, Basic, and Neutral",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "science-chapter-03",
+      "number": 3,
+      "title": "Electricity: Circuits and their Components",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "science-chapter-04",
+      "number": 4,
+      "title": "The World of Metals and Non-metals",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "science-chapter-05",
+      "number": 5,
+      "title": "Changes Around Us: Physical and Chemical",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "science-chapter-06",
+      "number": 6,
+      "title": "Adolescence: A Stage of Growth and Change",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "science-chapter-07",
+      "number": 7,
+      "title": "Heat Transfer in Nature",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "science-chapter-08",
+      "number": 8,
+      "title": "Measurement of Time and Motion",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "science-chapter-09",
+      "number": 9,
+      "title": "Life Processes in Animals",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "science-chapter-10",
+      "number": 10,
+      "title": "Life Processes in Plants",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "science-chapter-11",
+      "number": 11,
+      "title": "Light: Shadows and Reflections",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    },
+    {
+      "id": "science-chapter-12",
+      "number": 12,
+      "title": "Earth, Moon, and the Sun",
+      "summary": "Chapter-level source and video index. Topic-level learning guides are maintained separately in this subject file."
+    }
   ]
 }
