@@ -1,42 +1,53 @@
-# Documentation index
+# Documentation
 
-Start here based on the type of change.
+This is the maintainer documentation hub. Start here, then follow the category that matches your work. Keep this page short; detailed rules belong in the relevant guide.
 
-| Document | Purpose |
-| --- | --- |
-| [Project README](../README.md) | Product scope, local setup, Firebase configuration and limitations |
-| [Spec-driven development](spec-driven-development.md) | Required workflow for capturing, specifying, implementing and accepting changes |
-| [Specification index](specs/README.md) | Active/completed specs and reusable templates |
-| [Project backlog](backlog/README.md) | Prioritised work register and candidate follow-ups |
-| [Product and engineering decisions](project/decisions.md) | Accepted cross-project decisions and rationale |
-| [Repository structure](repository-structure.md) | Top-level architecture, folder ownership, generated files and known layout debt |
-| [Content authoring guide](../content/README.md) | Canonical JSON layout, adding curriculum/reasoning content and validation |
-| [Grade 6 exam research](grade6-exam-research.md) | Competition syllabus references and Grade 6 topic synthesis |
-| [Grades 7–12 research](grade7-12-research.md) | NCERT/CBSE transition, subject catalogues and exam pathways |
-| [Grade 7 video resources](grade7-video-resources.md) | Source directories, linked videos and editorial policy |
-| [Grade 6–7 alignment audit](grade-6-7-alignment-audit.md) | Grade structure, learning resources, reasoning, mappings and calendar |
-| [Grade 6 content-quality snapshot](content-quality-audit-2026-12-08.json) | Historical 8 December audit snapshot of Grade 6 coverage and editorial risks |
+## Structure
 
-## Source-of-truth rules
+```text
+docs/
+├── README.md
+├── product/       # Product direction and accepted decisions
+├── architecture/  # System and repository architecture
+├── development/   # Engineering workflow and standards
+├── specs/         # Feature requirements and acceptance criteria
+├── backlog/       # Prioritised work register
+├── content/       # Content authoring and resource reviews
+├── research/      # External curriculum and exam research
+├── quality/       # Audits, alignment and quality snapshots
+└── archive/       # Retired material; not part of the active product
+```
 
-- Product routes/layout/styles live in `app/`; reusable product UI lives in `components/`.
-- Canonical curriculum, resource, mapping, exam and reasoning data lives in `content/`.
-- `scripts/` contains the content generator and validators. The scripts define which canonical files are read and which runtime files are produced.
-- `public/` is generated at build time and is not currently committed. Do not edit generated catalogues by hand.
-- `docs/specs/` contains durable feature requirements and acceptance criteria. `docs/backlog/` tracks prioritised outcomes. `docs/project/decisions.md` records accepted cross-project choices.
-- `docs/archive/` contains the retired standalone Olympiad HTML prototype for historical reference. The active calendar is sourced from canonical JSON and rendered in the application.
-- Research documents explain source decisions and limitations; canonical JSON and current official organiser/board notices take precedence.
+## Where to go
 
-## Current scope
+| If you are… | Read |
+|---|---|
+| Defining product behaviour or principles | [Product decisions](product/decisions.md) |
+| Changing app structure, data flow or canonical ownership | [Repository architecture](architecture/repository-structure.md) |
+| Starting or implementing a feature | [Spec-driven development](development/spec-driven-development.md), then [spec index](specs/README.md) |
+| Choosing the next work item | [Project backlog](backlog/README.md) |
+| Adding or reviewing curriculum/resources | [Content authoring guide](../content/README.md) and [Grade 7 video resource notes](content/grade7-video-resources.md) |
+| Researching competitions or curriculum | [Grade 6 exam research](research/grade6-exam-research.md), [Grades 7–12 research](research/grade7-12-research.md) |
+| Reviewing current quality and grade consistency | [Grade 6–7 alignment audit](quality/grade-6-7-alignment-audit.md), [Grade 6 quality snapshot](quality/content-quality-audit-2026-12-08.json) |
 
-- Grade 6: four core subjects, a mature but editorial learning outline, companion resources/mappings and a published reasoning bank.
-- Grade 7: ten subjects, 80 topic guides, chapter relationships for Mathematics/Science/Social Science/Physical Education, Khan Academy links where declared, YouTube discovery/direct references, a published reasoning bank and a 41-event organiser-sourced calendar.
-- Grades 8–12: curriculum discovery and exam-pathway catalogues, not full lesson libraries.
-- NCERT/CBSE is the first populated board. Telangana State Board, ICSE/ISC and Cambridge IGCSE are expansion targets, not claims of complete coverage.
+## Source of truth
 
-Grade 7 optional curricular areas are listed separately. Their presence does not imply every school offers every subject. Hindi/Sanskrit chapter inventories and some direct-video recommendations remain subject to editorial/source review.
+- Product code: `app/` and `components/`.
+- Canonical learning data: `content/`; generated runtime data: `public/`.
+- Build and validation logic: `scripts/`.
+- Durable requirements: `docs/specs/`.
+- Prioritised work: `docs/backlog/README.md`.
+- Accepted cross-project decisions: `docs/product/decisions.md`.
+- External research is supporting evidence, not canonical curriculum or organiser data. Current official board/organiser notices take precedence.
 
-## Local review workflow
+## Project scope at a glance
+
+- Grades 6–7: populated NCERT/CBSE learning catalogues; Grade 6 is the primary learning experience.
+- Grades 8–12: curriculum discovery and exam pathways, not complete lesson libraries.
+- Telangana State Board, ICSE/ISC and Cambridge IGCSE are expansion targets, not complete coverage claims.
+- Grade 7 includes ten subjects, 80 topic guides and an organiser-sourced event calendar. See the alignment audit for qualifications and outstanding editorial work.
+
+## Validation
 
 ```bash
 npm install
@@ -45,10 +56,8 @@ npm run typecheck
 npm run build
 ```
 
-GitHub Actions are intentionally not part of the current workflow. Do not dispatch or enable workflows as part of documentation/content changes.
+Do not run or dispatch GitHub Actions in this workflow. Report checks that were not run.
 
-## Editorial and specification maintenance
+## Maintenance
 
-For every substantial change, create or update a spec before implementation. Keep acceptance criteria and validation evidence current. At completion, reconcile the spec, backlog, decision log and relevant docs. See [Spec-driven development](spec-driven-development.md).
-
-When a change affects coverage, verification status, source claims or product limitations, update the relevant audit/research document and this index if public scope changes. Keep annual exam dates, fees and eligibility time-sensitive; verify them against current organiser notices before presenting them as current.
+Substantial work must follow the [spec-driven development process](development/spec-driven-development.md). Update the relevant spec, backlog, decision record and category document; avoid adding another top-level index unless it serves a distinct audience.

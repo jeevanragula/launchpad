@@ -12,7 +12,7 @@ This file records accepted cross-project product and engineering decisions. Prop
 - **Decision:** Durable requirements, accepted decisions, priorities, open questions and validation evidence must be recorded in the Launchpad repository. Chat is a discussion/work interface, not the canonical record.
 - **Rationale:** Maintainers can recover context, review changes and continue work without depending on conversation history.
 - **Consequences:** Use the SDD workflow in `docs/spec-driven-development.md`; maintain specs, backlog and this decision log.
-- **Related:** [SDD process](../spec-driven-development.md)
+- **Related:** [SDD process](../development/spec-driven-development.md)
 
 ### DEC-002 — Direct-to-main working convention and no Actions execution
 

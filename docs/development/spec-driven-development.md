@@ -37,8 +37,8 @@ When uncertain, create a spec. A short spec is better than an undocumented assum
 
 ```text
 docs/
-  spec-driven-development.md     # This process
-  project/
+  development/spec-driven-development.md # This process
+  product/
     product-vision.md            # Durable product direction and principles
     decisions.md                 # Accepted decisions and rationale
   specs/
@@ -167,7 +167,7 @@ For learning content, acceptance criteria should address correctness, age/grade 
 
 ## Decision management
 
-Record accepted cross-project decisions in `docs/project/decisions.md`. A decision record includes date, status, context, decision, rationale, consequences and links to relevant specs.
+Record accepted cross-project decisions in `docs/product/decisions.md`. A decision record includes date, status, context, decision, rationale, consequences and links to relevant specs.
 
 - Accepted decisions are normative until superseded.
 - Proposals are not binding.

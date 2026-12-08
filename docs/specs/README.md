@@ -4,7 +4,7 @@ This directory contains the durable, testable requirements for Launchpad work.
 
 ## Lifecycle
 
-See [Spec-driven development](../spec-driven-development.md) for the required workflow and definition of done.
+See [Spec-driven development](../development/spec-driven-development.md) for the required workflow and definition of done.
 
 - `active/`: proposed, ready, in-progress, blocked or awaiting acceptance.
 - `completed/`: accepted work with validation evidence.
