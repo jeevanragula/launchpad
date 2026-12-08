@@ -15,7 +15,7 @@
     "url": "https://ncert.nic.in/list-publication.php?ln=en",
     "reviewedAt": "2026-12-09"
   },
-  "sourceStatus": "12 topic guides mapped one-to-one to the listed Curiosity chapter titles. Chapter-title inventory is sourced from public NCERT/KVS learning resources and must be checked against the exact prescribed school edition. Topic guides revised on 2026-12-09 to align with the listed chapter inventory; review against the prescribed school edition.",
+  "sourceStatus": "12 topic guides mapped one-to-one to the listed Curiosity chapter titles. Chapter-title inventory is sourced from public NCERT/KVS learning resources and must be checked against the exact prescribed school edition. Topic guides revised on 2026-12-09 to align with the listed chapter inventory; review against the prescribed school edition. Existing KVS-listed chapter videos were retained and remapped to matching chapter topics; preview each video before assigning.",
   "chapterTitles": [
     "The Ever-Evolving World of Science",
     "Exploring Substances: Acidic, Basic, and Neutral",
@@ -54,7 +54,8 @@
       ],
       "chapterId": "science-chapter-01",
       "chapterNumber": 1,
-      "chapterTitle": "The Ever-Evolving World of Science"
+      "chapterTitle": "The Ever-Evolving World of Science",
+      "videos": []
     },
     {
       "id": "science-02",
@@ -144,7 +145,8 @@
       ],
       "chapterId": "science-chapter-04",
       "chapterNumber": 4,
-      "chapterTitle": "The World of Metals and Non-metals"
+      "chapterTitle": "The World of Metals and Non-metals",
+      "videos": []
     },
     {
       "id": "science-05",
@@ -201,7 +203,8 @@
       ],
       "chapterId": "science-chapter-06",
       "chapterNumber": 6,
-      "chapterTitle": "Adolescence: A Stage of Growth and Change"
+      "chapterTitle": "Adolescence: A Stage of Growth and Change",
+      "videos": []
     },
     {
       "id": "science-07",
@@ -299,20 +302,6 @@
           "url": "https://www.youtube.com/watch?v=ZBkfl9EdZBQ",
           "status": "source-listed; preview before use",
           "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
-        },
-        {
-          "title": "Life Processes in Animals",
-          "provider": "KVS eContent video directory",
-          "url": "https://www.youtube.com/watch?v=ZBkfl9EdZBQ",
-          "status": "source-listed; preview before use",
-          "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
-        },
-        {
-          "title": "Life Processes in Animals",
-          "provider": "KVS eContent video directory",
-          "url": "https://www.youtube.com/watch?v=ZBkfl9EdZBQ",
-          "status": "source-listed; preview before use",
-          "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
         }
       ]
     },
@@ -340,13 +329,6 @@
       "chapterNumber": 10,
       "chapterTitle": "Life Processes in Plants",
       "videos": [
-        {
-          "title": "Life Processes in Plants",
-          "provider": "KVS eContent video directory",
-          "url": "https://www.youtube.com/watch?v=ZS2gZt7EOx4",
-          "status": "source-listed; preview before use",
-          "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
-        },
         {
           "title": "Life Processes in Plants",
           "provider": "KVS eContent video directory",
@@ -411,66 +393,11 @@
       ],
       "chapterId": "science-chapter-12",
       "chapterNumber": 12,
-      "chapterTitle": "Earth, Moon, and the Sun"
+      "chapterTitle": "Earth, Moon, and the Sun",
+      "videos": []
     }
   ],
   "chapterVideos": [
-    {
-      "title": "The Ever-Evolving World of Science",
-      "provider": "KVS eContent video directory",
-      "url": "https://www.youtube.com/watch?v=UtLD8EdtFvc",
-      "status": "source-listed; preview before use",
-      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
-    },
-    {
-      "title": "Exploring Substances: Acidic, Basic, and Neutral",
-      "provider": "KVS eContent video directory",
-      "url": "https://www.youtube.com/watch?v=25jFGibqriw",
-      "status": "source-listed; preview before use",
-      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
-    },
-    {
-      "title": "Electricity: Circuits and their Components",
-      "provider": "KVS eContent video directory",
-      "url": "https://www.youtube.com/watch?v=kxK8s7wJ2g8",
-      "status": "source-listed; preview before use",
-      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
-    },
-    {
-      "title": "The World of Metals and Non-metals",
-      "provider": "KVS eContent video directory",
-      "url": "https://www.youtube.com/watch?v=TziJvyqmXro",
-      "status": "source-listed; preview before use",
-      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
-    },
-    {
-      "title": "Changes Around Us: Physical and Chemical",
-      "provider": "KVS eContent video directory",
-      "url": "https://www.youtube.com/watch?v=u4iGqMzF8KE",
-      "status": "source-listed; preview before use",
-      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
-    },
-    {
-      "title": "Adolescence: A Stage of Growth and Change",
-      "provider": "KVS eContent video directory",
-      "url": "https://www.youtube.com/watch?v=DPNHKdKwGuE",
-      "status": "source-listed; preview before use",
-      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
-    },
-    {
-      "title": "Heat Transfer in Nature",
-      "provider": "KVS eContent video directory",
-      "url": "https://www.youtube.com/watch?v=eNs6gVUAJWs",
-      "status": "source-listed; preview before use",
-      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
-    },
-    {
-      "title": "Measurement of Time and Motion",
-      "provider": "KVS eContent video directory",
-      "url": "https://www.youtube.com/watch?v=z95wouWVXKQ",
-      "status": "source-listed; preview before use",
-      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
-    },
     {
       "title": "Life Processes in Animals",
       "provider": "KVS eContent video directory",
@@ -486,16 +413,44 @@
       "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
     },
     {
-      "title": "Light: Shadows and Reflections",
+      "title": "Heat Transfer in Nature",
       "provider": "KVS eContent video directory",
-      "url": "https://www.youtube.com/watch?v=rVdvifWp5-4",
+      "url": "https://www.youtube.com/watch?v=eNs6gVUAJWs",
       "status": "source-listed; preview before use",
       "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
     },
     {
-      "title": "Earth, Moon, and the Sun",
+      "title": "Exploring Substances: Acidic, Basic, and Neutral",
       "provider": "KVS eContent video directory",
-      "url": "https://www.youtube.com/watch?v=tC5JY0m88yw",
+      "url": "https://www.youtube.com/watch?v=25jFGibqriw",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+    },
+    {
+      "title": "Changes Around Us: Physical and Chemical",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=u4iGqMzF8KE",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+    },
+    {
+      "title": "Measurement of Time and Motion",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=z95wouWVXKQ",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+    },
+    {
+      "title": "Electricity: Circuits and their Components",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=kxK8s7wJ2g8",
+      "status": "source-listed; preview before use",
+      "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
+    },
+    {
+      "title": "Light: Shadows and Reflections",
+      "provider": "KVS eContent video directory",
+      "url": "https://www.youtube.com/watch?v=rVdvifWp5-4",
       "status": "source-listed; preview before use",
       "sourceUrl": "https://nvsecontent.com/science/class-7/video-lesson/"
     }
