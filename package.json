@@ -4,10 +4,12 @@
   "private": true,
   "scripts": {
     "dev": "npm run build:content && next dev",
-    "build": "npm run build:content && next build",
+    "build": "npm run validate:content && next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "validate:content": "npm run build:content && node scripts/validate-content.mjs",
+    "validate:content": "npm run build:content && node scripts/validate-content.mjs && node scripts/validate-lessons.mjs",
+    "validate:lessons": "node scripts/validate-lessons.mjs",
+    "content:new": "node scripts/new-content.mjs",
     "build:content": "node scripts/build-content.mjs"
   },
   "dependencies": {
