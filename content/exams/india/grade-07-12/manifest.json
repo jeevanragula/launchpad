@@ -32,5 +32,957 @@
       "file": "quiz.json",
       "count": 1
     }
+  ],
+  "calendarEvents": [
+    {
+      "id": "sof-igko",
+      "name": "SOF International General Knowledge Olympiad",
+      "organiser": "Science Olympiad Foundation",
+      "category": "School Olympiad",
+      "grades": "1–10",
+      "gradeMin": 1,
+      "gradeMax": 10,
+      "subjects": [
+        "General Knowledge"
+      ],
+      "officialUrl": "https://sofworld.org/exam-schedule",
+      "eligibility": "Classes 1–10. School selects one published date; registration is normally submitted through the school.",
+      "examDates": [
+        {
+          "label": "Exam date 1",
+          "date": "2026-09-22"
+        },
+        {
+          "label": "Exam date 2",
+          "date": "2026-10-06"
+        },
+        {
+          "label": "Exam date 3",
+          "date": "2026-11-03"
+        }
+      ],
+      "note": "Single-level exam; schools choose one date.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "sof-ieo",
+      "name": "SOF International English Olympiad",
+      "organiser": "Science Olympiad Foundation",
+      "category": "School Olympiad",
+      "grades": "1–12",
+      "gradeMin": 1,
+      "gradeMax": 12,
+      "subjects": [
+        "English"
+      ],
+      "officialUrl": "https://sofworld.org/exam-schedule",
+      "eligibility": "Classes 1–12. School selects one published date; registration is normally submitted through the school.",
+      "examDates": [
+        {
+          "label": "Exam date 1",
+          "date": "2026-09-30"
+        },
+        {
+          "label": "Exam date 2",
+          "date": "2026-10-27"
+        },
+        {
+          "label": "Exam date 3",
+          "date": "2026-11-17"
+        }
+      ],
+      "note": "Schools choose one date; second level applies to eligible Classes 3–12.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "sof-iso",
+      "name": "SOF International Science Olympiad",
+      "organiser": "Science Olympiad Foundation",
+      "category": "School Olympiad",
+      "grades": "1–12",
+      "gradeMin": 1,
+      "gradeMax": 12,
+      "subjects": [
+        "Science"
+      ],
+      "officialUrl": "https://sofworld.org/exam-schedule",
+      "eligibility": "Classes 1–12. School selects one published date; registration is normally submitted through the school.",
+      "examDates": [
+        {
+          "label": "Exam date 1",
+          "date": "2026-10-30"
+        },
+        {
+          "label": "Exam date 2",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "Exam date 3",
+          "date": "2026-12-03"
+        }
+      ],
+      "note": "Schools choose one date; second level applies to eligible Classes 3–12.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "sof-imo",
+      "name": "SOF International Mathematics Olympiad",
+      "organiser": "Science Olympiad Foundation",
+      "category": "School Olympiad",
+      "grades": "1–12",
+      "gradeMin": 1,
+      "gradeMax": 12,
+      "subjects": [
+        "Mathematics"
+      ],
+      "officialUrl": "https://sofworld.org/exam-schedule",
+      "eligibility": "Classes 1–12. School selects one published date; registration is normally submitted through the school.",
+      "examDates": [
+        {
+          "label": "Exam date 1",
+          "date": "2026-10-23"
+        },
+        {
+          "label": "Exam date 2",
+          "date": "2026-11-26"
+        },
+        {
+          "label": "Exam date 3",
+          "date": "2026-12-10"
+        }
+      ],
+      "note": "Schools choose one date; second level applies to eligible Classes 3–12.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "sof-icso",
+      "name": "SOF International Computer Science Olympiad",
+      "organiser": "Science Olympiad Foundation",
+      "category": "School Olympiad",
+      "grades": "1–10",
+      "gradeMin": 1,
+      "gradeMax": 10,
+      "subjects": [
+        "Computer Science"
+      ],
+      "officialUrl": "https://sofworld.org/exam-schedule",
+      "eligibility": "Classes 1–10. School selects one published date; registration is normally submitted through the school.",
+      "examDates": [
+        {
+          "label": "Exam date 1",
+          "date": "2026-09-24"
+        },
+        {
+          "label": "Exam date 2",
+          "date": "2026-12-17"
+        }
+      ],
+      "note": "Single-level exam; schools choose one date.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "sof-isso",
+      "name": "SOF International Social Studies Olympiad",
+      "organiser": "Science Olympiad Foundation",
+      "category": "School Olympiad",
+      "grades": "3–10",
+      "gradeMin": 3,
+      "gradeMax": 10,
+      "subjects": [
+        "Social Studies"
+      ],
+      "officialUrl": "https://sofworld.org/exam-schedule",
+      "eligibility": "Classes 3–10. School selects one published date; registration is normally submitted through the school.",
+      "examDates": [
+        {
+          "label": "Exam date 1",
+          "date": "2026-11-30"
+        },
+        {
+          "label": "Exam date 2",
+          "date": "2027-01-19"
+        }
+      ],
+      "note": "Single-level exam; schools choose one date.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "sof-iho",
+      "name": "SOF International Hindi Olympiad",
+      "organiser": "Science Olympiad Foundation",
+      "category": "School Olympiad",
+      "grades": "3–10",
+      "gradeMin": 3,
+      "gradeMax": 10,
+      "subjects": [
+        "Hindi"
+      ],
+      "officialUrl": "https://sofworld.org/exam-schedule",
+      "eligibility": "Classes 3–10. School selects one published date; registration is normally submitted through the school.",
+      "examDates": [
+        {
+          "label": "Exam date 1",
+          "date": "2026-11-23"
+        },
+        {
+          "label": "Exam date 2",
+          "date": "2027-01-22"
+        }
+      ],
+      "note": "Single-level exam; schools choose one date.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "sof-ico",
+      "name": "SOF International Commerce Olympiad",
+      "organiser": "Science Olympiad Foundation",
+      "category": "School Olympiad",
+      "grades": "11–12",
+      "gradeMin": 11,
+      "gradeMax": 12,
+      "subjects": [
+        "Commerce"
+      ],
+      "officialUrl": "https://sofworld.org/exam-schedule",
+      "eligibility": "Classes 11–12. School selects one published date; registration is normally submitted through the school.",
+      "examDates": [
+        {
+          "label": "Exam date 1",
+          "date": "2026-11-30"
+        },
+        {
+          "label": "Exam date 2",
+          "date": "2027-01-19"
+        }
+      ],
+      "note": "Senior-secondary exam; not applicable to middle-school learners.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "sof-level-2",
+      "name": "SOF IMO / ISO / IEO Level 2",
+      "organiser": "Science Olympiad Foundation",
+      "category": "Second-level Olympiad",
+      "grades": "3–12",
+      "gradeMin": 3,
+      "gradeMax": 12,
+      "subjects": [
+        "Mathematics",
+        "Science",
+        "English"
+      ],
+      "officialUrl": "https://sofworld.org/exam-schedule",
+      "eligibility": "Only students qualifying under the organiser's rules.",
+      "examDates": [],
+      "note": "The official schedule says dates will be announced by December 2026; February 2027 was tentative. Do not treat a tentative month as a confirmed date.",
+      "scheduleStatus": "date-pending"
+    },
+    {
+      "id": "silverzone-iom",
+      "name": "International Olympiad of Mathematics",
+      "organiser": "SilverZone",
+      "category": "School Olympiad",
+      "grades": "Check organiser rules",
+      "gradeMin": 1,
+      "gradeMax": 12,
+      "subjects": [
+        "Mathematics"
+      ],
+      "officialUrl": "https://www.silverzone.org/olympiadsdates/",
+      "eligibility": "Check current class-wise eligibility and school registration rules on the organiser's live schedule.",
+      "examDates": [],
+      "note": "The official schedule is embedded in a live page. Launchpad links to the current source rather than copying unverified dates from an older calendar snapshot.",
+      "scheduleStatus": "live-source"
+    },
+    {
+      "id": "silverzone-ios",
+      "name": "International Olympiad of Science",
+      "organiser": "SilverZone",
+      "category": "School Olympiad",
+      "grades": "Check organiser rules",
+      "gradeMin": 1,
+      "gradeMax": 12,
+      "subjects": [
+        "Science"
+      ],
+      "officialUrl": "https://www.silverzone.org/olympiadsdates/",
+      "eligibility": "Check current class-wise eligibility and school registration rules on the organiser's live schedule.",
+      "examDates": [],
+      "note": "The official schedule is embedded in a live page. Launchpad links to the current source rather than copying unverified dates from an older calendar snapshot.",
+      "scheduleStatus": "live-source"
+    },
+    {
+      "id": "silverzone-ioel",
+      "name": "International Olympiad of English Language",
+      "organiser": "SilverZone",
+      "category": "School Olympiad",
+      "grades": "Check organiser rules",
+      "gradeMin": 1,
+      "gradeMax": 12,
+      "subjects": [
+        "English"
+      ],
+      "officialUrl": "https://www.silverzone.org/olympiadsdates/",
+      "eligibility": "Check current class-wise eligibility and school registration rules on the organiser's live schedule.",
+      "examDates": [],
+      "note": "The official schedule is embedded in a live page. Launchpad links to the current source rather than copying unverified dates from an older calendar snapshot.",
+      "scheduleStatus": "live-source"
+    },
+    {
+      "id": "silverzone-icso",
+      "name": "International Computer Science Olympiad",
+      "organiser": "SilverZone",
+      "category": "School Olympiad",
+      "grades": "Check organiser rules",
+      "gradeMin": 1,
+      "gradeMax": 12,
+      "subjects": [
+        "Computer Science"
+      ],
+      "officialUrl": "https://www.silverzone.org/olympiadsdates/",
+      "eligibility": "Check current class-wise eligibility and school registration rules on the organiser's live schedule.",
+      "examDates": [],
+      "note": "The official schedule is embedded in a live page. Launchpad links to the current source rather than copying unverified dates from an older calendar snapshot.",
+      "scheduleStatus": "live-source"
+    },
+    {
+      "id": "silverzone-skgko",
+      "name": "Smart Kid General Knowledge Olympiad",
+      "organiser": "SilverZone",
+      "category": "School Olympiad",
+      "grades": "Check organiser rules",
+      "gradeMin": 1,
+      "gradeMax": 12,
+      "subjects": [
+        "General Knowledge"
+      ],
+      "officialUrl": "https://www.silverzone.org/olympiadsdates/",
+      "eligibility": "Check current class-wise eligibility and school registration rules on the organiser's live schedule.",
+      "examDates": [],
+      "note": "The official schedule is embedded in a live page. Launchpad links to the current source rather than copying unverified dates from an older calendar snapshot.",
+      "scheduleStatus": "live-source"
+    },
+    {
+      "id": "silverzone-isso",
+      "name": "International Social Studies Olympiad",
+      "organiser": "SilverZone",
+      "category": "School Olympiad",
+      "grades": "Check organiser rules",
+      "gradeMin": 1,
+      "gradeMax": 12,
+      "subjects": [
+        "Social Studies"
+      ],
+      "officialUrl": "https://www.silverzone.org/olympiadsdates/",
+      "eligibility": "Check current class-wise eligibility and school registration rules on the organiser's live schedule.",
+      "examDates": [],
+      "note": "The official schedule is embedded in a live page. Launchpad links to the current source rather than copying unverified dates from an older calendar snapshot.",
+      "scheduleStatus": "live-source"
+    },
+    {
+      "id": "silverzone-irao",
+      "name": "International Reasoning & Aptitude Olympiad",
+      "organiser": "SilverZone",
+      "category": "School Olympiad",
+      "grades": "Check organiser rules",
+      "gradeMin": 1,
+      "gradeMax": 12,
+      "subjects": [
+        "Reasoning"
+      ],
+      "officialUrl": "https://www.silverzone.org/olympiadsdates/",
+      "eligibility": "Check current class-wise eligibility and school registration rules on the organiser's live schedule.",
+      "examDates": [],
+      "note": "The official schedule is embedded in a live page. Launchpad links to the current source rather than copying unverified dates from an older calendar snapshot.",
+      "scheduleStatus": "live-source"
+    },
+    {
+      "id": "silverzone-stem",
+      "name": "STEM Innovation Olympiad",
+      "organiser": "SilverZone",
+      "category": "School Olympiad",
+      "grades": "Check organiser rules",
+      "gradeMin": 1,
+      "gradeMax": 12,
+      "subjects": [
+        "STEM"
+      ],
+      "officialUrl": "https://www.silverzone.org/olympiadsdates/",
+      "eligibility": "Check current class-wise eligibility and school registration rules on the organiser's live schedule.",
+      "examDates": [],
+      "note": "The official schedule is embedded in a live page. Launchpad links to the current source rather than copying unverified dates from an older calendar snapshot.",
+      "scheduleStatus": "live-source"
+    },
+    {
+      "id": "silverzone-itho",
+      "name": "International Talent Hunt Olympiad",
+      "organiser": "SilverZone",
+      "category": "School Olympiad",
+      "grades": "Check organiser rules",
+      "gradeMin": 1,
+      "gradeMax": 12,
+      "subjects": [
+        "Aptitude"
+      ],
+      "officialUrl": "https://www.silverzone.org/olympiadsdates/",
+      "eligibility": "Check current class-wise eligibility and school registration rules on the organiser's live schedule.",
+      "examDates": [],
+      "note": "The official schedule is embedded in a live page. Launchpad links to the current source rather than copying unverified dates from an older calendar snapshot.",
+      "scheduleStatus": "live-source"
+    },
+    {
+      "id": "silverzone-abho",
+      "name": "Akhil Bhartiya Hindi Olympiad",
+      "organiser": "SilverZone",
+      "category": "School Olympiad",
+      "grades": "Check organiser rules",
+      "gradeMin": 1,
+      "gradeMax": 12,
+      "subjects": [
+        "Hindi"
+      ],
+      "officialUrl": "https://www.silverzone.org/olympiadsdates/",
+      "eligibility": "Check current class-wise eligibility and school registration rules on the organiser's live schedule.",
+      "examDates": [],
+      "note": "The official schedule is embedded in a live page. Launchpad links to the current source rather than copying unverified dates from an older calendar snapshot.",
+      "scheduleStatus": "live-source"
+    },
+    {
+      "id": "silverzone-iaio",
+      "name": "International Artificial Intelligence Olympiad",
+      "organiser": "SilverZone",
+      "category": "School Olympiad",
+      "grades": "Check organiser rules",
+      "gradeMin": 1,
+      "gradeMax": 12,
+      "subjects": [
+        "Artificial Intelligence"
+      ],
+      "officialUrl": "https://www.silverzone.org/olympiadsdates/",
+      "eligibility": "Check current class-wise eligibility and school registration rules on the organiser's live schedule.",
+      "examDates": [],
+      "note": "The official schedule is embedded in a live page. Launchpad links to the current source rather than copying unverified dates from an older calendar snapshot.",
+      "scheduleStatus": "live-source"
+    },
+    {
+      "id": "silverzone-isco",
+      "name": "SilverZone Commerce Olympiad",
+      "organiser": "SilverZone",
+      "category": "School Olympiad",
+      "grades": "Check organiser rules",
+      "gradeMin": 1,
+      "gradeMax": 12,
+      "subjects": [
+        "Commerce"
+      ],
+      "officialUrl": "https://www.silverzone.org/olympiadsdates/",
+      "eligibility": "Check current class-wise eligibility and school registration rules on the organiser's live schedule.",
+      "examDates": [],
+      "note": "The official schedule is embedded in a live page. Launchpad links to the current source rather than copying unverified dates from an older calendar snapshot.",
+      "scheduleStatus": "live-source"
+    },
+    {
+      "id": "uico-2027",
+      "name": "Unified International Cyber Olympiad (UICO)",
+      "organiser": "Unified Council",
+      "category": "Online Olympiad",
+      "grades": "2–10",
+      "gradeMin": 2,
+      "gradeMax": 10,
+      "subjects": [
+        "Cyber / Computer"
+      ],
+      "officialUrl": "https://unifiedcouncil.com/exams-schedule.html",
+      "eligibility": "Classes 6–10; Grade 7 uses the Classes 6–10 time slot.",
+      "examDates": [
+        {
+          "label": "Mock test",
+          "date": "2026-12-20",
+          "time": "11:30–12:30",
+          "timezone": "IST"
+        },
+        {
+          "label": "Final test",
+          "date": "2026-12-27",
+          "time": "11:30–12:30",
+          "timezone": "IST"
+        }
+      ],
+      "note": "Grade 7 is in the Classes 6–10 slot.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "uieo-2027",
+      "name": "Unified International English Olympiad (UIEO)",
+      "organiser": "Unified Council",
+      "category": "Online Olympiad",
+      "grades": "1–10",
+      "gradeMin": 1,
+      "gradeMax": 10,
+      "subjects": [
+        "English"
+      ],
+      "officialUrl": "https://unifiedcouncil.com/exams-schedule.html",
+      "eligibility": "Grade 7 is grouped with Classes 1, 2, 5, 7 and 8.",
+      "examDates": [
+        {
+          "label": "Mock test",
+          "date": "2026-12-27",
+          "time": "14:00–15:00",
+          "timezone": "IST"
+        },
+        {
+          "label": "Final test",
+          "date": "2027-01-03",
+          "time": "10:00–11:00",
+          "timezone": "IST"
+        }
+      ],
+      "note": "Times shown are the official Grade 7 cohort slot.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "uimo-2027",
+      "name": "Unified International Mathematics Olympiad (UIMO)",
+      "organiser": "Unified Council",
+      "category": "Online Olympiad",
+      "grades": "1–10",
+      "gradeMin": 1,
+      "gradeMax": 10,
+      "subjects": [
+        "Mathematics"
+      ],
+      "officialUrl": "https://unifiedcouncil.com/exams-schedule.html",
+      "eligibility": "Grade 7 is grouped with Classes 2 and 3.",
+      "examDates": [
+        {
+          "label": "Mock test",
+          "date": "2027-01-03",
+          "time": "14:00–15:00",
+          "timezone": "IST"
+        },
+        {
+          "label": "Final test",
+          "date": "2027-01-10",
+          "time": "10:00–11:00",
+          "timezone": "IST"
+        }
+      ],
+      "note": "Times shown are the official Grade 7 cohort slot.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "nstse-2027",
+      "name": "National Level Science Talent Search Examination (NSTSE)",
+      "organiser": "Unified Council",
+      "category": "Online assessment",
+      "grades": "1–10",
+      "gradeMin": 1,
+      "gradeMax": 10,
+      "subjects": [
+        "Science"
+      ],
+      "officialUrl": "https://unifiedcouncil.com/exams-schedule.html",
+      "eligibility": "Grade 7 is grouped with Classes 2, 3 and 6.",
+      "examDates": [
+        {
+          "label": "Mock test",
+          "date": "2027-01-17",
+          "time": "10:00–11:00",
+          "timezone": "IST"
+        },
+        {
+          "label": "Final test",
+          "date": "2027-01-24",
+          "time": "10:00–11:00",
+          "timezone": "IST"
+        }
+      ],
+      "note": "Times shown are the official Grade 7 cohort slot.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "ioqm-2026",
+      "name": "Indian Olympiad Qualifier in Mathematics (IOQM)",
+      "organiser": "MTA (India) / HBCSE",
+      "category": "National selection pathway",
+      "grades": "8–12",
+      "gradeMin": 8,
+      "gradeMax": 12,
+      "subjects": [
+        "Proof-based Mathematics"
+      ],
+      "officialUrl": "https://www.mtai.org.in/ioqm-2026/",
+      "eligibility": "Classes 8–12 subject to the annual age, residency and other criteria.",
+      "examDates": [
+        {
+          "label": "Stage 1",
+          "date": "2026-09-06"
+        }
+      ],
+      "note": "Grade 7 is not eligible in this cycle; this is a future pathway, not a Grade 7 competition.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "rmo-2026",
+      "name": "Regional Mathematical Olympiad (RMO)",
+      "organiser": "HBCSE",
+      "category": "National selection pathway",
+      "grades": "8–12",
+      "gradeMin": 8,
+      "gradeMax": 12,
+      "subjects": [
+        "Proof-based Mathematics"
+      ],
+      "officialUrl": "https://olympiads.hbcse.tifr.res.in/mathematical-olympiad-2026-2027/",
+      "eligibility": "Only students qualified from IOQM and meeting the current criteria.",
+      "examDates": [
+        {
+          "label": "Stage 2",
+          "date": "2026-11-15",
+          "time": "13:00–16:00",
+          "timezone": "IST"
+        }
+      ],
+      "note": "Requires detailed proof-writing; Grade 7 is not eligible.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "inmo-2027",
+      "name": "Indian National Mathematical Olympiad (INMO)",
+      "organiser": "HBCSE",
+      "category": "National selection pathway",
+      "grades": "8–12",
+      "gradeMin": 8,
+      "gradeMax": 12,
+      "subjects": [
+        "Proof-based Mathematics"
+      ],
+      "officialUrl": "https://olympiads.hbcse.tifr.res.in/mathematical-olympiad-2026-2027/",
+      "eligibility": "Only students qualified under the current selection rules.",
+      "examDates": [
+        {
+          "label": "Stage 3",
+          "date": "2027-01-17",
+          "time": "12:00–16:30",
+          "timezone": "IST"
+        }
+      ],
+      "note": "Grade 7 is not eligible in this cycle.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "nsejs-2026",
+      "name": "National Standard Examination in Junior Science (NSEJS)",
+      "organiser": "IAPT",
+      "category": "National selection pathway",
+      "grades": "8–10",
+      "gradeMin": 8,
+      "gradeMax": 10,
+      "subjects": [
+        "Junior Science"
+      ],
+      "officialUrl": "https://jso.indapt.org.in/",
+      "eligibility": "Class VIII–X and strict annual date-of-birth criteria; check the current IAPT brochure.",
+      "examDates": [
+        {
+          "label": "Stage 1",
+          "date": "2026-11-22",
+          "time": "14:30–16:30",
+          "timezone": "IST"
+        }
+      ],
+      "note": "Grade 7 is not eligible in this cycle; INJSO is a subsequent stage run by IAPT.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "nsea-2026",
+      "name": "National Standard Examination in Astronomy (NSEA)",
+      "organiser": "IAPT / HBCSE",
+      "category": "National selection pathway",
+      "grades": "10–12",
+      "gradeMin": 10,
+      "gradeMax": 12,
+      "subjects": [
+        "Astronomy"
+      ],
+      "officialUrl": "https://olympiads.hbcse.tifr.res.in/science-olympiad-2026-2027/",
+      "eligibility": "Class X, XI or XII plus date-of-birth, residency and other annual eligibility criteria.",
+      "examDates": [
+        {
+          "label": "Stage 1",
+          "date": "2026-11-21",
+          "time": "14:30–16:30",
+          "timezone": "IST"
+        }
+      ],
+      "note": "Senior-school selection route; not for Grade 7.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "nseb-2026",
+      "name": "National Standard Examination in Biology (NSEB)",
+      "organiser": "IAPT / HBCSE",
+      "category": "National selection pathway",
+      "grades": "10–12",
+      "gradeMin": 10,
+      "gradeMax": 12,
+      "subjects": [
+        "Biology"
+      ],
+      "officialUrl": "https://olympiads.hbcse.tifr.res.in/science-olympiad-2026-2027/",
+      "eligibility": "Class X, XI or XII plus date-of-birth, residency and other annual eligibility criteria.",
+      "examDates": [
+        {
+          "label": "Stage 1",
+          "date": "2026-11-22",
+          "time": "14:30–16:30",
+          "timezone": "IST"
+        }
+      ],
+      "note": "Senior-school selection route; not for Grade 7.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "nsec-2026",
+      "name": "National Standard Examination in Chemistry (NSEC)",
+      "organiser": "IAPT / HBCSE",
+      "category": "National selection pathway",
+      "grades": "10–12",
+      "gradeMin": 10,
+      "gradeMax": 12,
+      "subjects": [
+        "Chemistry"
+      ],
+      "officialUrl": "https://olympiads.hbcse.tifr.res.in/science-olympiad-2026-2027/",
+      "eligibility": "Class X, XI or XII plus date-of-birth, residency and other annual eligibility criteria.",
+      "examDates": [
+        {
+          "label": "Stage 1",
+          "date": "2026-11-22",
+          "time": "11:30–13:30",
+          "timezone": "IST"
+        }
+      ],
+      "note": "Senior-school selection route; not for Grade 7.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "nsep-2026",
+      "name": "National Standard Examination in Physics (NSEP)",
+      "organiser": "IAPT / HBCSE",
+      "category": "National selection pathway",
+      "grades": "10–12",
+      "gradeMin": 10,
+      "gradeMax": 12,
+      "subjects": [
+        "Physics"
+      ],
+      "officialUrl": "https://olympiads.hbcse.tifr.res.in/science-olympiad-2026-2027/",
+      "eligibility": "Class X, XI or XII plus date-of-birth, residency and other annual eligibility criteria.",
+      "examDates": [
+        {
+          "label": "Stage 1",
+          "date": "2026-11-22",
+          "time": "08:30–10:30",
+          "timezone": "IST"
+        }
+      ],
+      "note": "Senior-school selection route; not for Grade 7.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "inao-2027",
+      "name": "Indian National Astronomy Olympiad (INAO)",
+      "organiser": "HBCSE",
+      "category": "National selection pathway",
+      "grades": "10–12",
+      "gradeMin": 10,
+      "gradeMax": 12,
+      "subjects": [
+        "Astronomy"
+      ],
+      "officialUrl": "https://olympiads.hbcse.tifr.res.in/science-olympiad-2026-2027/",
+      "eligibility": "Only students selected from the corresponding NSE stage and meeting the annual eligibility rules.",
+      "examDates": [
+        {
+          "label": "Stage 2",
+          "date": "2027-01-30",
+          "time": "09:00–12:00",
+          "timezone": "IST"
+        }
+      ],
+      "note": "Grade 7 is not eligible; selection from the corresponding National Standard Examination is required.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "incho-2027",
+      "name": "Indian National Chemistry Olympiad (INChO)",
+      "organiser": "HBCSE",
+      "category": "National selection pathway",
+      "grades": "10–12",
+      "gradeMin": 10,
+      "gradeMax": 12,
+      "subjects": [
+        "Chemistry"
+      ],
+      "officialUrl": "https://olympiads.hbcse.tifr.res.in/science-olympiad-2026-2027/",
+      "eligibility": "Only students selected from the corresponding NSE stage and meeting the annual eligibility rules.",
+      "examDates": [
+        {
+          "label": "Stage 2",
+          "date": "2027-01-30",
+          "time": "13:30–16:30",
+          "timezone": "IST"
+        }
+      ],
+      "note": "Grade 7 is not eligible; selection from the corresponding National Standard Examination is required.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "inpho-2027",
+      "name": "Indian National Physics Olympiad (INPhO)",
+      "organiser": "HBCSE",
+      "category": "National selection pathway",
+      "grades": "10–12",
+      "gradeMin": 10,
+      "gradeMax": 12,
+      "subjects": [
+        "Physics"
+      ],
+      "officialUrl": "https://olympiads.hbcse.tifr.res.in/science-olympiad-2026-2027/",
+      "eligibility": "Only students selected from the corresponding NSE stage and meeting the annual eligibility rules.",
+      "examDates": [
+        {
+          "label": "Stage 2",
+          "date": "2027-01-31",
+          "time": "09:00–12:00",
+          "timezone": "IST"
+        }
+      ],
+      "note": "Grade 7 is not eligible; selection from the corresponding National Standard Examination is required.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "inbo-2027",
+      "name": "Indian National Biology Olympiad (INBO)",
+      "organiser": "HBCSE",
+      "category": "National selection pathway",
+      "grades": "10–12",
+      "gradeMin": 10,
+      "gradeMax": 12,
+      "subjects": [
+        "Biology"
+      ],
+      "officialUrl": "https://olympiads.hbcse.tifr.res.in/science-olympiad-2026-2027/",
+      "eligibility": "Only students selected from the corresponding NSE stage and meeting the annual eligibility rules.",
+      "examDates": [
+        {
+          "label": "Stage 2",
+          "date": "2027-01-31",
+          "time": "13:30–15:30",
+          "timezone": "IST"
+        }
+      ],
+      "note": "Grade 7 is not eligible; selection from the corresponding National Standard Examination is required.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "zio-2027",
+      "name": "Zonal Informatics Olympiad (ZIO)",
+      "organiser": "IARCS",
+      "category": "Computing Olympiad",
+      "grades": "1–12",
+      "gradeMin": 1,
+      "gradeMax": 12,
+      "subjects": [
+        "Informatics"
+      ],
+      "officialUrl": "https://www.iarcs.org.in/inoi/current.php",
+      "eligibility": "School students through Class 12; students must remain enrolled in school.",
+      "examDates": [
+        {
+          "label": "Written round",
+          "date": "2026-11-21"
+        }
+      ],
+      "note": "2027 cycle; the 2026 date was confirmed by IARCS. The exam has already taken place.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "zco-2027",
+      "name": "Zonal Computing Olympiad (ZCO)",
+      "organiser": "IARCS",
+      "category": "Computing Olympiad",
+      "grades": "1–12",
+      "gradeMin": 1,
+      "gradeMax": 12,
+      "subjects": [
+        "Programming"
+      ],
+      "officialUrl": "https://www.iarcs.org.in/inoi/current.php",
+      "eligibility": "School students through Class 12; online registration closed on 1 December 2026.",
+      "examDates": [
+        {
+          "label": "Programming round",
+          "date": "2026-12-12",
+          "time": "14:00–17:00",
+          "timezone": "IST"
+        }
+      ],
+      "note": "Registration is closed; check the official page for exam-centre details.",
+      "scheduleStatus": "published"
+    },
+    {
+      "id": "inoi-2027",
+      "name": "Indian National Olympiad in Informatics (INOI)",
+      "organiser": "IARCS",
+      "category": "Computing Olympiad",
+      "grades": "1–12",
+      "gradeMin": 1,
+      "gradeMax": 12,
+      "subjects": [
+        "Algorithms and Programming"
+      ],
+      "officialUrl": "https://www.iarcs.org.in/inoi/current.php",
+      "eligibility": "Students selected through ZIO or ZCO and still enrolled in school.",
+      "examDates": [
+        {
+          "label": "National round",
+          "date": "2027-02-06",
+          "time": "14:00–17:00",
+          "timezone": "IST"
+        }
+      ],
+      "note": "Qualification through ZIO or ZCO; the official source specifies C++ for INOI.",
+      "scheduleStatus": "published"
+    }
+  ],
+  "calendarReviewedAt": "2026-12-09",
+  "calendarSources": [
+    {
+      "name": "SOF 2026–27 schedule",
+      "url": "https://sofworld.org/exam-schedule"
+    },
+    {
+      "name": "Unified Council 2026–27 online schedule",
+      "url": "https://unifiedcouncil.com/exams-schedule.html"
+    },
+    {
+      "name": "HBCSE Mathematical Olympiad 2026–27",
+      "url": "https://olympiads.hbcse.tifr.res.in/mathematical-olympiad-2026-2027/"
+    },
+    {
+      "name": "HBCSE Science Olympiad 2026–27",
+      "url": "https://olympiads.hbcse.tifr.res.in/science-olympiad-2026-2027/"
+    },
+    {
+      "name": "IARCS Indian Computing Olympiad 2027",
+      "url": "https://www.iarcs.org.in/inoi/current.php"
+    },
+    {
+      "name": "SilverZone live schedule",
+      "url": "https://www.silverzone.org/olympiadsdates/"
+    }
   ]
 }
