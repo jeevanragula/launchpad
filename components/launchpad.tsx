@@ -192,7 +192,7 @@ export default function Launchpad() {
   }), [curriculum, allTopics, getState]);
   const dueTopics = useMemo(() => allTopics.filter(t => {
     const state = getState(t.id);
-    return state.reviewAt && state.reviewAt <= Date.now();
+    return !!state.reviewAt && state.reviewAt <= Date.now();
   }).sort((a, b) => (getState(a.id).reviewAt || 0) - (getState(b.id).reviewAt || 0)), [allTopics, getState]);
   const currentTopic = allTopics.find(t => t.id === topicId) || null;
   const currentChapter = curriculum?.chapters.find(c => c.id === chapterId) || null;
